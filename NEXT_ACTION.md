@@ -1,1 +1,1 @@
-﻿可用 python research053/run.py 恢复缺失块，运行中勿重复启动。另执行 replay.py 与 054 固定阈值复核。
+﻿核查 053 至 054 的联合保证。尝试利用 f 散度比较的曲率改进阈值传递，不再抽样。重建从 python research053/summary.py 与 python research054/interval.py 开始。
