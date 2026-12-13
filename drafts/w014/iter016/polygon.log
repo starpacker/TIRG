@@ -1,0 +1,6 @@
+Matrix([[5/4, 3/2], [3/2, 5/2]]) Matrix([[9/50], [18/25]]) Matrix([[-18/25], [18/25]])
+weighted profiles 0 0 4/5
+wedge -2 0 0
+four q plus one offset (1, 0, 0) {(1, 0, 0), (-1, -2, 0)}
+four q plus one offset (1, 2, 0) {(-1, 0, 0), (1, 2, 0)}
+coefficient after raw odd density difference 1296/625

@@ -1,0 +1,12 @@
+(1, 0, 0) zero Hessian, linear, ratio -5 9/25 -9/125
+diagonal multiplicity Counter({Fraction(-9, 2): 92, Fraction(-5, 1): 23, Fraction(-4, 1): 8})
+(1, 1, 0) zero Hessian, linear, ratio -5 18/25 -18/125
+diagonal multiplicity Counter({Fraction(-9, 2): 84, Fraction(-4, 1): 36, Fraction(-5, 1): 3})
+(1, 2, 0) zero Hessian, linear, ratio -4 18/5 -9/10
+diagonal multiplicity Counter({Fraction(-4, 1): 97, Fraction(-9, 2): 26})
+momenta (1, 0, 0) (-1, -1, 0) hidden (0, -1, 0) factors -9 -5 -9/50 answer -81/10
+momenta (1, 0, 0) (-1, -2, 0) hidden (0, -2, 0) factors -9 -5 -18/25 answer -162/5
+momenta (1, 1, 0) (-1, -2, 0) hidden (0, -1, 0) factors -9 -5 -27/50 answer -243/10
+momenta (1, 0, 0) (1, 1, 0) hidden (2, 1, 0) factors -9 -9/2 -9/50 answer -729/100
+momenta (1, 0, 0) (1, 2, 0) hidden (2, 2, 0) factors -9 -9/2 -18/25 answer -729/25
+main -81/10

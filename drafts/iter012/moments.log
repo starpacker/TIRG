@@ -1,0 +1,12 @@
+11/10 264/25 0.110854656 0.83140992
+4/3 128/3 0.4478976 3.359232
+163/100 47707/500 1.0016180064 7.512135048
+2 176 1.8475776 13.856832
+pure shift chi exponent per amplitude^4, reverse and passive 0.0529736 0.0214808
+A, log unrestricted second moment/A, scaled prefactor 1 173.42623367180812 0.07624782959772439
+A, log unrestricted second moment/A, scaled prefactor 100 175.95150328611453 0.07830950466469713
+A, log unrestricted second moment/A, scaled prefactor 10000 175.9992848029553 0.07833190708805132
+rejection log bound 1000 -3.731735106713309e-27
+rejection log bound 10000 -3.813860091816183e-27
+rejection log bound 1000000 -3.814697181899952e-27
+time subdivision check passed
