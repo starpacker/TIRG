@@ -1,1 +1,1 @@
-﻿python research120/check.py；研究固定噪声卷积和统一超高斯尾下的检测常数。确认集封存。
+﻿python research121/check.py，衔接 090、091 求连续平稳盒统一混合界及连续记录可达代价。确认集封存。
