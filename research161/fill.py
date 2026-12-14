@@ -28,9 +28,9 @@ for j in range(96):
   if len(part)<32:part=np.concatenate([part,np.repeat(part[:1],32-len(part),axis=0)])
   X=cp.asarray(part)
   p=np.minimum(1,cp.asnumpy(screen(X))[:,-1]+1e-8)
-  m=min(32,len(x)-pos)
-  assert np.max(abs(u[rows[pos:pos+m]]-p[:m]))<1e-9
-  vals.append(cost(X)[:m])
+  count=min(32,len(x)-pos)
+  assert np.max(abs(u[rows[pos:pos+count]]-p[:count]))<1e-9
+  vals.append(cost(X)[:count])
  tmp=here/'pending.npz'
  np.savez_compressed(tmp,rows=rows,vals=np.concatenate(vals))
  tmp.replace(out)
