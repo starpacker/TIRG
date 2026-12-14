@@ -1,1 +1,1 @@
-﻿复现 python research111/check.py；对 112 相位轨道运行 check.py。不得扩跑或解封。
+﻿python research112/check.py、research113/check.py。按原动力学核求大方向比尾的更强界，禁止扩跑。
