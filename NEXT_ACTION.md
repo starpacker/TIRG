@@ -1,1 +1,1 @@
-﻿python research117/joint.py 和 kl.py。保持 053 事件和原启动，检查方向余项的确定钟传递。确认集封存。
+﻿复跑 python research119/cov.py 和 risk.py。由 085、086、030 研究固定盒重启风险反演。继续封存。
