@@ -1,1 +1,1 @@
-﻿复算 python research103/check.py 与 tails.py。检验非线性隐藏场轨道及两向传输。确认集封存。
+﻿运行 python research106/analyze.py 和 research107/check.py。构造固定可见端点的线性桥坐标，按共同隐藏创新平移。确认集封存。
