@@ -1,1 +1,1 @@
-﻿复现 python research109/inverse.py；核验 research110 径向积分及尾项。确认集封存。
+﻿复现 python research111/check.py；对 112 相位轨道运行 check.py。不得扩跑或解封。
