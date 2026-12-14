@@ -13,7 +13,7 @@ def film_path(i):
  start=X[j:j+1]
  edged=generate(start,Z[:64,j:j+1],U[:64,j],drive[j])
  count=0
- state=start
+ state=start;endpoint=start
  out=[]
  for k,(take,y) in enumerate(edged):
   if take:
