@@ -1,1 +1,1 @@
-﻿运行 python -B research209/verify.py 并独审。199 满 96 块运行两套 summary.py，传递到 204。
+﻿199 完成后收齐 96 块，复算 199 和 204，调用 210 transmit.report。
