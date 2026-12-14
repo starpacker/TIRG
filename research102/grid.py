@@ -3,7 +3,7 @@ import numpy as np
 from scipy.special import logsumexp
 here=Path(__file__).resolve().parent
 def logdensity(i,k,stride):
- u,r,l,m,s=np.loadtxt(here/f'film{i}_{k}.txt').T
+ u,r,l,m,s=np.loadtxt(here/f'film{i}_{k}.txt',ndmin=2).T
  j=np.argmin(abs(u-s))
  idx=(np.arange(len(u))-j)%stride==0
  p=np.logaddexp(l,-l)-np.log(2)-m
