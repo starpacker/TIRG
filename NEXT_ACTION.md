@@ -1,1 +1,1 @@
-﻿复算 python research114/risk.py。继续 research115 的常数与涨落分块估计。确认集封存。
+﻿python research117/joint.py 和 kl.py。保持 053 事件和原启动，检查方向余项的确定钟传递。确认集封存。
