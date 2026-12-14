@@ -1,1 +1,1 @@
-﻿运行 python research098/check.py。对称截断完整 112 步并用正部对数余项控制 KL。确认集封存。
+﻿python research099/check.py。将正部对数余项直接用于有限相机泛函，避免高频端点。原确认集封存。
