@@ -4,6 +4,7 @@ here=Path(__file__).resolve().parent
 base=here.parent/'research053'
 exec((base/'run.py').read_text().split('def main')[0])
 from full import *
+here=Path(__file__).resolve().parent
 hist=2.28/2.68*(1-.99732**host.arange(64))
 center=hist[-1]/2
 rad=host.array([center,.55,1.45,2.7,4.])
