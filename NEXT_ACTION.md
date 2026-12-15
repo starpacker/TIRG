@@ -1,3 +1,5 @@
+2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 按 goal03r3/bridge/freeze.md 和 bridge_tail/freeze.md 的静态冻结清单核对现存块后续算。先检验总体误差，再对照原始 W_R。
+
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 继续 bridge/ 逆向鞅和静态条件积分，核算单臂贡献、预热与传播的认证账。
 
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 定量分离典型区可见奇电流与隐藏条件方差，核对三壳功率对偶限制。

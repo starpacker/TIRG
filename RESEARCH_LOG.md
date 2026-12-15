@@ -567,3 +567,5 @@
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) [中帧条件分解](goal03r3/THEORY.md) 的单侧逆背景多项式达到逐点最优误差。冷算详见 [报告](goal03r3/cold/REPORT.md)。
 
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 完成 [符号熵](goal03r3/orbit/proof.md)、[时间方向上界](goal03r3/label/THEORY.md) 和 [弱方程限制](goal03r3/lower/JOINT.md)。
+
+2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 反向拒绝符号修正后构造零模正交项，从原预热熵价扣除 >.03858781，十二符号投影结合四元后验给 U_B=.087131。
