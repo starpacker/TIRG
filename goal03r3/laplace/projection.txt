@@ -1,0 +1,18 @@
+far min ratio at 150 1.4405903026366187
+far min ratio at 110 1.3237621208045744
+hidden departure deficit / z^2 150 0.03583829748992966
+hidden departure deficit / z^2 152 0.03253953704574424
+hidden departure deficit / z^2 154 0.029124121804902918
+hidden departure deficit / z^2 156 0.025541470909848835
+hidden departure deficit / z^2 158 0.02181193960412196
+hidden departure deficit / z^2 160 0.01794315990297173
+hidden departure deficit / z^2 162 0.01392068529179027
+hidden departure deficit / z^2 164 0.009756421432541953
+hidden departure deficit / z^2 166 0.0054549340165256635
+hidden departure deficit / z^2 168 0.0009877469267562786
+hidden departure deficit / z^2 170 0.0
+hidden departure deficit / z^2 172 0.0
+hidden departure deficit / z^2 174 0.0
+hidden departure deficit / z^2 176 0.0
+hidden departure deficit / z^2 178 0.0
+hidden departure deficit / z^2 180 0.0
