@@ -563,3 +563,5 @@
 2026-12-16 [03R.22](goal03r22/REPORT.md) 共同位移支付传播误差，高波数约束使损失从 .004516 降至 .002361 以下。
 
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 证明见 [联合鞍点](goal03r3/laplace/proof.md) 与 [观测扇区](goal03r3/sectors/proof.md)。未用新轨迹。
+
+2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) [中帧条件分解](goal03r3/THEORY.md) 的单侧逆背景多项式达到逐点最优误差。冷算详见 [报告](goal03r3/cold/REPORT.md)。

@@ -1,0 +1,71 @@
+{
+  "static.npy": {
+    "new": "d988f1edb855a6a14f99931082558114cb3b7a95fa75d09553ba781dc8201a16",
+    "old": "d988f1edb855a6a14f99931082558114cb3b7a95fa75d09553ba781dc8201a16",
+    "array": {
+      "shape": [
+        180224,
+        29
+      ],
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "unequal": 0,
+      "greater": 0,
+      "less": 0
+    }
+  },
+  "sharp.npy": {
+    "new": "868837b9b4df12ec243f2d13010f8980a4e36422bc3afc1b14fb99775f045495",
+    "old": "868837b9b4df12ec243f2d13010f8980a4e36422bc3afc1b14fb99775f045495",
+    "array": {
+      "shape": [
+        180224,
+        3
+      ],
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "unequal": 0,
+      "greater": 0,
+      "less": 0
+    }
+  },
+  "high.npy": {
+    "new": "95dd2b64e2c566481df8c3b2ef8b43eee639920f2ff130ce754f30fdd67702c7",
+    "old": "95dd2b64e2c566481df8c3b2ef8b43eee639920f2ff130ce754f30fdd67702c7",
+    "array": {
+      "shape": [
+        180224
+      ],
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "unequal": 0,
+      "greater": 0,
+      "less": 0
+    }
+  },
+  "strong.npz": {
+    "new": "b4469818de13925bc1c61691bcaf0b6d254886445938f0443d8b947c37b393a1",
+    "old": "97379b74cdd11f18282ab621852e5b8562b68aa5a5b971037cbbb280bc4f0e0d",
+    "cap": {
+      "shape": [
+        180224
+      ],
+      "max_abs": 1.7763568394002505e-15,
+      "max_relative": 5.553973203579901e-15,
+      "unequal": 43207,
+      "greater": 21489,
+      "less": 21718
+    },
+    "rank": {
+      "shape": [
+        49,
+        5
+      ],
+      "max_abs": 3.814697265625e-06,
+      "max_relative": 2.6218649702229387e-15,
+      "unequal": 101,
+      "greater": 50,
+      "less": 51
+    }
+  }
+}
