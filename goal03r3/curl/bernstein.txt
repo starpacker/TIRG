@@ -1,0 +1,19 @@
+rank at least 22, exact rows 49 L1 seed adjustment 1.701304301159578e-09
+SD, direct low/high, startup bound, fraction, L1 1 9.5147915e-07 1.1060815e-06 6.7741634e-06 7.1196131 56360.763
+penalty 1e 6
+SD, direct low/high, startup bound, fraction, L1 1 8.4292226e-07 9.8369074e-07 1.0285382e-07 0.12202053 57164.492
+penalty 1e 7
+SD, direct low/high, startup bound, fraction, L1 1 7.9374833e-07 9.2847612e-07 1.2124081e-08 0.015274465 60852.945
+penalty 1e 8
+SD, direct low/high, startup bound, fraction, L1 1 6.6769471e-07 7.7654958e-07 2.3089648e-09 0.0034581145 75620.841
+penalty 1e 9
+SD, direct low/high, startup bound, fraction, L1 1 5.6673784e-07 6.5881634e-07 9.7724681e-11 0.00017243366 80492.645
+penalty 1e 10
+SD, direct low/high, startup bound, fraction, L1 1 5.2708148e-07 6.1592167e-07 1.973141e-11 3.7435217e-05 89616.255
+penalty 1e 11
+SD, direct low/high, startup bound, fraction, L1 1 4.3048887e-07 5.1019448e-07 1.4523861e-12 3.3738065e-06 103477.35
+penalty 1e 12
+SD, direct low/high, startup bound, fraction, L1 1 3.7927195e-07 4.5634378e-07 1.9541935e-13 5.1524861e-07 123048.74
+stored after exact projection
+rank at least 22, exact rows 49 L1 seed adjustment 9.376034774560984e-10
+SD, direct low/high, startup bound, fraction, L1 1 5.2708148e-07 6.1592167e-07 1.9731405e-11 3.7435209e-05 89616.255

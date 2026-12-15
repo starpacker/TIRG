@@ -1,0 +1,18 @@
+Acceptance 1.0
+largest symmetrized time placement 1.8693906877574363e-08
+none columns 0 rank 0 amplitude 8.577549e-06 nuisance 0 / rank 0 amplitude 8.577549e-06 nuisance 0 / rank 0 amplitude 8.577549e-06 nuisance 0 /
+harmonic columns 1 rank 1 amplitude 8.2079e-06 nuisance 2.04e-14 / rank 1 amplitude 8.2079e-06 nuisance 2.04e-14 / rank 1 amplitude 8.2079e-06 nuisance 2.04e-14 /
+degree2 columns 53 rank 17 amplitude 1.948155e-06 nuisance 1.36e-11 / rank 17 amplitude 1.948155e-06 nuisance 1.36e-11 / rank 21 amplitude 1.947974e-06 nuisance 1.58e-11 /
+degree3 columns 158 rank 52 amplitude 6.948606e-07 nuisance 9.96e-12 / rank 52 amplitude 6.948606e-07 nuisance 9.96e-12 / rank 61 amplitude 6.939044e-07 nuisance 8.61e-12 /
+operator columns 25 rank 22 amplitude 2.274304e-06 nuisance 5.57e-12 / rank 22 amplitude 2.274304e-06 nuisance 5.57e-12 / rank 22 amplitude 2.274304e-06 nuisance 5.57e-12 /
+operator2 columns 78 rank 35 amplitude 1.13731e-06 nuisance 1.97e-11 / rank 35 amplitude 1.13731e-06 nuisance 1.97e-11 / rank 40 amplitude 1.137154e-06 nuisance 2.02e-11 /
+operator3 columns 183 rank 65 amplitude 4.349035e-07 nuisance 1.69e-10 / rank 65 amplitude 4.349035e-07 nuisance 1.69e-10 / rank 75 amplitude 4.334115e-07 nuisance 1.69e-10 /
+Acceptance 0.94
+largest symmetrized time placement 1.737167047801798e-08
+none columns 0 rank 0 amplitude 7.968672e-06 nuisance 0 / rank 0 amplitude 7.968672e-06 nuisance 0 / rank 0 amplitude 7.968672e-06 nuisance 0 /
+harmonic columns 1 rank 1 amplitude 7.604491e-06 nuisance 7.82e-14 / rank 1 amplitude 7.604491e-06 nuisance 7.82e-14 / rank 1 amplitude 7.604491e-06 nuisance 7.82e-14 /
+degree2 columns 53 rank 53 amplitude 1.320135e-06 nuisance 1.28e-11 / rank 53 amplitude 1.320135e-06 nuisance 1.28e-11 / rank 53 amplitude 1.320135e-06 nuisance 1.28e-11 /
+degree3 columns 158 rank 149 amplitude 1.001888e-07 nuisance 6.4e-08 / rank 152 amplitude 8.368706e-08 nuisance 3.62e-11 / rank 153 amplitude 8.367871e-08 nuisance 3.48e-11 /
+operator columns 25 rank 22 amplitude 2.072776e-06 nuisance 8.75e-12 / rank 22 amplitude 2.072776e-06 nuisance 8.75e-12 / rank 22 amplitude 2.072776e-06 nuisance 8.75e-12 /
+operator2 columns 78 rank 68 amplitude 8.732745e-07 nuisance 1.98e-07 / rank 71 amplitude 8.363329e-07 nuisance 4.26e-11 / rank 71 amplitude 8.363329e-07 nuisance 4.26e-11 /
+operator3 columns 183 rank 154 amplitude 6.610154e-08 nuisance 7.62e-07 / rank 159 amplitude 6.037975e-08 nuisance 1.79e-09 / rank 164 amplitude 4.713727e-08 nuisance 9.55e-10 /

@@ -1,0 +1,4 @@
+Hermite residual norm squared 6.09377995142e-10
+Hermite residual norm squared 1.32951724567e-9
+cap 3 alternate clipped lower 0.08929858901943771 kappa < .00931475
+cap 2.24 alternate clipped lower 0.09067355868726093 kappa < .009173132

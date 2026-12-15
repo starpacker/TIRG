@@ -1,0 +1,4 @@
+finite ratios second and fourth 0.2873604499833622 0.08719378831764568
+Gaussian ratios second and fourth 0.5 0.1640625
+Gaussian ratios second and fourth 0.26945 0.0494198119140625
+Gaussian ratios second and fourth 0.0488544204875 0.002139955974423658

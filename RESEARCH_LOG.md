@@ -569,3 +569,5 @@
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 完成 [符号熵](goal03r3/orbit/proof.md)、[时间方向上界](goal03r3/label/THEORY.md) 和 [弱方程限制](goal03r3/lower/JOINT.md)。
 
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 反向拒绝符号修正后构造零模正交项，从原预热熵价扣除 >.03858781，十二符号投影结合四元后验给 U_B=.087131。
+
+2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 原 B 预热零模截幅期望下包 .09067355，κ<.009173132，四元转换 U_B=.079473。A 四腿五帧有 164 维纯双缺陷空间。
