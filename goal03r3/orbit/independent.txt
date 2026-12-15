@@ -1,0 +1,6 @@
+orbit count, sign averages, deterministic drift prices 24 4096 0.009015450043635789 0.002590730083824723
+direct log gate discrepancy 6.756817327868703e-13
+12 identical orientation bits, JS sum, full orbit KL 0.0 7.6246189861593985
+12 identical orientation bits, JS sum, full orbit KL 2.3129370842610903 7.817363743181157
+12 identical orientation bits, JS sum, full orbit KL 8.317766166719343 8.317766166719343
+unconstrained hidden reference concentrated on identical signs would instead give 0.6931471805599453
