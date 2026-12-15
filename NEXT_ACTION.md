@@ -1,3 +1,5 @@
+2026-12-15 [03R.14](goal03r14/REPORT.md) 运行 python -B goal03r14/replay.py。检验完整三模矩的高斯位移展开，优先估计二阶以上位移代价。未开确认集。
+
 2026-12-15 [03R.13](goal03r13/REPORT.md) 运行 python -B goal03r13/replay.py。将矩阵噪声引入最优耦合，先核销二次扩散校正再判号。保持原物理噪声及观测相机。
 
 2026-12-15 [03R.12](goal03r12/REPORT.md) 运行 python -B goal03r12/replay.py。改用保持高斯分布的辅助漂移，将稳态残差分解成可见和散度零部分。保持冻结。
