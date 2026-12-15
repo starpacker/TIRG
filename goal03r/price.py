@@ -63,6 +63,6 @@ def audit():
    seen.add(key)
    assert math.isclose(direct(t),coeff(t),rel_tol=2e-12,abs_tol=1e-20)
    total+=size(t)*coeff(t)**2*math.prod(math.factorial(j) for j in Counter(t).values())/math.prod(q[i] for i in t)
+  assert math.sqrt(total)>1.30*abs(p[0])
   print('selected degree-eight norm, ratio',math.sqrt(total),math.sqrt(total)/abs(p[0]))
 if __name__=='__main__':audit()
-

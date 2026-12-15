@@ -10,4 +10,4 @@ s=sum(1/((l+i)*(l+j)*(l+K[r])) for a,i in K.items() for b,j in K.items()
       if (r:=tuple(-x-y for x,y in zip(a,b))) in K)
 v=u+s/6+2*g*g*sum((k/(k+l))**2 for k in K.values())
 print('E_gamma b0 lower, Var upper, centered L2 lower',float(mean),float(v),float(mean**2/v)**.5)
-assert mean**2>R('1.3')**2*v
+assert mean**2>R('1.36')**2*v
