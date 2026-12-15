@@ -1,0 +1,125 @@
+RUN limit.py
+infinite x necessary eta >= 1.1106446421645537
+x=0 radial high Rayleigh quotient 1.0191871137451132
+RUN second.py
+conditional square price 453.58044074441415
+A negative form established by retained squares for orders
+12 True
+16 True
+20 True
+24 True
+32 True
+40 True
+RUN independent.py
+pair to degree, x, max absolute difference 6 0.0 8.326672684688674e-15
+pair to degree, x, max absolute difference 6 2.5 8.326672684688674e-15
+pair to degree, x, max absolute difference 6 -2.0 8.326672684688674e-15
+pair to degree, x, max absolute difference 5 0.0 8.604228440844963e-16
+pair to degree, x, max absolute difference 5 2.5 3.8191672047105385e-14
+pair to degree, x, max absolute difference 5 -2.0 3.108624468950438e-14
+RUN diagnostic.py
+radius, points, tested rate, minimum sampled vacuum margin 3 49 0.4 0.125367129631766
+radius, points, tested rate, minimum sampled vacuum margin 3.5 54 0.5 0.13337374194567841
+radius, points, tested rate, minimum sampled vacuum margin 4 56 0.6 0.13723284603405483
+radius, points, tested rate, minimum sampled vacuum margin 4.5 58 0.7 0.1398853202705168
+radius, points, tested rate, minimum sampled vacuum margin 5 60 0.8 0.1418514933853996
+radius, points, tested rate, minimum sampled vacuum margin 5.5 62 0.8 0.1418514933853996
+radius, points, tested rate, minimum sampled vacuum margin 6 64 0.9 0.14336728944245625
+radius, points, tested rate, minimum sampled vacuum margin 6.5 66 0.9 0.14336728944245625
+radius, points, tested rate, minimum sampled vacuum margin 7 68 1.0 0.14457158872859477
+03R.11 checks passed. INCONCLUSIVE
+RUN limit.py
+infinite x necessary eta >= 1.1106446421645537
+x=0 radial high Rayleigh quotient 1.0191871137451132
+RUN second.py
+conditional square price 453.58044074441415
+A negative form established by retained squares for orders
+12 True
+16 True
+20 True
+24 True
+32 True
+40 True
+RUN diagnostic.py
+radius, points, tested rate, minimum sampled vacuum margin 3 49 0.4 0.125367129631766
+radius, points, tested rate, minimum sampled vacuum margin 3.5 54 0.5 0.13337374194567841
+radius, points, tested rate, minimum sampled vacuum margin 4 56 0.6 0.13723284603405483
+radius, points, tested rate, minimum sampled vacuum margin 4.5 58 0.7 0.1398853202705168
+radius, points, tested rate, minimum sampled vacuum margin 5 60 0.8 0.1418514933853996
+radius, points, tested rate, minimum sampled vacuum margin 5.5 62 0.8 0.1418514933853996
+radius, points, tested rate, minimum sampled vacuum margin 6 64 0.9 0.14336728944245625
+radius, points, tested rate, minimum sampled vacuum margin 6.5 66 0.9 0.14336728944245625
+radius, points, tested rate, minimum sampled vacuum margin 7 68 1.0 0.14457158872859477
+RUN link.py
+rows 10745 155221
+sizes 165966 782 nnz [1674031, 124828, 37566]
+T ranges 67.35052933676403 70.02063520411683
+RUN split.py
+potential 3 total polynomial [ 27.2930725  -80.26809208  83.0926874 ]
+potential 4 total polynomial [76.36655875  0.          0.        ]
+high blocks 782 [77427, 4790, 1024, 6100, 1266]
+x, fifth+sixth, coarse, split -4.0 0.42931924423455003 2.846813278730908 0.5561367945206143
+x, fifth+sixth, coarse, split -2.0 0.4966588758994652 2.1519043648002962 0.5333668209366317
+x, fifth+sixth, coarse, split 0.0 0.03864205555388452 0.8286091092779878 0.06813050691650742
+x, fifth+sixth, coarse, split 0.5 0.03678786869599631 0.6816527070027302 0.058673596956988414
+x, fifth+sixth, coarse, split 1.0 0.0782727548070893 0.9000518747304582 0.118883945227951
+x, fifth+sixth, coarse, split 1.5 0.24282248107240803 1.336439985016363 0.2971746547717209
+x, fifth+sixth, coarse, split 2.0 0.6723540307010706 2.0905578297904905 0.7350540283944532
+x, fifth+sixth, coarse, split 2.25 0.9104346926135107 2.616713767662899 0.9809619932041715
+x, fifth+sixth, coarse, split 2.5 0.9834429010724066 2.7610606705140204 1.0555393263928294
+x, fifth+sixth, coarse, split 3.0 0.7507597750987033 2.5737501391635513 0.8164299043485128
+x, fifth+sixth, coarse, split 3.5 0.5564522955759491 2.5082900254392273 0.6266722144914366
+x, fifth+sixth, coarse, split 4.0 0.511082896593983 2.4881097314907956 0.6201765606859707
+x, fifth+sixth, coarse, split 5.0 0.6537000231087712 2.3357132107531617 0.7513245056143604
+x, fifth+sixth, coarse, split 6.0 0.7676380522408025 2.1309459577389824 0.8456347599017017
+RUN balance.py
+high blocks 782 [77427, 4790, 1024, 6100, 1266]
+x -7.0 joint floors [ 1.00000000e+08  1.00000000e+08  1.00000000e+08  1.00000000e+08
+  1.00000000e+08  1.00000000e+08 -5.27432427e+02]
+x -2.75 joint floors [-13.49941739 -14.67014244 -15.31060531 -15.72132375 -16.00793352
+ -16.21955675 -16.38231653]
+x -1.5 joint floors [-3.73418048 -3.84626722 -3.91463336 -3.96086729 -3.99426776 -4.01954408
+ -4.0393461 ]
+x -0.25 joint floors [1.26727328 1.25998924 1.25523187 1.25188039 1.24939167 1.24747049
+ 1.24594256]
+x 1.0 joint floors [3.60242311 3.59113844 3.58387697 3.57881073 3.57507428 3.57220453
+ 3.56993112]
+x 2.25 joint floors [2.66973837 2.3979166  2.23603256 2.12808508 2.05078034 1.99264839
+ 1.94737411]
+x 3.5 joint floors [ 1.00000000e+08 -7.28328474e+00 -1.00883698e+01 -1.12455142e+01
+ -1.19712558e+01 -1.24784002e+01 -1.28550429e+01]
+0.4 necessary failed high matrix at -7.0
+0.4 sufficient failed high matrix at -7.0
+0.5 necessary failed high matrix at -7.0
+0.5 sufficient failed high matrix at -7.0
+0.6 necessary failed high matrix at -7.0
+0.6 sufficient failed high matrix at -7.0
+0.7 necessary failed high matrix at -7.0
+0.7 sufficient failed high matrix at -7.0
+0.8 necessary failed high matrix at -7.0
+0.8 sufficient failed high matrix at -7.0
+0.9 necessary projected scalar -0.10196004571612308 coef [ 1.94883599  2.4087523  -0.72822277  0.0448407  -0.08711482] contact [-2.375 -2.25   0.375  0.5    2.125  2.25 ]
+0.9 sufficient failed high matrix at -7.0
+1.0 necessary projected scalar -0.1338728911172795 coef [ 1.94801812  2.40958402 -0.72776024  0.0460037  -0.08938269] contact [-2.375 -2.25   0.375  0.5    2.125  2.25 ]
+1.0 sufficient projected scalar -0.11096971973277282 coef [ 1.95285078  2.40737326 -0.72639806  0.046125   -0.08857455] contact [-2.375 -2.25   0.375  0.5    2.125  2.25 ]
+RUN diagnostic.py
+radius, points, tested rate, minimum sampled vacuum margin 3 49 0.4 0.125367129631766
+radius, points, tested rate, minimum sampled vacuum margin 3.5 54 0.5 0.13337374194567841
+radius, points, tested rate, minimum sampled vacuum margin 4 56 0.6 0.13723284603405483
+radius, points, tested rate, minimum sampled vacuum margin 4.5 58 0.7 0.1398853202705168
+radius, points, tested rate, minimum sampled vacuum margin 5 60 0.8 0.1418514933853996
+radius, points, tested rate, minimum sampled vacuum margin 5.5 62 0.8 0.1418514933853996
+radius, points, tested rate, minimum sampled vacuum margin 6 64 0.9 0.14336728944245625
+radius, points, tested rate, minimum sampled vacuum margin 6.5 66 0.9 0.14336728944245625
+radius, points, tested rate, minimum sampled vacuum margin 7 68 1.0 0.14457158872859477
+03R.11 checks passed. INCONCLUSIVE
+rows 10745 155221
+x, upper, residual, w5, effective rate 0.0 0.9537240809267786 3.14195958791264e-05 0.8676541749186526 82.9769178959342
+x, upper, residual, w5, effective rate 2.25 1.02918039199511 7.805843823878444e-05 0.5062463446700135 369.2158410632048
+x, upper, residual, w5, effective rate 2.5 1.0450816420973048 7.764220309554913e-05 0.6970778006434466 409.0512600478135
+x, upper, residual, w5, effective rate 3.0 1.0874624638318595 9.564263782737312e-05 0.04680129119298715 491.0793645115623
+x, upper, residual, w5, effective rate -2.0 1.0384854743959868 8.869224140474522e-05 0.5050482315873986 382.0717215258969
+x, upper, residual, w5, effective rate -5.0 1.5217494183577864 0.00014424420822493227 0.004893946891834066 501.27074130324394
+x, upper, residual, w5, effective rate 5.0 1.455033621809148 0.00014473259678817938 0.0002159651930786422 501.98612787623995
+x, upper, residual, w5, effective rate 7.0 2.4381464731525115 0.00024351649310649058 3.2915645088800756e-05 502.01552998345636
+x, upper, residual, w5, effective rate -7.0 2.5317362341166936 0.00024347658940456417 0.000105872519848705 502.0047636994686

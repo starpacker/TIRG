@@ -1,3 +1,5 @@
+2026-12-15 [03R.11](goal03r11/REPORT.md) 运行 python -B goal03r11/replay.py。以空间场 X|X| 的方差约束非均匀场能量，保留大振幅禁闭。不得沿用单一 η。保持确认集封存。
+
 2026-12-15 [03R.10](goal03r10/REPORT.md) 运行 python -B goal03r10/replay.py。估计条件矩阵低高交叉项的带速率平方范数。五、六阶可用 six.py，七、八阶需先按未收缩 Wick 积的对称性缩紧。
 
 2026-12-15 [03R.9](goal03r9/REPORT.md) 先运行 python -B goal03r9/replay.py。以固定均匀场条件下的非零模算子估计，尝试证明 THEORY.md 中 (2) 或寻找反例。不得只取有限特征值作上界。
