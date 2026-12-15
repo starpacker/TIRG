@@ -1,0 +1,15 @@
+RUN tail.py
+test coefficients [(0, -0.26371), (9, 0.48894), (18, 0.29687), (27, 0.24555), (36, 0.21896), (45, 0.2026), (54, 0.19152), (72, 0.17744), (81, 0.17269)]
+constant, energy cutoff 1659.1121070544184 2552.4801646991054
+low-dimensional count floor 59180657168860
+K 3.51 projected price below requested proxy True
+K 3.33 projected price below requested proxy True
+RUN proof.py
+polynomial support 1800 448
+mass, D, N, L normalized 1.0000000000001368 12.352903694681824 3.2079095320338396 0.03615639442405534
+exact signs passed
+RUN proof.py --massless
+polynomial support 60 20
+mass, D, N, L normalized 1.0000000000000806 5.980884685974617 1.8571061586933446 0.11996849012750158
+zero mean counterexample passed
+03R.9 replay passed, full = False INCONCLUSIVE
