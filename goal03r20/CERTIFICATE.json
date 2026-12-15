@@ -1,0 +1,611 @@
+{
+  "goal": "03R.20",
+  "baseline": "6182d8caba5369c87c9b6750295dba9cd3d55efb",
+  "status": "INCONCLUSIVE",
+  "reopen": false,
+  "gate_D_passed": false,
+  "units": "nat per five-frame film",
+  "target": {
+    "g": 0.02,
+    "dt": 0.001,
+    "frames": [
+      48,
+      52,
+      56,
+      60,
+      64
+    ],
+    "initial": "passive Gibbs",
+    "kernel": "original discrete MH proposal shift with passive gate",
+    "camera": "three matched complex modes and frozen readout noise"
+  },
+  "conditional_population_intervals": {
+    "A": {
+      "lower_log": -290900000000,
+      "upper": 0.008095102,
+      "sources": [
+        "240",
+        "340"
+      ]
+    },
+    "B": {
+      "lower_log": -290900000000,
+      "upper": 0.16952,
+      "sources": [
+        "240 third-mode pushforward",
+        "goal03r17/roc.py plus 198, 283, 338, 03R.2"
+      ]
+    },
+    "log_ratio_outward": [
+      -290899999997,
+      581799999996
+    ],
+    "log_ratio_width_ceiling": 872699999993,
+    "measured_slope": null,
+    "frozen_absolute_tolerance": null,
+    "resolution": "not sufficient; wide log intervals and no verified cross-scale estimates"
+  },
+  "separate_continuous_intervals": {
+    "A_startup": [
+      2.99e-11,
+      0.002528934
+    ],
+    "B_startup": [
+      4.74e-08,
+      0.08668
+    ],
+    "A_active_steady": [
+      0,
+      0.021881
+    ],
+    "B_active_steady": [
+      0,
+      0.021798
+    ],
+    "note": "A from 270+272. B from goal03r19/cert.py and goal03r17. Different lower-bound assumptions."
+  },
+  "error_budget": {
+    "sampling": {
+      "new_trajectories": 0,
+      "reference_static_count": 393216,
+      "upstream_failure_budget": 0.04103,
+      "scope": "283 selection family, including inherited static events; ideal independent Gibbs inputs and exact arithmetic only. Not an unconditional confidence guarantee."
+    },
+    "initial_law_continuous_start_minus_steady": {
+      "A": [
+        -0.021881,
+        0.002528934
+      ],
+      "B": [
+        -0.021797953,
+        0.08668
+      ]
+    },
+    "time_step_discrete_minus_continuous_start": {
+      "A": [
+        -0.002528934,
+        0.008095102
+      ],
+      "B": [
+        -0.08668,
+        0.169519953
+      ]
+    },
+    "continuous_stationary_static": {
+      "wick_degree": 6,
+      "selected_orbits": 3892,
+      "stored_gram_ratio_floor": 1.13,
+      "even_density_difference_floor": 0.95,
+      "price_ratio_floor": 1.0735,
+      "actual_bias": null
+    },
+    "continuous_stationary_dynamic": {
+      "wick_degree": 4,
+      "lags": [
+        0.004,
+        0.008
+      ],
+      "joint_alpha_1_center_approx": [
+        2.930427e-09,
+        7.505316e-09
+      ],
+      "residual_bound": null,
+      "sign_certified": false
+    },
+    "discrete_signed_expansion": {
+      "degree": 54,
+      "tail_clock": 14,
+      "L1_per_direction": {
+        "A": 2.8e-18,
+        "B": 3.9e-18
+      },
+      "log_threshold": 131,
+      "true_log_excess": 2.479e-17,
+      "transfer_only_lower_cost": {
+        "A": 6.675e-18,
+        "B": 9.405e-18
+      },
+      "transfer_only_upper_cost": {
+        "A": 7.438e-16,
+        "B": 1.038e-15
+      },
+      "normalization": "exact unit mass in formal signed algebra; no renormalization",
+      "retained_integral_lower": null,
+      "retained_integral_upper": null,
+      "inner_L1_error": null,
+      "outer_quadrature": null,
+      "caution": "Transfer numbers do not bound the retained functional or the gap between the two perspectives."
+    },
+    "roundoff": "Exact rational even-density check and integer Gram audit on stored arrays; interval scalar transfer. Upstream sampling, FFT, sparse propagation, solver and matrix generation not end-to-end enclosed.",
+    "UV": "fixed 123 real modes only",
+    "corrected_active_residual": {
+      "retained_orbits_7": 2361188,
+      "retained_orbits_8": 4241175,
+      "unmodified_78_ratio_floor": 1.65,
+      "corrected_78_ratio_floor": 0.952,
+      "paired_global_cost_floor": 1.18,
+      "separate_even_odd_cost_floor": 1.13,
+      "scope": "conditional on stored Gram, residual and tail inputs. Price only, not bias"
+    },
+    "angle_alternative": {
+      "max_abs_mode": 61999,
+      "combined_L1_per_direction": 1.071e-17,
+      "retained_integrals": null
+    },
+    "discrete_B_odd_norm_upper": 0.16452,
+    "discrete_B_hit_cost_upper": 0.000164,
+    "one_insertion": {
+      "paired_center_approx": [
+        3.00715619e-09,
+        7.87194423e-09
+      ],
+      "selected_orbits_8": 28395,
+      "stored_gram_ratio_floor": 7.92,
+      "even_price_ratio_floor": 7.524,
+      "actual_bias": null,
+      "dynamic_remainder": null,
+      "stationary_moment_error": null,
+      "scope": "only this Poisson solution with whole even density difference. No validated sign."
+    },
+    "triad": {
+      "candidate": -5.27970105614e-05,
+      "projected_residual_78_upper_estimate": 4.6773e-06,
+      "density_78_upper": null,
+      "connected_remainder_upper": null,
+      "five_frame_remainder_bound": null,
+      "MH_stencil_step_error": null,
+      "note": "No transfer of the continuous midpoint stencil to finite-step MH."
+    },
+    "combined_static": {
+      "weights": [
+        1,
+        0.263,
+        0.268,
+        0.274,
+        0.017
+      ],
+      "candidate": -4.12260633e-05,
+      "projected_residual_78_upper_estimate": 1.7378e-06,
+      "density_78_upper": null,
+      "true_error": null
+    },
+    "stationary_energy": {
+      "measure": "Gaussian precision K+2.670105867352688",
+      "log_projection_78_upper": 957,
+      "whole_form_constant_upper": 1660,
+      "D_coefficient": -0.65,
+      "scalar_cost_counterexample_lower": 24.53,
+      "mean_zero_positive_example_lower": 0.11,
+      "full_two_block_inequality": null,
+      "cutoff_count_floor": 59180657168860,
+      "numerical_subspace_dimension": 182665,
+      "projected_top_relative_coefficient4": -0.02813,
+      "scope": "Continuous active stationary only. Projected eigenvalue is a diagnostic, no improvement to KL."
+    },
+    "uniform_mode": {
+      "conditional_polynomial": [
+        2.09,
+        2.514,
+        -0.722,
+        0,
+        -0.08335
+      ],
+      "x_range": "real line",
+      "x_degree_limit": null,
+      "proved_high_degree_cap": 4,
+      "high_block_size": 782,
+      "verified_coefficient_matrices": 201,
+      "integer_scale": 1099511627776,
+      "full_invariant_space_bound": null,
+      "omitted_block_cross": null,
+      "six_leg_min_sample_margin_approx": 0.116,
+      "scope": "Only invariant polynomials of nonzero-mode degree <=4, dyadic residual checks assume standard binary64 products and sums. No transfer to full stationary density."
+    }
+  },
+  "restrictions": {
+    "confirmation_opened": false,
+    "phase04": false,
+    "new_physical_paths": false,
+    "roadmap_modified": false
+  },
+  "geometry_squared_norm": {
+    "A": [
+      4.135,
+      4.152
+    ],
+    "B": [
+      3.882,
+      3.898
+    ]
+  },
+  "steady_fraction_of_full_upper": {
+    "A": 0.84042,
+    "B": 0.83719
+  },
+  "diagnostic_only": {
+    "OU_minor": [
+      3.87e-13,
+      3.88e-13
+    ],
+    "universal_filter_remaining_dimensions": [
+      106,
+      62,
+      20,
+      5,
+      0
+    ],
+    "discrete_second_order_burn_norm_upper": 0.1517,
+    "discrete_cross_norm_upper": 0.12441,
+    "interacting_stationary_sign_certified": false,
+    "physical_KL_change": null
+  },
+  "inherited": "All movie intervals from 19. No change to previous risks or diagnostics.",
+  "continuous_active_steady_derivatives": {
+    "g": 0.02,
+    "B_negative_curvature_magnitude_lower": 0.14145,
+    "A_plus_3H_curvature_per_B_static_triad": -5.76,
+    "B_static_triad_sign": "negative under gaussian_enlargement assumptions",
+    "spacing_up_to": 1e-11,
+    "B_KL_over_h4_lower_in_short_range": 8e-12,
+    "valid_at_frozen_spacing": false,
+    "A_plus_3H_curvature_lower": 4.32e-05
+  },
+  "continuous_active_steady_pairing": {
+    "m_open": [
+      0.45,
+      1.2
+    ],
+    "r_open": [
+      3,
+      7.3
+    ],
+    "direct_over_power_product_lower": 0.95,
+    "centered_over_power_product_upper": -15.23,
+    "centered_source_upper": -0.0013217,
+    "perp_paired_sign": "negative",
+    "total_sign": null,
+    "source_of_bounds": "mean.py, pairing.py under research157,159,200"
+  },
+  "stationary_four_leg_curl": {
+    "scope": "original continuous stationary 3D g=.02, single curl",
+    "squared_lengths": [
+      [
+        1,
+        5,
+        8
+      ],
+      [
+        2,
+        2,
+        8
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "bare_over_P_lower": [
+      16.6,
+      -18.3,
+      10.17,
+      0.95,
+      1.81
+    ],
+    "centered_over_P_upper": [
+      -2.45,
+      -11.88,
+      -4.72,
+      -15.23,
+      -6.22
+    ],
+    "total_triad_sign": null
+  },
+  "OU_calibration": {
+    "three_column_minor_open": [
+      1.315e-20,
+      1.316e-20
+    ],
+    "contact_readout_contrast_scaled": -36,
+    "partial_squared_snr_fractions": [
+      0.06135,
+      0.18925,
+      0.06339
+    ],
+    "transfer_to_interacting": null
+  },
+  "conditional_schur": {
+    "uniform_rate_feasible": false,
+    "required_eta_gt": 1.11,
+    "allowed_eta_lt": 1.03,
+    "scope": "Only scalar relaxation (1). Continuous stationary model. No KL change.",
+    "new_U": [
+      2.15,
+      2.31,
+      -0.716,
+      0.036,
+      -0.052
+    ],
+    "pure_x_penalties": [
+      30,
+      30,
+      5
+    ],
+    "scalar_certified": true,
+    "conditional_projection_budget_if_full_form": 21.3,
+    "actual_full_bound": null,
+    "x_samples_center": 49,
+    "assumed_rate_center": 0.4,
+    "minimum_diagnostic_center": 0.12536,
+    "verified_all_high": false,
+    "verified_cross_roundoff": false
+  },
+  "spatial_form": {
+    "scope": "only continuous conditional energy inequality",
+    "exterior_abs_x_min": 14,
+    "exterior_all_degrees": true,
+    "central_abs_x_max": 3,
+    "central_constant": 723,
+    "central_rate": 0.65,
+    "central_pure_rate_cut": 1113,
+    "invariant_count_lower": 1377189779338,
+    "full_space_all_x": false
+  },
+  "optimal_coupling": {
+    "scope": "continuous physical stationary only",
+    "gaussian_shift": 0.824,
+    "gaussian_mass": 2.974,
+    "total_power_upper": 5.045,
+    "uniform_power_upper": 2.036,
+    "nonuniform_power_upper": 3.283,
+    "triads": "order as in stationary_four_leg_curl",
+    "direct_lower": [
+      22.49,
+      -8.16,
+      23.72,
+      4.82,
+      5.88
+    ],
+    "centered_upper": [
+      -12.68,
+      -25.27,
+      -8.96,
+      -18.61,
+      -9.15
+    ],
+    "B_curvature_magnitude_lower": 0.14843,
+    "total_triad_sign": null,
+    "conditional_projection_budget_if_full_form": 13.95,
+    "actual_projection_bound": null
+  },
+  "gaussian_matrix_comparison": {
+    "scope": "continuous physical stationary only",
+    "total_power_upper": 4.313,
+    "uniform_power_upper": 1.356,
+    "mean_open": [
+      0.654,
+      0.996
+    ],
+    "p18_upper": 0.051257,
+    "four_p72_lower": 0.053198,
+    "independent_separator": 0.0525,
+    "triads": "order as in stationary_four_leg_curl",
+    "direct_lower": [
+      29.09,
+      2.05,
+      28.23,
+      8.36,
+      7.77
+    ],
+    "centered_upper": [
+      -49.25,
+      -62.65,
+      -30.61,
+      -39.66,
+      -19.13
+    ],
+    "B_curvature_magnitude_lower": 0.15085,
+    "B_triad_paired_magnitude_lower": 0.003178,
+    "total_triad_sign": null,
+    "conditional_projection_budget_if_full_form": 11.25,
+    "actual_projection_bound": null
+  },
+  "mixed_comparison": {
+    "scope": "continuous active stationary only. Gaussian integration diagnostic.",
+    "K": [
+      9,
+      18,
+      45
+    ],
+    "lam": 0.00165,
+    "alpha": 1,
+    "a": 0.3,
+    "beta": 0.3,
+    "center": -5.735246805817781e-05,
+    "diagnostic_nodes": 1200,
+    "sample_price": 2.98476519983963e-05,
+    "sample_upper": -2.750481605978151e-05,
+    "integral_upper": null,
+    "sign_certified": false
+  },
+  "gaussian_enlargement": {
+    "scope": "continuous active stationary only, not the actual finite-step movie",
+    "K": [
+      9,
+      18,
+      45
+    ],
+    "seed": "seed.txt",
+    "nodes": 320000,
+    "center_nodes": 20000,
+    "center_failures": 1,
+    "auxiliary_failure_budget_upper": 0.002736,
+    "assumptions": "iid Gaussian, protected price upper, 1e-5 center guards, 1e-6 P squared mean guard. See THEORY.md. Not a deterministic proof.",
+    "cap": 358,
+    "capped_mean_upper": 0.014105162,
+    "excess_upper": {
+      "P": 0.002260562,
+      "R": 0.00068,
+      "Y": 0.000884906,
+      "D": 2.132e-06
+    },
+    "supremum_mean_upper": 0.017932761,
+    "sufficient_supremum_mean_budget": 0.0224832761477611,
+    "T_upper": -7.5e-06,
+    "C_curvature_lower": 4.32e-05,
+    "A_short_steady_KL_h4_lower": 1e-21,
+    "A_up_to": 2.9e-09,
+    "B_short_steady_KL_h4_lower": 4.67e-11,
+    "B_up_to": 1.6e-07,
+    "A_normalized_remainder_at_actual_spacing_upper": 36930000000000.0,
+    "B_normalized_remainder_at_actual_spacing_upper": 1071000000000.0,
+    "physical_KL_change": null,
+    "valid_at_frozen_spacing": false
+  },
+  "labeled_B": {
+    "affinity_deficit_discrete": 0.02822,
+    "affinity_deficit_continuous_start": 0.01328,
+    "log_excess": 1e-08,
+    "cap": 161.5,
+    "conditional_on_283": true,
+    "labels_discarded": false,
+    "stationary_transfer": false
+  },
+  "B_startup_edge": {
+    "scope": "continuous physical startup only, derivative at h=0, no sign at .004 inferred",
+    "eta": [
+      1,
+      0.84,
+      -0.61
+    ],
+    "w": [
+      -0.115,
+      -0.195,
+      -0.92
+    ],
+    "right_derivative_floor_through": {
+      "0.048": 0.0011,
+      "0.052": 0.00095,
+      "0.056": 0.00071
+    },
+    "Z": [
+      1.273945,
+      1.312916
+    ],
+    "even_center_lower": 0.0029416,
+    "odd_rms_upper": 0.0027865,
+    "even_sd_upper": 0.0030301,
+    "n": 1048576,
+    "failure_added_upper": 0.000618,
+    "conditions": "Inherited static events in clock.md, iid Gaussian, certified product errors assumed as in cert.py. No discretization transfer.",
+    "physical_KL_change": null
+  },
+  "continuous_start_B_5frames": {
+    "g": 0.02,
+    "h": 0.004,
+    "initial": "passive Gibbs",
+    "units": "natural log per five frames",
+    "statistic": "(W12+W45)/2, w from 03R.18",
+    "physical_paths_generated": 0,
+    "auxiliary_complex": 229376,
+    "auxiliary_real": 1572864,
+    "failure_added_upper": 0.002349,
+    "inherits": "18 clocks and late (214 conditions). Independent auxiliary sources assumed. Does not need 18 auxiliary f,b event.",
+    "one_insert_Gibbs": [
+      "mu>.00249498",
+      "odd<.00208822",
+      "even_sd<.00224427"
+    ],
+    "time_quadrature": [
+      9,
+      6
+    ],
+    "one_charge_upper": 1e-17,
+    "two_squared_quadrature_upper": 1e-05,
+    "triangular_RMS_before_quadrature_upper": 0.068,
+    "edges": [
+      [
+        0.00112329,
+        0.00033403,
+        7.89e-09,
+        0.00078925
+      ],
+      [
+        0.00085515,
+        0.00034695,
+        2.077e-05,
+        0.00048743
+      ]
+    ],
+    "edge_columns": [
+      "first_lower",
+      "second_charge_upper",
+      "hit_upper",
+      "margin_lower"
+    ],
+    "mean_lower": 2.5533e-06,
+    "second_upper": 0.000274837,
+    "KL_lower": 4.74e-08,
+    "roundoff": "Pointwise numerical assumptions in freeze.md including nodes, weights, normal inputs, nonlinear arithmetic. Not end-to-end verified.",
+    "transfer_to_discrete": false,
+    "transfer_to_active_steady": false
+  },
+  "single_MH_edge_from_passive_Gibbs": {
+    "step": 0.001,
+    "g": 0.02,
+    "overlap_center_lower": 0.0023729,
+    "log_shift_rms_upper": 0.00182,
+    "candidate_edge_rms_upper": 0.00066209,
+    "mean_lower": 1.16789e-06,
+    "uses_18_auxiliary_event": true,
+    "steady_transfer": false,
+    "transfer_to_movie": false
+  },
+  "MH_4_step_perturbation": {
+    "main": "L0 (1+S) W under full passive reference",
+    "actual_startup": true,
+    "main_interval": null,
+    "beta": [
+      0.00019013,
+      0.0002113
+    ],
+    "intercept": [
+      4.93e-11,
+      2.349e-08
+    ],
+    "D4": null,
+    "spectral_split_floor": 0.0034178,
+    "spectral_joint_floor": 0.0024943,
+    "applies_to": "only specified spectral estimate"
+  }
+}
