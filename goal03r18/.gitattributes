@@ -1,0 +1,4 @@
+﻿*.py text eol=lf
+seed.txt text eol=lf
+*.npy binary
+*.npz binary
