@@ -1,3 +1,5 @@
+2026-12-15 [03R.15](goal03r15/REPORT.md) 精确收缩 tr(N²)、G:N²，给剩余 J 构造全空间可积界。
+
 2026-12-15 [03R.14](goal03r14/REPORT.md) 运行 python -B goal03r14/replay.py。检验完整三模矩的高斯位移展开，优先估计二阶以上位移代价。未开确认集。
 
 2026-12-15 [03R.13](goal03r13/REPORT.md) 运行 python -B goal03r13/replay.py。将矩阵噪声引入最优耦合，先核销二次扩散校正再判号。保持原物理噪声及观测相机。
