@@ -1,3 +1,5 @@
+> 2026-12-16 更新。本文保留早期结果。完整预算期结论见[总报告](../GOAL03R2_FINAL.md)及[原帧距稳态复算](../goal03r22/REPORT.md)。
+
 # 验证与复算
 
 在仓库根目录，Python 3.10、NumPy、SciPy、mpmath。
