@@ -1,3 +1,5 @@
+2026-12-15 [03R.8](goal03r8/REPORT.md) 运行 python -B goal03r8/replay.py。检查联合对偶的投影二范与真实有限时残差，重点约束真实高阶矩。未匹配动力学首项在同轨道差中为零，不可将该差当作非零信号。
+
 2026-12-15 [03R.7](goal03r7/REPORT.md) 运行 python -B goal03r7/replay.py。沿 THEORY.md 第四节对真实三模对偶的七、八次投影做定量界。先核对有限阶预算是否足够，再研究原五帧 MH 上包。保持确认集封存。
 
 2026-12-15 [03R.6](goal03r6/REPORT.md) 先运行 python -B goal03r6/replay.py。用四阶截断的 log P 交换子在五帧中点提取旋度。核对非稳态初态项、三维步差及 OU 校准，封存确认集。
