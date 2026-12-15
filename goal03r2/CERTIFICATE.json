@@ -1,0 +1,45 @@
+{
+  "goal": "03R.2",
+  "baseline": "3d501e6565d7f85dbcbac85594d5efcd140ed184",
+  "status": "INCONCLUSIVE",
+  "reopen": false,
+  "gate_D_passed": false,
+  "units": "nat per five-frame film",
+  "target": {"g": 0.02, "dt": 0.001, "frames": [48,52,56,60,64], "initial": "passive Gibbs", "kernel": "original discrete MH proposal shift with passive gate", "camera": "three matched complex modes and frozen readout noise"},
+  "conditional_population_intervals": {
+    "A": {"lower_log": -290900000000, "upper": 0.008095102, "sources": ["240","340"]},
+    "B": {"lower_log": -290900000000, "upper": 0.506444, "sources": ["240 one-mode pushforward","clocks.py with 023, 273, 308, 340"]},
+    "log_ratio_outward": [-290899999999,581799999996],
+    "log_ratio_width_ceiling": 872699999994,
+    "measured_slope": null,
+    "frozen_absolute_tolerance": null,
+    "resolution": "not sufficient; wide log intervals and no verified cross-scale estimates"
+  },
+  "separate_continuous_intervals": {
+    "A_startup": [2.99e-11,0.002528934],
+    "B_startup": [2.99e-11,0.506444],
+    "A_active_steady": [0,0.022052],
+    "B_active_steady": [0,0.026087],
+    "note": "Same third-mode noise under a signed permutation. Lower relies on 270 numerical model. Conditional 271 lower 8.3e-11 not used here."
+  },
+  "error_budget": {
+    "sampling": {"new_trajectories":0,"reference_static_count":393216,"upstream_failure_budget":0.04103,"scope":"283 selection family, including inherited static events; ideal independent Gibbs inputs and exact arithmetic only. Not an unconditional confidence guarantee."},
+    "initial_law_continuous_start_minus_steady": {"A":[-0.022052,0.002528934],"B":[-0.026087,0.506444]},
+    "time_step_discrete_minus_continuous_start": {"A":[-0.002528934,0.008095102],"B":[-0.506444,0.506444]},
+    "continuous_stationary_static": {"wick_degree":6,"selected_orbits":3892,"stored_gram_ratio_floor":1.13,"even_density_difference_floor":0.95,"price_ratio_floor":1.0735,"actual_bias":null},
+    "continuous_stationary_dynamic": {"wick_degree":4,"lags":[0.004,0.008],"joint_alpha_1_center_approx":[2.930427e-9,7.505316e-9],"residual_bound":null,"sign_certified":false},
+    "discrete_signed_expansion": {
+      "degree":54, "tail_clock":14, "L1_per_direction":{"A":2.8e-18,"B":3.9e-18},
+      "log_threshold":161.5, "true_log_excess":1.9e-17,
+      "transfer_only_lower_cost":{"A":1.12e-17,"B":1.56e-17},
+      "transfer_only_upper_cost":{"A":1.38e-15,"B":1.915e-15},
+      "normalization":"exact unit mass in formal signed algebra; no renormalization",
+      "retained_integral_lower":null,"retained_integral_upper":null,
+      "inner_L1_error":null, "outer_quadrature":null,
+      "caution":"Transfer numbers do not bound the retained functional or the gap between the two perspectives."
+    },
+    "roundoff":"Exact rational even-density check and integer Gram audit on stored arrays; interval scalar transfer. Upstream sampling, FFT, sparse propagation, solver and matrix generation not end-to-end enclosed.",
+    "UV":"fixed 123 real modes only"
+  },
+  "restrictions":{"confirmation_opened":false,"phase04":false,"new_physical_paths":false,"roadmap_modified":false}
+}

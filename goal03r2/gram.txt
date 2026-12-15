@@ -1,0 +1,3 @@
+Gram minus outer product, ratio 1.13 leading minors signs [1, 1, 1, 1]
+Gram minus outer product, ratio 1.14 leading minors signs [1, 1, 1, -1]
+price ratio even after both projections > 1.0735

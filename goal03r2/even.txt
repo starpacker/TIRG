@@ -1,0 +1,3 @@
+even mean lower / variance upper / odd second upper 1.9507856037161069 2.365249510091941 0.039482383228558904
+||even f-1||_2 > 1.07
+H4 variance, L2(pi)^2 upper, passive test, lower on even density difference 0.02892082805684608 1.9598424488485688 1.932146725890523 0.9502627881993803
