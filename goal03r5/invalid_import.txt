@@ -1,0 +1,36 @@
+INVALID preliminary run. Imported lattice table shadowed camera indices. Superseded by run.txt.
+stationary defect 8.405883411208293e-13
+active source on passive 2.2828655677839675
+closure 11593 0 2.2923267830373545e-12 0.8328947211176181
+closure 177559 0 5.252812074196811e-13 0.8329682983864739
+dynamic 3 658 52040
+dynamic 3 674 54949
+dynamic 3 723 60390
+dynamic 3 674 54949
+dynamic 3 125 4434
+dynamic 3 138 5113
+dynamic 3 125 4434
+dynamic 3 103 3350
+dynamic 3 112 3731
+dynamic 3 103 3350
+dynamic 3 1 4
+dynamic 3 2 10
+dynamic 3 1 4
+dynamic 3 2 12
+N 3 switch passive/5/6 [[0. 0. 0.]
+ [0. 0. 0.]] paired [[0. 0.]
+ [0. 0.]]
+N 3 contrast passive/5/6 [[0. 0. 0.]
+ [0. 0. 0.]] paired [[0. 0.]
+ [0. 0.]]
+dynamic 4 16182 2523939
+dynamic 4 16185 2512219
+dynamic 4 17165 2713921
+dynamic 4 16185 2512219
+dynamic 4 4690 499274
+dynamic 4 4978 539013
+dynamic 4 4690 499274
+dynamic 4 4015 412382
+dynamic 4 4280 449235
+dynamic 4 4015 412382
+dynamic 4 422 20620

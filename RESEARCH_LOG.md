@@ -525,3 +525,5 @@
 2026-12-15 [03R.3](goal03r3/REPORT.md) 合并 4241175 个八阶与 2361188 个七阶轨道并保留其余组上包。分段正向钟、完整逆钟及角谐波独立核对。复算 python -B goal03r3/replay.py。
 
 2026-12-15 [03R.4](goal03r4/REPORT.md) 首阶完整窗口反演差随启动步数非增。两相机乘积放大率区间分离。复算 python -B goal03r4/replay.py。
+
+2026-12-15 [03R.5](goal03r5/REPORT.md) 保留 625 个时间排列的张量，按交换对称和反演投影。新四点探针复算 python -B goal03r5/replay.py。
