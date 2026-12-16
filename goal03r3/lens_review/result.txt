@@ -1,0 +1,19 @@
+finite-state difference, primary, tail, shift -0.00043065919094890893 0.29487488294122266 -0.2953055421321721 -1.6591858407079656
+finite-state telescoping errors 4.996003610813204e-16 1.1102230246251565e-16
+scalar gate -1.0 absolute error 7.875644580934704e-15
+scalar gate 0.0 absolute error 6.605393315650687e-15
+scalar gate 0.47 absolute error 8.935560624756533e-15
+scalar gate 1.0 absolute error 1.1168149738338684e-14
+
+ell [-6.838000e-02 -3.100000e-04  1.014600e-01  1.098260e+00  5.772300e+00
+ -5.474999e+01]
+64A [ 0.0989   0.28644  0.45403  1.92232  6.23357 11.69097]
+FFT vs 55 slots 1.9221e-12
+Wick vs products 4.2634e-14
+64-step primary 8.3267e-17
+64-step preheat 1.4921e-13
+complex jet 55 2.8822e-14
+complex Wick jet 0 7.7192e-18
+complex Wick jet 1 7.2157e-19
+complex Wick jet 2 1.84e-17
+complex Wick jet 3 2.1051e-17
