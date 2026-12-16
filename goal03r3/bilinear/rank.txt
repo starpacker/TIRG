@@ -1,0 +1,4 @@
+prime 1000003 operator rows 49 rank 22
+order 1 added 95 aggregate rank 70
+order 2 added 204 aggregate rank 171
+order 0 added 31 aggregate rank 186
