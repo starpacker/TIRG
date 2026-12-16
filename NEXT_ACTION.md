@@ -1,3 +1,5 @@
+2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 运行 python -X utf8 -B goal03r3/replay_discrete.py --checks，继续给 duality/THEORY.md 的 64 步双残差定价。
+
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 从 goal03r3/bridge/reduce.py --vector 和 oscillate/proof.py 复算端点。推进 A 的离散双残差与全电影上包。
 
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 核对 bridge/parts 与 bridge/leg，按分块确定性续算。合并经审查的时间步鞅二矩、截帽超额和四重单时积分，按 W_R 检验。按两段停机保守扣除 150 分钟后，有效预算至 15:57:51。

@@ -1,6 +1,6 @@
 {
-  "goal": "03R.3",
-  "baseline": "8c390c0624c20f56a8371147a245905853695283",
+  "goal": "03R.3 discrete reversal defect",
+  "baseline": "a260a2e4e4c2ee398c1d2bcb80914a3c4ab1bff0",
   "status": "INCONCLUSIVE",
   "reopen": false,
   "gate_D_passed": false,
@@ -21,142 +21,66 @@
   },
   "conditional_population_intervals": {
     "A": {
-      "lower_log": -290900000000,
-      "upper": 0.008095102,
-      "sources": [
-        "240",
-        "340"
-      ]
+      "lower_log": -239000000,
+      "upper": 0.008095102
     },
     "B": {
-      "lower_log": -290900000000,
-      "upper": 0.495575,
-      "sources": [
-        "240 one-mode pushforward",
-        "audit/check.py with 023,273,306,308,340"
-      ]
-    },
-    "log_ratio_outward": [
-      -290899999999,
-      581799999996
-    ],
-    "log_ratio_width_ceiling": 872699999994,
-    "measured_slope": null,
-    "frozen_absolute_tolerance": null,
-    "resolution": "not sufficient; wide log intervals and no verified cross-scale estimates"
+      "lower": 4.593e-08,
+      "upper": 0.078104
+    }
   },
-  "separate_continuous_intervals": {
-    "A_startup": [
-      2.99e-11,
-      0.002528934
-    ],
-    "B_startup": [
-      2.99e-11,
-      0.506444
-    ],
-    "A_active_steady": [
-      0,
-      0.022052
-    ],
-    "B_active_steady": [
-      0,
-      0.026087
-    ],
-    "note": "Same third-mode noise under a signed permutation. Lower relies on 270 numerical model. Conditional 271 lower 8.3e-11 not used here."
+  "contrast": {
+    "definition": "ln I_A - 2 ln I_B",
+    "lower": -238999994.900573,
+    "upper": 28.975799585656095,
+    "width_upper": 239000023.87637258,
+    "B_log_width_upper": 14.346434331549942
   },
-  "error_budget": {
-    "sampling": {
-      "new_trajectories": 0,
-      "reference_static_count": 393216,
-      "upstream_failure_budget": 0.04103,
-      "scope": "283 selection family, including inherited static events; ideal independent Gibbs inputs and exact arithmetic only. Not an unconditional confidence guarantee."
-    },
-    "initial_law_continuous_start_minus_steady": {
+  "B_projection": {
+    "normalized_mean_lower": 0.0004379405,
+    "raw_period": 0.004,
+    "observable_second_upper": 0.000133602575,
+    "Q_upper": 0.021545,
+    "q": 0.5,
+    "residual_upper": 0.021544983,
+    "path_comparison_only": false
+  },
+  "held_out_access": false,
+  "physical_trajectories_added": 0,
+  "separate_results": {
+    "continuous_startup": {
       "A": [
-        -0.022052,
+        2.99e-11,
         0.002528934
       ],
       "B": [
-        -0.026087,
-        0.506444
+        4.74e-08,
+        0.08668
       ]
     },
-    "time_step_discrete_minus_continuous_start": {
+    "continuous_stationary": {
       "A": [
-        -0.002528934,
-        0.008095102
+        0,
+        0.021881
       ],
       "B": [
-        -0.506444,
-        0.495575
-      ]
-    },
-    "continuous_stationary_static": {
-      "wick_degree": 6,
-      "selected_orbits": 3892,
-      "stored_gram_ratio_floor": 1.13,
-      "even_density_difference_floor": 0.95,
-      "price_ratio_floor": 1.0735,
-      "actual_bias": null
-    },
-    "continuous_stationary_dynamic": {
-      "wick_degree": 4,
-      "lags": [
-        0.004,
-        0.008
+        3.865e-12,
+        0.021798
       ],
-      "joint_alpha_1_center_approx": [
-        2.930427e-09,
-        7.505316e-09
-      ],
-      "residual_bound": null,
-      "sign_certified": false
-    },
-    "discrete_signed_expansion": {
-      "degree": 54,
-      "tail_clock": 14,
-      "L1_per_direction": {
-        "A": 2.8e-18,
-        "B": 3.9e-18
-      },
-      "log_threshold": 131,
-      "true_log_excess": 2.479e-17,
-      "transfer_only_lower_cost": {
-        "A": 6.675e-18,
-        "B": 9.405e-18
-      },
-      "transfer_only_upper_cost": {
-        "A": 7.438e-16,
-        "B": 1.038e-15
-      },
-      "normalization": "exact unit mass in formal signed algebra; no renormalization",
-      "retained_integral_lower": null,
-      "retained_integral_upper": null,
-      "inner_L1_error": null,
-      "outer_quadrature": null,
-      "caution": "Transfer numbers do not bound the retained functional or the gap between the two perspectives."
-    },
-    "roundoff": "Exact rational even-density check and integer Gram audit on stored arrays; interval scalar transfer. Upstream sampling, FFT, sparse propagation, solver and matrix generation not end-to-end enclosed.",
-    "UV": "fixed 123 real modes only",
-    "corrected_active_residual": {
-      "retained_orbits_7": 2361188,
-      "retained_orbits_8": 4241175,
-      "unmodified_78_ratio_floor": 1.65,
-      "corrected_78_ratio_floor": 0.952,
-      "paired_global_cost_floor": 1.18,
-      "separate_even_odd_cost_floor": 1.13,
-      "scope": "conditional on stored Gram, residual and tail inputs. Price only, not bias"
-    },
-    "angle_alternative": {
-      "max_abs_mode": 61999,
-      "combined_L1_per_direction": 1.071e-17,
-      "retained_integrals": null
+      "cold_B_lower": 3.75156e-12
     }
   },
-  "restrictions": {
-    "confirmation_opened": false,
-    "phase04": false,
-    "new_physical_paths": false,
-    "roadmap_modified": false
-  }
+  "numerical_conditions": "bridge/proof.md, bridge_tail/theory.md, vector/proof.md, vector/even.md and their cited predecessor conditions",
+  "discrete_failure_union_upper": 0.043423,
+  "ideal_static_inputs_required": true,
+  "all_operations_interval_certified": false,
+  "independent_final_prices_only": false,
+  "critical_exponents_identified": false,
+  "drive54_directional_L1_only": {
+    "A": 2.8e-18,
+    "B": 3.9e-18,
+    "used_for_main_endpoints": false
+  },
+  "statistic_digest": "d3c39dc67340342740313238ded99bad4324f722ee6f22eff9fe84ca2ecb22ac",
+  "previous_file": "CERTIFICATE.a260a2e.json"
 }

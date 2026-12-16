@@ -1,0 +1,134 @@
+"""Read-only endpoint replay. --checks adds independent tests, --rebuild N uses a clean scratch tree."""
+from pathlib import Path
+import argparse, hashlib, json, os, re, subprocess, sys, tempfile, shutil
+from decimal import Decimal as D, getcontext
+getcontext().prec=50
+base=Path(__file__).resolve().parent
+root=base.parent
+env=dict(os.environ,PYTHONUTF8='1',OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',MKL_NUM_THREADS='1')
+def invoke(script,*args,cwd=root):
+    print('checking',script,*args,flush=True)
+    return subprocess.check_output([sys.executable,'-X','utf8','-B',str(cwd/'goal03r3'/(script+'.py')),*args],cwd=cwd,env=env).decode().replace('\r','')
+def arrays(path,cold):
+    import numpy as np
+    with np.load(base/path) as a,np.load(cold/'goal03r3'/path) as b:
+        assert set(a.files)==set(b.files)
+        for key in a.files:
+            assert np.array_equal(a[key],b[key]),(path,key)
+def scratch(cpu):
+    # Never use a previous outcome as input to a new test.
+    out=Path(tempfile.mkdtemp(prefix='tirg_cold_mh_'))
+    print('cold scratch',out,flush=True)
+    for fold in ('goal03r3/bridge','goal03r3/bridge_tail','goal03r3/vector','goal03r18','goal03r15'):
+        (out/fold).mkdir(exist_ok=True,parents=True)
+        for path in (root/fold).iterdir():
+            if path.suffix in ('.py','.c','.sha256','.md'):
+                shutil.copy2(path,out/fold/path.name)
+    def run(*cmd):
+        print(invoke(*cmd,cwd=out)[-350:])
+    run('bridge/series','run',str(cpu))
+    for i in range(128):arrays(f'bridge/parts/block{i:03}.npz',out)
+    run('bridge/nearest','--rebuild')
+    arrays('bridge/nearest.npz',out)
+    run('bridge_tail/run','formal',str(cpu))
+    run('bridge_tail/price','--merge')
+    arrays('bridge_tail/upper.npz',out)
+    run('bridge/leg_run',str(cpu))
+    run('bridge/leg_run','merge')
+    arrays('bridge/leg.npz',out)
+    run('vector/center',str(cpu))
+    for i in range(256):arrays(f'vector/parts/v{i:03}.npz',out)
+    run('vector/inverse')
+    assert (base/'vector/inverse.csv').read_bytes()==(out/'goal03r3/vector/inverse.csv').read_bytes()
+    print('identical static summaries; archive kept separate')
+def digest():
+    h=hashlib.sha256()
+    for folder,pat in [('bridge/parts','block*.npz'),('vector/parts','v*.npz'),('bridge','leg.npz'),
+                       ('bridge_tail','upper.npz'),('bridge','nearest.npz'),('vector','inverse.csv'),
+                       ('clock','prefix.csv'),('oscillate','planes.txt'),('bridge','vector_price.json')]:
+        files=sorted((base/folder).glob(pat))
+        assert files
+        for f in files:
+            h.update(f.relative_to(base).as_posix().encode()+b'\0')
+            h.update(hashlib.sha256(f.read_bytes()).digest())
+    return h.hexdigest()
+def audit():
+    import numpy as np
+    # Use Python integers to rule out modular wrap in the fixed-point accumulation.
+    sums=np.zeros((8,29),object)
+    for i in range(128):
+        with np.load(base/'bridge/parts'/f'block{i:03}.npz') as z:
+            assert int(z['part'])==i and len(str(z['sha']))==64
+            assert z['min_abs_ell']>1.e-10
+            sums+=z['logs'].astype(object)
+            assert max(abs(sums.ravel()))<2**63
+    for file,shape in [('bridge/leg.npz',(5,2,3,49)),('bridge_tail/upper.npz',(7,2,65))]:
+        with np.load(base/file) as z:
+            assert z['top'].shape==shape and len(set(z['sha']))==64
+            assert (np.diff(z['top'],axis=0)<=0).all() and np.isfinite(z['top']).all()
+    for folder in ('bridge','bridge_tail'):
+        for sha,name in re.findall(r'([0-9A-Fa-f]{64})  ([\w.]+)',(base/folder/'freeze.md').read_text('utf-8-sig')):
+            path=base/folder/name
+            if not path.exists():path=base/'bridge'/name
+            assert hashlib.sha256(path.read_bytes()).hexdigest()==sha.lower(),name
+def report(checks=False):
+    audit()
+    for key in ('oscillate/barrier','oscillate/proof','bilinear/audit_oscillate','bridge/nearest'):
+        invoke(key)
+    if checks:
+        for key in ('fold/exact','fold/collision','sectors/check','curvature/tests','curvature/lost',
+                    'bridge_tail/check','bridge_review/audit','bridge_review/outer','vector/audit'):
+            out=invoke(key)
+            print(out[-125:].strip())
+        invoke('vector/terminal','--even')
+    row=invoke('bridge/reduce','--both').strip().splitlines()[-1]
+    print(row)
+    fee,second,normalized,lower=map(D,row.split()[-4:])
+    assert normalized>D('.0004379405') and second<D('.000133602575') and fee<D('.000002681')
+    assert lower>D('4.593e-8')
+    price=json.loads((base/'bridge/vector_price.json').read_text())
+    if checks:
+        current=json.loads(invoke('label/pay','.008955417'))
+        assert current['quartet']['.008955417']==price['quartet']['.008955417']
+    assert price['quartet']['.008955417']['upper']<.078104
+    cost=D('.04103')+D(-8).exp()+3*D(-9).exp()+393217*D(-21).exp()+D('.000618')
+    cost+=17*D(-11).exp()+D(-10).exp()+208*D(-14).exp()+2380*D(-16).exp()
+    assert cost<D('.043423')
+    A,U,L,V=map(D,('-239000000','.008095102','4.593e-8','.078104'))
+    lo=A-2*V.ln()
+    hi=U.ln()-2*L.ln()
+    W=hi-lo
+    print('event union',cost,'R',lo,hi,'width',W,'B span',(V/L).ln())
+    assert (D('.021545')/2+D('.021545')**2/12+D('.021545')**3/30>D('.010810977'))
+    archive=json.loads((base/'CERTIFICATE.a260a2e.json').read_text())
+    record=dict(goal='03R.3 discrete reversal defect',baseline='a260a2e4e4c2ee398c1d2bcb80914a3c4ab1bff0',
+        status='INCONCLUSIVE',reopen=False,gate_D_passed=False,units=archive['units'],target=archive['target'],
+        conditional_population_intervals={'A':{'lower_log':int(A),'upper':float(U)},'B':{'lower':float(L),'upper':float(V)}},
+        contrast={'definition':'ln I_A - 2 ln I_B','lower':float(lo-D('.000001')),'upper':float(hi+D('.000001')),
+            'width_upper':float(W+D('.000002')),'B_log_width_upper':float((V/L).ln()+D('.000001'))},
+        B_projection={'normalized_mean_lower':.0004379405,'raw_period':.004,'observable_second_upper':.000133602575,
+            'Q_upper':.021545,'q':.5,'residual_upper':.021544983,'path_comparison_only':False},
+        held_out_access=False,physical_trajectories_added=0,
+        separate_results={'continuous_startup':{'A':[2.99e-11,.002528934],'B':[4.74e-8,.08668]},
+            'continuous_stationary':{'A':[0,.021881],'B':[3.865e-12,.021798],'cold_B_lower':3.75156e-12}},
+        numerical_conditions='bridge/proof.md, bridge_tail/theory.md, vector/proof.md, vector/even.md and their cited predecessor conditions',
+        discrete_failure_union_upper=.043423,ideal_static_inputs_required=True,all_operations_interval_certified=False,
+        independent_final_prices_only=False,critical_exponents_identified=False,
+        drive54_directional_L1_only={'A':2.8e-18,'B':3.9e-18,'used_for_main_endpoints':False},
+        statistic_digest=digest(),previous_file='CERTIFICATE.a260a2e.json')
+    assert D('.021545')-D('.75')*L/2<D(str(record['B_projection']['residual_upper']))
+    return record
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('--rebuild',type=int,default=0,metavar='WORKERS')
+    p.add_argument('--checks',action='store_true')
+    p.add_argument('--emit',action='store_true',help='print JSON to stdout instead of comparing it')
+    a=p.parse_args()
+    if a.rebuild:
+        assert a.rebuild>0
+        scratch(a.rebuild)
+    cert=report(a.checks)
+    if a.emit:print(json.dumps(cert,indent=2))
+    else:
+        assert json.loads((base/'CERTIFICATE.json').read_text('utf-8'))==cert
+        print('discrete endpoints verified conditionally; reopening INCONCLUSIVE')

@@ -4,10 +4,17 @@ if __package__:
 else:
     from radial import *
 from math import floor,ceil
-def terminal(mom,sharp=True):
+def terminal(mom,sharp=True,inv=None):
     u,v2,hit=inputs(sharp)
     profile=[R(0)]
-    pay,rho,_=project(mom,sharp,False,profile)
+    if inv is None:
+        pay,rho,_=project(mom,sharp,False,profile)
+    else:
+        if __package__:
+            from .even import joint
+        else:
+            from even import joint
+        pay,rho,_,even,u=joint(mom,inv,sharp,False,profile)
     sd=sqrt(R('2.413e-7'))
     rate=R('.11046')/64 if sharp else R('.001771')
     # Reuse the zero-coordinate shift bound from ../tilt/credit.py.
@@ -46,8 +53,9 @@ def terminal(mom,sharp=True):
         assert sign>0 and tilt>0 and kl>tilt and kl>sign
         out.append((n,pay[n],rho[n],chi,profile[n],kl,tv,C,tilt,kl-tilt,sign,kl-sign))
     return out
-def report(raw,sharp):
+def report(raw,sharp,improved=False):
     name='sharp' if sharp else 'old'
+    if improved:name='even_'+name
     head='n,D_lo,rho_hi,stopped_chi2_hi,reverse_lo,true_KL_pi_hi,TV_pi_hi,C_lo,tilt_lo,true_KL_tilt_hi,JS_lo,even_KL_pi_hi'
     data=[head]
     for row in raw:
@@ -68,3 +76,6 @@ if __name__=='__main__':
     mom=price(data(False),ratios(False),False)
     for use in (False,True):
         report(terminal(mom,use),use)
+        if '--even' in sys.argv:
+            from even import inverse
+            report(terminal(mom,use,inverse(ratios(False))),use,True)

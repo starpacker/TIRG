@@ -27,8 +27,12 @@ def grid(vector=False):
     v=[R(0)]+[R(int(b))/10**8 for j,a,b in tab]
     if vector:
         sys.path.insert(0,str(here.parents[1]))
-        from goal03r3.vector.radial import results
-        deduct,rad,credit=results(True)
+        if vector=='both':
+            from goal03r3.vector.even import results
+            deduct,rad,credit,d2,ue=results(True)
+        else:
+            from goal03r3.vector.radial import results
+            deduct,rad,credit=results(True)
         assert credit>R(".04560010")
         iv.dps=50
     else:deduct,rad=project.sharp(False)
@@ -36,6 +40,9 @@ def grid(vector=False):
     odd=sqrt(sum(x**2 for x in rad[48:64])/16)
     # The last conditional variable is X63.
     wing=sqrt(u[63]**2+v[63]**2-deduct[48])
+    if vector=='both':
+        even=sqrt(sum(x**2 for x in ue[48:64])/16)
+        wing=sqrt(u[63]**2+v[63]**2-deduct[48]-d2[48])
     return even,odd,wing
 def combine(e,tail,verbose=True,vector=False):
     # Statistics bound the negative of the unnormalized centered mean,
@@ -112,4 +119,4 @@ def final(vector=False):
     fees[:,:3]=[out(tails[1]),out(tails[0]),out(tails[0])]
     fees[:,3:]=lp.table(np.load(here/'leg.npz')['top'])
     return combine(e,fees,vector=vector)
-if __name__=='__main__':final('--vector' in sys.argv)
+if __name__=='__main__':final('both' if '--both' in sys.argv else '--vector' in sys.argv)

@@ -1,0 +1,22 @@
+# 03R.3 复算与证据边界
+
+在仓库根目录用 Python、NumPy、SciPy、mpmath。需要编译时用 C 编译器，Windows 本次为临时目录内的 Zig cc，其他系统见 bridge/force.py 的 CC 设置。复算中不要禁用 assert。
+
+```powershell
+python -X utf8 -B goal03r3/replay_discrete.py
+python -X utf8 -B goal03r3/replay_discrete.py --checks
+```
+
+第一条核对离散新端点、固定分块顺序和摘要、门折点、A 的两套高场计算。第二条另核对有限态、Gaussian、反例、相机系数、联合投影、逐时表、正态尾和四元后验，见[执行记录](replay_discrete.txt)。[中途旧证书](CERTIFICATE.a260a2e.json) 原样保留，replay.py 仍是旧 PCG 复算。若需重建离散大表，运行 `python -X utf8 -B goal03r3/replay_discrete.py --rebuild 4 --checks`。新建独立临时树，不读历史数值作输入，比较各块的原始充分统计与摘要。不同编译器、库或硬件可能不逐位相同。此次主积分为第一次生成，另单独冷算过门折点所在整块，尚未用该入口重跑全部离散主块。
+
+## 三级验证
+
+* [六态校验](fold/exact.txt) 有理枚举全部电影，保留中帧时 A 的残差约 .000661306，投影到读出后约 .0000624202。[三态校验](bridge_review/outer.py) 复核时间排列与 12 个逆向组。
+* [可解高斯](fold/collision.txt) 核查配对翼和背景分母余项。[切线校验](curvature/tests.txt) 给出可计算的尾积分误差。[反例](curvature/lost.py) 表明仅有一个分数的完整分布及相关全局上界仍可漏掉 .015625 的 Q。该反例针对所用摘要，未证明真实模型不可识别。
+* [三维离散 MH](bridge/proof.md) 由单场复制积分和高斯膨胀上包得原相机价格。[独立实现](bridge_review/review.md) 在复查点上核对 29 列，最大偏差 7.22e−16。最小门裕量 8.005406e−9 的节点作[整数卷积](bridge/nearest.txt)。A 的[独立审查](bilinear/oscillate.txt) 重新细分 3361 格并核算支持面。
+
+## 复算不等于去除前提
+
+固定种子只保证可复算。事件按理想独立静态输入解释，不要求不同检验独立。[四步风险账](bridge/proof.md) 另加 [逆作用量](vector/inverse.md) 的 exp(−10)，合计 <.043423。上游 283、18、340、钟和各自数值前提保留。主列上截值每行误差条件 2e−10，转回原单位统一预留 2e−9，球上包相对 1e−7 与绝对 1e−9，vector 的数值条件另列。没有作整条 C 与随机输入链的区间认证。
+
+连续主动稳态的独立冷启动另见 [cold/REPORT.md](cold/REPORT.md)。180224 行的静态表重建与历史隔离，含高波数约束、矩形细分、远射线和独立舍入保护。沿用既有随机事件，不并入离散风险。无确认数据和新物理轨迹。
