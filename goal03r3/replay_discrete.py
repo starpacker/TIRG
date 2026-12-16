@@ -83,11 +83,23 @@ def report(checks=False):
             out=invoke(key)
             print(out[-125:].strip())
         invoke('vector/terminal','--even')
-    row=invoke('bridge/reduce','--both').strip().splitlines()[-1]
+    joint=invoke('bridge/reduce','--both').strip().splitlines()
+    row=joint[-1]
     print(row)
     fee,second,normalized,lower=map(D,row.split()[-4:])
     assert normalized>D('.0004379405') and second<D('.000133602575') and fee<D('.000002681')
     assert lower>D('4.593e-8')
+    assert joint[-3].startswith('reverse deterministic mean, centered, m, martingale, stop lower ')
+    assert D(joint[-3].split()[-1])>D('.0004406207')
+    for n,ceilings in [(9,('.474314','.455066','.435090')),(21,('.549428','.549526','.550011'))]:
+        [values]=[s.split()[2:] for s in joint if s.startswith(f'norms {n} ')]
+        assert len(values)==3 and all(0<D(v)<D(c) for v,c in zip(values,ceilings))
+    line=invoke('increment/flow').strip().splitlines()[-1]
+    assert line.startswith('normalized lower, second upper, KL lower ')
+    (mu,_),(_,mm),(kl,_)=re.findall(r'\[([.0-9e+-]+), ([.0-9e+-]+)\]',line)
+    print('clipped B',mu,mm,kl)
+    assert D(mu)>D('.0004321686') and D(mm)<D('.000033235317') and D(kl)>D('1.7982e-7')
+    assert 2*(D('.0004321686')/250)**2/D('.000033235317')>D('1.7982e-7')
     price=json.loads((base/'bridge/vector_price.json').read_text())
     if checks:
         current=json.loads(invoke('label/pay','.008955417'))
@@ -105,7 +117,7 @@ def report(checks=False):
     cost+=17*D(-11).exp()+D(-10).exp()+208*D(-14).exp()+2380*D(-16).exp()
     cost+=D('-8.25').exp()
     assert cost<D('.043684')
-    A,U,L,V=map(D,('-239000000','.007767248','4.593e-8','.058685469'))
+    A,U,L,V=map(D,('-239000000','.007767248','1.7982e-7','.058685469'))
     lo=A-2*V.ln()
     hi=U.ln()-2*L.ln()
     W=hi-lo
@@ -117,12 +129,12 @@ def report(checks=False):
         conditional_population_intervals={'A':{'lower_log':int(A),'upper':float(U)},'B':{'lower':float(L),'upper':float(V)}},
         contrast={'definition':'ln I_A - 2 ln I_B','lower':float(lo-D('.000001')),'upper':float(hi+D('.000001')),
             'width_upper':float(W+D('.000002')),'B_log_width_upper':float((V/L).ln()+D('.000001'))},
-        B_projection={'normalized_mean_lower':.0004379405,'raw_period':.004,'observable_second_upper':.000133602575,
-            'Q_upper':.0155512,'q':.5,'residual_upper':.015551183,'path_comparison_only':False},
+        B_projection={'clip':5.9,'normalized_mean_lower':.0004321686,'raw_period':.004,'observable_second_upper':.000033235317,
+            'Q_upper':.0155512,'q':.5,'residual_upper':.015551133,'path_comparison_only':False},
         held_out_access=False,physical_trajectories_added=0,
         separate_results={'continuous_startup':{'A':[2.99e-11,.002528934],'B':[4.74e-8,.08668]},
             'continuous_stationary':{'A':[0,.021881],'B':[3.865e-12,.021798],'cold_B_lower':3.75156e-12}},
-        numerical_conditions='bridge/proof.md, bridge_tail/theory.md, vector/proof.md, vector/even.md, visible/proof.md, visible/posterior.md and their cited predecessor conditions',
+        numerical_conditions='bridge/proof.md, bridge_tail/theory.md, increment/MATCHED.md, vector/proof.md, vector/even.md, visible/proof.md, visible/posterior.md and their cited predecessor conditions',
         discrete_failure_union_upper=.043684,ideal_static_inputs_required=True,all_operations_interval_certified=False,
         independent_final_prices_only=False,critical_exponents_identified=False,
         drive54_directional_L1_only={'A':2.8e-18,'B':3.9e-18,'used_for_main_endpoints':False},

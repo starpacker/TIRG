@@ -1,3 +1,5 @@
+2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 用 pupil/freeze.md 的秩与极端尾上包验证 A，再加前向 weakdual 的残差。B 复用同一前向误差但独立核算均值。
+
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 查看 goal03r3/ITERATION_LOG.md 及 pupil 和 weakdual 的冻结清单，复用计算断点。按全层概率定价后才允许并入报告。
 
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 先对照 goal03r3/lens/THEORY.md 与 lens_review 的恒等式，改进单行极值到总体尾的转移。

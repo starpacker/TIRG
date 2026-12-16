@@ -22,3 +22,7 @@ python -X utf8 -B goal03r3/replay_discrete.py --checks
 连续主动稳态的独立冷启动另见 [cold/REPORT.md](cold/REPORT.md)。180224 行的静态表重建与历史隔离，含高波数约束、矩形细分、远射线和独立舍入保护。沿用既有随机事件，不并入离散风险。无确认数据和新物理轨迹。
 
 [观测补偿](visible/posterior.md) 对旧事件的触发项逐步重新定价，脚本 visible/posterior.py 已并入默认复算。启动 A 的新静态试验另行冻结。[一维和有限态](lens_review/AUDIT.md)、[多项式移位](pupil/tilt.txt)、[上包复核](adjoint/pupil_check.md) 和 [GPU 对照](pupil/accelerate/README.md) 检查定义、导数和实现，不把试算均值并入总体证书。
+
+## 同一 B 观测量的二矩复核
+
+复算 bridge/reduce.py --both 的预停均值与 D₄、G₄ 六个范数输入，再执行 increment/flow.py。独立检查了 l=4 的场差、三种共享噪声的正交槽、26 阶截幅尾和实主动项的累积量。单噪计数 14，两噪分别 14 与 8，三噪 24 个互异集合。flow.txt 中未命中去噪项 .00003112503 以内，单噪 .000002007166 以内，极端路径 .000000091808 以内。重用原独立静态检验的同一事件。没有把之前的未截均值与截幅后的二矩混合。

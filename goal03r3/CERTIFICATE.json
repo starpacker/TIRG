@@ -25,24 +25,25 @@
       "upper": 0.007767248
     },
     "B": {
-      "lower": 4.593e-08,
+      "lower": 1.7982e-07,
       "upper": 0.058685469
     }
   },
   "contrast": {
     "definition": "ln I_A - 2 ln I_B",
     "lower": -238999994.32887474,
-    "upper": 28.93445631712313,
-    "width_upper": 239000023.26333106,
-    "B_log_width_upper": 14.060585208967463
+    "upper": 26.20478061268528,
+    "width_upper": 239000020.53365535,
+    "B_log_width_upper": 12.695747356748537
   },
   "B_projection": {
-    "normalized_mean_lower": 0.0004379405,
+    "clip": 5.9,
+    "normalized_mean_lower": 0.0004321686,
     "raw_period": 0.004,
-    "observable_second_upper": 0.000133602575,
+    "observable_second_upper": 3.3235317e-05,
     "Q_upper": 0.0155512,
     "q": 0.5,
-    "residual_upper": 0.015551183,
+    "residual_upper": 0.015551133,
     "path_comparison_only": false
   },
   "held_out_access": false,
@@ -70,7 +71,7 @@
       "cold_B_lower": 3.75156e-12
     }
   },
-  "numerical_conditions": "bridge/proof.md, bridge_tail/theory.md, vector/proof.md, vector/even.md, visible/proof.md, visible/posterior.md and their cited predecessor conditions",
+  "numerical_conditions": "bridge/proof.md, bridge_tail/theory.md, increment/MATCHED.md, vector/proof.md, vector/even.md, visible/proof.md, visible/posterior.md and their cited predecessor conditions",
   "discrete_failure_union_upper": 0.043684,
   "ideal_static_inputs_required": true,
   "all_operations_interval_certified": false,
