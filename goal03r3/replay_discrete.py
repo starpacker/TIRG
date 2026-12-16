@@ -19,10 +19,10 @@ def scratch(cpu):
     # Never use a previous outcome as input to a new test.
     out=Path(tempfile.mkdtemp(prefix='tirg_cold_mh_'))
     print('cold scratch',out,flush=True)
-    for fold in ('goal03r3/bridge','goal03r3/bridge_tail','goal03r3/vector','goal03r18','goal03r15'):
+    for fold in ('goal03r3/bridge','goal03r3/bridge_tail','goal03r3/vector','goal03r3/visible','goal03r3/orbit','goal03r18','goal03r15'):
         (out/fold).mkdir(exist_ok=True,parents=True)
         for path in (root/fold).iterdir():
-            if path.suffix in ('.py','.c','.sha256','.md'):
+            if path.suffix in ('.py','.c','.sha256','.md','.txt'):
                 shutil.copy2(path,out/fold/path.name)
     def run(*cmd):
         print(invoke(*cmd,cwd=out)[-350:])
@@ -40,12 +40,14 @@ def scratch(cpu):
     for i in range(256):arrays(f'vector/parts/v{i:03}.npz',out)
     run('vector/inverse')
     assert (base/'vector/inverse.csv').read_bytes()==(out/'goal03r3/vector/inverse.csv').read_bytes()
+    run('visible/integrate',str(cpu))
+    arrays('visible/pairs.npz',out)
     print('identical static summaries; archive kept separate')
 def digest():
     h=hashlib.sha256()
     for folder,pat in [('bridge/parts','block*.npz'),('vector/parts','v*.npz'),('bridge','leg.npz'),
                        ('bridge_tail','upper.npz'),('bridge','nearest.npz'),('vector','inverse.csv'),
-                       ('clock','prefix.csv'),('oscillate','planes.txt'),('bridge','vector_price.json')]:
+                       ('visible','pairs.npz'),('clock','prefix.csv'),('oscillate','planes.txt'),('bridge','vector_price.json')]:
         files=sorted((base/folder).glob(pat))
         assert files
         for f in files:
@@ -77,7 +79,7 @@ def report(checks=False):
         invoke(key)
     if checks:
         for key in ('fold/exact','fold/collision','sectors/check','curvature/tests','curvature/lost',
-                    'bridge_tail/check','bridge_review/audit','bridge_review/outer','vector/audit'):
+                    'bridge_tail/check','bridge_review/audit','bridge_review/outer','vector/audit','visible/verify'):
             out=invoke(key)
             print(out[-125:].strip())
         invoke('vector/terminal','--even')
@@ -91,15 +93,20 @@ def report(checks=False):
         current=json.loads(invoke('label/pay','.008955417'))
         assert current['quartet']['.008955417']==price['quartet']['.008955417']
     assert price['quartet']['.008955417']['upper']<.078104
+    for script,who,x in [('visible/certificate','B','.059106480'),('visible/occupancy','A','.008033338')]:
+        line=invoke(script).strip().splitlines()[-1]
+        print(line)
+        assert line.startswith('direction '+who+' [') and D(line.split(',')[-1].replace(']',''))<D(x)
     cost=D('.04103')+D(-8).exp()+3*D(-9).exp()+393217*D(-21).exp()+D('.000618')
     cost+=17*D(-11).exp()+D(-10).exp()+208*D(-14).exp()+2380*D(-16).exp()
-    assert cost<D('.043423')
-    A,U,L,V=map(D,('-239000000','.008095102','4.593e-8','.078104'))
+    cost+=D('-8.25').exp()
+    assert cost<D('.043684')
+    A,U,L,V=map(D,('-239000000','.008033338','4.593e-8','.059106480'))
     lo=A-2*V.ln()
     hi=U.ln()-2*L.ln()
     W=hi-lo
     print('event union',cost,'R',lo,hi,'width',W,'B span',(V/L).ln())
-    assert (D('.021545')/2+D('.021545')**2/12+D('.021545')**3/30>D('.010810977'))
+    assert (D('.01568')/2+D('.01568')**2/12+D('.01568')**3/30>D('.007859798'))
     archive=json.loads((base/'CERTIFICATE.a260a2e.json').read_text())
     record=dict(goal='03R.3 discrete reversal defect',baseline='a260a2e4e4c2ee398c1d2bcb80914a3c4ab1bff0',
         status='INCONCLUSIVE',reopen=False,gate_D_passed=False,units=archive['units'],target=archive['target'],
@@ -107,16 +114,16 @@ def report(checks=False):
         contrast={'definition':'ln I_A - 2 ln I_B','lower':float(lo-D('.000001')),'upper':float(hi+D('.000001')),
             'width_upper':float(W+D('.000002')),'B_log_width_upper':float((V/L).ln()+D('.000001'))},
         B_projection={'normalized_mean_lower':.0004379405,'raw_period':.004,'observable_second_upper':.000133602575,
-            'Q_upper':.021545,'q':.5,'residual_upper':.021544983,'path_comparison_only':False},
+            'Q_upper':.01568,'q':.5,'residual_upper':.015679983,'path_comparison_only':False},
         held_out_access=False,physical_trajectories_added=0,
         separate_results={'continuous_startup':{'A':[2.99e-11,.002528934],'B':[4.74e-8,.08668]},
             'continuous_stationary':{'A':[0,.021881],'B':[3.865e-12,.021798],'cold_B_lower':3.75156e-12}},
-        numerical_conditions='bridge/proof.md, bridge_tail/theory.md, vector/proof.md, vector/even.md and their cited predecessor conditions',
-        discrete_failure_union_upper=.043423,ideal_static_inputs_required=True,all_operations_interval_certified=False,
+        numerical_conditions='bridge/proof.md, bridge_tail/theory.md, vector/proof.md, vector/even.md, visible/proof.md and their cited predecessor conditions',
+        discrete_failure_union_upper=.043684,ideal_static_inputs_required=True,all_operations_interval_certified=False,
         independent_final_prices_only=False,critical_exponents_identified=False,
         drive54_directional_L1_only={'A':2.8e-18,'B':3.9e-18,'used_for_main_endpoints':False},
         statistic_digest=digest(),previous_file='CERTIFICATE.a260a2e.json')
-    assert D('.021545')-D('.75')*L/2<D(str(record['B_projection']['residual_upper']))
+    assert D('.01568')-D('.75')*L/2<D(str(record['B_projection']['residual_upper']))
     return record
 if __name__=='__main__':
     p=argparse.ArgumentParser()

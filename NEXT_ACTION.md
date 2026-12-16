@@ -1,3 +1,5 @@
+2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 从 lens 复方向尾部与 adjoint 两组冻结静态积分恢复，先复算置信价再改证书。
+
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 运行 python -X utf8 -B goal03r3/replay_discrete.py --checks，继续给 duality/THEORY.md 的 64 步双残差定价。
 
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 从 goal03r3/bridge/reduce.py --vector 和 oscillate/proof.py 复算端点。推进 A 的离散双残差与全电影上包。
