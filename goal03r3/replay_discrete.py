@@ -97,16 +97,20 @@ def report(checks=False):
         line=invoke(script).strip().splitlines()[-1]
         print(line)
         assert line.startswith('direction '+who+' [') and D(line.split(',')[-1].replace(']',''))<D(x)
+    post=invoke('visible/posterior').strip().splitlines()
+    for line,prefix,cap in zip(post[-3:-1],('direction KL A','direction KL B'),('.007767248','.058685469')):
+        assert line.startswith(prefix) and D(line.rsplit(',',1)[-1].replace(']',''))<D(cap)
+        print(line)
     cost=D('.04103')+D(-8).exp()+3*D(-9).exp()+393217*D(-21).exp()+D('.000618')
     cost+=17*D(-11).exp()+D(-10).exp()+208*D(-14).exp()+2380*D(-16).exp()
     cost+=D('-8.25').exp()
     assert cost<D('.043684')
-    A,U,L,V=map(D,('-239000000','.008033338','4.593e-8','.059106480'))
+    A,U,L,V=map(D,('-239000000','.007767248','4.593e-8','.058685469'))
     lo=A-2*V.ln()
     hi=U.ln()-2*L.ln()
     W=hi-lo
     print('event union',cost,'R',lo,hi,'width',W,'B span',(V/L).ln())
-    assert (D('.01568')/2+D('.01568')**2/12+D('.01568')**3/30>D('.007859798'))
+    assert (D('.0155512')/2+D('.0155512')**2/12+D('.0155512')**3/30>D('.006004238')+D('.966')*D('.001854586'))
     archive=json.loads((base/'CERTIFICATE.a260a2e.json').read_text())
     record=dict(goal='03R.3 discrete reversal defect',baseline='a260a2e4e4c2ee398c1d2bcb80914a3c4ab1bff0',
         status='INCONCLUSIVE',reopen=False,gate_D_passed=False,units=archive['units'],target=archive['target'],
@@ -114,16 +118,16 @@ def report(checks=False):
         contrast={'definition':'ln I_A - 2 ln I_B','lower':float(lo-D('.000001')),'upper':float(hi+D('.000001')),
             'width_upper':float(W+D('.000002')),'B_log_width_upper':float((V/L).ln()+D('.000001'))},
         B_projection={'normalized_mean_lower':.0004379405,'raw_period':.004,'observable_second_upper':.000133602575,
-            'Q_upper':.01568,'q':.5,'residual_upper':.015679983,'path_comparison_only':False},
+            'Q_upper':.0155512,'q':.5,'residual_upper':.015551183,'path_comparison_only':False},
         held_out_access=False,physical_trajectories_added=0,
         separate_results={'continuous_startup':{'A':[2.99e-11,.002528934],'B':[4.74e-8,.08668]},
             'continuous_stationary':{'A':[0,.021881],'B':[3.865e-12,.021798],'cold_B_lower':3.75156e-12}},
-        numerical_conditions='bridge/proof.md, bridge_tail/theory.md, vector/proof.md, vector/even.md, visible/proof.md and their cited predecessor conditions',
+        numerical_conditions='bridge/proof.md, bridge_tail/theory.md, vector/proof.md, vector/even.md, visible/proof.md, visible/posterior.md and their cited predecessor conditions',
         discrete_failure_union_upper=.043684,ideal_static_inputs_required=True,all_operations_interval_certified=False,
         independent_final_prices_only=False,critical_exponents_identified=False,
         drive54_directional_L1_only={'A':2.8e-18,'B':3.9e-18,'used_for_main_endpoints':False},
         statistic_digest=digest(),previous_file='CERTIFICATE.a260a2e.json')
-    assert D('.01568')-D('.75')*L/2<D(str(record['B_projection']['residual_upper']))
+    assert D('.0155512')-D('.75')*L/2<D(str(record['B_projection']['residual_upper']))
     return record
 if __name__=='__main__':
     p=argparse.ArgumentParser()

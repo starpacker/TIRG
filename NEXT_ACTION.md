@@ -1,3 +1,5 @@
+2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 查看 goal03r3/ITERATION_LOG.md 及 pupil 和 weakdual 的冻结清单，复用计算断点。按全层概率定价后才允许并入报告。
+
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 先对照 goal03r3/lens/THEORY.md 与 lens_review 的恒等式，改进单行极值到总体尾的转移。
 
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 从 lens 复方向尾部与 adjoint 两组冻结静态积分恢复，先复算置信价再改证书。

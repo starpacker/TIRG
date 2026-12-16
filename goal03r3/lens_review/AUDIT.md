@@ -62,4 +62,4 @@ C₀ 为 harmonic 中的三角多项式。L=h(‖qx‖²−‖qy‖²)/4。复 F
     python -X utf8 -B goal03r3/lens_review/identity.py
     python -X utf8 -B goal03r3/lens_review/independent.py
 
-核对时 primary.py、engine.py、evaluate.cpp、forms.npz 的 SHA-256 前缀分别为 bbcf1a570f06ad09、60cd588c3829222f、998dfe845189f8d9、7ace59b120e728f2。证书若更新数值保护、试探列或条件积分方式，应另外核对其改动。这里没有使用真实路径、确认集或新的统计事件。
+核对时 primary.py、engine.py、evaluate.cpp、forms.npz 的 SHA-256 前缀分别为 2285e5aca620069d、60cd588c3829222f、998dfe845189f8d9、7ace59b120e728f2。证书若更新数值保护、试探列或条件积分方式，应另外核对其改动。这里没有使用真实路径、确认集或新的统计事件。

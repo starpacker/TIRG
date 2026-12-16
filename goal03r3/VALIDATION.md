@@ -20,3 +20,5 @@ python -X utf8 -B goal03r3/replay_discrete.py --checks
 固定种子只保证可复算。事件按理想独立静态输入解释，不要求不同检验独立。[四步风险账](bridge/proof.md) 另加 [逆作用量](vector/inverse.md) 的 exp(−10) 与 [新群参照](visible/proof.md) 的 exp(−8.25)，合计 <.043684。保守保留原 orbit 检验。新表逐点对数两端 1e−10 数值条件，另付 1e−13 并以 2⁻⁴⁸ 定点向下取整。上游 283、18、340、钟和各自数值前提保留。主列上截值每行误差条件 2e−10，转回原单位统一预留 2e−9，球上包相对 1e−7 与绝对 1e−9，vector 的数值条件另列。没有作整条 C 与随机输入链的区间认证。
 
 连续主动稳态的独立冷启动另见 [cold/REPORT.md](cold/REPORT.md)。180224 行的静态表重建与历史隔离，含高波数约束、矩形细分、远射线和独立舍入保护。沿用既有随机事件，不并入离散风险。无确认数据和新物理轨迹。
+
+[观测补偿](visible/posterior.md) 对旧事件的触发项逐步重新定价，脚本 visible/posterior.py 已并入默认复算。启动 A 的新静态试验另行冻结。[一维和有限态](lens_review/AUDIT.md)、[多项式移位](pupil/tilt.txt)、[上包复核](adjoint/pupil_check.md) 和 [GPU 对照](pupil/accelerate/README.md) 检查定义、导数和实现，不把试算均值并入总体证书。
