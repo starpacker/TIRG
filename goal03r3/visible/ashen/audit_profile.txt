@@ -1,0 +1,2 @@
+profile hashes, coordinates, complete active and cubic group identities verified
+ordered active pairs, ordered triples, retained triples, retained trial monomials 7009 599011 262243 602

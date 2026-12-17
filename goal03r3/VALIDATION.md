@@ -42,3 +42,9 @@ python -X utf8 -B goal03r3/replay_discrete.py --checks
 ### 四边整体二矩与单侧夹幅
 
 [逐龄积分](increment/low/calendar_prices.py) 的 16 项上端向上圆整到 10⁻¹⁶ 后由 [price.py](increment/low/price.py) 读取。运行 `python -B -X utf8 goal03r3/increment/low/price.py --cold` 可从原时钟、漂移和支出重算。另有 [独立检查](increment/low/joint_check.py) 检查三腿组合与正态看涨的阈值。验证后按相同夹幅同时转移两矩，未给静态尾加新的独立重复次数。
+
+### 首档带符号后向价和共享密度输入
+
+* [主积分](pupil/centers.md)已完成 128 块。运行 `python -B -X utf8 goal03r3/pupil/interim.py` 重算两套整数谱不等式、首档 256 块、60 个中心的 64 方向复测表及有符号生存积分。价格依次为 7.872920、1.190945 平方微单位和 −9.166896 微单位。即使 4194304 个主积分点都没触发封顶，也保留尾费。若 .812(rₑ+5.126e−6)²+.569(rₒ+6.847e−6)²<3.82228e−7，则足以判定启动功率差的方向。r 为未换核的前向 RMS。这个不等式只检验符号。
+* [有限态有理数和高斯创新](weakdual/spectrum/examples.py)核查了另一个观测量的全步反向展开。[按场作用量分层](weakdual/spectrum/THERMAL.md)与[共用误差](visible/profile/PROOF.md)使用同一组帽前 RMS。独立[群投影系数](visible/ashen/audit_profile.py)核对了设备多项式的全部项。各个假设输入仅作灵敏度计算。
+* `python -B -X utf8 goal03r3/increment/low/refined.py --cold` 复算本次 B 新价。核对表见[三次项迹](increment/low/translation_check.txt)及[极化](increment/low/polar_check.txt)。跟踪置信事件只在相应端点纳入时计入总价。

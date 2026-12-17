@@ -1,0 +1,4 @@
+i, max relative discrepancy over even traces 0 3.552713678800501e-15
+i, max relative discrepancy over even traces 1 4.3298697960381105e-15
+i, max relative discrepancy over even traces 2 1.7763568394002505e-15
+exact displacement tests 512

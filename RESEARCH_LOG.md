@@ -593,3 +593,5 @@
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 独立 FFT 暴露群投影错误并已修复，正式检验的源码散列见 visible/profile/freeze.sha256。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 在 .48 同一幅度上支付夹幅均值、二矩和真实命中，取完整线性方向分数。
+
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 先传递共享误差再分别计价。A 的判号充分条件见 goal03r3/VALIDATION.md。

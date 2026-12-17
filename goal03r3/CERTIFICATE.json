@@ -25,25 +25,25 @@
       "upper": 0.007767248
     },
     "B": {
-      "lower": 4.10665e-07,
+      "lower": 5.26455e-07,
       "upper": 0.058685469
     }
   },
   "contrast": {
     "definition": "ln I_A - 2 ln I_B",
     "lower": -238999994.32887474,
-    "upper": 24.55313771984741,
-    "width_upper": 239000018.88201246,
-    "B_log_width_upper": 11.869925910329604
+    "upper": 24.056361598126966,
+    "width_upper": 239000018.38523635,
+    "B_log_width_upper": 11.62153784946938
   },
   "B_projection": {
     "clip": 0.48,
     "normalized_mean_lower": 0.000439545164,
     "raw_period": 0.004,
-    "observable_second_upper": 1.5054574e-05,
+    "observable_second_upper": 1.1743434e-05,
     "Q_upper": 0.0155512,
     "q": 1,
-    "residual_upper": 0.015550995,
+    "residual_upper": 0.015550937,
     "path_comparison_only": false
   },
   "held_out_access": false,
@@ -71,7 +71,7 @@
       "cold_B_lower": 3.75156e-12
     }
   },
-  "numerical_conditions": "bridge/proof.md, bridge_tail/theory.md, increment/MATCHED.md, increment/CHARGE.md, increment/BRANCH.md, increment/low/SECANT.md, vector/proof.md, vector/even.md, visible/proof.md, visible/posterior.md and their cited predecessor conditions",
+  "numerical_conditions": "bridge/proof.md, bridge_tail/theory.md, increment/MATCHED.md, increment/CHARGE.md, increment/BRANCH.md, increment/low/SECANT.md, increment/low/REFINED.md, vector/proof.md, vector/even.md, visible/proof.md, visible/posterior.md and their cited predecessor conditions",
   "discrete_failure_union_upper": 0.043684,
   "ideal_static_inputs_required": true,
   "all_operations_interval_certified": false,

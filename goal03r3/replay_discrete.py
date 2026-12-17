@@ -113,6 +113,13 @@ def report(checks=False):
     assert D(mu)>D('.000439545164') and D(mm)<D('.000015054574') and D(kl)>D('4.10665e-7')
     assert 2*(D('.000439545164')/250)**2/D('.000015054574')>D('4.10665e-7')
     assert D('.48')*D('.000439545164')/250/D('.000015054574')<D('.057')
+    line=invoke('increment/low/refined').strip().splitlines()[-1]
+    assert line.startswith('normalized lower, second upper, KL lower ')
+    (mu,_),(_,mm),(kl,_)=re.findall(r'\[([.0-9e+-]+), ([.0-9e+-]+)\]',line)
+    print('polarized B',mu,mm,kl)
+    assert D(mu)>D('.000439545164') and D(mm)<D('.000011743434') and D(kl)>D('5.26455e-7')
+    assert 2*(D('.000439545164')/250)**2/D('.000011743434')>D('5.26455e-7')
+    assert D('.48')*D('.000439545164')/250/D('.000011743434')<D('.072')
     price=json.loads((base/'bridge/vector_price.json').read_text())
     if checks:
         current=json.loads(invoke('label/pay','.008955417'))
@@ -130,7 +137,7 @@ def report(checks=False):
     cost+=17*D(-11).exp()+D(-10).exp()+208*D(-14).exp()+2380*D(-16).exp()
     cost+=D('-8.25').exp()
     assert cost<D('.043684')
-    A,U,L,V=map(D,('-239000000','.007767248','4.10665e-7','.058685469'))
+    A,U,L,V=map(D,('-239000000','.007767248','5.26455e-7','.058685469'))
     lo=A-2*V.ln()
     hi=U.ln()-2*L.ln()
     W=hi-lo
@@ -142,12 +149,12 @@ def report(checks=False):
         conditional_population_intervals={'A':{'lower_log':int(A),'upper':float(U)},'B':{'lower':float(L),'upper':float(V)}},
         contrast={'definition':'ln I_A - 2 ln I_B','lower':float(lo-D('.000001')),'upper':float(hi+D('.000001')),
             'width_upper':float(W+D('.000002')),'B_log_width_upper':float((V/L).ln()+D('.000001'))},
-        B_projection={'clip':.48,'normalized_mean_lower':.000439545164,'raw_period':.004,'observable_second_upper':.000015054574,
-            'Q_upper':.0155512,'q':1,'residual_upper':.015550995,'path_comparison_only':False},
+        B_projection={'clip':.48,'normalized_mean_lower':.000439545164,'raw_period':.004,'observable_second_upper':.000011743434,
+            'Q_upper':.0155512,'q':1,'residual_upper':.015550937,'path_comparison_only':False},
         held_out_access=False,physical_trajectories_added=0,
         separate_results={'continuous_startup':{'A':[2.99e-11,.002528934],'B':[4.74e-8,.08668]},
             'continuous_stationary':{'A':[0,.021881],'B':[3.865e-12,.021798],'cold_B_lower':3.75156e-12}},
-        numerical_conditions='bridge/proof.md, bridge_tail/theory.md, increment/MATCHED.md, increment/CHARGE.md, increment/BRANCH.md, increment/low/SECANT.md, vector/proof.md, vector/even.md, visible/proof.md, visible/posterior.md and their cited predecessor conditions',
+        numerical_conditions='bridge/proof.md, bridge_tail/theory.md, increment/MATCHED.md, increment/CHARGE.md, increment/BRANCH.md, increment/low/SECANT.md, increment/low/REFINED.md, vector/proof.md, vector/even.md, visible/proof.md, visible/posterior.md and their cited predecessor conditions',
         discrete_failure_union_upper=.043684,ideal_static_inputs_required=True,all_operations_interval_certified=False,
         independent_final_prices_only=False,critical_exponents_identified=False,
         drive54_directional_L1_only={'A':2.8e-18,'B':3.9e-18,'used_for_main_endpoints':False},
