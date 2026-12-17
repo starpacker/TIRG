@@ -1,3 +1,5 @@
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 先复算 source_fix/verify.py 及 lower_fix/sign.py，合成用 repaired.py，分母和两列零模事件都须计入。
+
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 运行 python -B -X utf8 goal03r3/gibbs_fix/law_new.py，接入 gate_fix、lower_fix、source_fix。禁用旧价格保底。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 先核查 goal03r3/gibbs_fix/ISSUE.md。旧 053 以 K+1.275 抽样，不可直接复用为 π，严禁借旧端点保底。

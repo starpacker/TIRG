@@ -1,0 +1,21 @@
+z range, interval count, min slack 0.0 0.7 70 10.996691246729663
+z range, interval count, min slack 0.7 2.0 260 0.933831436591208
+z range, interval count, min slack 2.0 6.0 400 5.964076523727467
+z range, interval count, min slack 6.0 18.0 600 7.736418113623708
+z >= 18, squared coefficient excess 0.011767999999999999
+predeclared file digests 21
+ambiguous gate rows 0
+M bounds and smallest probability check ratio False 4.1 10.8 1.5547773057962322
+M bounds and smallest probability check ratio True 4.1 10.4 1.5547773057962322
+level, changed entries 256 94709
+M bounds and smallest probability check ratio False 4.3 11.0 1.5955428701269954
+M bounds and smallest probability check ratio True 4.3 10.6 1.5955428701269954
+level, changed entries 512 98560
+column, cap, signed upper after cap, positive tail, total 0 80000 2.8144265887044657 2.5172222807248144 5.33164886942928
+column, cap, signed upper after cap, positive tail, total 0 240000 3.201146074127152 2.1655930868904574 5.36673916101761
+column, cap, signed upper after cap, positive tail, total 1 40000 0.722502922876981 0.21250641086837257 0.9350093337453536
+column, cap, signed upper after cap, positive tail, total 1 120000 0.9209298127386362 0.17919674185393758 1.1001265545925738
+column, cap, signed upper after cap, positive tail, total 2 12000 -9.39091618367131 0.10995962995459602 -9.280956553716715
+column, cap, signed upper after cap, positive tail, total 2 36000 -9.34222885714953 0.10088981966863923 -9.241339037480891
+T4 before cap, micro-unit backward upper, cross bound, final upper .000132441733382 .000261850750913 -9.280956553716715 2.922212733282 -6.2523428204347145
+oriented mean lower 2653814477836918433459098300856278694488503369606011789299906056697/424451210378832592401040316580016078559641600000000000000000000000000000

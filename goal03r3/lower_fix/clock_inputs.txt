@@ -1,0 +1,1 @@
+D calendar, grid size, first entry variance 490 (Fraction(4, 25), Fraction(161, 1000), Fraction(6002275239239, 1250000000000000), Fraction(94356730881133, 20000000000000000), 17280255)

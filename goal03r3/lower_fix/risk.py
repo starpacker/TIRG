@@ -1,0 +1,20 @@
+"""Union bound for the two discrete lower endpoints only. No independence across tests."""
+from mpmath import iv
+iv.dps=38
+r=lambda n:iv.exp(-n)
+G=12808*r(17)
+T=8008*r(17)+2*r(9)+7616*r(18)+32*r(13)
+Z=r(9)
+B=2*r(9)+r(9)+2*r(11)+208*r(14)+(910+1470)*r(16)
+A=6*r(10)+4*3*272*8*r(18)
+print('whole Gibbs reserve',G.b)
+print('forward T4',T.b)
+print('each partition side',Z.b)
+print('B specific (zero tau and omega, weighted, bridge, two tail grids)',B.b)
+print('A specific (two caps, two sizes, two tail schedules)',A.b)
+print('B only with full Gibbs reserve and both partition controls',(G+T+2*Z+B).b)
+print('A only with full Gibbs reserve and both partition controls',(G+T+2*Z+A).b)
+print('both lower endpoints',(G+T+2*Z+A+B).b)
+assert G+T+2*Z+B<iv.mpf('.002388156')
+assert G+T+2*Z+A+B<iv.mpf('.003058241')
+print('03R.22 continuous stationary main, separate',(r(9.5)+245*r(13)).b)
