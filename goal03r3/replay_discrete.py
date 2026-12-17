@@ -47,7 +47,15 @@ def digest():
     h=hashlib.sha256()
     for folder,pat in [('bridge/parts','block*.npz'),('vector/parts','v*.npz'),('bridge','leg.npz'),
                        ('bridge_tail','upper.npz'),('bridge','nearest.npz'),('vector','inverse.csv'),
-                       ('visible','pairs.npz'),('clock','prefix.csv'),('oscillate','planes.txt'),('bridge','vector_price.json')]:
+                       ('visible','pairs.npz'),('clock','prefix.csv'),('oscillate','planes.txt'),('bridge','vector_price.json'),
+                       ('weighted','mean.npz'),('pupil','main.npz'),('pupil','tails_*.npz'),('pupil','extra_*.npz'),
+                       ('adjoint','beta.npz'),('weakdual/spectrum','candidate3.npz'),
+                       ('weakdual','upper.npz'),('weakdual','main.npz'),('weakdual','supplement.npz'),
+                       ('weakdual','selection.npz'),('weakdual','m_counts.npz'),
+                       ('weakdual/orbit_flow','joint.npz'),('weakdual/orbit_flow','second.npz'),
+                       ('visible/ashen','prior.npz'),('visible/common','opposite.npz'),
+                       ('visible/profile','joint_*.npz'),('relief','law.npz'),('label','report.json'),
+                       ('clock','counts.csv')]:
         files=sorted((base/folder).glob(pat))
         assert files
         for f in files:
@@ -160,9 +168,21 @@ def report(checks=False):
         drive54_directional_L1_only={'A':2.8e-18,'B':3.9e-18,'used_for_main_endpoints':False},
         statistic_digest=digest(),previous_file='CERTIFICATE.a260a2e.json')
     assert D('.0155512')-L/2<D(str(record['B_projection']['residual_upper']))
-    return record
+    if checks:
+        for key,args in [('weakdual/receipt',[]),('weakdual/selection',[]),
+                         ('weakdual/orbit_flow/checks',[]),('weakdual/spectrum/examples',[]),
+                         ('pupil/audit/matching',[]),('pupil/audit/replay',[]),
+                         ('visible/ashen/floor',['prefix']),('adjoint/power_test',[]),
+                         ('relief/test',[]),('relief/fiber',[]),('weighted/terminal',['--checks'])]:
+            out=invoke(key,*args)
+            print(out[-110:].strip())
+    result=json.loads(invoke('marginal').splitlines()[-1])
+    from quote_population import price as population
+    return population(record,result)
 if __name__=='__main__':
+    if '--historical' not in sys.argv:raise SystemExit('WITHDRAWN: see gibbs_fix/ISSUE.md. Reproduction only with --historical.')
     p=argparse.ArgumentParser()
+    p.add_argument('--historical',action='store_true')
     p.add_argument('--rebuild',type=int,default=0,metavar='WORKERS')
     p.add_argument('--checks',action='store_true')
     p.add_argument('--emit',action='store_true',help='print JSON to stdout instead of comparing it')
@@ -171,7 +191,8 @@ if __name__=='__main__':
         assert a.rebuild>0
         scratch(a.rebuild)
     cert=report(a.checks)
+    cert.update(status='WITHDRAWN: wrong Gibbs proposal correction in ancestor research053',valid_population_endpoints=False)
     if a.emit:print(json.dumps(cert,indent=2))
     else:
-        assert json.loads((base/'CERTIFICATE.json').read_text('utf-8'))==cert
-        print('discrete endpoints verified conditionally; reopening INCONCLUSIVE')
+        assert json.loads((base/'DIAGNOSTIC_053.json').read_text('utf-8'))==cert
+        print('historical arithmetic matched; invalidated population inputs')

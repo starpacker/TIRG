@@ -1,10 +1,6 @@
 {
   "goal": "03R.3 discrete reversal defect",
-  "baseline": "a260a2e4e4c2ee398c1d2bcb80914a3c4ab1bff0",
-  "status": "INCONCLUSIVE",
-  "reopen": false,
-  "gate_D_passed": false,
-  "units": "nat per five-frame film",
+  "status": "UNDER_REVIEW",
   "target": {
     "g": 0.02,
     "dt": 0.001,
@@ -19,69 +15,11 @@
     "kernel": "original discrete MH proposal shift with passive gate",
     "camera": "three matched complex modes and frozen readout noise"
   },
-  "conditional_population_intervals": {
-    "A": {
-      "lower_log": -239000000,
-      "upper": 0.007767248
-    },
-    "B": {
-      "lower": 5.26455e-07,
-      "upper": 0.058685469
-    }
-  },
-  "contrast": {
-    "definition": "ln I_A - 2 ln I_B",
-    "lower": -238999994.32887474,
-    "upper": 24.056361598126966,
-    "width_upper": 239000018.38523635,
-    "B_log_width_upper": 11.62153784946938
-  },
-  "B_projection": {
-    "clip": 0.48,
-    "normalized_mean_lower": 0.000439545164,
-    "raw_period": 0.004,
-    "observable_second_upper": 1.1743434e-05,
-    "Q_upper": 0.0155512,
-    "q": 1,
-    "residual_upper": 0.015550937,
-    "path_comparison_only": false
-  },
-  "held_out_access": false,
+  "reopen": false,
+  "gate_D_passed": false,
+  "reason": "Historical Gibbs source was sampled with precision K+1.275 rather than K+1. See gibbs_fix/ISSUE.md.",
+  "valid_population_endpoints": false,
+  "diagnostic_only": "DIAGNOSTIC_053.json",
   "physical_trajectories_added": 0,
-  "separate_results": {
-    "continuous_startup": {
-      "A": [
-        2.99e-11,
-        0.002528934
-      ],
-      "B": [
-        4.74e-08,
-        0.08668
-      ]
-    },
-    "continuous_stationary": {
-      "A": [
-        0,
-        0.021881
-      ],
-      "B": [
-        3.865e-12,
-        0.021798
-      ],
-      "cold_B_lower": 3.75156e-12
-    }
-  },
-  "numerical_conditions": "bridge/proof.md, bridge_tail/theory.md, increment/MATCHED.md, increment/CHARGE.md, increment/BRANCH.md, increment/low/SECANT.md, increment/low/REFINED.md, vector/proof.md, vector/even.md, visible/proof.md, visible/posterior.md and their cited predecessor conditions",
-  "discrete_failure_union_upper": 0.043684,
-  "ideal_static_inputs_required": true,
-  "all_operations_interval_certified": false,
-  "independent_final_prices_only": false,
-  "critical_exponents_identified": false,
-  "drive54_directional_L1_only": {
-    "A": 2.8e-18,
-    "B": 3.9e-18,
-    "used_for_main_endpoints": false
-  },
-  "statistic_digest": "a583324ad6777d474e0b3c5deb491196290d90968d1654fe7ac0bb8acceb4e5f",
-  "previous_file": "CERTIFICATE.a260a2e.json"
+  "held_out_access": false
 }

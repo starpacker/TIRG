@@ -1,0 +1,129 @@
+{
+  "goal": "03R.3 discrete reversal defect",
+  "baseline": "a260a2e4e4c2ee398c1d2bcb80914a3c4ab1bff0",
+  "status": "WITHDRAWN: wrong Gibbs proposal correction in ancestor research053",
+  "reopen": false,
+  "gate_D_passed": false,
+  "units": "nat per five-frame film",
+  "target": {
+    "g": 0.02,
+    "dt": 0.001,
+    "frames": [
+      48,
+      52,
+      56,
+      60,
+      64
+    ],
+    "initial": "passive Gibbs",
+    "kernel": "original discrete MH proposal shift with passive gate",
+    "camera": "three matched complex modes and frozen readout noise"
+  },
+  "conditional_population_intervals": {
+    "A": {
+      "lower": 1.3196414e-08,
+      "upper": 0.0041159636
+    },
+    "B": {
+      "lower": 9.500250452e-06,
+      "upper": 0.0154030034
+    }
+  },
+  "contrast": {
+    "definition": "ln I_A - 2 ln I_B",
+    "lower": -9.7969352,
+    "upper": 17.6355025,
+    "width_upper": 27.43243769,
+    "A_log_width_upper": 12.65043842,
+    "B_log_width_upper": 7.39099965
+  },
+  "B_projection": {
+    "clip": 0.48,
+    "observable_mean_lower": 7.46878719e-06,
+    "observable_second_upper": 1.1743434e-05,
+    "Q_upper": 0.0054382834,
+    "q": 1,
+    "residual_upper": 0.0054335334,
+    "path_comparison_only": false,
+    "normalized_mean_lower": 0.0018671967975,
+    "raw_period": 0.004
+  },
+  "held_out_access": false,
+  "physical_trajectories_added": 0,
+  "separate_results": {
+    "continuous_startup": {
+      "A": [
+        2.99e-11,
+        0.002528934
+      ],
+      "B": [
+        4.74e-08,
+        0.08668
+      ]
+    },
+    "continuous_stationary": {
+      "A": [
+        0,
+        0.021881
+      ],
+      "B": [
+        3.865e-12,
+        0.021798
+      ],
+      "cold_B_lower": 3.75156e-12
+    }
+  },
+  "numerical_conditions": "bridge/proof.md, bridge_tail/theory.md, increment/MATCHED.md, increment/CHARGE.md, increment/BRANCH.md, increment/low/SECANT.md, increment/low/REFINED.md, vector/proof.md, vector/even.md, visible/proof.md, visible/posterior.md and their cited predecessor conditions, plus weakdual/test.md, weakdual/VERIFICATION.md, pupil/THEORY.md, pupil/audit/SYMMETRIC.md, visible/ashen/proof.md, visible/ashen/prefix.md, visible/profile/PROOF.md, weakdual/orbit_flow/PROOF.md and INNOVATION.md, relief/PROOF.md, weighted/THEORY.md, pupil/audit/CENTERED.md and visible/common/freeze.md and their upstream conditions",
+  "discrete_failure_union_upper": 0.047113,
+  "ideal_static_inputs_required": true,
+  "all_operations_interval_certified": false,
+  "independent_final_prices_only": false,
+  "critical_exponents_identified": false,
+  "drive54_directional_L1_only": {
+    "A": 2.8e-18,
+    "B": 3.9e-18,
+    "used_for_main_endpoints": false
+  },
+  "statistic_digest": "554b7d2acc5a7298ac68f5dd373c5936f6ddc6b1e252e490e4b7386b021e1fec",
+  "previous_file": "CERTIFICATE.a260a2e.json",
+  "A_projection": {
+    "clip": 2.36,
+    "observable_mean_lower": 6.25234281e-06,
+    "observable_second_upper": 0.0059246076223,
+    "Q_upper": 0.0018172422,
+    "q": 1,
+    "residual_upper": 0.0018172358,
+    "path_comparison_only": false
+  },
+  "certified_inputs": {
+    "T4_even_RMS_upper": 0.000132441735,
+    "T4_odd_RMS_upper": 0.000261850752,
+    "K_to_H_TV": 3.26155e-08,
+    "prepared_H_L2_upper": 0.0230575849,
+    "signed_A_primary_upper_micro": -9.280956552,
+    "backward_even_upper_micro2": 5.331648871,
+    "backward_odd_upper_micro2": 0.935009335,
+    "B_stopped_normalized_lower": 0.001868272336,
+    "even_JS_upper": 0.0009088966,
+    "B_drive_information_upper": 0.0018127153,
+    "B_JS_upper": 0.0027216117,
+    "B_tail_kink": 2.7,
+    "B_tail_multiplier_upper": 5.151865974,
+    "B_tail_offset_upper": 0.0013816253
+  },
+  "joint_risks": {
+    "earlier_discrete_union": 0.043684,
+    "weighted": 0.000124,
+    "pupil": 0.000671,
+    "weakdual": 0.000767,
+    "ashen_including_prefix": 0.000638,
+    "profile": 0.000199,
+    "orientation": 0.000465,
+    "paired": 0.000112,
+    "paired_preparation": 0.000453
+  },
+  "read_decimal_fields_as": "base-10 endpoints including the indicated outward reserves",
+  "trial_rule": "u = (observable_mean_lower / observable_second_upper) * clipped observable",
+  "stationary_A_witness_from_discrete_interval": false,
+  "valid_population_endpoints": false
+}

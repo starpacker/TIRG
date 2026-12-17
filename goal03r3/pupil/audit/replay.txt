@@ -1,0 +1,13 @@
+tails_256.npz 1a091d00422d480a0aa010e466f5e5276a67adc0e5a7799d5826103dfeb87bbf
+tails_512.npz d85d349e13c0eaa10939ebace14a8d08de24ae6e0a6027c07ff2779d650ab3f4
+extra_256.npz 7050086f84414ecf96e8b4c93b241a073242dbc31dac8d8c2f21f2acb7f951eb
+extra_512.npz 87794a72afd064a8c0471a13dacced741227d3e2df981a4176cf8c3a719565da
+final rows, shared with first stage 160 60
+matched row tags, changed upper entries 32024 98560
+checked 25
+checked 50
+checked 75
+checked 100
+checked 125
+checked 150
+matched frozen supplementary maxima 160 by 816
