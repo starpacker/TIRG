@@ -1,0 +1,17 @@
+predeclared file digests 21
+main block records matched 128
+ambiguous gate rows 0
+tail block records matched 256
+optional rows, changed rank entries 60 94709
+retest, min transfer ratio False 1.0000055974654767
+retest, min transfer ratio True 1.000009311201627
+column, cap, center, tail, total 0 80000 2.8144265887044657 5.240002607892596 8.054429196597063
+column, cap, center, tail, total 0 240000 3.201146074127152 4.671773807653246 7.872919881780398
+column, cap, center, tail, total 1 40000 0.722502922876981 0.4684413687881272 1.1909442916651083
+column, cap, center, tail, total 1 120000 0.9209298127386362 0.408194516742918 1.3291243294815542
+column, cap, center, tail, total 2 12000 -9.39091618367131 0.2240197838676592 -9.166896399803651
+column, cap, center, tail, total 2 36000 -9.34222885714953 0.20633586927139275 -9.135892987878137
+even, odd micro^2 and signed micro 7.872919881780398 1.1909442916651083 -9.166896399803651
+predeclared risk pupil 0.0006700848096688453
+predeclared risk weakdual 0.0007666678874528003
+required weighted forward squared, RMS 3.822280420605879e-07 0.0006182459397849596

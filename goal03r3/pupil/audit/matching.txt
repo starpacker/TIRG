@@ -1,0 +1,7 @@
+sorted triples, ordered triples 1178 7009
+C max discrepancy and repeated times 2.220446049250313e-16 0.0
+linear max discrepancy and repeated times 2.7755575615628914e-17 0.0
+variance max discrepancy and repeated times 6.938893903907228e-18 0.0
+radial max discrepancy and repeated times 0.0 0.0
+orbit count and max orbit, compressed error 53 2.220446049250313e-16 1.609823385706477e-15
+density, parity, complex line cumulants 2.7755575615628914e-17 0.0 1.946110103118132e-16

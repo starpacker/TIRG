@@ -1,0 +1,4 @@
+parity, slack, W inverse remainder 0 0.22869095819633292 3.308722450212111e-24
+interval count, min width, max width 34 1/256 1/4
+parity, slack, W inverse remainder 1 0.30664135502453826 3.308722450212111e-24
+interval count, min width, max width 39 1/256 1/4

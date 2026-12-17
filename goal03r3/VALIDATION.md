@@ -48,3 +48,7 @@ python -X utf8 -B goal03r3/replay_discrete.py --checks
 * [主积分](pupil/centers.md)已完成 128 块。运行 `python -B -X utf8 goal03r3/pupil/interim.py` 重算两套整数谱不等式、首档 256 块、60 个中心的 64 方向复测表及有符号生存积分。价格依次为 7.872920、1.190945 平方微单位和 −9.166896 微单位。即使 4194304 个主积分点都没触发封顶，也保留尾费。若 .812(rₑ+5.126e−6)²+.569(rₒ+6.847e−6)²<3.82228e−7，则足以判定启动功率差的方向。r 为未换核的前向 RMS。这个不等式只检验符号。
 * [有限态有理数和高斯创新](weakdual/spectrum/examples.py)核查了另一个观测量的全步反向展开。[按场作用量分层](weakdual/spectrum/THERMAL.md)与[共用误差](visible/profile/PROOF.md)使用同一组帽前 RMS。独立[群投影系数](visible/ashen/audit_profile.py)核对了设备多项式的全部项。各个假设输入仅作灵敏度计算。
 * `python -B -X utf8 goal03r3/increment/low/refined.py --cold` 复算本次 B 新价。核对表见[三次项迹](increment/low/translation_check.txt)及[极化](increment/low/polar_check.txt)。跟踪置信事件只在相应端点纳入时计入总价。
+
+### 条件电影配对
+
+运行 relief/test.py 独立检查六态接受拒绝、Gaussian 的平滑行权价和全部未剪枝直线。再运行 relief/fiber.py 对四纤维的精确有理数拒绝核检查两个符号的 Cauchy 余项，并用一维可见、一维隐藏的正态检验对照真实解析价格。隐藏得分 1.5、可见得分 .1 时，即使 H(.8)≈2.12·10⁻⁶，所得上端仍可达 .7681，说明投影之后的下包仍可能损失甚多。真实场见 [上尾](relief/survival.txt)及[复算程序](relief/cold.py)。后者在空临时目录重建之前不读任何旧汇总，编译相同源，另写有向阈值与整数直方图，最后比较行哈希和块和。比较成功也不替代数值保护前提。

@@ -1,3 +1,5 @@
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 以 marginal.py 的真实 T4、联合静态表核对两个方向。只有 demo 时不得改正式区间。
+
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 执行 relief/rows.py formal，以同一统计事件的 366 个阈值核算条件检验正侧。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 按 pupil/endpoint.py 和 weakdual/certificate.py 的次序合并两个独立的静态检验，注意接口奇偶顺序。
