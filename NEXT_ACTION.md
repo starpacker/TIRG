@@ -1,3 +1,5 @@
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 复核静态正式端点和前向弱伴随 T4，重算投影残差与 R 的全宽。
+
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 按 goal03r3/visible/profile/freeze.md 运行静态积分，合并两个预定检验并另付密度误差。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 核对 pupil 256、512 的原秩与修正后秩，等待完整均值并继续定价逆鞅和制备误差。

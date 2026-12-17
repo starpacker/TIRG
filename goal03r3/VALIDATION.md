@@ -38,3 +38,7 @@ python -X utf8 -B goal03r3/replay_discrete.py --checks
 ## 三模方差与 A 的最终配对接口
 
 复算 observer_charge.py，未舍入端点 2.340623729·10⁻⁷。独立复核了内帧系数差、逆创新的独立方向和噪声幂次扩展。删除预停指示后才用 48 步投影扣费。pupil/endpoint.py --selftest 检查两套冻结散列、全谱整数不等式及示例组合方向，未引用正式样本。
+
+### 四边整体二矩与单侧夹幅
+
+[逐龄积分](increment/low/calendar_prices.py) 的 16 项上端向上圆整到 10⁻¹⁶ 后由 [price.py](increment/low/price.py) 读取。运行 `python -B -X utf8 goal03r3/increment/low/price.py --cold` 可从原时钟、漂移和支出重算。另有 [独立检查](increment/low/joint_check.py) 检查三腿组合与正态看涨的阈值。验证后按相同夹幅同时转移两矩，未给静态尾加新的独立重复次数。

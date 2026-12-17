@@ -1,0 +1,4 @@
+﻿secant, exact coefficient checks 16
+majorant rational probes 1490
+exponential product numerical ratio 0.9999819707984343
+bridge outward caps 12
