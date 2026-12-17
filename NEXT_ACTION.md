@@ -1,3 +1,5 @@
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 执行 relief/rows.py formal，以同一统计事件的 366 个阈值核算条件检验正侧。
+
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 按 pupil/endpoint.py 和 weakdual/certificate.py 的次序合并两个独立的静态检验，注意接口奇偶顺序。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 复核静态正式端点和前向弱伴随 T4，重算投影残差与 R 的全宽。
