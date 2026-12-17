@@ -587,3 +587,5 @@
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) weighted/terminal.py --cold 复算 262144 行，尾部误差按原单副本另付。断点和恢复规则见记录。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) CHARGE.md 给出静态全纯矩收缩；power 与 spectrum 固定测量不变。
+
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) observer_charge.py 正式复算 .0004360247 与 .000025992059，检验风险不变。

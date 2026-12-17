@@ -30,3 +30,11 @@ python -X utf8 -B goal03r3/replay_discrete.py --checks
 ## 加权检验与可选复测
 
 12 月 18 日执行 python -B -X utf8 goal03r3/weighted/terminal.py --cold。独立生成的 262144 行与 mean.npz 的 32 个块和及散列完全一致。复核试探取值、共轭轨道的 12 个无向配对和各层价格。仅试探项有值，等正式前向传播后才可应用。pupil/tailprice.py test 对 2²²、2²³ 的八个秩按二项分布反演，半径以存储的二进制数为准。复测上包取前 128 个重排与原第 128 个值之大，未抽查者按原值。依然计全体虚拟实验的并合风险。
+
+## 时间乘子与静态电荷
+
+[power_pupil](adjoint/power_pupil.md) 独立核查 21 项散列、276 列后向试探、有限状态非归一试探和 16 个秩，以及若干复测点。全谱的整数验证见 weakdual/spectrum/check.py。power_test.py 检查负谱、可解高斯和换核积分。increment/holomorphic.py 测试联合幂次及双模非对角项。上述测试不将数值近似作为证明。
+
+## 三模方差与 A 的最终配对接口
+
+复算 observer_charge.py，未舍入端点 2.340623729·10⁻⁷。独立复核了内帧系数差、逆创新的独立方向和噪声幂次扩展。删除预停指示后才用 48 步投影扣费。pupil/endpoint.py --selftest 检查两套冻结散列、全谱整数不等式及示例组合方向，未引用正式样本。
