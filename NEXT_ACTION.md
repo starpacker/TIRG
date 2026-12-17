@@ -1,3 +1,5 @@
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 用联合矩与正反创新控制三模二矩，并按预定的 256、512 块核实 A 尾积分。
+
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 完整合并 pupil 的主、尾两套固定检验，核算极远积分与前向配对。切勿从灵敏度试算引用 KL 端点。
 
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 用 pupil/freeze.md 的秩与极端尾上包验证 A，再加前向 weakdual 的残差。B 复用同一前向误差但独立核算均值。

@@ -1,0 +1,7 @@
+LF text / raw binary hashes 21
+LO shell representatives, retained columns, coefficient error [88 67 62] 276 0.0
+exact 64-step telescope, direct, mixed -1.0024081789064814e-20 0.061368896404896595 -0.061368896404896595
+parity, min dense metric eigenvalue, min dense pencil eigenvalue 0 0.0032543334696770983 1.007649368639341e-06
+parity, min dense metric eigenvalue, min dense pencil eigenvalue 1 0.0029159687553850866 2.612414817639903e-07
+largest beta tail fraction of exp(-18) 0.99999955574782
+minimum exact transfer relative to raw probability 1.0000131687337
