@@ -1,3 +1,5 @@
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 运行 python -B -X utf8 goal03r3/gibbs_fix/law_new.py，接入 gate_fix、lower_fix、source_fix。禁用旧价格保底。
+
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 先核查 goal03r3/gibbs_fix/ISSUE.md。旧 053 以 K+1.275 抽样，不可直接复用为 π，严禁借旧端点保底。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 运行 python -X utf8 -B goal03r3/replay_discrete.py --checks。以四价联合事件为基准，先比较共用前缀三腿二矩与额外的群投影，保留同种子独立重建。
