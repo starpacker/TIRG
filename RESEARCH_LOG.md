@@ -583,3 +583,5 @@
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 被动平移解析化后，普通场静态主价有待按同步次序和双副本补费。CPU 和 GPU 已比对。
 
 2026-12-16 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) increment/MATCHED.md 给出条件二矩 .000033235317 和同一读出的正均值。复算 29 列与旧事件相容。
+
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) weighted/terminal.py --cold 复算 262144 行，尾部误差按原单副本另付。断点和恢复规则见记录。
