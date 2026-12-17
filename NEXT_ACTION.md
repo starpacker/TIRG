@@ -1,3 +1,5 @@
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 按 goal03r3/visible/profile/freeze.md 运行静态积分，合并两个预定检验并另付密度误差。
+
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 核对 pupil 256、512 的原秩与修正后秩，等待完整均值并继续定价逆鞅和制备误差。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 用联合矩与正反创新控制三模二矩，并按预定的 256、512 块核实 A 尾积分。

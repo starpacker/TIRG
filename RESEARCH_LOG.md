@@ -589,3 +589,5 @@
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) CHARGE.md 给出静态全纯矩收缩；power 与 spectrum 固定测量不变。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) observer_charge.py 正式复算 .0004360247 与 .000025992059，检验风险不变。
+
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 独立 FFT 暴露群投影错误并已修复，正式检验的源码散列见 visible/profile/freeze.sha256。
