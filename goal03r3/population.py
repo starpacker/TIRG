@@ -34,7 +34,9 @@ def price(raw):
     assert k['bl']==2*v['triple']['mean']**2/v['triple']['second']
     assert k['ah']==v['upper']['upper_a'] and k['bh']==v['tails']['upper_b']
     if 'prefix' in v['orbit']:
-        assert v['t4']==dict(even=F('.000110101468677'),odd=F('.0002337901428'))
+        assert v['t4'] in (dict(even=F('.000110101468677'),odd=F('.0002337901428')),
+                         dict(even=F('.000108313783777'),odd=F('.000231954846607')),
+                         dict(even=F('.000107512704529'),odd=F('.000230178342317')))
     elif 'forms' in v:
         assert v['t4']==dict(even=F('.000127141552143'),odd=F('.000253938826120'))
     else:

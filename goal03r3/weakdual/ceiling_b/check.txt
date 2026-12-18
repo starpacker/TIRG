@@ -1,0 +1,4 @@
+harmonic comparisons, maximum slack 2116 7.36734693877551
+triangles, labels, covariance HS^2, price, Wick fourth 12 21 0.9689044724398315 1.2904511991204073 10.500932523177587
+tilted transfer, cross-edge identity, lower 0.10293206844444444 0.10293206844444446 0.10248444444444445
+mean old fixed log, quadratic comparison, difference budget -7.287777367568304e-05 -7.28780144431323e-05 3.546440701181035e-08

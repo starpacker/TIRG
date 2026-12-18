@@ -621,3 +621,5 @@
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 联合驱动标签与方向后验不等式、隐模作用量正部及高壳相关扣费通过全量重定价与 62 项检查。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 局部傅里叶范数、双批检验、拒绝功率与前缀熵同时收紧四端。见 goal03r3/QUANTITATIVE.md。
+
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 见 goal03r3/JOINT.md。配分 Z₂>1.2929168，完整反向条件诊断另需 3 exp(−18) 风险。

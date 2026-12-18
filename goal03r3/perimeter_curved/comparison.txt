@@ -1,0 +1,3 @@
+inverse arcs, forward arcs, minimum forward slack 144 4608 3.792237825726237e-07
+independent normal interval intersections 1401
+likelihood tails checked against analytic Gaussian shift, ten points

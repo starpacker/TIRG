@@ -20,7 +20,7 @@ def receipt(raw):
     assert o['channel']<0<o['conjugate']
     correction=o['channel']+o['conjugate']+o['atom_credit']+o.get('prefix',F(0))
     for prefix in ('','basic_'):
-        total=(1+o['tau'])*o[prefix+'static']+o[prefix+'storage']+correction
+        total=(1+o['tau'])*o[prefix+'static']+o[prefix+'storage']+correction+o.get(prefix+'thermal',F(0))
         if 'delta' in o:
             assert o['shrink']==F('.015') and o['delta']<0
             assert total==o[prefix+'unadjusted_joint']

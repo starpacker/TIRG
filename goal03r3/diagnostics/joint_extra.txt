@@ -1,0 +1,26 @@
+check perimeter_curved/comparison
+done perimeter_curved/comparison likelihood tails checked against analytic Gaussian shift, ten points
+check partition_arc/recheck
+done partition_arc/recheck all modes, absolute differences in trace, second and third 4.440892098500626e-16 2.7755575615628914e-17 9.540979117872
+check weakdual/thermal/profile_discount --check
+done weakdual/thermal/profile_discount --check basic_ -7548101042331952048541819396489454382129299493707462087745517/259690446381458624314835498155504402977343406080
+check orthogonal/ceiling/check
+done orthogonal/ceiling/check independent circular Gaussians: linear, two-point, true 0.795584553577372 0.936715239369089 2.247900709125647
+check orthogonal/ceiling/hinge .000122194020911 .000240310953896
+done orthogonal/ceiling/hinge .000122194020911 .000240310953896 threshold, k, shortfall radius, t 94 0.9400338665631165 0.02455009367554637 0.046125
+check orthogonal/ceiling/reverse .000122194020911 .000240310953896
+done orthogonal/ceiling/reverse .000122194020911 .000240310953896 with a fixed .0034384722 upper, optimistic A log width alone [10.51084638421955425110463532798252968713174537935, 10.5
+check weakdual/ceiling_b/check
+done weakdual/ceiling_b/check mean old fixed log, quadratic comparison, difference budget -7.287777367568304e-05 -7.28780144431323e-05 3.54644070118
+check weakdual/ceiling_b/reverse_b
+done weakdual/ceiling_b/reverse_b with fixed .0103871893 upper, optimistic log width [3.758967108148325949180649784820868684652993625747, 3.758967108148
+check orthogonal/tilttest/check
+done orthogonal/tilttest/check signed finite mixture including clipping 250
+check orthogonal/tilttest/bound
+done orthogonal/tilttest/bound point, single triangle E0 second L2 5.9 295 1.4 [0.00004276078689674666481278444642842005984867530222221, 0.0000427607
+check orthogonal/tilttest/tilts
+done orthogonal/tilttest/tilts illustration only with held upper endpoints [17.1913613968734559311786641703983618663171972128631875, 17.1913613968734
+check fiber_gap/verify
+done fiber_gap/verify natural log gaps in A and R lower 4.4148380521510555 2.948323239966571
+check fiber_gap/lift
+done fiber_gap/lift natural log gaps in A and R lower 4.4148380521510555 2.948323239966571

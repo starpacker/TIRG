@@ -25,89 +25,98 @@
   "held_out_access": false,
   "conditional_population_intervals": {
     "A": {
-      "lower": 1.5951412e-08,
-      "upper": 0.0030099682
+      "lower": 1.617033e-08,
+      "upper": 0.0029677592
     },
     "B": {
-      "lower": 2.1112886481e-05,
-      "upper": 0.0094811011
+      "lower": 2.1169334223e-05,
+      "upper": 0.0092640804
     }
   },
   "A_projection": {
     "clip": 2.36,
-    "observable_mean_lower": 6.66085583e-06,
-    "observable_second_upper": 0.005562767172,
-    "Q_upper": 0.0014350103,
+    "observable_mean_lower": 6.70530728e-06,
+    "observable_second_upper": 0.0055609430807,
+    "Q_upper": 0.0014149162,
     "q": 1,
-    "residual_upper": 0.0014350025,
+    "residual_upper": 0.0014149083,
     "path_comparison_only": false
   },
   "B_projection": {
     "clip": 0.48,
-    "observable_mean_lower": 8.16126601e-06,
-    "observable_second_upper": 6.3095364e-06,
-    "Q_upper": 0.0032757952,
+    "observable_mean_lower": 8.16969377e-06,
+    "observable_second_upper": 6.3057152e-06,
+    "Q_upper": 0.0031967635,
     "q": 1,
-    "residual_upper": 0.0032652389,
+    "residual_upper": 0.003186179,
     "path_comparison_only": false,
-    "normalized_mean_lower": 0.0020403165025,
+    "normalized_mean_lower": 0.0020424234425,
     "raw_period": 0.004
   },
   "contrast": {
     "definition": "ln I_A - 2 ln I_B",
-    "lower": -8.63680886,
-    "upper": 15.72542819,
-    "width_upper": 24.36223704,
-    "A_log_width_upper": 12.14789273,
-    "B_log_width_upper": 6.10717217
+    "lower": -8.57686641,
+    "upper": 15.70596577,
+    "width_upper": 24.28283217,
+    "A_log_width_upper": 12.12013968,
+    "B_log_width_upper": 6.08134626
   },
   "certified_inputs": {
-    "T4_even_RMS_upper": 0.00011010147,
-    "T4_odd_RMS_upper": 0.000233790144,
+    "T4_even_RMS_upper": 0.000107512706,
+    "T4_odd_RMS_upper": 0.000230178344,
     "K_to_H_TV": 3.26155e-08,
-    "prepared_H_L2_upper": 0.0197648925,
+    "prepared_H_L2_upper": 0.0194437809,
     "signed_A_primary_upper_micro": -9.280956552,
     "backward_even_upper_micro2": 5.331648871,
     "backward_odd_upper_micro2": 0.935009335,
-    "B_stopped_normalized_lower": 0.002041394954,
-    "even_JS_upper": 0.0007176769,
-    "B_drive_information_upper": 0.0009211163,
-    "B_JS_upper": 0.0016387931,
+    "B_stopped_normalized_lower": 0.002043501893,
+    "even_JS_upper": 0.0007076251,
+    "B_drive_information_upper": 0.0008916096,
+    "B_JS_upper": 0.0015992345,
     "B_tail_kink": 2.85,
     "B_tail_multiplier_upper": 5.276372728,
-    "B_tail_offset_upper": 0.0008971791,
+    "B_tail_offset_upper": 0.0008886666,
     "joint_rejection_credit_lower": 0.002450418456,
     "T4_time_forms_even_odd": {
       "pre_only": [
-        0.000106301158891,
-        0.000223980912069
+        0.000103678605638,
+        0.000220365286921
       ],
       "post_weight_one_eighth": [
-        0.000106301158891,
-        0.000223980912069
+        0.000103678605638,
+        0.000220365286921
       ],
       "all": [
-        0.000110101468677,
-        0.0002337901428
+        0.000107512704529,
+        0.000230178342317
       ]
     },
-    "A_weighted_cross_upper_micro": 2.5136997138,
+    "A_weighted_cross_upper_micro": 2.4692482579,
     "A_mixture_dynamic_upper": 0.000262754,
-    "A_Dv_upper": 0.00089821877,
+    "A_Dv_upper": 0.00088563826,
     "A_Dv_multiplier": 3.266,
-    "A_log_tail_upper": 7.638556e-05,
+    "A_log_tail_upper": 7.526458e-05,
     "B_orientation_adjustment_upper": -0.00734714093,
     "B_initial_conjugate_adjustment_upper": 3.837027e-05,
-    "B_joint_before_dividing_by_12_upper": 0.01104598432,
+    "B_joint_before_dividing_by_12_upper": 0.0106919036,
     "B_conditional_second_transfer_coefficient": 3.4,
     "B_posterior_sign_multiplier": 5.31638,
     "B_posterior_even_Dv_multiplier": 4.1047,
-    "B_before_joint_posterior": 0.0095440615,
-    "B_joint_before_sign_correlation_upper": 0.01153348855,
+    "B_before_joint_posterior": 0.0093268233,
+    "B_joint_before_sign_correlation_upper": 0.01118471905,
     "B_sign_adjustment_upper": -0.00065319399,
     "B_sign_factor": 0.985,
-    "B_prefix_adjustment_upper": -0.00041703021,
-    "B_joint_if_removing_full_rejection_credit_upper": 0.01353371879
+    "B_prefix_adjustment_upper": -0.00041718829,
+    "B_joint_if_removing_full_rejection_credit_upper": 0.01317963808,
+    "thermal_Z2_lower": 1.2929168,
+    "thermal_Z1p6_lower": 0.62632568,
+    "far_budget_unscaled": 5.083e-10,
+    "odd_even_square_tail_before_thermal": [
+      9.397e-09,
+      5.057e-09
+    ],
+    "B_thermal_joint_adjustment_upper": -0.0002922128499,
+    "basic_B_thermal_joint_adjustment_upper": -0.0002906576327
   },
   "joint_risks": {
     "lower_events": 0.003058241,
@@ -133,7 +142,7 @@
   "discrete_failure_union_upper": 0.009483848,
   "ideal_static_inputs_required": true,
   "all_operations_interval_certified": false,
-  "numerical_conditions": "VALIDATION.md, gibbs_fix/PROOF.md, source_fix/SOURCES.md, lower_fix/SOURCES.md, gate_lift/README.md, gate_fix/proof.md (corrected portions), visible/common/freeze.md, visible/profile/PROOF.md, weakdual/orbit_flow/INNOVATION.md, weakdual/hidden/PROOF.md, relief/PROOF.md and their cited upstream bounds, timeblock/PROOF.md, gate_soft/proof.md, bundle/PROOF.md, orthogonal/capacity/PROOF.md, weakdual/channel/PROOF.md, weakdual/conjugate/PROOF.md, weakdual/excess/PROOF.md, weakdual/focus/PROOF.md, orthogonal/readout/PROOF.md, gate_moment/proof.md, weakdual/ising/PROOF.md, polytope/PROOF.md, perimeter/PROOF.md, gate_pair/proof.md, weakdual/prefix_credit/PROOF.md, orthogonal/powerloss/PROOF.md, orthogonal/powerloss/JUMP.md",
+  "numerical_conditions": "VALIDATION.md, gibbs_fix/PROOF.md, source_fix/SOURCES.md, lower_fix/SOURCES.md, gate_lift/README.md, gate_fix/proof.md (corrected portions), visible/common/freeze.md, visible/profile/PROOF.md, weakdual/orbit_flow/INNOVATION.md, weakdual/hidden/PROOF.md, relief/PROOF.md and their cited upstream bounds, timeblock/PROOF.md, gate_soft/proof.md, bundle/PROOF.md, orthogonal/capacity/PROOF.md, weakdual/channel/PROOF.md, weakdual/conjugate/PROOF.md, weakdual/excess/PROOF.md, weakdual/focus/PROOF.md, orthogonal/readout/PROOF.md, gate_moment/proof.md, weakdual/ising/PROOF.md, polytope/PROOF.md, perimeter/PROOF.md, gate_pair/proof.md, weakdual/prefix_credit/PROOF.md, orthogonal/powerloss/PROOF.md, orthogonal/powerloss/JUMP.md, perimeter_curved/PROOF.md, partition_arc/PROOF.md, weakdual/thermal/PROOF.md",
   "read_decimal_fields_as": "base-10 endpoints including outward reserves",
   "trial_rule": "u = (observable_mean_lower / observable_second_upper) * clipped observable",
   "stationary_A_witness_from_discrete_interval": false,
@@ -173,29 +182,71 @@
   "without_extra_fifth_column_assumption": {
     "intervals": {
       "A": {
-        "lower": 1.5951412e-08,
-        "upper": 0.0030099682
+        "lower": 1.617033e-08,
+        "upper": 0.0029677592
       },
       "B": {
-        "lower": 2.1112886481e-05,
-        "upper": 0.009764357
+        "lower": 2.1169334223e-05,
+        "upper": 0.0095382089
       }
     },
     "contrast": {
       "definition": "ln I_A - 2 ln I_B",
-      "lower": -8.69568537,
-      "upper": 15.72542819,
-      "width_upper": 24.42111355,
-      "A_log_width_upper": 12.14789273,
-      "B_log_width_upper": 6.13661042
+      "lower": -8.63518866,
+      "upper": 15.70596577,
+      "width_upper": 24.34115441,
+      "A_log_width_upper": 12.12013968,
+      "B_log_width_upper": 6.11050738
     },
-    "B_drive_information_upper": 0.0009743962,
+    "B_drive_information_upper": 0.0009431726,
     "failure_union_upper": 0.009438448,
     "B_tail_kink": 2.85,
     "B_posterior_sign_multiplier": 5.31638,
     "B_posterior_even_Dv_multiplier": 4.1047,
-    "B_tail_offset_upper": 0.0008971791
+    "B_tail_offset_upper": 0.0008886666
   },
   "risk_scope": "Conditional on the stated simultaneous families. The two dyadic profile families were proposed after the data existed. Additional row and block numerical guards for the fifth column apply only to the stronger B bound. The two-batch pooled inequalities were derived after collection. They require conditional independence of the newer frozen static stream from the earlier one and simultaneous coverage as specified in perimeter/PROOF.md.",
-  "B_tail_formula": "C in B_tail_multiplier_upper sets the hinge only. Use posterior multipliers on Dv and kappa plus offset."
+  "B_tail_formula": "C in B_tail_multiplier_upper sets the hinge only. Use posterior multipliers on Dv and kappa plus offset.",
+  "resolution": {
+    "only_diagnostic": true,
+    "additional_failure_upper": 4.569e-08,
+    "union_including_diagnostics": 0.00948389369,
+    "additional_conditions": "orthogonal/ceiling/PROOF.md, weakdual/ceiling_b/PROOF.md, orthogonal/tilttest/PROOF.md",
+    "methods": {
+      "two_exact_moments_only": {
+        "ceiling_on_lower_formula_only": {
+          "A": 9.36619e-08,
+          "B": 0.000242103
+        },
+        "with_published_uppers_width_lower": 17.6526993,
+        "with_published_uppers_A_log_width_lower": 10.363626,
+        "with_published_uppers_B_log_width_lower": 3.6445364,
+        "with_dynamic_term_only_width_lower": 12.8537119,
+        "with_dynamic_term_only_A_log_width_lower": 9.3310671,
+        "with_dynamic_term_only_B_log_width_lower": 1.7613222
+      },
+      "arbitrary_affine_DV": {
+        "ceiling_on_lower_formula_only": {
+          "A": 9.42054e-08,
+          "B": 0.000366933
+        },
+        "with_published_uppers_width_lower": 16.8152812,
+        "with_published_uppers_A_log_width_lower": 10.35784,
+        "with_published_uppers_B_log_width_lower": 3.2287204,
+        "with_dynamic_term_only_width_lower": 12.0162939,
+        "with_dynamic_term_only_A_log_width_lower": 9.3252811,
+        "with_dynamic_term_only_B_log_width_lower": 1.3455061
+      }
+    },
+    "illustrative_two_point_slope_halfwidth_upper": 10.5459002,
+    "interpret_as_threshold": false,
+    "camera_only_examples": {
+      "with_finite_order_chosen_in_advance": true,
+      "gap_R_greater_than": 2.35,
+      "same_two_scalar_marginals": true,
+      "satisfies_MH_dynamics_required": false,
+      "used_for_MH_bounds": false,
+      "proof": "fiber_gap/PROOF.md"
+    }
+  }
 }

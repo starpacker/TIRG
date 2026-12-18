@@ -76,6 +76,6 @@ def main():
         print('Matched every component at rational precision')
     if a.emit:print(json.dumps(result,indent=2))
     else:
-        assert result==json.loads((root/'CERTIFICATE.json').read_text('utf-8'))
+        assert result==json.loads((root/'BASE_QUANTITATIVE.json').read_text('utf-8'))
         print('Matched quantitative certificate',result['contrast'])
 if __name__=='__main__':main()

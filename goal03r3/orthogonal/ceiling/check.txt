@@ -1,0 +1,5 @@
+reverse logarithm derivative, T4 and global minimum: exact
+rejection and ninety-nine interior spectral cuts plus endpoint: exact
+independent circular Gaussians: linear, two-point, true 9.851279585997592e-09 9.85127960217221e-09 9.85127968436863e-09
+independent circular Gaussians: linear, two-point, true 0.5707699160067743 0.6368091957972002 1.3201599845157959
+independent circular Gaussians: linear, two-point, true 0.795584553577372 0.936715239369089 2.247900709125647

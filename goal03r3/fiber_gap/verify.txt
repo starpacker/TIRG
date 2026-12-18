@@ -1,0 +1,10 @@
+A theta upper, information factor 0.00023314223356612812 1.028598948829635
+B theta upper, information factor 0.020109617357452796 1.0900973329813743
+mode, amplitude, degree, angular attenuation lower 90 2 179 0.6847499997807648
+A upper (untilted), lower (tilted), B ratio upper 9.672726416449436e-08 4.397017142700187e-06 2.0820433328627876
+natural log gaps in A and R lower 3.816786359321406 2.3500867931799934
+A theta upper, information factor 0.00023314223356612812 1.028598948829635
+B theta upper, information factor 0.020109617357452796 1.089905008992545
+mode, amplitude, degree, angular attenuation lower 28 4/5 55 0.7951785900753763
+A upper (untilted), lower (tilted), B ratio upper 9.672726416449436e-08 7.996293179586392e-06 2.0818510088739584
+natural log gaps in A and R lower 4.4148380521510555 2.948323239966571

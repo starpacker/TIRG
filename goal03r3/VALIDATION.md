@@ -1,6 +1,8 @@
 # 现行验证入口
 
-当前入口 [四端重建](QUANTITATIVE.md)与 [71 分项和联合复算](diagnostics/quantitative.txt)，以 replay_quantitative.py 为准。
+当前入口 [联合复算](JOINT.md)以 replay_joint.py 为准。保留之前逐轮上游的验证范围与各自的价格文件。
+
+[四端重建](QUANTITATIVE.md)与 [71 分项和联合复算](diagnostics/quantitative.txt)，以 replay_quantitative.py 为准。
 
 [分时窗的验证与条件](WINDOW.md)在原修正链上继续，[增量与复算](CORRELATED.md)以 replay_correlated.py 为准。下面保留上一版的核查范围。
 
