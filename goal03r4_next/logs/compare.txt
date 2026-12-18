@@ -1,0 +1,2 @@
+convex stationary degeneracy [0.0001     0.0001     0.00976667] [0.00976667 0.00976667 0.00976667]
+blocks with different integer data []

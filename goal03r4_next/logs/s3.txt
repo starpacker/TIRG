@@ -1,0 +1,22 @@
+b_noise_review/replay.py passed and matched text edge 15 4a279a75ef785ddbae7e1a2d3a4e1aa98ebdbdf13476bf2a77e5566a13359d10
+a_lower/cone/audit.py passed and matched text upper / SciPy, P and E 1.000000007778262 1.0000041663530201 1.0000084619245402 1.0001
+a_lower/cone/radial.py passed with text difference table reproduced
+a_lower/cone/force.py passed hundredths D, P, excess, P_average 100 2.7077606151060907e-15 4.836057067667595e-16 9
+a_lower/layer/t4.py passed and matched text one-step H 14 [0.0000004938488161059267205135026466834092172922584861587624, 0.000000
+a_lower/layer/ordered.py passed and matched text receipt [{"K": 47, "energy": "46921430240608856582392350863190960928089876197/2394524
+a_lower/layer/transfer.py passed and matched text second transfer [0.00000000016991231439285599251365101379251503022855060239807, 0.000
+a_lower/layer/second.py passed and matched text receipt 308996836323207356822415372856508429431154700677235797073/5575186299632655785
+a_lower/layer/quote_layer.py passed and matched text receipt {"cut": 50, "signed": "-39443723333879430746298641462336103521109573130779235
+layer_review/directions.py passed and matched text deterministic radius checks and largest actual/score 2640 0.9997416707562921
+layer_review/angle.py passed and matched text independent tighter radial bounds, all D=.20 to 3.00, ratio range [0.99999609 0.99989
+layer_review/spectral.py passed and matched text tangent and chord certificate K,parity,cells,max denominator,checks 57 1 50 1024 157
+layer_review/transport.py passed and matched text layer independent, original 57 1.2567820795125573e-08 1.2573630437534166e-08
+layer_review/ledger.py passed and matched text certified A lower, conditional on preceding Gibbs and readout records 2.0310309983181
+a_dynamic/bounded.py passed and matched text upper B without_extra_fifth_column_assumption 0.006896296616355
+a_dynamic/quote.py passed and matched text upper B without_extra_fifth_column_assumption 0.006889496250672
+dynamic_review/rebates.py passed and matched text joint interval, rebates, verified cells 1296 1450 13000 25000 91
+dynamic_review/trigger.py passed and matched text ordinary and terminal excess [0.00000160063885919999999999999999999999999999999999998
+dynamic_review/prefix.py passed and matched text 64 0.02168754962 4.719787e-12 1
+dynamic_review/clipped.py passed and matched text step, RMS before, TV after 64 0.021824720347649297 0.021687556413716523
+second_bounds.py passed -7.9455782417167 15.1030944494418 23.0486726911586 11.8540482525867 5.59731221928594
+third_bounds.py passed -7.7566225760244 15.0755751646599 22.8321977406844 11.6564987159831 5.58784951235062

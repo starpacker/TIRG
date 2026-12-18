@@ -1,4 +1,8 @@
-﻿## 03R.4 第三组
+﻿## 03R.4 · 05
+
+[两后验滤波](goal03r4_next/gauge/PROOF.md)保留 B 允许的奇响应。12 个三角群平均，四个取向追踪，比较核与真核条件标签可以不同。实测静态价格及复算见[结果](goal03r4_next/gauge/RESULT.md)。
+
+## 03R.4 第三组
 
 采用 [B 订正](goal03r4_next/CORRECTION.md) 并独立复核。末步隐藏扣除、A 启动时间矩阵与风险在 [第三组](goal03r4_next/HIDDEN_LOSS.md) 合并。
 

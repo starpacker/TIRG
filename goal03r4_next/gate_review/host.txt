@@ -1,0 +1,6 @@
+changed CUDA input lines and patched input SHA256 [72, 92] df081d37d1e39de1c9bea45bd047e9183832375651f3604a3561587f42712860
+host, C, NumPy max discrepancies 1.0 2.4702462297909733e-15 8.881784197001252e-16
+host, C, NumPy max discrepancies 1.5 2.0317081350640365e-14 2.6645352591003757e-15
+host, C, NumPy max discrepancies 2.8 1.1368683772161603e-13 1.7053025658242404e-13
+host block {'j': 0, 'total': -2788115642145, 'sha256': 'f159fc1eea5e7eee2c2a738bceb3a30ddf7348c21b8c4aeff9b33a0fc1849d43', 'mean': 0.0025054137379294027, 'maximum': 1.0016971582904586, 'over': 0}
+identical integer total and SHA-256

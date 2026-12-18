@@ -1,3 +1,7 @@
+## 03R.4 · 05
+
+运行 python -B -X utf8 goal03r4_next/fourth_suite.py --blocks 复核四标签定价。对分层极化积分推导有限费用，并核对原门、高次方向尾及两个不可见谐波。不得抽新物理轨迹、开启确认或进入 Phase 04。
+
 ## 原分支 03R.4
 
 先查 [日志](goal03r4_next/ITERATION_LOG.md) 和 TEMP/tirg_gauge_frozen。不重复启动已有进程。中断时按各冻结页以 formal 模式延续 fullgate.py、aligned.py、support_fix.py。不得改用 static.py、credit.py 的旧表。

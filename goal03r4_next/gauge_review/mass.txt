@@ -1,0 +1,4 @@
+full sign averaging and the single-flip counterexample 1.0 17.50876479172923
+dual comparisons, min/max excess over Lambert W 432 -3.0153657348819254e-16 3.145001279715449e-11
+unnormalized masks, prior omissions, minimum slack 144 16 0.14971512426925318
+row upper over all static centers [231.24595387785641657626597183104120072190480612425, 231.24595387785641657626597183104120072190480612425]

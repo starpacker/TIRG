@@ -1,0 +1,8 @@
+V T C0,Pcost,visible,Qleak,prior,ideal,Vall,cross,unif,refvar 3.792 8.3352 3.6684 23.8994 17.7718 4.8299 28.2746 0.1875 3.8053 24.5715
+V 81 C0,Pcost,visible,Qleak,prior,ideal,Vall,cross,unif,refvar 4.2749 8.3349 2.1973 25.3991 19.2044 6.2591 31.2078 0.1456 2.2756 26.1583
+V 27 C0,Pcost,visible,Qleak,prior,ideal,Vall,cross,unif,refvar 4.2686 8.3126 3.0534 25.6162 19.9676 5.3724 30.5671 0.1413 3.2045 26.41
+V 54 C0,Pcost,visible,Qleak,prior,ideal,Vall,cross,unif,refvar 4.3751 8.3505 2.722 26.043 20.1271 5.7355 31.3031 0.1267 2.8308 26.9323
+V 27,81 C0,Pcost,visible,Qleak,prior,ideal,Vall,cross,unif,refvar 4.5083 8.3274 1.708 26.0582 20.6152 6.7098 32.3896 0.1128 1.7643 26.8722
+V 36,54,72 C0,Pcost,visible,Qleak,prior,ideal,Vall,cross,unif,refvar 4.5177 8.3633 1.811 26.4442 20.772 6.6427 32.7023 0.1092 1.8154 27.3692
+V 27,36,54,72,81 C0,Pcost,visible,Qleak,prior,ideal,Vall,cross,unif,refvar 4.5032 8.2757 1.7591 26.2531 20.6066 6.5929 32.4048 0.0899 1.828 27.1746
+V 27,36,54,72,81,0 C0,Pcost,visible,Qleak,prior,ideal,Vall,cross,unif,refvar 4.4071 8.3252 1.7434 26.6101 20.9701 6.651 32.8132 0.0891 1.8472 27.5264

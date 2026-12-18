@@ -1,0 +1,6 @@
+direct momentum variance and block ratios 3.161173063075874e-05 0.07720189533404359 0.01938112630013256
+diagram factor, L12 77037530327050.52 0.0807512645942339
+ordered terms, distinct coefficients, digest 393936 97 737f813bb7d44cef63f2bc9e6f59fe8002282b22d05958f2d8b3e77ac8fb0275
+variance, maximal block squared fractions 3.161173063075874e-05 0.07720189533404359 0.01938112630013256
+exact agreement on both tensors and diagram coefficient
+separate support, all, derivative and excess 2041.8729077452444 14145.758423844456 26927.1239099822 2.191488464372003e-05
