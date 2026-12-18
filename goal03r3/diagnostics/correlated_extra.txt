@@ -1,0 +1,10 @@
+check gate_moment/verified
+done gate_moment/verified dynamic [0.00031059893729650528134590369323581891419693592137338041, 0.00031059893729650528134590369323581891419693592
+check gate_moment/validate
+done gate_moment/validate three-mode Gaussian exact and Hermite upper 266186.6327549342 [400112.87954413430921989351615047492084541464804426737,
+check weakdual/ising/check
+done weakdual/ising/check scale, direct pairs, signed covariance, prior discrepancies 3.0 7.993605777301127e-15 0.0 1.2789769243681803e-12 1.776
+check weakdual/ising/sign_price
+done weakdual/ising/sign_price raw, normalized correction, shrink -0.00041546731047207143 -0.0006531940012610096 0.015
+check orthogonal/readout/check
+done orthogonal/readout/check first, second and third order squared coefficient sums 34854 6989 472

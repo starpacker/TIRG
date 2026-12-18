@@ -18,6 +18,11 @@ def part(key,args):
         assert not args
         import reduced
         return reduced.atom()
+    if key=='correlation':
+        assert not args
+        addpath('weakdual/ising')
+        import sign_price
+        return dict(delta=sign_price.check(),shrink=sign_price.shrink)
     forms=decode(args[:6])
     rest=list(map(F,args[6:]))
     e,o=forms.pole(F(0))
@@ -39,22 +44,26 @@ def part(key,args):
         addpath('bundle')
         import lines_a
         return lines_a.quote(D,N,*forms.pole(F(1)))
-    if key in ('capacity','triple'):
+    if key in ('readout','capacity','triple'):
         stop,=rest
-        if key=='capacity':
-            addpath('orthogonal/capacity')
+        if key in ('capacity','readout'):
+            addpath('orthogonal/'+key)
             import price as endpoint
-            assert Path(endpoint.__file__).resolve()==root/'orthogonal/capacity/price.py'
+            assert Path(endpoint.__file__).resolve()==root/'orthogonal'/key/'price.py'
         else:
             addpath('orthogonal/stop')
             import endpoint
             assert Path(endpoint.__file__).resolve()==root/'orthogonal/stop/endpoint.py'
         mu,m,kl=endpoint.price(e,o,stop)
         return dict(mean=end(mu,0)/250,second=end(m),kl=end(kl,0))
-    if key in ('soft','even'):
+    if key in ('moment','soft','even'):
         # Only the first 48 impulses enter this expression. Use the exact
         # transfer RMS for 48, via the same interface normalised by 64.
-        if key=='soft':
+        if key=='moment':
+            addpath('gate_moment')
+            import quote_moment as quote_m
+            assert quote_m.dynamic=='.000310599'
+        elif key=='soft':
             addpath('gate_soft')
             import quote_soft as quote_m
             assert quote_m.dynamic=='.000379218'

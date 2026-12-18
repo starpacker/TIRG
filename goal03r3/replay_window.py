@@ -20,7 +20,12 @@ def receipt(raw):
     assert o['channel']<0<o['conjugate']
     correction=o['channel']+o['conjugate']+o['atom_credit']
     for prefix in ('','basic_'):
-        assert (1+o['tau'])*o[prefix+'static']+o[prefix+'storage']+correction==o[prefix+'joint']
+        total=(1+o['tau'])*o[prefix+'static']+o[prefix+'storage']+correction
+        if 'delta' in o:
+            assert o['shrink']==F('.015') and o['delta']<0
+            assert total==o[prefix+'unadjusted_joint']
+            total=(total+o['delta'])/(1-o['shrink'])
+        assert total==o[prefix+'joint']
     assert o['joint']<o['basic_joint'] and o['kappa']<o['basic_kappa']
     assert u['upper_a']==v['folded']['upper']<u['old_fee_price']
     assert u['upper_a']==u['even']*v['folded']['ratio']+v['folded']['fee']
@@ -88,6 +93,6 @@ def main():
         assert receipt(fresh)==record
     if a.emit:print(json.dumps(record,indent=2))
     else:
-        assert record==json.loads((root/'CERTIFICATE.json').read_text('utf-8'))
+        assert record==json.loads((root/'BASE_WINDOW.json').read_text('utf-8'))
         print('Matched time-resolved conditional certificate',record['contrast'])
 if __name__=='__main__':main()

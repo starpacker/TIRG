@@ -1,0 +1,6 @@
+quartic coupling, Cov(D1,D2), Cov(S1,S2), residual variance 0.0 2.220446049250313e-16 -1.232595164407831e-32 -1.232595164407831e-32
+quartic coupling, Cov(D1,D2), Cov(S1,S2), residual variance 0.1 0.09516477818636249 0.02434668548592157 0.04912670484701549
+quartic coupling, Cov(D1,D2), Cov(S1,S2), residual variance 0.7 0.19968124012585098 0.06902704895405727 0.14385645734275304
+quartic coupling, Cov(D1,D2), Cov(S1,S2), residual variance 2.0 0.24501057097099355 0.08856410207290216 0.18867727534225767
+reversible tests including negative spectrum 15
+first, second and third order squared coefficient sums 34854 6989 472

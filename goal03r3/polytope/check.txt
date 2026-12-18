@@ -1,0 +1,15 @@
+posterior kink, C, B, D, cost, minimum grid gap 280 5.234268888405101 5.27427 4.0727 0.009463890425273807 3.4772265907348676e-05
+280 alpha beta, mean price slack and numerical integration diagnostic 0.5 0.7 0.3387918878653941 2.4989338195720563e-09
+280 alpha beta, mean price slack and numerical integration diagnostic 0 1.1 0.07875030536310139 3.304438552282252e-11
+280 alpha beta, mean price slack and numerical integration diagnostic 1.0 0 0.17455594081960335 3.0653682223230255e-08
+280 alpha beta, mean price slack and numerical integration diagnostic 0.3 1.5 0.2629048797926241 9.919234717761446e-08
+posterior kink, C, B, D, cost, minimum grid gap 285 5.276372726074875 5.31638 4.1047 0.009614485128057994 3.8105709458117676e-05
+285 alpha beta, mean price slack and numerical integration diagnostic 0.5 0.7 0.34366269442999464 9.144718923265772e-08
+285 alpha beta, mean price slack and numerical integration diagnostic 0 1.1 0.08372215043014296 3.746252143745012e-11
+285 alpha beta, mean price slack and numerical integration diagnostic 1.0 0 0.18055762551196253 1.1132035988554833e-09
+285 alpha beta, mean price slack and numerical integration diagnostic 0.3 1.5 0.2674605739392657 8.207139587032564e-08
+posterior kink, C, B, D, cost, minimum grid gap 290 5.319069241420674 5.35907 4.1372 0.0097580664457823 4.0264871704401654e-05
+290 alpha beta, mean price slack and numerical integration diagnostic 0.5 0.7 0.3486947686507307 5.382374061020884e-09
+290 alpha beta, mean price slack and numerical integration diagnostic 0 1.1 0.08895238230331672 4.106995412904587e-11
+290 alpha beta, mean price slack and numerical integration diagnostic 1.0 0 0.1868644518323831 2.1229354163487812e-08
+290 alpha beta, mean price slack and numerical integration diagnostic 0.3 1.5 0.27220165942046826 6.672729983055875e-08

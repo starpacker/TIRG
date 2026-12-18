@@ -1,3 +1,5 @@
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 用 python -B -X utf8 goal03r3/replay_correlated.py --checks 对照上游，核对单场偏移、门旗标和拒绝条件熵的新工作。
+
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 运行 python -B -X utf8 goal03r3/replay_window.py --checks。核对分段时窗静态冷算与后续读出二矩、门、符号间相关项的可叠加性。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 在完整三列与共轭复算后运行 combined.py，同时核验初态分母与全谱约束。

@@ -1,0 +1,5 @@
+lowest margins for Gaussian comparison, trace price, full conditional entropy [9.97301863e-06 2.50166530e-04 4.68120253e-02]
+scale, direct pairs, signed covariance, prior discrepancies 0.5 6.288372600415926e-18 0.0 6.487865800153259e-16 1.734723475976807e-18 0.0
+scale, direct pairs, signed covariance, prior discrepancies 1.0 1.249000902703301e-16 0.0 6.279698983036042e-15 1.8214596497756474e-17 1.9984014443252818e-15
+scale, direct pairs, signed covariance, prior discrepancies 2.0 1.4988010832439613e-15 0.0 1.1390888232654106e-13 3.3306690738754696e-16 1.6263032587282567e-17
+scale, direct pairs, signed covariance, prior discrepancies 3.0 7.993605777301127e-15 0.0 1.2789769243681803e-12 1.7763568394002505e-15 2.3074181477714595e-29
