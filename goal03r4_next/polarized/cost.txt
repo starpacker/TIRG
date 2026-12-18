@@ -1,0 +1,21 @@
+light A 8.161624886419615e+22 (72, 6) 4.780509013571503e-16
+W, arm width, allowed F_n, M_batch, hard cap 10 5.4902e-07 2.2138e-09 2.12971E+44 3.89176E+50
+W, arm width, allowed F_n, M_batch, hard cap 3 3.4899e-08 1.407e-10 5.27081E+46 9.63166E+52
+W, arm width, allowed F_n, M_batch, hard cap 1 8.035e-09 3.2375e-11 9.94319E+47 1.81698E+54
+W, arm width, allowed F_n, M_batch, hard cap .38 2.7427e-09 1.1035e-11 8.53395E+48 1.55946E+55
+light B 8.615861228807595e+21 (76, 6) 4.780509011573547e-16
+W, arm width, allowed F_n, M_batch, hard cap 10 0.00069709 2.8108e-06 1.39459E+37 2.54842E+43
+W, arm width, allowed F_n, M_batch, hard cap 3 4.4311e-05 1.7867e-07 3.45145E+39 6.30704E+45
+W, arm width, allowed F_n, M_batch, hard cap 1 1.0202e-05 4.1137e-08 6.51104E+40 1.18980E+47
+W, arm width, allowed F_n, M_batch, hard cap .38 3.4824e-06 1.4042e-08 5.58823E+41 1.02117E+48
+true-log-tail per half, F_n upper, 124*F_n 1.813795902790699e-15 5.738765738472374e-15 7.116069515705743e-13
+A clock, lambda, b, s, z, log ratio, W^2, E R^2, dyadic level, lost 300 1000 62 14.674999999999999 659.4238322984888 189.1326443131604 1.3635555351036435e+254 [1.879042503e+336, 1.879042503e+336] 2048 9.04130419791181e-72
+W, arm width, allowed F_n, M_batch, hard cap 10 5.4902e-07 2.2138e-09 2.33270E+402 2.65190E+454
+W, arm width, allowed F_n, M_batch, hard cap 3 3.4899e-08 1.4072e-10 5.77318E+404 6.56314E+456
+W, arm width, allowed F_n, M_batch, hard cap 1 8.035e-09 3.2399e-11 1.08909E+406 1.23811E+458
+W, arm width, allowed F_n, M_batch, hard cap .38 2.7427e-09 1.1059e-11 9.34734E+406 1.06264E+459
+B clock, lambda, b, s, z, log ratio, W^2, E R^2, dyadic level, lost 300 1000 62 12.854 572.4558996661863 182.8050257997386 1.3635555351036435e+254 [3.356501145e+333, 3.356501145e+333] 2048 9.04130419791181e-72
+W, arm width, allowed F_n, M_batch, hard cap 10 0.00069709 2.8108e-06 2.58471E+393 2.93839E+445
+W, arm width, allowed F_n, M_batch, hard cap 3 4.4311e-05 1.7867e-07 6.39687E+395 7.27218E+447
+W, arm width, allowed F_n, M_batch, hard cap 1 1.0202e-05 4.1137e-08 1.20675E+397 1.37187E+449
+W, arm width, allowed F_n, M_batch, hard cap .38 3.4824e-06 1.4042e-08 1.03572E+398 1.17744E+450

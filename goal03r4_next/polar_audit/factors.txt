@@ -1,0 +1,4 @@
+Gaussian square complete and penalty coefficient exact
+mixed M, matched M, looser M 914/441 6472/1323 12944/1323
+shared replacement probabilities, work and moment bound 56
+base-to-last-cap factor, transfer and variance checks complete

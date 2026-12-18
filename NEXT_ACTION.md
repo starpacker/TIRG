@@ -1,3 +1,7 @@
+## 03R.4 · 06
+
+python -B -X utf8 goal03r4_next/polar_suite.py 重建分层成本。下一步转向在门积分前严格消除不改变相机的自由度。冻结协议与确认禁令保持。
+
 ## 03R.4 · 05
 
 运行 python -B -X utf8 goal03r4_next/fourth_suite.py --blocks 复核四标签定价。对分层极化积分推导有限费用，并核对原门、高次方向尾及两个不可见谐波。不得抽新物理轨迹、开启确认或进入 Phase 04。

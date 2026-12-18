@@ -1,0 +1,2 @@
+Exact cap sensitivities for n=2,4,...,12 and both fixed signs passed.
+21 exact sign mixtures: zero first-hit information and repeated-hit upper passed.

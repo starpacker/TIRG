@@ -1,0 +1,15 @@
+gauge/nodes.py passed  3.88184243e-03]
+gauge/wick.py passed 14 2.5998142679232157e-14 0.10706283453806026
+gauge/range_gate.py passed cutoff, derivative, excess [2044.85135895170545373799883952906394329363925, 2044.8513
+gauge/range_local.py passed potential weights, max row [0.12059940633515187099975986559424934442596504863, 0.1205
+gauge/init_tail.py passed 14 354 155 1000106.089365339 2.682716123242355 10.816415963634277
+gauge_review/entropy.py passed and matched text Gaussian I,C,J increments [2.24245552e-06 2.63513754e-03 1.21764362e-03] maximum inte
+gauge_review/fields.py passed and matched text maximum local price change over representative choices 2.7755575615628914e-16
+gauge_review/mass.py passed and matched text row upper over all static centers [231.2459538778564165762659718310412007219048061242
+gate_review/tail.py passed and matched text separate support, all, derivative and excess 2041.8729077452444 14145.758423844456 26
+gate_review/coordinates.py passed and matched text gain, clipped rows, M/N, centered complement, gates, symmetry, Jensen minimum 3.2 8 1
+gauge/support_fix.py compare passed blocks with different integer data []
+gate_review/ledger.py --fullgate --aligned passed optional exact inversion on same event [0.0019350826228851314867931424044064388183708
+fourth_bounds.py passed and matched text -7.3927421541852603 15.0755751646599705 22.4683173188452309 11.6564987159831973 5.405
+gate_review/host.py 0 passed identical integer total and SHA-256
+gate_review/ledger.py --aligned --replay 0 64 127 passed CPU replay SHA matched 127 24 c5bc281c8ea00d08beb3428ea4e1844c78a4fa0a75aed97a899d8a8

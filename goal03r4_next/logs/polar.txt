@@ -1,0 +1,8 @@
+polarized/check.py passed and matched text phase n, paired norm Cauchy floor [0, 90, -90, 0, 0] 2.182147057849999e-13
+polarized/moment.py passed and matched text B clock, lambda, b, s, z, log ratio, W^2, E R^2, dyadic level, lost 14 126 23 1.049 2
+polarized/tilt.py passed and matched text B 1.5 8.983934780085357e+23 (68, 6)
+polarized/cost.py passed and matched text W, arm width, allowed F_n, M_batch, hard cap .38 3.4824e-06 1.4042e-08 1.03572E+398 1
+polar_review/paired.py passed and matched text 21 exact sign mixtures: zero first-hit information and repeated-hit upper passed.
+polar_review/check.py passed and matched text seeded toy bounded-work median, exact 0.1875 0.16666666666666666
+polar_audit/factors.py passed and matched text base-to-last-cap factor, transfer and variance checks complete
+polar_audit/audit.py passed and matched text budget B 2048 .38 F ceiling [1.404175956867e-8, 1.404175956867e-8] safe cap [1.177436
