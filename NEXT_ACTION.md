@@ -1,3 +1,5 @@
+2026-12-18 03R.4 运行 python -B -X utf8 goal03r4_next/first_bounds.py 复核首组合成，按 [实验记录](goal03r4_next/ITERATION_LOG.md) 继续原相机条件方向积分。保持确认集封存。
+
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 原分支运行 python -B -X utf8 goal03r3/replay_joint.py 及 python -B -X utf8 goal03r3/stacked_clock/local_gate.py。优先验证 V₁₂₂ 的相机内层方向残差。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 运行 python -B -X utf8 goal03r3/replay_joint.py。复核多帧联合方向和不同扇区相消是否能在平方之前完成。

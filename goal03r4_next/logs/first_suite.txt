@@ -1,0 +1,21 @@
+audit.py --verify --hashes passed matched development audit and prior width 24.2828321522749886118862141223655595188337
+duplex.py passed and matched text T J T+C*E | E 0.00019010390788943 0.00055744472134068 0.040027724755148 0.00018354339
+duplex_checks.py passed and matched text diagnostic W, E allowances A B for T=L 0.38 1.00605610834e-11 1.31707505298e-8
+sectors/rank.py passed and matched text full 0.009403680392281228 799285144143.398
+sectors/check_counts.py passed and matched text harmonic loss, direct check, upper 82 0.21733527635614203 0.22044088047740165
+sectors/mesh.py passed and matched text W cap, exact retained and baseline floor, directional (incl. 210 transfer) 316.353512
+sectors/finite.py passed and matched text 243 words per case, original passive gate and explicit rejected branch, sign and defi
+sectors/gate.py passed and matched text action, score, alpha, accepted, rejected multipliers 195.3420948 4413.93021 1.0 0.0 0
+sectors/stress.py passed and matched text degree 55 fiber mean gap lower, J lower 3.1615449505711144e-05 7.99629317958588e-06
+sectors/outer.py passed and matched text per leg half-indices [20325, 19314, 17504] count, log10 25214133534007261283710796345
+sectors/outer_checks.py passed and matched text fiber 28 tilted A lower, baseline A upper, gap 7.995868398160558e-06 9.71547814258340
+characteristic/replay.py passed exact output comparison True
+skeleton/skeleton.py passed and matched text drive,loss,states,survival,one-block Q per surviving unit -1 True 2742 0.594546100688
+skeleton/curl_pair.py passed and matched text weak-drive even contrast coefficient / g^2 -0.00028785375771985856
+skeleton/floor.py passed absolute unnormalized Q contraction exceeds exp(-203000)
+upper_a/price.py passed and matched text }
+upper_a/independent.py passed and matched text dual box challenges 147456
+upper_a/formal.py audit passed match 255 b88795c5b8cf64b57426c482b7407ba47f55a3a51ff38588f0c262032c3e221d
+joint_fiber/checks.py passed and matched text same m, best simultaneous worst E floor [0.000000398516329380576373167024347404813513
+joint_fiber/tail.py passed and matched text 520 {'call': 5.310922460042948e-05, 'linear': 0.00011425351970017899, 'C': 7.80277601
+joint_fiber/price.py passed and matched text }

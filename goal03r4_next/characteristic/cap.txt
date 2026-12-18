@@ -1,0 +1,25 @@
+prior log ratio bound 6.290763408633747
+A unmodified log cap, reference variance inflation factor 125.93902678267736 1.6856136377318751
+A clock, quartic, mgf, active, mean mismatch budget upper 6 70 65 30 14.222339292827936
+ln cap upper, decimal log, residual width upper, J width via 270x 99 42.995153708421924 2.064805601918008e-12 5.574975125178622e-10
+B unmodified log cap, reference variance inflation factor 120.55657526434273 1.6339114028715729
+B clock, quartic, mgf, active, mean mismatch budget upper 6 70 65 30 12.542924276801651
+ln cap upper, decimal log, residual width upper, J width via 270x 96 41.69227026271217 2.064805601918008e-12 5.574975125178622e-10
+A unmodified log cap, reference variance inflation factor 165.1437532327984 1.8679961453258338
+A clock, quartic, mgf, active, mean mismatch budget upper 8 90 85 38 20.56978694494227
+ln cap upper, decimal log, residual width upper, J width via 270x 117 50.81245438268046 1.6122992840022847e-15 4.353208066806169e-13
+B unmodified log cap, reference variance inflation factor 157.62220628270856 1.8002130843295827
+B clock, quartic, mgf, active, mean mismatch budget upper 8 90 85 38 18.14084692596677
+ln cap upper, decimal log, residual width upper, J width via 270x 114 49.509570936970704 1.6122992840022847e-15 4.353208066806169e-13
+A unmodified log cap, reference variance inflation factor 251.108434081599 2.229986067689472
+A clock, quartic, mgf, active, mean mismatch budget upper 14 128 123 52 34.59938749400511
+ln cap upper, decimal log, residual width upper, J width via 270x 156 67.74993917690728 1.0800327104686346e-21 2.916088318265314e-19
+B unmodified log cap, reference variance inflation factor 239.07767982800758 2.1284938610428186
+B clock, quartic, mgf, active, mean mismatch budget upper 14 128 123 52 30.513791608098607
+ln cap upper, decimal log, residual width upper, J width via 270x 152 66.01276124929427 1.0800327104686346e-21 2.916088318265314e-19
+A unmodified log cap, reference variance inflation factor 3343.3268537279146 16.939084775795465
+A clock, quartic, mgf, active, mean mismatch budget upper 330 1020 1015 166 764.9041119685453
+ln cap upper, decimal log, residual width upper, J width via 270x 1009 438.2031322403811 4.671179607051615e-71 1.261218493903936e-68
+B unmodified log cap, reference variance inflation factor 3145.6917656939454 15.161140312869216
+B clock, quartic, mgf, active, mean mismatch budget upper 330 1020 1015 166 674.5820190264917
+ln cap upper, decimal log, residual width upper, J width via 270x 1003 435.59736534896155 4.671179607051615e-71 1.261218493903936e-68

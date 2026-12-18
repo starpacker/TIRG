@@ -1,0 +1,6 @@
+naive K second moment in the all-move Gaussian reference, 30 real coordinates 4.949707534506184e+34
+mask classes, ordered pairs, max exact self, argmax, squared diagonal second moment ratio 625 390625 26151402993.869576 (0, 0, 0, 0) 72375162503051.19
+reference reject probability, pair volume, diagonal Cauchy envelope 0.025 1.0062882923075747 1.0684564973826665
+reference reject probability, pair volume, diagonal Cauchy envelope 0.05 1.0259192050361032 1.1586359813948306
+reference reject probability, pair volume, diagonal Cauchy envelope 0.1 1.112765412809627 1.4367165517790874
+reference reject probability, pair volume, diagonal Cauchy envelope 0.2 1.6039255913170873 2.965354836482524

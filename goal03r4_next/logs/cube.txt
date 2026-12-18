@@ -1,0 +1,20 @@
+corrected Gibbs law, fresh grid 707 mu 1771/15625
+small cell K/phi [4.043396619592349375294126970341885786313034775142857988, 4.043396619592349375294126970341885786313034775142857988]
+certified complete cube [(2, 17), (3, 282), (4, 566), (5, 1114), (6, 2864), (7, 1005), (8, 152)] leaves 6000
+constants c, tau, limit, d, b, omega 4.1 0.3 1.65 3.2399999999999998 4.579999999999999 0.95
+supports CacheInfo(hits=12032, misses=1578, maxsize=None, currsize=1578) signed vertices CacheInfo(hits=81483, misses=18112, maxsize=None, currsize=18112)
+{
+  "c": "4.10",
+  "tau": ".30",
+  "S_upper": "4.840617392E-7",
+  "deficit": "0.0000021415989326",
+  "components": {
+    "mixture": "0.00251934446506968",
+    "clock": "0.000006938780541624",
+    "drive": "0.004083571968",
+    "mixture_tail": "0.000071501351",
+    "fixed_tail": "0.0001959046988658"
+  },
+  "B_upper": "0.006877261263477104",
+  "basic_B_upper": "0.007113419803477104"
+}

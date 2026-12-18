@@ -1,0 +1,11 @@
+DFT modulus, nodes, orbit classes 900000421 5456 9
+DFT modulus, nodes, orbit classes 900000601 5456 9
+DFT modulus, nodes, orbit classes 900000781 5456 9
+harmonic loss, direct check, upper 10 0.04430616930445665 0.045660721879545514
+harmonic loss, direct check, upper 19 0.06811146653411866 0.07000638294320079
+harmonic loss, direct check, upper 28 0.09122609839112074 0.09352221657384213
+harmonic loss, direct check, upper 37 0.11350067525573343 0.11608545189425082
+harmonic loss, direct check, upper 46 0.13511222747609264 0.13790076107194368
+harmonic loss, direct check, upper 55 0.15620621225692224 0.15913450144247643
+harmonic loss, direct check, upper 73 0.19724606274559578 0.20032186309743738
+harmonic loss, direct check, upper 82 0.21733527635614203 0.22044088047740165

@@ -1,0 +1,4 @@
+drive,loss,states,survival,one-block Q per surviving unit 0 False 2742 1.0 0.0 0.0 0.0
+drive,loss,states,survival,one-block Q per surviving unit 1 False 2742 1.0 0.1077447091776397 0.07296388194494935 0.001334289450505172
+drive,loss,states,survival,one-block Q per surviving unit 1 True 2742 0.5945461006885634 0.10740974533284181 0.07281370150973257 0.001407604379840746
+drive,loss,states,survival,one-block Q per surviving unit -1 True 2742 0.5945461006885634 0.10740974533284181 0.07281370150973257 0.001407604379840746

@@ -1,0 +1,9 @@
+A 1 E, pair, Jensen denominator max H 7.884662773575384e-06 4829.338578548961 26.029915451932478
+A -1 E, pair, Jensen denominator max H 7.884662773575367e-06 4829.33857854895 26.029915451932478
+B 1 E, pair, Jensen denominator max H 6.932095742480569e-06 4303.815729213535 26.025146966591585
+B -1 E, pair, Jensen denominator max H 6.932095742480552e-06 4303.8157292135265 26.025146966591578
+rotation, true Q, paired polynomial bound before tail 0 0 0.0
+rotation, true Q, paired polynomial bound before tail 0.01 0.0010170313607086312 0.0018659605174657923
+rotation, true Q, paired polynomial bound before tail 0.08 0.05842954642557874 0.1297919156423356
+phase n, paired norm Cauchy floor [30, 30, 30, -45, -45] 4.581484494125956e-18
+phase n, paired norm Cauchy floor [0, 90, -90, 0, 0] 2.182147057849999e-13

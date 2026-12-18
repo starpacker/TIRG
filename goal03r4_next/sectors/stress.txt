@@ -1,0 +1,6 @@
+Gaussian spin False KL exact 0 pointwise positive mesh ratios, uniform infinite lower [np.float64(0.9992741033747846), np.float64(0.9992741033747848)] 0.9985482570434028
+Gaussian spin True KL exact 108432384/21769619 pointwise positive mesh ratios, uniform infinite lower [np.float64(0.9992732332605767), np.float64(0.9992736353697188)] 0.9985482570434028
+stress only, indices [748, 941, 1272, 748, 941, 1272] rank bound 2648741817699315785387026041320218100625 L1 error 1.0109392663251658e-18
+degree 179 phase pair, retained mean gap lower 2.269254000453437e-05
+degree 179 fiber mean gap lower, J lower 2.3444128109985847e-05 4.397017142699808e-06
+degree 55 fiber mean gap lower, J lower 3.1615449505711144e-05 7.99629317958588e-06

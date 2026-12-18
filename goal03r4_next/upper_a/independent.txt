@@ -1,0 +1,6 @@
+coarse rows matching 92 max error on matched 2.42861286636753e-17
+dual box challenges 147456
+coarse rows matching 83 max error on matched 3.469446951953614e-17
+dual box challenges 147456
+coarse rows matching 88 max error on matched 2.7755575615628914e-17
+dual box challenges 147456

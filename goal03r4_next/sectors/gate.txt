@@ -1,0 +1,3 @@
+action, score, alpha, accepted, rejected multipliers 1.953420948e-06 0.004987250795277 0.969520826463901 0.9743662439827098 0.03063150066242719
+action, score, alpha, accepted, rejected multipliers 9.88919354925e-06 -0.011026569270240281 1.0 0.9890242198143404 0.0
+action, score, alpha, accepted, rejected multipliers 195.3420948 4413.93021 1.0 0.0 0.0
