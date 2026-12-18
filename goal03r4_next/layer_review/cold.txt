@@ -1,0 +1,13 @@
+Fourier real coefficients 123 triples 3199
+start 2026-12-18 19:10:56 workers 4
+blocks 32
+blocks 64
+blocks 96
+blocks 128
+blocks 160
+blocks 192
+blocks 224
+blocks 256
+digest 8c1e08d2b192b9cf221f18375052b49aee3bdcccce1b1c45c9b9c41f51c08576
+all 256 block digests, maxima, means and total histogram match
+finish 2026-12-18 19:17:06 elapsed 370.4101781999925 CPU 1225.828125

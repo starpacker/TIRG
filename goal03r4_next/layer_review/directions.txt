@@ -1,0 +1,3 @@
+Fourier real coefficients 123 triples 3199
+ordered-pair maximum absolute discrepancies [6.66133815e-16 2.22044605e-16 2.22044605e-16 1.11022302e-15]
+deterministic radius checks and largest actual/score 2640 0.9997416707562921

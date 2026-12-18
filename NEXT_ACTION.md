@@ -1,3 +1,7 @@
+## 原分支 03R.4
+
+先查 [日志](goal03r4_next/ITERATION_LOG.md) 和 TEMP/tirg_gauge_frozen。不重复启动已有进程。中断时按各冻结页以 formal 模式延续 fullgate.py、aligned.py、support_fix.py。不得改用 static.py、credit.py 的旧表。
+
 ## 03R.4 第二组后的入口
 
 先跑 python -B -X utf8 goal03r4_next/second_suite.py。接着核查 A 的末步支撑与球面事件，并在 goal03r4_next/gauge 下按已冻结种子复原全门与拒绝投影。读取 [迭代记录](goal03r4_next/ITERATION_LOG.md) 防止重复启动同一积分。

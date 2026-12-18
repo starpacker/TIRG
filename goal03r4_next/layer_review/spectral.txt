@@ -1,0 +1,8 @@
+tangent and chord certificate K,parity,cells,max denominator,checks 50 0 42 1024 135
+tangent and chord certificate K,parity,cells,max denominator,checks 50 1 45 1024 142
+tangent and chord certificate K,parity,cells,max denominator,checks 47 0 44 1024 140
+tangent and chord certificate K,parity,cells,max denominator,checks 47 1 38 1024 121
+tangent and chord certificate K,parity,cells,max denominator,checks 53 0 43 1024 138
+tangent and chord certificate K,parity,cells,max denominator,checks 53 1 49 1024 154
+tangent and chord certificate K,parity,cells,max denominator,checks 57 0 43 1024 137
+tangent and chord certificate K,parity,cells,max denominator,checks 57 1 50 1024 157

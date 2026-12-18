@@ -1,0 +1,12 @@
+Gaussian retained variance [0.30846226051034372028307251803441527472, 0.30846226051034372028307251803441527472]
+joint interval, rebates, verified cells 500 550 150 200 58
+joint interval, rebates, verified cells 550 600 300 500 70
+joint interval, rebates, verified cells 600 625 600 1000 65
+joint interval, rebates, verified cells 625 675 950 1600 54
+joint interval, rebates, verified cells 675 725 1250 2400 74
+joint interval, rebates, verified cells 725 784 1600 3500 407
+joint interval, rebates, verified cells 784 875 2800 5300 70
+joint interval, rebates, verified cells 875 961 3400 8000 243
+joint interval, rebates, verified cells 961 1120 6500 11000 112
+joint interval, rebates, verified cells 1120 1296 4500 17000 283
+joint interval, rebates, verified cells 1296 1450 13000 25000 91

@@ -1,0 +1,2 @@
+order tests, atoms, risk below 656 239 .000165
+independent tighter radial bounds, all D=.20 to 3.00, ratio range [0.99999609 0.99989854] [1.         0.99999238]
