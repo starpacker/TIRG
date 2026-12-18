@@ -1,0 +1,173 @@
+check gate_fix/chain
+check source_fix/verify
+done source_fix/verify best D, stopped normalized lower 1 [0.00202360577548788321515016848964415242262122795321, 0.00202360577548788321515016
+check gate_lift/audit --products
+done gate_fix/chain 340 forward and max inequalities 468 468
+check lower_fix/price --mode fresh --cold .000132441733382 .000261850750913 .002
+done gate_lift/audit --products difference and corrected constant [0.0, 0.0] [0.0005928058632512024304745887257652706720136127488069, 0.00059280586325
+check lower_fix/sign .000132441733382 .000261850750913
+done lower_fix/sign .000132441733382 .000261850750913 oriented mean lower 2653814477836918433459098300856278694488503369606011789299906056697/424451210378832592401040316580
+check lower_fix/risk
+done lower_fix/risk 03R.22 continuous stationary main, separate [0.000628632534598058901288582255536534086106261, 0.0006286325345980589012
+check lower_fix/static_bound
+done lower_fix/price --mode fresh --cold .000132441733382 .000261850750913 .002 mean / .004, second, KL [0.00199892155205509999999999999999999999999999999995146, 0.0019989215520550999999999999999999
+check lower_fix/swap
+done lower_fix/static_bound deterministic direct, reverse projection RMS [0.000069700839770273871734932896358926207390388641453278808200692, 0.000
+check lower_fix/lineage
+done lower_fix/lineage stationary B display check 0.0003373787361541389 1.3495149446165554e-06 0.9422207924468016 3.865740599958689e-12
+check gibbs_fix/honest
+done gibbs_fix/honest mean upper sample, smallest margin 0.11148653664496298 2.3531044784919075e-07
+check gibbs_fix/law_new
+done gibbs_fix/law_new end 3.008 7.025142053937041e-20
+check visible/ashen/direction
+done lower_fix/swap coupling to caps at 48 and 64 [0.00000001025924305877474559138971185822123627958935168, 0.0000000102592430587747455913
+check gate_fix/low
+done visible/ashen/direction lambda, gap A, bound B 0.3798257013334162 0.0011948605037614315 0.7841475605404098
+check weakdual/receipt
+done weakdual/receipt independent main 5.290464437182383e-08 9.518101822488133e-09
+check weakdual/selection
+done gate_fix/low direction fee [0.00018390195018041728410263092392710720411516074033754595, 0.00018390195018041728410263092392710720411
+check weakdual/orbit_flow/checks
+done weakdual/orbit_flow/checks Gaussian posterior error, clipped ratio 0.0 0.95447813906922800925
+check weakdual/spectrum/examples
+done weakdual/selection supplemental decision 183 17636 3070 8278 2638 25437 31350
+check pupil/audit/matching
+done pupil/audit/matching density, parity, complex line cumulants 2.7755575615628914e-17 0.0 1.946110103118132e-16
+check pupil/audit/replay
+done weakdual/spectrum/examples Gaussian analytic sum before and after removing hidden score 0.55055585843442739548 0.19950436884698361987
+check adjoint/power_test
+done adjoint/power_test independent diagnostics complete
+check relief/test
+done relief/test Gaussian 850 0.00011401413060975887 0.00017056544154456845 1.2051946582277822e-06 1.2135972544881041e-06
+check relief/fiber
+done relief/fiber normal, a b s H upper 0.1 1.5 2.1 2.298740374109887e-27 0.16989167451958706
+check relief/positive
+done relief/positive 0.21 1.0 184 checked
+check weakdual/hidden/atom_credit
+done weakdual/hidden/atom_credit atom static credit, raw and normalized 0.001558600912041991 0.002450418457589345
+check fold/exact
+done fold/exact Q, trial, E, center-conditioned E, projection gain 0.0004967319792641691 0.0001645219509423486 0.0003322100283218205 0
+check fold/collision
+done fold/collision degree, residual bound 126 0.29457794380414565 0.29487506477917913
+check visible/ashen/checks
+done visible/ashen/checks minimum sampled scalar gap 1.7655972398143903e-06
+check start_fix/posterior
+done start_fix/posterior affinity deficits A, B [0.00082317680297403566326155172917354320175416197553749154, 0.00082317680297403566326155172917
+check start_fix/transfer
+done start_fix/transfer continuous B [0.0836060877304349998420237039880013657989436961187988185335239905536793696541, 0.0836060877304349998420
+check ../research156/bound
+done ../research156/bound 55 [730.8495420346550155231519538028281163704, 730.849542034655015523151953802828121763] [2.53256443217266817788935919
+done pupil/audit/replay matched frozen supplementary maxima 160 by 816
+check timeblock/static
+check timeblock/calibrate
+done timeblock/static time weights, sector, sum, main upper 1 1 -1215583758606024 8.142263362513936e-09
+check timeblock/storage --test
+done timeblock/calibrate affine budgets, gains OK
+check timeblock/bridge --test
+done timeblock/storage --test candidate on auxiliary recurrence / certified upper 1 0.0040273888134875705 0.004027520667044222
+check timeblock/spectral --test
+done timeblock/bridge --test best D, stopped normalized lower 1 [0.00203157653858722713698614521990962132319800313074, 0.00203157653858722713698614
+check weakdual/linecheck
+done timeblock/spectral --test weighted A cross, signed lower 2.582931670307 6.510667329693e-06
+check orthogonal/check
+done orthogonal/check Wick cross and adjacent 2 0.0008307714345814704 0.0027590529869058237
+check orthogonal/hs_check
+done orthogonal/hs_check states, Etr G^2, E norms to fourth, dyadic ratio 5 163369016.42857143 456720652.8 1294227816.2857144 2967368871.145067
+check orthogonal/contractions
+done weakdual/linecheck circle 7 4.247209057757699e-17 4.271725887959681e-17
+check orthogonal/stop/check
+done orthogonal/contractions edge fourth RMS, HS, two-edge RMS, whole RMS 5.8668559397034514e-05 5.115907546236894e-05 3.892059501050738e-05 2.3490
+check orthogonal/capacity/check
+done orthogonal/stop/check Circle cost, direct radius, certified radius 0.002211930089955721 0.09545797144693864 0.09547955796171774
+check gate_lift/martingale/flow
+done gate_lift/martingale/flow total beta, zeta, constant [0.006974225325559245052775875972525721497157314706842, 0.006974225325559245052775875972525
+check gate_lift/martingale/calibrations
+done orthogonal/capacity/check adversarial truncation, PSD limit 21.041100724044004 22.442497577452702
+check gate_soft/certificate
+done gate_lift/martingale/calibrations continuous penalty test 0.007802159107866108 0.00780215910786615
+check gate_soft/validation
+done gate_soft/validation Gaussian t, acceptance, rejection, total, upper, numerical error 0.32 0.154179022235 0.164372257542 0.318551279777 1.9
+check gate_soft/review
+done gate_soft/certificate smallest dynamic price [0.00037921789416485153205376230765320594139072849265601893, 0.00037921789416485153205376230765
+check gate_soft/test_product
+done gate_soft/test_product synthetic top-up, endpoint envelope and integer logarithm checks passed
+check weakdual/channel/envelope
+done gate_soft/review  [-26.72688792 -26.74522491]]
+check weakdual/channel/channel_credit
+done weakdual/channel/channel_credit static increment raw, normalized -0.004673185731200593 -0.007347140940957297
+check weakdual/channel/fast
+done weakdual/channel/fast diagnostic averages, projected minutes [-2.90140656e-03  1.46045991e-04 -2.14461537e-03  1.00813428e-05] 30.1428927951
+check weakdual/conjugate/check_math
+done weakdual/conjugate/check_math cases, least and greatest support error 165 -1.1102230246251565e-16 3.2546139751475706e-11
+check weakdual/conjugate/support
+done weakdual/conjugate/support static difference raw, normalized 2.3679637792167405e-05 3.83702595349729e-05
+check weakdual/conjugate/support_bound
+done weakdual/conjugate/support_bound positive, negative, cap, root margin [2.07027656559641631283430132020734962821148063, 2.070276565596416312834301320207
+check weakdual/excess/reprice
+done weakdual/excess/reprice L, simultaneous risk, loss coefficient, truncated, excess, profile without epsilon 2900 [0.000045399929762484851535591
+check weakdual/focus/paired_price
+done weakdual/focus/paired_price added fifth mean, confidence, analytic excess, net upper, with partition 2.212884647389575e-05 0.0005400549137017331 3
+check bundle/check
+done bundle/check folded Gaussian independent quadrature, minimum non-tiny margin 8.917220088012047e-12
+done weakdual/channel/envelope ok, C [16.0, 16.0]
+Verified independent stages 26
+check gate_moment/verified
+done gate_moment/verified dynamic [0.00031059893729650528134590369323581891419693592137338041, 0.00031059893729650528134590369323581891419693592
+check gate_moment/validate
+done gate_moment/validate three-mode Gaussian exact and Hermite upper 266186.6327549342 [400112.87954413430921989351615047492084541464804426737,
+check weakdual/ising/check
+done weakdual/ising/check scale, direct pairs, signed covariance, prior discrepancies 3.0 7.993605777301127e-15 0.0 1.2789769243681803e-12 1.776
+check weakdual/ising/sign_price
+done weakdual/ising/sign_price raw, normalized correction, shrink -0.00041546731047207143 -0.0006531940012610096 0.015
+check orthogonal/readout/check
+done orthogonal/readout/check first, second and third order squared coefficient sums 34854 6989 472
+check polytope/check
+done polytope/check 290 alpha beta, mean price slack and numerical integration diagnostic 0.3 1.5 0.27220165942046826 6.672729983055875e-0
+check perimeter/check
+done perimeter/check static local envelope grid matched 592
+check perimeter/pool --test
+done perimeter/pool --test time, parity, combined log, main upper 1 1 -1683490204169980 6.674875756089652e-09
+check gate_pair/assess
+done gate_pair/assess dynamic bound [0.000262753798530901334327113255832828947815095354621472913, 0.0002627537985309013343271132558328289478
+check gate_pair/independent
+done gate_pair/independent  [-16.229155   -16.2255088 ]]
+check weakdual/prefix_credit/check
+done weakdual/prefix_credit/check max orthogonal projection and prefix discrepancy 3.122502256758253e-17
+check weakdual/prefix_credit/retention
+done weakdual/prefix_credit/retention static credit before density error 0.00042189087818018196
+check orthogonal/powerloss/check
+done orthogonal/powerloss/check Hermite orders, fourth contraction and zero-mode subtraction: exact
+check orthogonal/powerloss/rejection
+done orthogonal/powerloss/rejection rejection credit, fraction of old jump [0.00001117954729402232934004321711019338234616690094138, 0.0000111795472940223
+check orthogonal/powerloss/moments_h2
+done orthogonal/powerloss/moments_h2 p, old, new, Gibbs price 8 0.00046329178307519215 0.00027465681951992953 0.0065403173672099356
+check perimeter_curved/comparison
+done perimeter_curved/comparison likelihood tails checked against analytic Gaussian shift, ten points
+check partition_arc/recheck
+done partition_arc/recheck all modes, absolute differences in trace, second and third 4.440892098500626e-16 2.7755575615628914e-17 9.540979117872
+check weakdual/thermal/profile_discount --check
+done weakdual/thermal/profile_discount --check basic_ -7548101042331952048541819396489454382129299493707462087745517/259690446381458624314835498155504402977343406080
+check orthogonal/ceiling/check
+done orthogonal/ceiling/check independent circular Gaussians: linear, two-point, true 0.795584553577372 0.936715239369089 2.247900709125647
+check orthogonal/ceiling/hinge .000122194020911 .000240310953896
+done orthogonal/ceiling/hinge .000122194020911 .000240310953896 threshold, k, shortfall radius, t 94 0.9400338665631165 0.02455009367554637 0.046125
+check orthogonal/ceiling/reverse .000122194020911 .000240310953896
+done orthogonal/ceiling/reverse .000122194020911 .000240310953896 with a fixed .0034384722 upper, optimistic A log width alone [10.51084638421955425110463532798252968713174537935, 10.5
+check weakdual/ceiling_b/check
+done weakdual/ceiling_b/check mean old fixed log, quadratic comparison, difference budget -7.287777367568304e-05 -7.28780144431323e-05 3.54644070118
+check weakdual/ceiling_b/reverse_b
+done weakdual/ceiling_b/reverse_b with fixed .0103871893 upper, optimistic log width [3.758967108148325949180649784820868684652993625747, 3.758967108148
+check orthogonal/tilttest/check
+done orthogonal/tilttest/check signed finite mixture including clipping 250
+check orthogonal/tilttest/bound
+done orthogonal/tilttest/bound point, single triangle E0 second L2 5.9 295 1.4 [0.00004276078689674666481278444642842005984867530222221, 0.0000427607
+check orthogonal/tilttest/tilts
+done orthogonal/tilttest/tilts illustration only with held upper endpoints [17.1913613968734559311786641703983618663171972128631875, 17.1913613968734
+check fiber_gap/verify
+done fiber_gap/verify natural log gaps in A and R lower 4.4148380521510555 2.948323239966571
+check fiber_gap/lift
+done fiber_gap/lift natural log gaps in A and R lower 4.4148380521510555 2.948323239966571
+check joint
+done joint {"forms": {"odd0": "220365286921/1000000000000000", "odd1": "220365286921/1000000000000000", "odd8": "230178342317/100
+Every rational component and conditional endpoint reproduced
+Matched joint conditional certificate {'definition': 'ln I_A - 2 ln I_B', 'lower': -8.57686641, 'upper': 15.70596577, 'width_upper': 24.28283217, 'A_log_width_upper': 12.12013968, 'B_log_width_upper': 6.08134626}
