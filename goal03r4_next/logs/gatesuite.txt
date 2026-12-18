@@ -1,0 +1,9 @@
+tangent_higher/audit.py passed and matched text L2 gamma, moment 3/2 0.003621891876 0.000217973262
+gate_source/check.py passed and matched text gain, max low-order absolute discrepancy, min margin, min direction/norm 3.0 2.842170
+gate_source/price.py passed and matched text total conditional innovation square, rms [0.00000611787314598953845330356182227087242
+gate_review/source/plan.py passed and matched text traces [6495, 408471, 28106151, 2042004183] K2, K3 maxima 123 7009
+gate_review/source/guards.py passed and matched text all guards ok
+gate_review/source/dense.py passed and matched text 19 7.623e-21 3.5464431501e-07 3.5464431501e-07
+gate_review/source/receipt.py passed and matched text 0.000000354620856643 0.000000011612769657 0.000004011000155544 0.000000077059116884 0
+gate_review/source/switch.py passed and matched text total TV 0.000009790347811875
+gate_source/launch.py first passed first 0 0 a54d5a0d10a6243b32 8.544

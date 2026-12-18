@@ -1,3 +1,7 @@
+## 03R.4 · 11
+
+[后窗径向速度](goal03r4_next/tangent_radial/PROOF.md)及[原门源项](goal03r4_next/gate_source/PROOF.md)已复算。该源项条件 RMS≤.002383359，另付 TV .000009790348。启动盒端点仍见 07。
+
 ## 03R.4 · 10
 
 [全高斯可见项](goal03r4_next/tangent_source/PROOF.md)二矩和 ≤.000170487984810。新增静态风险 .0004994。仍须控制门及速度，原联合 KL 端点暂沿 07。

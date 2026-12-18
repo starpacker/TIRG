@@ -1,4 +1,8 @@
-﻿## 03R.4 · 10
+﻿## 03R.4 · 11
+
+[原子与接受分账](goal03r4_next/gate_source/PROOF.md)和[独立复核](goal03r4_next/gate_review/source/SOURCE.md)完成。门源累计 2²⁴ 单场，6 行按保守帽与例外域联合支付。
+
+## 03R.4 · 10
 
 [实场积分](goal03r4_next/forcing/PROOF.md)原实现全部重建匹配，独立第 0 块两列各差一个 2⁻⁴⁴ 单位。门前可见贡献在原假设下 RMS≤.013057105。
 

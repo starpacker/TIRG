@@ -1,0 +1,2 @@
+exact accepted shift, independent selection disabled, accepted-mean inequality PASS
+complex real-field Wick normalization and fourth-moment bound PASS

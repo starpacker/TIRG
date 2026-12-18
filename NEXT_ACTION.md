@@ -1,3 +1,7 @@
+## 03R.4 · 11
+
+执行 python -B -X utf8 goal03r4_next/radial_suite.py 与 python -B -X utf8 goal03r4_next/gate_suite.py --first。后续只缺历史位移与交叉即可复核本轮受限支撑，其后还须重算完整 KL 和机制宽度。
+
 ## 03R.4 · 10
 
 运行 python -B -X utf8 goal03r4_next/forcing_suite.py。按原接受率与真实拒绝质量给隐藏强迫的门余量、历史位移和交叉分别定价。
