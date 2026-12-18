@@ -18,7 +18,7 @@ def receipt(raw):
     assert a0['mean']==max(a0['weighted_mean'],a0['equal_mean'])
     assert a0['weighted_mean']==(-a0['signed']-a0['cross']-F('.106401'))/10**6
     assert o['channel']<0<o['conjugate']
-    correction=o['channel']+o['conjugate']+o['atom_credit']
+    correction=o['channel']+o['conjugate']+o['atom_credit']+o.get('prefix',F(0))
     for prefix in ('','basic_'):
         total=(1+o['tau'])*o[prefix+'static']+o[prefix+'storage']+correction
         if 'delta' in o:

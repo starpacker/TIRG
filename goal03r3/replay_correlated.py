@@ -12,7 +12,7 @@ extra=['gate_moment/verified','gate_moment/validate','weakdual/ising/check',
        'weakdual/ising/sign_price','orthogonal/readout/check','polytope/check']
 def audit():
     for s in extra:run(s)
-def receipt(data):
+def posterior(data):
     v=convert(data)
     raw=replay_window.receipt(data)
     for prefix in ('','basic_'):
@@ -31,6 +31,10 @@ def receipt(data):
         B_posterior_sign_multiplier=fl(basic['sign_coefficient']),
         B_posterior_even_Dv_multiplier=fl(basic['mixture_coefficient']),
         B_tail_offset_upper=fl(up(basic['offset'],10)))
+    return x,v
+
+def receipt(data):
+    x,v=posterior(data)
     old=convert(json.loads((root/'combined.txt').read_text('utf-8').splitlines()[-1]))
     for k in ('forms','bridge','prep','power','back','labels'):assert v[k]==old[k]
     assert v['triple']['mean']==old['triple']['mean'] and v['triple']['second']<old['triple']['second']
@@ -74,6 +78,6 @@ def main():
         assert receipt(fresh)==result
     if a.emit:print(json.dumps(result,indent=2))
     else:
-        assert result==json.loads((root/'CERTIFICATE.json').read_text('utf-8'))
+        assert result==json.loads((root/'BASE_CORRELATED.json').read_text('utf-8'))
         print('Matched correlated-sign certificate',result['contrast'])
 if __name__=='__main__':main()

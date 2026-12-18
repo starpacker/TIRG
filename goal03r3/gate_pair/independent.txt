@@ -1,0 +1,5 @@
+all direct Fourier label hashes agree, minimum separation 2.8420408601384853e-09
+peak qT*/s0, smallest allowed threshold, max log discrepancy 0.023323002318125112 0.02376 2.7832394167148777e-09
+all 96 blocks log pairs [[-24.43729898 -24.35195826]
+ [-19.50413648 -19.47490579]
+ [-16.229155   -16.2255088 ]]

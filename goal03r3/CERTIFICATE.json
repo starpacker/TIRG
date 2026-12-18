@@ -25,87 +25,89 @@
   "held_out_access": false,
   "conditional_population_intervals": {
     "A": {
-      "lower": 1.4125391e-08,
-      "upper": 0.0034384722
+      "lower": 1.5951412e-08,
+      "upper": 0.0030099682
     },
     "B": {
-      "lower": 2.0595470359e-05,
-      "upper": 0.0103871893
+      "lower": 2.1112886481e-05,
+      "upper": 0.0094811011
     }
   },
   "A_projection": {
     "clip": 2.36,
-    "observable_mean_lower": 6.4148553e-06,
-    "observable_second_upper": 0.0058264387642,
-    "Q_upper": 0.0016417496,
+    "observable_mean_lower": 6.66085583e-06,
+    "observable_second_upper": 0.005562767172,
+    "Q_upper": 0.0014350103,
     "q": 1,
-    "residual_upper": 0.0016417427,
+    "residual_upper": 0.0014350025,
     "path_comparison_only": false
   },
   "B_projection": {
     "clip": 0.48,
-    "observable_mean_lower": 8.11394342e-06,
-    "observable_second_upper": 6.393258e-06,
-    "Q_upper": 0.0036071822,
+    "observable_mean_lower": 8.16126601e-06,
+    "observable_second_upper": 6.3095364e-06,
+    "Q_upper": 0.0032757952,
     "q": 1,
-    "residual_upper": 0.0035968846,
+    "residual_upper": 0.0032652389,
     "path_comparison_only": false,
-    "normalized_mean_lower": 0.002028485855,
+    "normalized_mean_lower": 0.0020403165025,
     "raw_period": 0.004
   },
   "contrast": {
     "definition": "ln I_A - 2 ln I_B",
-    "lower": -8.94092783,
-    "upper": 15.90815076,
-    "width_upper": 24.84907858,
-    "A_log_width_upper": 12.40256386,
-    "B_log_width_upper": 6.22325738
+    "lower": -8.63680886,
+    "upper": 15.72542819,
+    "width_upper": 24.36223704,
+    "A_log_width_upper": 12.14789273,
+    "B_log_width_upper": 6.10717217
   },
   "certified_inputs": {
-    "T4_even_RMS_upper": 0.000127141554,
-    "T4_odd_RMS_upper": 0.000253938828,
+    "T4_even_RMS_upper": 0.00011010147,
+    "T4_odd_RMS_upper": 0.000233790144,
     "K_to_H_TV": 3.26155e-08,
-    "prepared_H_L2_upper": 0.0213416148,
+    "prepared_H_L2_upper": 0.0197648925,
     "signed_A_primary_upper_micro": -9.280956552,
     "backward_even_upper_micro2": 5.331648871,
     "backward_odd_upper_micro2": 0.935009335,
-    "B_stopped_normalized_lower": 0.002029564304,
-    "even_JS_upper": 0.0008210996,
-    "B_drive_information_upper": 0.0009835776,
-    "B_JS_upper": 0.001804677,
+    "B_stopped_normalized_lower": 0.002041394954,
+    "even_JS_upper": 0.0007176769,
+    "B_drive_information_upper": 0.0009211163,
+    "B_JS_upper": 0.0016387931,
     "B_tail_kink": 2.85,
     "B_tail_multiplier_upper": 5.276372728,
-    "B_tail_offset_upper": 0.0009398864,
+    "B_tail_offset_upper": 0.0008971791,
     "joint_rejection_credit_lower": 0.002450418456,
     "T4_time_forms_even_odd": {
       "pre_only": [
-        0.000122194020911,
-        0.000240310953896
+        0.000106301158891,
+        0.000223980912069
       ],
       "post_weight_one_eighth": [
-        0.000122823245545,
-        0.000242056351537
+        0.000106301158891,
+        0.000223980912069
       ],
       "all": [
-        0.000127141552143,
-        0.00025393882612
+        0.000110101468677,
+        0.0002337901428
       ]
     },
-    "A_weighted_cross_upper_micro": 2.7597002377,
-    "A_mixture_dynamic_upper": 0.000310599,
-    "A_Dv_upper": 0.00102765893,
-    "A_Dv_multiplier": 3.2657,
-    "A_log_tail_upper": 8.244635e-05,
+    "A_weighted_cross_upper_micro": 2.5136997138,
+    "A_mixture_dynamic_upper": 0.000262754,
+    "A_Dv_upper": 0.00089821877,
+    "A_Dv_multiplier": 3.266,
+    "A_log_tail_upper": 7.638556e-05,
     "B_orientation_adjustment_upper": -0.00734714093,
     "B_initial_conjugate_adjustment_upper": 3.837027e-05,
-    "B_joint_before_dividing_by_12_upper": 0.01179551953,
+    "B_joint_before_dividing_by_12_upper": 0.01104598432,
     "B_conditional_second_transfer_coefficient": 3.4,
     "B_posterior_sign_multiplier": 5.31638,
     "B_posterior_even_Dv_multiplier": 4.1047,
-    "B_before_joint_posterior": 0.0104620343,
-    "B_joint_before_sign_correlation_upper": 0.01227178074,
+    "B_before_joint_posterior": 0.0095440615,
+    "B_joint_before_sign_correlation_upper": 0.01153348855,
     "B_sign_adjustment_upper": -0.00065319399,
-    "B_sign_factor": 0.985
+    "B_sign_factor": 0.985,
+    "B_prefix_adjustment_upper": -0.00041703021,
+    "B_joint_if_removing_full_rejection_credit_upper": 0.01353371879
   },
   "joint_risks": {
     "lower_events": 0.003058241,
@@ -122,12 +124,16 @@
     "profile_dyadic": 4.54e-05,
     "profile_fifth": 4.54e-05,
     "gate_moment": 0.000132,
-    "correlated_signs": 1.6702e-05
+    "correlated_signs": 1.6702e-05,
+    "gate_pair": 1.6206e-05,
+    "conditional_prefix": 1.6702e-05,
+    "local_regression": 9.231e-05,
+    "pooled_forms": 0.00049364
   },
-  "discrete_failure_union_upper": 0.00886499,
+  "discrete_failure_union_upper": 0.009483848,
   "ideal_static_inputs_required": true,
   "all_operations_interval_certified": false,
-  "numerical_conditions": "VALIDATION.md, gibbs_fix/PROOF.md, source_fix/SOURCES.md, lower_fix/SOURCES.md, gate_lift/README.md, gate_fix/proof.md (corrected portions), visible/common/freeze.md, visible/profile/PROOF.md, weakdual/orbit_flow/INNOVATION.md, weakdual/hidden/PROOF.md, relief/PROOF.md and their cited upstream bounds, timeblock/PROOF.md, gate_soft/proof.md, bundle/PROOF.md, orthogonal/capacity/PROOF.md, weakdual/channel/PROOF.md, weakdual/conjugate/PROOF.md, weakdual/excess/PROOF.md, weakdual/focus/PROOF.md, orthogonal/readout/PROOF.md, gate_moment/proof.md, weakdual/ising/PROOF.md, polytope/PROOF.md",
+  "numerical_conditions": "VALIDATION.md, gibbs_fix/PROOF.md, source_fix/SOURCES.md, lower_fix/SOURCES.md, gate_lift/README.md, gate_fix/proof.md (corrected portions), visible/common/freeze.md, visible/profile/PROOF.md, weakdual/orbit_flow/INNOVATION.md, weakdual/hidden/PROOF.md, relief/PROOF.md and their cited upstream bounds, timeblock/PROOF.md, gate_soft/proof.md, bundle/PROOF.md, orthogonal/capacity/PROOF.md, weakdual/channel/PROOF.md, weakdual/conjugate/PROOF.md, weakdual/excess/PROOF.md, weakdual/focus/PROOF.md, orthogonal/readout/PROOF.md, gate_moment/proof.md, weakdual/ising/PROOF.md, polytope/PROOF.md, perimeter/PROOF.md, gate_pair/proof.md, weakdual/prefix_credit/PROOF.md, orthogonal/powerloss/PROOF.md, orthogonal/powerloss/JUMP.md",
   "read_decimal_fields_as": "base-10 endpoints including outward reserves",
   "trial_rule": "u = (observable_mean_lower / observable_second_upper) * clipped observable",
   "stationary_A_witness_from_discrete_interval": false,
@@ -167,29 +173,29 @@
   "without_extra_fifth_column_assumption": {
     "intervals": {
       "A": {
-        "lower": 1.4125391e-08,
-        "upper": 0.0034384722
+        "lower": 1.5951412e-08,
+        "upper": 0.0030099682
       },
       "B": {
-        "lower": 2.0595470359e-05,
-        "upper": 0.0107289076
+        "lower": 2.1112886481e-05,
+        "upper": 0.009764357
       }
     },
     "contrast": {
       "definition": "ln I_A - 2 ln I_B",
-      "lower": -9.00566482,
-      "upper": 15.90815076,
-      "width_upper": 24.91381557,
-      "A_log_width_upper": 12.40256386,
-      "B_log_width_upper": 6.25562587
+      "lower": -8.69568537,
+      "upper": 15.72542819,
+      "width_upper": 24.42111355,
+      "A_log_width_upper": 12.14789273,
+      "B_log_width_upper": 6.13661042
     },
-    "B_drive_information_upper": 0.0010477859,
-    "failure_union_upper": 0.00881959,
-    "B_tail_kink": 2.8,
-    "B_posterior_sign_multiplier": 5.27427,
-    "B_posterior_even_Dv_multiplier": 4.0727,
-    "B_tail_offset_upper": 0.0010172563
+    "B_drive_information_upper": 0.0009743962,
+    "failure_union_upper": 0.009438448,
+    "B_tail_kink": 2.85,
+    "B_posterior_sign_multiplier": 5.31638,
+    "B_posterior_even_Dv_multiplier": 4.1047,
+    "B_tail_offset_upper": 0.0008971791
   },
-  "risk_scope": "Conditional on the stated simultaneous families. The two dyadic profile families were proposed after the data existed. Additional row and block numerical guards for the fifth column apply only to the stronger B bound.",
+  "risk_scope": "Conditional on the stated simultaneous families. The two dyadic profile families were proposed after the data existed. Additional row and block numerical guards for the fifth column apply only to the stronger B bound. The two-batch pooled inequalities were derived after collection. They require conditional independence of the newer frozen static stream from the earlier one and simultaneous coverage as specified in perimeter/PROOF.md.",
   "B_tail_formula": "C in B_tail_multiplier_upper sets the hinge only. Use posterior multipliers on Dv and kappa plus offset."
 }

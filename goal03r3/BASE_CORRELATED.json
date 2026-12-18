@@ -1,0 +1,195 @@
+{
+  "goal": "03R.3 discrete reversal defect",
+  "baseline": "a260a2e4e4c2ee398c1d2bcb80914a3c4ab1bff0",
+  "status": "INCONCLUSIVE",
+  "reopen": false,
+  "gate_D_passed": false,
+  "units": "nat per five-frame film",
+  "target": {
+    "g": 0.02,
+    "dt": 0.001,
+    "frames": [
+      48,
+      52,
+      56,
+      60,
+      64
+    ],
+    "initial": "passive Gibbs",
+    "kernel": "original discrete MH proposal shift with passive gate",
+    "camera": "three matched complex modes and frozen readout noise"
+  },
+  "valid_population_endpoints": "conditional on the listed primitive events and numerical assumptions",
+  "historical_withdrawal": "gibbs_fix/ISSUE.md",
+  "physical_trajectories_added": 0,
+  "held_out_access": false,
+  "conditional_population_intervals": {
+    "A": {
+      "lower": 1.4125391e-08,
+      "upper": 0.0034384722
+    },
+    "B": {
+      "lower": 2.0595470359e-05,
+      "upper": 0.0103871893
+    }
+  },
+  "A_projection": {
+    "clip": 2.36,
+    "observable_mean_lower": 6.4148553e-06,
+    "observable_second_upper": 0.0058264387642,
+    "Q_upper": 0.0016417496,
+    "q": 1,
+    "residual_upper": 0.0016417427,
+    "path_comparison_only": false
+  },
+  "B_projection": {
+    "clip": 0.48,
+    "observable_mean_lower": 8.11394342e-06,
+    "observable_second_upper": 6.393258e-06,
+    "Q_upper": 0.0036071822,
+    "q": 1,
+    "residual_upper": 0.0035968846,
+    "path_comparison_only": false,
+    "normalized_mean_lower": 0.002028485855,
+    "raw_period": 0.004
+  },
+  "contrast": {
+    "definition": "ln I_A - 2 ln I_B",
+    "lower": -8.94092783,
+    "upper": 15.90815076,
+    "width_upper": 24.84907858,
+    "A_log_width_upper": 12.40256386,
+    "B_log_width_upper": 6.22325738
+  },
+  "certified_inputs": {
+    "T4_even_RMS_upper": 0.000127141554,
+    "T4_odd_RMS_upper": 0.000253938828,
+    "K_to_H_TV": 3.26155e-08,
+    "prepared_H_L2_upper": 0.0213416148,
+    "signed_A_primary_upper_micro": -9.280956552,
+    "backward_even_upper_micro2": 5.331648871,
+    "backward_odd_upper_micro2": 0.935009335,
+    "B_stopped_normalized_lower": 0.002029564304,
+    "even_JS_upper": 0.0008210996,
+    "B_drive_information_upper": 0.0009835776,
+    "B_JS_upper": 0.001804677,
+    "B_tail_kink": 2.85,
+    "B_tail_multiplier_upper": 5.276372728,
+    "B_tail_offset_upper": 0.0009398864,
+    "joint_rejection_credit_lower": 0.002450418456,
+    "T4_time_forms_even_odd": {
+      "pre_only": [
+        0.000122194020911,
+        0.000240310953896
+      ],
+      "post_weight_one_eighth": [
+        0.000122823245545,
+        0.000242056351537
+      ],
+      "all": [
+        0.000127141552143,
+        0.00025393882612
+      ]
+    },
+    "A_weighted_cross_upper_micro": 2.7597002377,
+    "A_mixture_dynamic_upper": 0.000310599,
+    "A_Dv_upper": 0.00102765893,
+    "A_Dv_multiplier": 3.2657,
+    "A_log_tail_upper": 8.244635e-05,
+    "B_orientation_adjustment_upper": -0.00734714093,
+    "B_initial_conjugate_adjustment_upper": 3.837027e-05,
+    "B_joint_before_dividing_by_12_upper": 0.01179551953,
+    "B_conditional_second_transfer_coefficient": 3.4,
+    "B_posterior_sign_multiplier": 5.31638,
+    "B_posterior_even_Dv_multiplier": 4.1047,
+    "B_before_joint_posterior": 0.0104620343,
+    "B_joint_before_sign_correlation_upper": 0.01227178074,
+    "B_sign_adjustment_upper": -0.00065319399,
+    "B_sign_factor": 0.985
+  },
+  "joint_risks": {
+    "lower_events": 0.003058241,
+    "reweighted_gate": 0.00324,
+    "common": 0.000453,
+    "profile": 0.000199,
+    "orientation": 0.000465,
+    "paired": 0.000112,
+    "rejected_atom": 1.6702e-05,
+    "time_forms": 0.00045,
+    "gate_extension": 0.00058,
+    "orientation_channel": 4.54e-05,
+    "common_conjugate": 6.145e-06,
+    "profile_dyadic": 4.54e-05,
+    "profile_fifth": 4.54e-05,
+    "gate_moment": 0.000132,
+    "correlated_signs": 1.6702e-05
+  },
+  "discrete_failure_union_upper": 0.00886499,
+  "ideal_static_inputs_required": true,
+  "all_operations_interval_certified": false,
+  "numerical_conditions": "VALIDATION.md, gibbs_fix/PROOF.md, source_fix/SOURCES.md, lower_fix/SOURCES.md, gate_lift/README.md, gate_fix/proof.md (corrected portions), visible/common/freeze.md, visible/profile/PROOF.md, weakdual/orbit_flow/INNOVATION.md, weakdual/hidden/PROOF.md, relief/PROOF.md and their cited upstream bounds, timeblock/PROOF.md, gate_soft/proof.md, bundle/PROOF.md, orthogonal/capacity/PROOF.md, weakdual/channel/PROOF.md, weakdual/conjugate/PROOF.md, weakdual/excess/PROOF.md, weakdual/focus/PROOF.md, orthogonal/readout/PROOF.md, gate_moment/proof.md, weakdual/ising/PROOF.md, polytope/PROOF.md",
+  "read_decimal_fields_as": "base-10 endpoints including outward reserves",
+  "trial_rule": "u = (observable_mean_lower / observable_second_upper) * clipped observable",
+  "stationary_A_witness_from_discrete_interval": false,
+  "critical_exponents_identified": false,
+  "measured_slope": null,
+  "frozen_absolute_tolerance": null,
+  "continuous": {
+    "active_steady_B_lower_cold": 3.75156e-12,
+    "active_steady_B_lower_original_check": 3.865e-12,
+    "active_steady_B_separate_failure_upper": 0.00063,
+    "active_steady_A_zero_lag_curvature_only": true,
+    "startup_reliance_on_historical_053_not_allowed": true,
+    "used_for_discrete": false,
+    "startup_A": [
+      0,
+      0.003625176
+    ],
+    "startup_B": [
+      0,
+      0.083606088
+    ],
+    "startup_shared_static_failure_upper": 0.000531,
+    "active_steady_A": [
+      0,
+      0.026087
+    ],
+    "active_steady_B": [
+      3.75156e-12,
+      0.026087
+    ],
+    "sources": [
+      "start_fix/proof.md",
+      "../research156/proof.md",
+      "cold/REPORT.md"
+    ]
+  },
+  "without_extra_fifth_column_assumption": {
+    "intervals": {
+      "A": {
+        "lower": 1.4125391e-08,
+        "upper": 0.0034384722
+      },
+      "B": {
+        "lower": 2.0595470359e-05,
+        "upper": 0.0107289076
+      }
+    },
+    "contrast": {
+      "definition": "ln I_A - 2 ln I_B",
+      "lower": -9.00566482,
+      "upper": 15.90815076,
+      "width_upper": 24.91381557,
+      "A_log_width_upper": 12.40256386,
+      "B_log_width_upper": 6.25562587
+    },
+    "B_drive_information_upper": 0.0010477859,
+    "failure_union_upper": 0.00881959,
+    "B_tail_kink": 2.8,
+    "B_posterior_sign_multiplier": 5.27427,
+    "B_posterior_even_Dv_multiplier": 4.0727,
+    "B_tail_offset_upper": 0.0010172563
+  },
+  "risk_scope": "Conditional on the stated simultaneous families. The two dyadic profile families were proposed after the data existed. Additional row and block numerical guards for the fifth column apply only to the stronger B bound.",
+  "B_tail_formula": "C in B_tail_multiplier_upper sets the hinge only. Use posterior multipliers on Dv and kappa plus offset."
+}

@@ -1,0 +1,4 @@
+scale, extra rows, sum, log lower sums 24 [0, 0, -244372991396612, -243519583190915]
+scale, extra rows, sum, log lower sums 30 [0, 0, -195041366064801, -194749058450597]
+scale, extra rows, sum, log lower sums 36 [0, 0, -162291551087091, -162255088413811]
+grade counts, ambiguous rows [np.int64(367707), np.int64(18967), np.int64(5130), np.int64(1337), np.int64(73), np.int64(2), 0]

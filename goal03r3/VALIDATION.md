@@ -1,5 +1,7 @@
 # 现行验证入口
 
+当前入口 [四端重建](QUANTITATIVE.md)与 [71 分项和联合复算](diagnostics/quantitative.txt)，以 replay_quantitative.py 为准。
+
 [分时窗的验证与条件](WINDOW.md)在原修正链上继续，[增量与复算](CORRELATED.md)以 replay_correlated.py 为准。下面保留上一版的核查范围。
 
 截至 12:54，两条从修正 Gibbs 源出发的复算已通过。原离散核、物理相机与确认集边界不变。由[正确联合链](REBUILD.md)给出原始回执与前提。下方 04:32 之前的账只供来源审计。

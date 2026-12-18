@@ -1,0 +1,4 @@
+exact finite tilted products and two time intervals
+Gaussian antipodal dilation, 12 levels
+independent spatial operator error 1.3322676295501878e-15 drift norm error 3.1086244689504383e-15
+static local envelope grid matched 592

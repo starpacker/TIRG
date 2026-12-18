@@ -1,0 +1,3 @@
+midpoint log ratio, geometric log weight and squared jump: exact
+weighted radial identities: all zero as polynomials in q, mu
+Hermite orders, fourth contraction and zero-mode subtraction: exact

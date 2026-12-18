@@ -1,0 +1,18 @@
+price, limit root, certified intervals 370 25 256
+price, limit root, certified intervals 400 28 372
+price, limit root, certified intervals 450 31 272
+price, limit root, certified intervals 500 36 274
+price, limit root, certified intervals 550 44 275
+price, limit root, certified intervals 628 None 256
+development fields by class, ambiguous [354  76  42  25   9   6] 0
+direct class counts, ambiguous, rel err [455  31  11   9   6   0] 0 6.577885792029743e-16
+mean and maximum charge 0.37792968750000006 0.55
+illustration, charge, scale, static product, dynamic 0.38 24 7.618386497867736e-06 0.0002765461839658838
+illustration, charge, scale, static product, dynamic 0.38 30 8.394065744109524e-06 0.0002787810519057524
+illustration, charge, scale, static product, dynamic 0.38 36 9.186469692250945e-06 0.0002851075150760151
+illustration, charge, scale, static product, dynamic 0.42 24 8.091372804222234e-06 0.00028411396486755576
+illustration, charge, scale, static product, dynamic 0.42 30 8.866465218818422e-06 0.0002863394435010948
+illustration, charge, scale, static product, dynamic 0.42 36 9.660042830251043e-06 0.0002926846852840167
+illustration, charge, scale, static product, dynamic 0.47 24 8.682605687165356e-06 0.0002935736909946457
+illustration, charge, scale, static product, dynamic 0.47 30 9.456964562204543e-06 0.0002957874329952727
+illustration, charge, scale, static product, dynamic 0.47 36 1.0252009252751168e-05 0.0003021561480440187
