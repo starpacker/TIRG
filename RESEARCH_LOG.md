@@ -1,4 +1,8 @@
-﻿## 03R.4 · 09
+﻿## 03R.4 · 10
+
+[实场积分](goal03r4_next/forcing/PROOF.md)原实现全部重建匹配，独立第 0 块两列各差一个 2⁻⁴⁴ 单位。门前可见贡献在原假设下 RMS≤.013057105。
+
+## 03R.4 · 09
 
 [首帧公式](goal03r4_next/tangent/AFFINE.md)和[独立复核](goal03r4_next/affine_review/REVIEW.md)完成。联合增量风险不超过 .00020208。尚未改变 A、B 原启动电影的端点。
 

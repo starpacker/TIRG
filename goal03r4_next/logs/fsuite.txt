@@ -1,0 +1,11 @@
+tangent/warrant_fix.py passed and matched text cap, pointwise tail cost, integrated upper [0.25, 0.25] [0.00017864841694573463453092
+forcing/cover.py passed and matched text o6 105 [0.00000486661809652900222236810713033863871430083019239, 0.000004866618096529
+forcing/price.py passed and matched text sd upper [0.000045049082101180355560917604689967504726951175197367, 0.000045049082101
+forcing_review/cover.py passed and matched text o6 1.05 4.5072283976e-06 9.0506608687e-13 4.5072293027e-06 4.87e-06
+forcing_review/guards.py passed and matched text union allowance for T>128 1.4910181502872508e-33
+forcing_review/receipt.py passed and matched text integer differences in 2^-44 units 1 0 0 1 0 0 0 0 0 0 0
+tangent_source/diagram.py passed and matched text 40 257.29337134830826
+tangent_source/q4.py passed and matched text sqrt Epi q^4 upper 1.0854500821839743e-07
+tangent_source/radial.py passed and matched text certified caps .002450 .000639 .000278 .000145 .000083 .005278
+tangent_source/power.py passed and matched text exact total 85243992404885831/500000000000000000000
+forcing/launch.py check passed us 5.402410884869369

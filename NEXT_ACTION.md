@@ -1,3 +1,7 @@
+## 03R.4 · 10
+
+运行 python -B -X utf8 goal03r4_next/forcing_suite.py。按原接受率与真实拒绝质量给隐藏强迫的门余量、历史位移和交叉分别定价。
+
 ## 03R.4 · 09
 
 执行 python -B -X utf8 goal03r4_next/transport_suite.py。按 [切向恒等式](goal03r4_next/tangent/PROOF.md)分开可见源、门项和历史隐速度，再作联合二次型。
