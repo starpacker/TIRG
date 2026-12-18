@@ -1,0 +1,33 @@
+start 2026-12-18 18:16:30 +0800 workers 3 longdouble precision 15
+complete blocks 16 through 015 seconds 31.3
+complete blocks 32 through 031 seconds 55.6
+complete blocks 48 through 047 seconds 80.7
+complete blocks 64 through 063 seconds 110.7
+complete blocks 80 through 079 seconds 135.8
+complete blocks 96 through 095 seconds 165.9
+complete blocks 112 through 111 seconds 208.5
+complete blocks 128 through 127 seconds 247.9
+complete blocks 144 through 143 seconds 287.8
+complete blocks 160 through 159 seconds 331.5
+complete blocks 176 through 175 seconds 385.2
+complete blocks 192 through 191 seconds 428.8
+complete blocks 208 through 207 seconds 462.1
+complete blocks 224 through 223 seconds 497.4
+complete blocks 240 through 239 seconds 541.3
+complete blocks 256 through 255 seconds 582.8
+{
+  "max_A": 1.6866449359481177,
+  "max_W": 2.0562565038878953,
+  "max_abs_o": 0.6491942772268422,
+  "max_abs_wj": 13.599310620857478,
+  "max_log_difference": 0.0,
+  "max_m": 0.8124894879396872,
+  "max_unweighted_U": 3.434575646278026,
+  "max_v": 1.193688252855866,
+  "max_wr": 2.3871044110044517,
+  "min_A": 0.992376437274979,
+  "min_rsign": 0.316263655603565,
+  "min_v": 0.9918316513767385
+}
+all original lower integer SHA, sums, means, second moments, maxima, cap hits match 16777216
+elapsed seconds 582.88 summed block CPU seconds 1407.27

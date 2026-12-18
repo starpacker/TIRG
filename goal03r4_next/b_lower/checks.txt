@@ -1,0 +1,2 @@
+exact sign-orbit and direct orders, parity even/odd, lag 0,1,2 PASS
+q-grid 13,17 and DFT16 deterministic cross-check PASS

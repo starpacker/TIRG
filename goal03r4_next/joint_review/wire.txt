@@ -1,0 +1,4 @@
+direct corrected-clock ceiling, debit 0.0000004840617392 0.0000021415989326
+number of call knots and fixed sign tail ceiling 128 0.0001959046988658
+D* used, B upper ceiling 0.000777575452182 0.00687726126347711
+A sign-averaged fee, fixed labels 3763229/50000000000 69657/78125000 4715863/5000000000

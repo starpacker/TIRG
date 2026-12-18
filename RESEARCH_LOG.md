@@ -1,4 +1,8 @@
-﻿2026-12-18 [03R.4](goal03r4_next/ITERATION_LOG.md) 的 [联合支撑](goal03r4_next/joint_fiber/PROOF.md) 将驱动选择与混合密度的尾部联立。整数台阶首版已撤回，修正后 6000 个叶子。
+﻿## 03R.4 第二组
+
+原五帧联合宽度上包从 23.55472922 降到 22.97936342。详见 [定价](goal03r4_next/POSTERIOR.md)。这是一次条件人口界的更新，未读封存数据，未生成轨迹。
+
+2026-12-18 [03R.4](goal03r4_next/ITERATION_LOG.md) 的 [联合支撑](goal03r4_next/joint_fiber/PROOF.md) 将驱动选择与混合密度的尾部联立。整数台阶首版已撤回，修正后 6000 个叶子。
 
 2026-12-13 基线 65001c2。git fsck 通过，268 项 Git blob SHA256 匹配。017 方向标签 W 的同预算宽度从 5.3154e-7 降至 4.25246e-8。详见 research017/proof.md。
 018 三态条件核精确枚举。noise=.1, eps=.02 二阶宽从 8.998e-5 到 8.784e-8（8 步）。

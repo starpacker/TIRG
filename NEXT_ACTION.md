@@ -1,3 +1,7 @@
+## 03R.4 第二组后的入口
+
+先跑 python -B -X utf8 goal03r4_next/second_suite.py。接着核查 A 的末步支撑与球面事件，并在 goal03r4_next/gauge 下按已冻结种子复原全门与拒绝投影。读取 [迭代记录](goal03r4_next/ITERATION_LOG.md) 防止重复启动同一积分。
+
 2026-12-18 03R.4 运行 python -B -X utf8 goal03r4_next/first_bounds.py 复核首组合成，按 [实验记录](goal03r4_next/ITERATION_LOG.md) 继续原相机条件方向积分。保持确认集封存。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 原分支运行 python -B -X utf8 goal03r3/replay_joint.py 及 python -B -X utf8 goal03r3/stacked_clock/local_gate.py。优先验证 V₁₂₂ 的相机内层方向残差。

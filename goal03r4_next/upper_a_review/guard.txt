@@ -1,0 +1,1 @@
+frozen centers 12 peak difference of 7 fields 4.32444136594698e-15 log arithmetic difference 9.72119307390649e-21

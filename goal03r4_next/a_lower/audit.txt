@@ -1,0 +1,9 @@
+archive (49152, 16) 1259 587540566f1781ed8dc6e19a5d964036c08339275f00fc0e36867a04ff61f98d
+all rank envelopes reproduced
+cold retest first and last row per index 16 max relative gap 0.0
+z range, interval count, min slack 0.0 0.7 70 10.996691246729663
+z range, interval count, min slack 0.7 2.0 260 0.933831436591208
+z range, interval count, min slack 2.0 6.0 400 5.964076523727467
+z range, interval count, min slack 6.0 18.0 600 7.736418113623708
+z >= 18, squared coefficient excess 0.011767999999999999
+source hash and speed check passed

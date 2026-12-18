@@ -1,0 +1,2 @@
+direct probability-unit interval certificate [(2, 17), (3, 282), (4, 566), (5, 1114), (6, 2864), (7, 1005), (8, 152)] leaves 6000
+checked parameters c=4.1, tau=.30, limit=1.65, d=3.24, b=4.58, omega=.95

@@ -1,0 +1,18 @@
+upper_a_review/guard.py passed and matched text frozen centers 12 peak difference of 7 fields 4.32444136594698e-15 log arithmetic dif
+upper_a_review/verify.py passed and matched text normalizer lower, static, D_v, A upper, B upper at old sign allowance 1.2929168 0.000
+joint_review/cube.py passed and matched text checked parameters c=4.1, tau=.30, limit=1.65, d=3.24, b=4.58, omega=.95
+joint_review/wire.py passed and matched text A sign-averaged fee, fixed labels 3763229/50000000000 69657/78125000 4715863/50000000
+joint_review/optimal.py passed and matched text mixed JS upper [0.000578068824094990118632302826879694281413793745582966758186087969,
+b_fiber/support.py passed and matched text without_extra_fifth_column_assumption kappa, upper 0.0009431725999999999 [0.006954998
+b_fiber/independent.py passed and matched text independent probability units [(2, 9), (3, 318), (4, 709), (5, 1779), (6, 2782), (7, 
+b_lower/checks.py passed and matched text q-grid 13,17 and DFT16 deterministic cross-check PASS
+b_lower/quote.py passed and matched text drop in W_R with fixed other inputs 0.12643695711643724
+b_review/verify.py passed and matched text D=1, same, static, mart, stop, signal, second, KL 8.025235643541675e-05 0.00013586088
+b_noise/checks.py passed and matched text reversible expansion, residual bounds, current-field projection at l=1..4: exact
+b_noise/edge.py passed and matched text drop in W_R with fixed other inputs 0.39475720575377454
+a_lower/independent.py passed and matched text E Y^4 2995362514906632156632027607446688313018660935428269957407385118916280890595396
+a_lower/audit.py passed and matched text source hash and speed check passed
+a_lower/price.py passed and matched text receipt ["406003654082426171879583530233825445775196670610309920482664769914844770025
+a_lower/quote.py passed and matched text receipt {"partition": {"mean": "28701091835151610072092960671759898248424797131138442
+first_bounds.py passed without_extra_fifth_column 0.009888448 ['1.617033E-8', '0.0026064221015'] ['0.0000211
+second_bounds.py passed -7.9455782417167 15.1030288480136 23.0486070897304 11.8540482525867 5.59727941857185

@@ -1,0 +1,3 @@
+unoriented primitive labels, overlap counts 21 [((), 84), ((0,), 36), ((0, 1, 2), 12), ((1,), 12)]
+integer Gaussian contractions, all signs and shared legs 24
+reversible expansion, residual bounds, current-field projection at l=1..4: exact

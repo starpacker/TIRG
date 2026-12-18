@@ -1,0 +1,6 @@
+frozen source hashes, row hashes, total 4 256 -593233475278532
+Huber threshold floor, W R_sigma ceiling, global cap 8.757713390339235 6.039346570516486 60.23398955178976
+C, prep dual, prep price, same-state surcharge 1.340959394593851 0.000218666534208 0.000185866554077 0.000003298912248
+unscaled WU clipped expectation ceiling 0.000158606488703
+normalizer lower, static, D_v, A upper, B upper at old sign allowance 1.273 0.000128068651878 0.000777575452177 0.002614826006809 0.008820516003797
+normalizer lower, static, D_v, A upper, B upper at old sign allowance 1.2929168 0.000126149357767 0.000775002302937 0.002606422101390 0.008809953998110
