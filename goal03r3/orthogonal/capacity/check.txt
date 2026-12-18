@@ -1,0 +1,6 @@
+corrected Gibbs law, fresh grid 707 mu 1771/15625
+rational cut checks 35625
+rational positive-part sign checks 31250
+Gaussian variance products, max mixed ratio 1.6648351648351656
+quadrature versus outward price, largest gap 3.2677711980788615e-07
+adversarial truncation, PSD limit 21.041100724044004 22.442497577452702

@@ -1,0 +1,3 @@
+check combined
+done combined {"forms": {"odd0": "30038869237/125000000000000", "even0": "122194020911/1000000000000000", "odd1": "242056351537/1000
+Matched time-resolved conditional certificate {'definition': 'ln I_A - 2 ln I_B', 'lower': -9.06571038, 'upper': 16.22536466, 'width_upper': 25.29107502, 'A_log_width_upper': 12.48632927, 'B_log_width_upper': 6.40237289}

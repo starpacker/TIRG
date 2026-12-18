@@ -1,0 +1,4 @@
+corrected Gibbs law, fresh grid 707 mu 1771/15625
+exact finite call pairing, 81 strikes
+exact chord maximization
+folded Gaussian independent quadrature, minimum non-tiny margin 8.917220088012047e-12

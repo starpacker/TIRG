@@ -7,7 +7,7 @@ addpath('source_fix')
 import rebase
 rebase.install()
 import numpy as np
-def static():
+def static(refine):
     addpath('visible/profile')
     import sample,range_price
     sample.verify()
@@ -16,6 +16,13 @@ def static():
         assert all(np.array_equal(a[k],b[k][:512]) for k in a.files)
     stat=rr(min(sample.cost(n) for n in sample.levels))/z
     assert stat>0
+    if refine:
+        addpath('weakdual/excess')
+        import reprice
+        assert iv.exp(-10)<R('.0000454')
+        new=reprice.stat()
+        assert 0<new<stat
+        stat=new
     return end(stat+iv.exp(-15))
 def credit():
     addpath('weakdual/channel')
@@ -25,10 +32,11 @@ def credit():
 def price(forms,atom,conjugate=True):
     import storage
     assert atom<0
-    S=static()
+    S=static(conjugate)
     H=credit()
     tau=F('.014272')
     assert S>0 and H<0
+    extra={}
     if conjugate:
         addpath('weakdual/conjugate')
         import support
@@ -38,6 +46,16 @@ def price(forms,atom,conjugate=True):
         P=F('2.3')*(1+tau)
         Q=(1+tau)*4/F('1.7')+F(4,16)
         store=end(storage.storage(forms,rr(P),rr(Q)))
+        addpath('weakdual/focus')
+        import paired_price
+        assert paired_price.coefficient==F('3.4') and iv.exp(-10)<R('.0000454')
+        higher=end(paired_price.stat()+iv.exp(-15))
+        Q1=(1+tau)*4/paired_price.coefficient+F(4,16)
+        store1=end(storage.storage(forms,rr(P),rr(Q1)))
+        assert S>0 and higher>0 and store1>0 and store>0
+        extra=dict(basic_static=S,basic_storage=store,basic_joint=(1+tau)*S+H+G+store+atom)
+        assert (1+tau)*higher+store1<(1+tau)*S+store
+        S,store=higher,store1
     else:
         G=F(0)
         store=end(storage.storage(forms,Q=rr(4/F('1.7')+F(4,16))))+tau*end(storage.storage(forms))
@@ -50,7 +68,8 @@ def price(forms,atom,conjugate=True):
     print('profile S, tau, orientation H, conjugate G, weighted storage, atom, total, kappa',
           *map(float,(S,tau,H,G,store,atom,after,kappa(after))))
     rebase.guard()
-    return dict(static=S,channel=H,tau=tau,conjugate=G,storage=store,
+    if extra:extra['basic_kappa']=kappa(extra['basic_joint'])
+    return dict(**extra,static=S,channel=H,tau=tau,conjugate=G,storage=store,
             joint_before_atom=before,kappa_before_atom=kappa(before),
             atom_credit=atom,joint=after,kappa=kappa(after))
 

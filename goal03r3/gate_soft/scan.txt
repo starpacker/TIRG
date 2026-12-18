@@ -1,0 +1,27 @@
+blocks, elapsed seconds 4 20.83
+blocks, elapsed seconds 8 39.84
+blocks, elapsed seconds 12 61.37
+blocks, elapsed seconds 16 83.49
+blocks, elapsed seconds 20 102.33
+blocks, elapsed seconds 24 124.72
+blocks, elapsed seconds 28 142.96
+blocks, elapsed seconds 32 165.58
+blocks, elapsed seconds 36 184.09
+blocks, elapsed seconds 40 202.28
+blocks, elapsed seconds 44 226.76
+blocks, elapsed seconds 48 246.18
+blocks, elapsed seconds 52 266.12
+blocks, elapsed seconds 56 289.57
+blocks, elapsed seconds 60 314.16
+blocks, elapsed seconds 64 336.34
+blocks, elapsed seconds 68 356.0
+blocks, elapsed seconds 72 375.16
+blocks, elapsed seconds 76 397.8
+blocks, elapsed seconds 80 417.65
+blocks, elapsed seconds 84 447.72
+blocks, elapsed seconds 88 474.17
+blocks, elapsed seconds 92 496.14
+blocks, elapsed seconds 96 524.9
+maximum errors 2.842170943040401e-14 8.526512829121202e-14
+maximum rounded center trigger 20765
+trigger matrix SHA 735f7aee397bba50c84e3b086fe212c3ef41ab36f02ddc1041a49de5b237bcb4

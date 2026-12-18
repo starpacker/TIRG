@@ -60,6 +60,6 @@ def main():
         assert arithmetic(new)==record
     if a.emit:print(json.dumps(record,indent=2))
     else:
-        assert record==json.loads((root/'CERTIFICATE.json').read_text('utf-8'))
-        print('Matched conditional discrete population certificate',record['contrast'])
+        assert record==json.loads((root/'BASE_204.json').read_text('utf-8'))
+        print('Matched corrected base certificate before window pricing',record['contrast'])
 if __name__=='__main__':main()

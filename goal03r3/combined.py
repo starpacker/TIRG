@@ -34,18 +34,33 @@ def part(key,args):
     if key=='power':
         import cluster
         return cluster.part('power',[e,o])
-    if key=='triple':
+    if key=='folded':
+        D,N=rest
+        addpath('bundle')
+        import lines_a
+        return lines_a.quote(D,N,*forms.pole(F(1)))
+    if key in ('capacity','triple'):
         stop,=rest
-        addpath('orthogonal/stop')
-        import endpoint
-        assert Path(endpoint.__file__).resolve()==root/'orthogonal/stop/endpoint.py'
+        if key=='capacity':
+            addpath('orthogonal/capacity')
+            import price as endpoint
+            assert Path(endpoint.__file__).resolve()==root/'orthogonal/capacity/price.py'
+        else:
+            addpath('orthogonal/stop')
+            import endpoint
+            assert Path(endpoint.__file__).resolve()==root/'orthogonal/stop/endpoint.py'
         mu,m,kl=endpoint.price(e,o,stop)
         return dict(mean=end(mu,0)/250,second=end(m),kl=end(kl,0))
-    if key=='even':
+    if key in ('soft','even'):
         # Only the first 48 impulses enter this expression. Use the exact
         # transfer RMS for 48, via the same interface normalised by 64.
-        addpath('gate_lift/martingale')
-        import quote_m
+        if key=='soft':
+            addpath('gate_soft')
+            import quote_soft as quote_m
+            assert quote_m.dynamic=='.000379218'
+        else:
+            addpath('gate_lift/martingale')
+            import quote_m
         fees=(F('495e-9'),F('955e-9'))
         upper=[end(iv.sqrt(rr(forms.base[q][F(0)]))+iv.sqrt(R(48))/8*rr(f))-f
                   for q,f in enumerate(fees)]
@@ -89,12 +104,17 @@ def calc(control=False):
     d['labels']=labels
     d['back']=run('back',*cols,*(back[k] for k in ('mean','even2','odd2','signed')))
     d['bridge']=run('bridge',*cols)
-    d['triple']=run('triple',*cols,d['bridge']['stop'])
+    d['triple']=run('triple' if control else 'capacity',*cols,d['bridge']['stop'])
     d['power']=run('power',*cols)
-    d['upper']=run('even',*cols)
+    d['upper']=run('even' if control else 'soft',*cols)
     atom=run('atom')['credit']
     d['orbit']=run('channel' if control else 'orbit',*cols,atom)
     d['tails']=call('relief',ep,op,d['upper']['js']+d['orbit']['kappa'])
+    if not control:
+        d['basic_tails']=call('relief',ep,op,d['upper']['js']+d['orbit']['basic_kappa'])
+        d['folded']=run('folded',*cols,d['upper']['even'],d['tails']['n48'])
+        d['upper']['old_fee_price']=d['upper']['upper_a']
+        d['upper']['upper_a']=min(d['folded']['upper'],d['upper']['old_fee_price'])
     return compose(d)
 if __name__=='__main__':
     assert __debug__
