@@ -1,0 +1,2 @@
+camera, positive/negative D, gate gradient, full transported score A 28 20 8.888036031988455e-11 9.04499565523853e-13
+camera, positive/negative D, gate gradient, full transported score B 28 20 1.3827286841558428e-10 1.4281700821960897e-12

@@ -1,0 +1,32 @@
+memory_response/inputs.py passed and matched text N48 [0.016847784302194765949080549856807926729496055763044887, 0.01684778430219476594
+memory_response/verify.py passed and matched text naive H residual bound [0.01933117645478833789764710876493474885671730300492056977795
+memory_response/contrast.py passed and matched text allowed odd norm lower [0.02124641197386118747989608980501297463477325887372112727834
+memory_response/split.py passed and matched text illustrative common support .004,.020 [0.00060385841925004661978158130881845444805720
+memory_response/checks.py passed and matched text Invisible harmonics n>=90 and fiber-gap component retained in trial norm exact PASS
+tangent/static_score.py passed and matched text camera, positive/negative D, gate gradient, full transported score B 28 20 1.38272868
+tangent/warrant_fix.py passed and matched text cap, pointwise tail cost, integrated upper [0.25, 0.25] [0.00017864841694573463453092
+tangent/price.py passed and matched text extra joint failure [0.00020207880367418670146134546742328612799111829430333109, 0.00
+tangent/room.py passed and matched text if beta squared .00060 D cap [0.00076254793262351867325116381583373634003359672953521
+tangent_review/finite.py passed and matched text B (1, -1) chi2, transported upper, initial, accepted, rejected 0.035433947306470065 3
+tangent_review/gaussian.py passed and matched text cross, visible, hidden, signs 0.065 0.025 -0.09 0.5 -0.5 chi2, cost, path, single KL,
+tangent_review/harmonic.py passed and matched text fiber obstruction to a common midpoint observable approximation 3.9851632938057637e-0
+tangent_review/static.py passed and matched text gate and velocity B dx,dz,ratio,b 3.2012759110244815e-10 2.907107332639214e-10 5.5511
+atom_lift/origin.py passed and matched text sqrt(Q) radius 2.0 lower M1, upper L2, r floor -0.023416380084087893 0.60068689552764
+atom_lift/check.py passed and matched text skew gradient, divergence, cancellation PASS
+atom_lift/points.py passed and matched text current 123 0.002552053 0.1215149 0.04169621 0.00410343 -0.0009045231 0.0006092416 0.
+velocity/verify.py passed and matched text PASS
+velocity/control.py passed and matched text B acc00 atom00 c00 high0 high60 0.000308518 0.000168114 0.0713267 6.07783 0.480404
+affine_review/coeff.py passed and matched text conjugate pairs, offset discrepancy 558 7.267309719978983e-19
+affine_review/envelope.py passed and matched text positive-part ratio peak, factor, price, allowance 1.3558366722390929 0.0001765523832
+affine_review/rounding.py passed and matched text T>128 union allowance 2.9820363005745015e-33
+affine_review/receipt.py passed and matched text both differences in floor units 0 0
+polar_audit/gauge_triplets.py passed and matched text binary axes 4 labels 16 mask 32 cost 1.770190431018954e-05 flips 4
+polar_audit/gauge_shells.py passed and matched text best masks 3 117 changed quartic component 0.00016892885383448748
+polar_audit/gauge_gate.py passed and matched text eight-label T,V,W ratio 1.1823111777816242 0.6463133264388262
+polar_audit/gauge_match.py passed and matched text triangles with high legs (1, -2, 0) (1, 0, 2) (2, 1, 0)
+polar_audit/gauge_codes.py passed and matched text inconclusive bits, edges, min uneliminated 3 2253 3
+polar_audit/gauge_probe.py passed and matched text best, cost, a, b, init C J, local, U, interior fraction 0.002944083729804105 0.012 0.
+tangent/launch.py check passed us 6.998791505452573
+tangent/prep.py passed and matched text static,velocity, coeff 0.0020431380258853736 0.00783644185476192 [ 0.75172724  0.6323
+tangent/fiber.py passed and matched text zero-exact RMS, peak W*mean^2 0.002328174977940198 0.0006562043960907627
+tangent/gram.py passed and matched text next_b2 7.882931206614014e-05 1.4032524348396762e-07 0.0011545704172061335

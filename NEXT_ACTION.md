@@ -1,3 +1,7 @@
+## 03R.4 · 09
+
+执行 python -B -X utf8 goal03r4_next/transport_suite.py。按 [切向恒等式](goal03r4_next/tangent/PROOF.md)分开可见源、门项和历史隐速度，再作联合二次型。
+
 ## 03R.4 · 08
 
 在仓库根执行 python -B -X utf8 goal03r4_next/memory_suite.py。按 [分离价格](goal03r4_next/memory_response/TANGENT.md)先控制第 48 步仿射隐速度，再给 16 步创新的联合费用。

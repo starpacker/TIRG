@@ -1,0 +1,4 @@
+support on both sides of zero PASS
+nonperiodic triple sums 599011 87607137 13885516107
+quartic half-space contractions 0.0007923098825727104 -1.0016441615905271e-05 -6.732643654883757e-07 HS matrix probe 3.2945399952813258e-06
+skew gradient, divergence, cancellation PASS

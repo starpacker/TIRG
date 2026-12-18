@@ -1,4 +1,8 @@
-﻿## 03R.4 · 08
+﻿## 03R.4 · 09
+
+[首帧公式](goal03r4_next/tangent/AFFINE.md)和[独立复核](goal03r4_next/affine_review/REVIEW.md)完成。联合增量风险不超过 .00020208。尚未改变 A、B 原启动电影的端点。
+
+## 03R.4 · 08
 
 新结果见[同机可和性差异](goal03r4_next/memory_response/MEMORY.md)、[精确拒绝尾](goal03r4_next/memory_rate/PROOF.md)与[极值稳定性](goal03r4_next/memory_four/PROOF.md)。原五帧价格未从渐近尾外推。
 

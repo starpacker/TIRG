@@ -1,0 +1,9 @@
+(10, 10, 10, -15, -15) first total degree, angular floor, conditional square, input square 60 3.750601720237456e-05 3.757166103883713e-05 0.0006250000000000001
+(30, 30, 30, -45, -45) first total degree, angular floor, conditional square, input square 180 2.0598054874299367e-09 2.0956418611602672e-09 0.0006250000000000001
+(0, 90, -90, 0, 0) first total degree, angular floor, conditional square, input square 180 0.002198508571350098 0.002198567551490831 0.010000000000000002
+A theta upper, information factor 0.00023314223356612812 1.028598948829635
+B theta upper, information factor 0.020109617357452796 1.0900973329813743
+mode, amplitude, degree, angular attenuation lower 90 2 179 0.6847499997807648
+A upper (untilted), lower (tilted), B ratio upper 9.672726416449436e-08 4.397017142700187e-06 2.0820433328627876
+natural log gaps in A and R lower 3.816786359321406 2.3500867931799934
+fiber obstruction to a common midpoint observable approximation 3.9851632938057637e-07

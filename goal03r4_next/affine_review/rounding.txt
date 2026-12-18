@@ -1,0 +1,2 @@
+accepted boxes, depth, two guarded errors and log-weight absolute error 10 3 3.737925614009892e-10 5.020169631337605e-11 2.6119459008000026e-08
+T>128 union allowance 2.9820363005745015e-33
