@@ -1,4 +1,9 @@
-﻿## 03R.4 · 06
+﻿## 03R.4 · 07
+
+- 已完成 [B 联合时刻复算](goal03r4_next/b_time_review/REVIEW.md)、[末步支撑复核](goal03r4_next/a_multi_review/REVIEW.md)、[隐角局部消去](goal03r4_next/a_dynamic/AZIMUTH.md)。
+- 进行中为全隐坐标的观测残差传输。
+
+## 03R.4 · 06
 
 - [分层极化积分](goal03r4_next/polarized/MOMENT.md)已完成解析尾和联合工作量。
 - 继续核对多步扣减、相邻 B 三角与隐藏相位。

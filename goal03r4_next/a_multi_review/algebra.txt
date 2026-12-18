@@ -1,0 +1,2 @@
+signed numerator, low/high cap, shared denominator, square identity 2205
+asymmetric binary flag, retained score orthogonality and support PASS

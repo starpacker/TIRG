@@ -1,0 +1,3 @@
+# Original unshifted score test
+
+For unshifted physical proposals use archived gate_moment blocks 24 through 31. The common hidden projection removes the same four complex modes as in scope.md. Its squared score norm is 2·10⁻⁷ ||Π_hidden F||², with F the original projected gradient square. Use 10⁻⁹ downward protection on half this norm and the same log rounding as block_scope.md. Now use n0²=.0005 and apply the same two tests over 131072 archived fields, for additional failure probability at most 2 exp(−40). Compare two fields per block against an independent FFT and verify the archive hash. This is a separate passive-versus-physical diagnostic and does not change the KL interval for the time arrow.

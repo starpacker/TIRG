@@ -1,0 +1,3 @@
+max primary / nearest errors 2.706168622523819e-16 2.2605615296322767e-16
+maximum changes on dropping rejection / swapping endpoint order 2.7534064422823427e-05 0.00011000027136676186
+cold full block 0 -2374455494430 f2b28c008ae27ca9307702ab1e25deebc24467106a3bc3ddeeae1ce6ba0f064a

@@ -1,0 +1,3 @@
+exact rolling sum and energy identity, lengths 1 through 16
+four-copy Taylor and Lipschitz controls checked on 3^4 conditional words
+binary flag cross-entropy inequality checked on 20 complete mixtures

@@ -1,0 +1,16 @@
+a_dynamic/multi_quote.py passed and matched text upper B without_extra_fifth_column_assumption 0.006888647944648
+a_dynamic/reject_prices.py passed and matched text N, hits, lower/1000 32768 14774 426
+a_dynamic/harmonic_checks.py passed and matched text binary flag cross-entropy inequality checked on 20 complete mixtures
+a_dynamic/azimuth.py passed and matched text accepted directional affinity gain per orbit [0.0000066346153781462078445000408007144
+a_dynamic/azimuth_price.py passed and matched text prior endpoint, two-sided J transfer [123.0, 123.0] [0.000000000000000000016985011015
+a_dynamic/azimuth_check.py passed and matched text A-even and B-allowed signs agree
+a_dynamic/azimuth_controls.py passed and matched text visible hidden harmonic retained 383 0.0199999999999999999999999999999999999999999999
+a_multi_review/algebra.py passed and matched text asymmetric binary flag, retained score orthogonality and support PASS
+a_multi_review/intervals.py passed and matched text bins 81/62500 29/20000 budget 19900 20900 leaves and lower edge margins [(540, 4.9498
+a_multi_review/ledger.py passed and matched text no new stochastic events
+b_time/verify.py passed and matched text price PASS
+b_time/b_mass.py passed and matched text r,v,extra,M,L,DW 0.10920827859642343 0.08781396685298597 3.2227038803040776e-07 5.473
+b_time_review/direct.py passed with text difference maximum changes on dropping rejection / swapping endpoint order 2.7534064422823427e-0
+b_time_review/bill.py passed and matched text clip, martingale, net, mean and KL 7.12186504274522571e-6 0.000100500732091883893 0.0
+b_time_review/mass.py passed and matched text upper lift and transfer, outward M, lower from final M 0.0000051515608876796446925263
+fifth_bounds.py passed and matched text -7.3924467322207408 14.7928407031163113 22.1852874353370521 11.6561373075098076 5.264

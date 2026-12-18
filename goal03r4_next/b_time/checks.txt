@@ -1,0 +1,2 @@
+rational MH with asymmetric proposals, retained rejection, signed trial, clipping, residual innovation PASS
+16^3 DFT, sign and rejection gate derivatives, full 42x42 Hessians, radial anchor PASS
