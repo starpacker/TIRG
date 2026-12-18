@@ -611,3 +611,5 @@
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) [门费](goal03r3/gate_lift/README.md)排除未经证明的 283 项，独立重建隐坐标损失，B 上端降到 .0156410513。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) [审查入口](goal03r3/VALIDATION.md)列出 204 与拒绝隐坐标两链、连续启动重算及冷启动范围。
+
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 对 204 及拒绝隐坐标版加入中点收缩、变分鞅，联合回执 cluster.txt。

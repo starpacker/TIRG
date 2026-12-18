@@ -99,3 +99,7 @@ python -X utf8 -B goal03r3/replay_discrete.py --checks
 * 另一条 [三腿加权主项](weighted/terminal.py) 的 32 块冷复算逐行匹配。两项隐藏取向的 64 和 128 块独立复算全部相同。第 48 步 [制备正尾](relief/cold.py) 256 块独立整数直方图与行摘要全同。双号制备的 [第 0、137、255 块](visible/common/audit.txt) 一致。联合群价格的 [CPU、设备及 FFT](visible/profile/cold.txt) 差异检验在 9 个冻结块中取第一批，价格最大差 1.18×10⁻¹⁴。完整单设备重建另行执行。冷复算仅用于一致性，不能将重算与旧值取小。
 * 脚本 `replay_discrete.py --checks` 读取已存表重新组装，另核对有限态、高斯、原模型及预存摘要。其 `--rebuild N` 只重建早期几组辅助积分，新增大表使用各自的独立入口。重建 22 时隔离旧证书，冷启动端点低于旧记录，两者分开标注。
 * 组件在独立解释器间传递有理端点。最终把已知均值向下、二矩向上取整，重算 μ²/M 和合法系数 μ/M，数值证书中数字按十进制读取。R 从报告的四个正端点计算，两端的保护格分别计算。请勿从打印不足位的 κ、J 和斜率重构更紧端点。
+
+## 窗内条件矩与逐步权
+
+在仓库根以独立解释器按 `python -B -X utf8 goal03r3/路径.py` 依次复核 orthogonal/check、orthogonal/hs_check、orthogonal/contractions、gate_lift/martingale/flow、gate_lift/martingale/calibrations 和 cluster。前五项包括三至五态有理数、可解 Gaussian 及相互作用矩检查。最后一项从 reduced 的上游价格重新定四个端点，[输出](cluster.txt)供分离两个改动对结果的影响。旧等权回执与机器证书的比较由 replay_corrected 承担。
