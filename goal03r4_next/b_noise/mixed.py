@@ -9,7 +9,9 @@ def skew(i):
     j,k=(i+1)%3,(i+2)%3
     u=dirichlet.bound(i)
     x,y=[P.gnorm(p,4) for p in (j,k)]
-    return (h*h*s(u)*x*y+s(cap)*h*(s(u)+s(h*(x*x+y*y))*q4(i)**2)).b
+    # Joint one-sided moment of the even two-noise and odd one-noise terms.
+    # A separate triangle bound would use q4(i) to power one.
+    return (h*h*s(u)*x*y+s(cap)*h*s(u+h*(x*x+y*y)*q4(i)**2)).b
 def anti(i):
     j,k=(i+1)%3,(i+2)%3
     main=Dx(j,k)+Dx(k,j)

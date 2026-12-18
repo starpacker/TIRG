@@ -1,0 +1,6 @@
+lag 1 exact squared magnitude 64741/10
+lag 2 exact squared magnitude 321991/54
+lag 3 exact squared magnitude 6040373/840
+lag 4 exact squared magnitude 161828753/22680
+P has -1, single-edge second and normalized four-edge second 8862601/158760 14648659882868867489689/3655078739925805301760
+reversal coefficient verified

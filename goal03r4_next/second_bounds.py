@@ -9,7 +9,7 @@ def lower_table():
     mu=F('6.9023329244e-6')
     M=F('.00556094308053')
     assert F(a['mean'])>mu and F(a['M'])<M
-    return dict(A=(mu,M,F('2.36')),B=(F('8.43205617026e-6'),F('5.5140327321e-6'),F('.48')))
+    return dict(A=(mu,M,F('2.36')),B=(F('8.43205617026e-6'),F('5.5142135985e-6'),F('.48')))
 def lower(t):
     m,s,c=t
     assert 0<m*c<s
@@ -34,7 +34,7 @@ def assemble(budget,upper,js,k,table):
     for i in 'AB':
         m,s,c=table[i]
         lo=lower(table[i])
-        assert lo>F('1.7134575596e-8' if i=='A' else '2.5788592382e-5')
+        assert lo>F('1.7134575596e-8' if i=='A' else '2.5787746515e-5')
         src=dict(observable_mean_lower=fmt(m),observable_second_upper=fmt(s),clip=fmt(c))
         z=account({i+'_projection':src},i,lo,upper[i],js+(k if i=='B' else 0))
         z['trial']=src

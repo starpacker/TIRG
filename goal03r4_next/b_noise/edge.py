@@ -36,13 +36,13 @@ def quote():
     avg=projected.price(False,mixed.grad)
     extra=noise.cost(r,v,False)
     true=noise.lift(avg,n,r,v)+extra+R('.48')**2*R('3.26155e-8')
-    assert true>0 and avg<R('3.671028e-6') and n<R('1.404362e-5')
+    assert true>0 and avg<R('3.671214e-6') and n<R('1.404362e-5')
     mu=R('8.43205617026e-6')
     assert R('.48')*mu<true
     kl=(2*mu**2/true).a
     display('passive, L4 price, r, v, readout, second, KL with new mean',avg,n,r,v,extra,true,kl)
-    cap=R('5.5140327321e-6')
-    low=R('2.5788592383e-5')
+    cap=R('5.5142135985e-6')
+    low=R('2.5787746516e-5')
     assert true<cap and kl>low and 2*mu**2/cap>low
     display('drop in W_R with fixed other inputs',2*iv.log(low/R('2.1169334223e-5')))
     W.M.rebase.guard()
