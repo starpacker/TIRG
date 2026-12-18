@@ -1,0 +1,9 @@
+memory_four/pair.py passed and matched text interior radius 0.1201932867153661
+memory_four/check.py passed and matched text all checks passed
+memory_rate/bounds.py passed and matched text magnitude bounds on active subleading coefficient 0.43988685615620826 17.202969181740
+memory_rate/second.py passed and matched text 6.87112885985007889218594543078039597 6.87112885985007889218594543078039598
+memory_response/inputs.py passed and matched text N48 [0.016847784302194765949080549856807926729496055763044887, 0.01684778430219476594
+memory_response/verify.py passed and matched text naive H residual bound [0.01933117645478833789764710876493474885671730300492056977795
+memory_response/contrast.py passed and matched text allowed odd norm lower [0.02124641197386118747989608980501297463477325887372112727834
+memory_response/split.py passed and matched text illustrative common support .004,.020 [0.00060385841925004661978158130881845444805720
+memory_response/checks.py passed and matched text Invisible harmonics n>=90 and fiber-gap component retained in trial norm exact PASS

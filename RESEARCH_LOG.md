@@ -1,4 +1,8 @@
-﻿## 03R.4 · 07
+﻿## 03R.4 · 08
+
+新结果见[同机可和性差异](goal03r4_next/memory_response/MEMORY.md)、[精确拒绝尾](goal03r4_next/memory_rate/PROOF.md)与[极值稳定性](goal03r4_next/memory_four/PROOF.md)。原五帧价格未从渐近尾外推。
+
+## 03R.4 · 07
 
 [第五组](goal03r4_next/FIFTH.md)以相邻时刻联合积分和单三角二矩改进原 B 试探，并在有界正反支撑下收回末步隐藏项。128 个 B 静态块冷重建成功。
 

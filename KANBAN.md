@@ -1,4 +1,8 @@
-﻿## 03R.4 · 07
+﻿## 03R.4 · 08
+
+已完成四次极值锁定、被动拒绝尾、两号不动概率、有限窗谱传输。进行中为初始和后续隐坐标积分。
+
+## 03R.4 · 07
 
 - 已完成 [B 联合时刻复算](goal03r4_next/b_time_review/REVIEW.md)、[末步支撑复核](goal03r4_next/a_multi_review/REVIEW.md)、[隐角局部消去](goal03r4_next/a_dynamic/AZIMUTH.md)。
 - 进行中为全隐坐标的观测残差传输。

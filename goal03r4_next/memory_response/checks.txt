@@ -1,0 +1,4 @@
+A words 32 P negative mode, rejection, detailed balance, parity, PSD and memory exact PASS
+B words 243 P negative mode, rejection, detailed balance, parity, PSD and memory exact PASS
+Gaussian AR(1) with independent readout, two signed correlations exact PASS
+Invisible harmonics n>=90 and fiber-gap component retained in trial norm exact PASS

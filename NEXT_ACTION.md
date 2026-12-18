@@ -1,3 +1,7 @@
+## 03R.4 · 08
+
+在仓库根执行 python -B -X utf8 goal03r4_next/memory_suite.py。按 [分离价格](goal03r4_next/memory_response/TANGENT.md)先控制第 48 步仿射隐速度，再给 16 步创新的联合费用。
+
 ## 03R.4 · 07
 
 python -B -X utf8 goal03r4_next/fifth_suite.py --cold 可复核有序对和联合方向价。继续开发不改变读出的有限驱动传输，对门原子及隐坐标速度逐项定价。保持原禁令。
