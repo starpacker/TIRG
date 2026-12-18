@@ -42,3 +42,7 @@
 ## 复算
 
 从[指定起点](goal03r3/BASELINE.md)的研究分支继续。仓库根目录先运行 `python -B -X utf8 goal03r3/replay_joint.py`，再以 `--checks` 复核上游和联合定价。[84 项与全链复算](goal03r3/diagnostics/joint_full.txt)逐项一致。新转移预算可另运行 `python -B -X utf8 goal03r3/stacked_clock/local_gate.py`。完整冷算的独立入口及范围见[验证记录](goal03r3/VALIDATION.md)。
+
+## 预算与恢复
+
+研究分支为 `research/phase03-dec13`，起点为 `a260a2e4e4c2ee398c1d2bcb80914a3c4ab1bff0`。计时和中断依据见[迭代记录](goal03r3/ITERATION_LOG.md)。继续研究时，应先核对[当前证书](goal03r3/CERTIFICATE.json)与[下一步](NEXT_ACTION.md)。最有价值的检验是用实际接受和拒绝分支，先对条件方向差建立随共同背景变化的误差界。完整路径的绝对误差在 V₁₂₂ 中可能被放大 exp(122) 倍，无法直接代替该检验。
