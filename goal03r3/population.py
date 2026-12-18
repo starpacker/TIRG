@@ -93,7 +93,10 @@ def price(raw):
         critical_exponents_identified=False,measured_slope=None,frozen_absolute_tolerance=None,
         continuous=dict(active_steady_B_lower_cold=3.75156e-12,active_steady_B_lower_original_check=3.865e-12,
              active_steady_B_separate_failure_upper=.00063,active_steady_A_zero_lag_curvature_only=True,
-             startup_reliance_on_historical_053_not_allowed=True,used_for_discrete=False))
+             startup_reliance_on_historical_053_not_allowed=True,used_for_discrete=False,
+             startup_A=[0,.003625176],startup_B=[0,.083606088],startup_shared_static_failure_upper=.000531,
+             active_steady_A=[0,.026087],active_steady_B=[3.75156e-12,.026087],
+             sources=['start_fix/proof.md','../research156/proof.md','cold/REPORT.md']))
     return rec
 
 def risk():

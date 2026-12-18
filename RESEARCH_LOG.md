@@ -609,3 +609,5 @@
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 用反向创新条件化及共同前缀耦合替换三腿旧计价。[推导与复算](goal03r3/lower_fix/PROOF.md)。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) [门费](goal03r3/gate_lift/README.md)排除未经证明的 283 项，独立重建隐坐标损失，B 上端降到 .0156410513。
+
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) [审查入口](goal03r3/VALIDATION.md)列出 204 与拒绝隐坐标两链、连续启动重算及冷启动范围。

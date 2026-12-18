@@ -1,6 +1,10 @@
 {
   "goal": "03R.3 discrete reversal defect",
-  "status": "UNDER_REVIEW",
+  "baseline": "a260a2e4e4c2ee398c1d2bcb80914a3c4ab1bff0",
+  "status": "INCONCLUSIVE",
+  "reopen": false,
+  "gate_D_passed": false,
+  "units": "nat per five-frame film",
   "target": {
     "g": 0.02,
     "dt": 0.001,
@@ -15,11 +19,112 @@
     "kernel": "original discrete MH proposal shift with passive gate",
     "camera": "three matched complex modes and frozen readout noise"
   },
-  "reopen": false,
-  "gate_D_passed": false,
-  "reason": "Historical Gibbs source was sampled with precision K+1.275 rather than K+1. See gibbs_fix/ISSUE.md.",
-  "valid_population_endpoints": false,
-  "diagnostic_only": "DIAGNOSTIC_053.json",
+  "valid_population_endpoints": "conditional on the listed primitive events and numerical assumptions",
+  "historical_withdrawal": "gibbs_fix/ISSUE.md",
   "physical_trajectories_added": 0,
-  "held_out_access": false
+  "held_out_access": false,
+  "conditional_population_intervals": {
+    "A": {
+      "lower": 1.320283e-08,
+      "upper": 0.0052532992
+    },
+    "B": {
+      "lower": 1.2347263451e-05,
+      "upper": 0.0156410513
+    }
+  },
+  "A_projection": {
+    "clip": 2.36,
+    "observable_mean_lower": 6.25234281e-06,
+    "observable_second_upper": 0.0059217284278,
+    "Q_upper": 0.0023712134,
+    "q": 1,
+    "residual_upper": 0.0023712069,
+    "path_comparison_only": false
+  },
+  "B_projection": {
+    "clip": 0.48,
+    "observable_mean_lower": 8.0901093e-06,
+    "observable_second_upper": 1.06015181e-05,
+    "Q_upper": 0.0055839702,
+    "q": 1,
+    "residual_upper": 0.0055777967,
+    "path_comparison_only": false,
+    "normalized_mean_lower": 0.002022527325,
+    "raw_period": 0.004
+  },
+  "contrast": {
+    "definition": "ln I_A - 2 ln I_B",
+    "lower": -9.827122,
+    "upper": 17.35525324,
+    "width_upper": 27.18237522,
+    "A_log_width_upper": 12.89393567,
+    "B_log_width_upper": 7.14421979
+  },
+  "certified_inputs": {
+    "T4_even_RMS_upper": 0.000132441735,
+    "T4_odd_RMS_upper": 0.000261850752,
+    "K_to_H_TV": 3.26155e-08,
+    "prepared_H_L2_upper": 0.0230575849,
+    "signed_A_primary_upper_micro": -9.280956552,
+    "backward_even_upper_micro2": 5.331648871,
+    "backward_odd_upper_micro2": 0.935009335,
+    "B_stopped_normalized_lower": 0.002023605774,
+    "even_JS_upper": 0.0011860758,
+    "B_drive_information_upper": 0.0016085138,
+    "B_JS_upper": 0.0027945894,
+    "B_tail_kink": 2.65,
+    "B_tail_multiplier_upper": 5.111580137,
+    "B_tail_offset_upper": 0.0013562844,
+    "joint_rejection_credit_lower": 0.002450418456
+  },
+  "joint_risks": {
+    "lower_events": 0.003058241,
+    "reweighted_gate": 0.00324,
+    "common": 0.000453,
+    "profile": 0.000199,
+    "orientation": 0.000465,
+    "paired": 0.000112,
+    "rejected_atom": 1.6702e-05
+  },
+  "discrete_failure_union_upper": 0.007543943,
+  "ideal_static_inputs_required": true,
+  "all_operations_interval_certified": false,
+  "numerical_conditions": "VALIDATION.md, gibbs_fix/PROOF.md, source_fix/SOURCES.md, lower_fix/SOURCES.md, gate_lift/README.md, gate_fix/proof.md (corrected portions), visible/common/freeze.md, visible/profile/PROOF.md, weakdual/orbit_flow/INNOVATION.md, weakdual/hidden/PROOF.md, relief/PROOF.md and their cited upstream bounds",
+  "read_decimal_fields_as": "base-10 endpoints including outward reserves",
+  "trial_rule": "u = (observable_mean_lower / observable_second_upper) * clipped observable",
+  "stationary_A_witness_from_discrete_interval": false,
+  "critical_exponents_identified": false,
+  "measured_slope": null,
+  "frozen_absolute_tolerance": null,
+  "continuous": {
+    "active_steady_B_lower_cold": 3.75156e-12,
+    "active_steady_B_lower_original_check": 3.865e-12,
+    "active_steady_B_separate_failure_upper": 0.00063,
+    "active_steady_A_zero_lag_curvature_only": true,
+    "startup_reliance_on_historical_053_not_allowed": true,
+    "used_for_discrete": false,
+    "startup_A": [
+      0,
+      0.003625176
+    ],
+    "startup_B": [
+      0,
+      0.083606088
+    ],
+    "startup_shared_static_failure_upper": 0.000531,
+    "active_steady_A": [
+      0,
+      0.026087
+    ],
+    "active_steady_B": [
+      3.75156e-12,
+      0.026087
+    ],
+    "sources": [
+      "start_fix/proof.md",
+      "../research156/proof.md",
+      "cold/REPORT.md"
+    ]
+  }
 }

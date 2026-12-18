@@ -28,7 +28,8 @@ def checks():
         'weakdual/receipt','weakdual/selection','weakdual/orbit_flow/checks',
         'weakdual/spectrum/examples','pupil/audit/matching','pupil/audit/replay',
         'adjoint/power_test','relief/test','relief/fiber','relief/positive','weakdual/hidden/atom_credit',
-        'fold/exact','fold/collision','visible/ashen/checks']
+        'fold/exact','fold/collision','visible/ashen/checks','start_fix/posterior','start_fix/transfer',
+        '../research156/bound']
     with ThreadPoolExecutor(2) as pool:
         for _ in pool.map(run,batch):pass
 def arithmetic(data):

@@ -1,3 +1,23 @@
+# 现行验证入口
+
+截至 12:54，两条从修正 Gibbs 源出发的复算已通过。原离散核、物理相机与确认集边界不变。由[正确联合链](REBUILD.md)给出原始回执与前提。下方 04:32 之前的账只供来源审计。
+
+|复算层级|实际证据|
+|---|---|
+|有限态与高斯|[正反五帧](fold/exact.txt)、[旋转高斯](fold/collision.txt)、[符号门](visible/ashen/checks.py)、[条件熵粗化](weakdual/hidden/PROOF.md)及[余项](relief/fiber.py)|
+|三维相互作用|[128、512 块 Gibbs 重建](gibbs_fix/PROOF.md)，[远场 469、122、468 行](gate_fix/chain.txt)，[96 块重新加权](gate_lift/audit.txt)，[前后向余项](source_fix/receipt.txt)与[18 项漂移](lower_fix/check_cold.txt)|
+|联合独立进程定价|[27 项检查](diagnostics/full204.txt)及[28 项检查](diagnostics/fullatom.txt)，各自重跑四价并比较向外舍入的 JSON，后者另计拒绝隐坐标。日志在追加连续列之前保存。各层算术条件见 REBUILD 链接|
+|独立目录冷复算|[连续 22](cold/REPORT.md)的历史输入隔离，含矩形、远射线与独立舍入。五帧驱动剖面 [1024 块全量重建](visible/profile/full_cold.txt)、[拒绝条件熵](weakdual/hidden/cold.txt)逐列匹配。冷复算复用随机种子。只对实际核过的范围报告一致性|
+|连续启动与稳态|[重算输出](start_fix/checks.txt)。依次运行 research156 下的 cert、grad、bound，research157/cert，start_fix 中的 posterior、transfer。稳态取 156 的通用价格，不借用旧 198 统计。主动稳态 B 独立下端另用 22 的事件|
+
+    python -B -X utf8 goal03r3/replay_corrected.py
+    python -B -X utf8 goal03r3/replay_corrected.py --checks
+    python -B -X utf8 goal03r3/gate_fix/centers.py
+    python -B -X utf8 goal03r3/visible/profile/cold.py
+    python -B -X utf8 goal03r3/weakdual/hidden/atom_credit.py cold
+
+前两条可只读已存静态表。第二条调用独立解释器重算各层，不会重新积分所有原始静态行。后面三条分别核对历史加权中心、重建 GPU 静态表和重建隐方向积分。全程启用断言，原生核需兼容编译器与对应设备。全量弱伴随重建另用 weakdual/cold_static.py，状态以迭代记录为准。历史 replay_discrete.py 受显式诊断开关保护。
+
 ## 重要更正　2026-12-18 04:32
 
 研究 053 被动测度不符。以下所有依赖 053 的区间和风险数字均已撤回，只有在独立重建后才可重新定价。包括 27.43243769 和更早的宽度。详见 [原因与范围](gibbs_fix/ISSUE.md)。确认集保持封存。

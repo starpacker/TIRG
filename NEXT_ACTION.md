@@ -1,3 +1,5 @@
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) python -B -X utf8 goal03r3/replay_corrected.py 复核当前价。timeblock/static.py formal 6 仅续缺块，接着新目录 cold 6。
+
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 按 goal03r3/REBUILD.md 的复算链核对 204 三组与隐藏拒绝分支，再做联合尾与正交边分析。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 先复算 source_fix/verify.py 及 lower_fix/sign.py，合成用 repaired.py，分母和两列零模事件都须计入。
