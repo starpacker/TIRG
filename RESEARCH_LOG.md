@@ -607,3 +607,5 @@
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) [单场重建](goal03r3/gibbs_fix/PROOF.md)得到 E D≤.111555234，预定 12808 项联合 <.000531。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 用反向创新条件化及共同前缀耦合替换三腿旧计价。[推导与复算](goal03r3/lower_fix/PROOF.md)。
+
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) [门费](goal03r3/gate_lift/README.md)排除未经证明的 283 项，独立重建隐坐标损失，B 上端降到 .0156410513。
