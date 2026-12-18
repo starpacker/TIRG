@@ -1,0 +1,5 @@
+SYNTHETIC energy and backward inputs
+PSD pre, post, backward 944861/1000000 154573/250000 3056907/8000000 173761/1600000 284249 736011
+dyadic widths /2, counts [(8, 5), (16, 4), (32, 1), (64, 2), (128, 3), (256, 8), (512, 3), (1024, 2)]
+dyadic widths /2, counts [(4, 2), (8, 2), (16, 2), (32, 1), (64, 1), (128, 3), (256, 5), (512, 11), (1024, 14)]
+weighted A cross, signed lower 2.582931670307 6.510667329693e-06

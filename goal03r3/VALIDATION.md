@@ -103,3 +103,7 @@ python -X utf8 -B goal03r3/replay_discrete.py --checks
 ## 窗内条件矩与逐步权
 
 在仓库根以独立解释器按 `python -B -X utf8 goal03r3/路径.py` 依次复核 orthogonal/check、orthogonal/hs_check、orthogonal/contractions、gate_lift/martingale/flow、gate_lift/martingale/calibrations 和 cluster。前五项包括三至五态有理数、可解 Gaussian 及相互作用矩检查。最后一项从 reduced 的上游价格重新定四个端点，[输出](cluster.txt)供分离两个改动对结果的影响。旧等权回执与机器证书的比较由 replay_corrected 承担。
+
+## 等权冷重建和两段方法
+
+[从空目录全量生成](weakdual/COLD.md)的五份 T4 归档与原结果逐键一致。[分时证书校准](timeblock/PROOF.md)通过有理三态、高斯和整数谱验证。全谱子区间偶 28、奇 41。按同一控制输入运行 `python -B -X utf8 goal03r3/combined.py --control` 从 reduced 读取已核价格并使用[条件取向首检验](weakdual/channel/PROOF.md)，不用分段新事件或共同共轭。复算时使用 SHA 冻结原件，个别源码保留原有末尾空行。

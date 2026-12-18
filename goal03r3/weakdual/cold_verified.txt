@@ -1,0 +1,24 @@
+2026-12-18 13:25:08 compare TEMP/tirg_weakdual_rebuild_02
+cold archive upper.npz e4d59872a10663c63c202cada59c57c55b3cc8cfe71d7a6f388c3b7b2d20c8cb all fields matched
+cold archive main.npz 878e722af0a73eb0249748193c9f4e9d0e15a33a5244f503c454405517098467 all fields matched
+cold archive m_counts.npz 4986e45c78fe08be66ef5803fdb5a41bb5af8fd57b2a381c735c1403e8a4f6c5 all fields matched
+cold archive supplement.npz f3cf4f9087e74221aa486cce6400dd6c1b3b607c2f2e11549d063424ab3ffeaa all fields matched
+cold archive selection.npz 392b938d901de5ee2c1e5a899cbeb2e7024461f092d017d858ba3b342b174c0f all fields matched
+symmetric T4 odd, even 0.000261850750913 0.000132441733382
+2026-12-18 13:23:59
+center.py.log 4b4e5fc1b0352766e30022c4e140b7a5561d94f55d0dd0ea49486c5d33bcddae
+longrun.py.log 9f125e1a7ea4e369a32943b4d20a7796478894457cfd7e177f49517d386cc0b9
+mstat.py.log 6a8410d0d8239fdfeb66bcdbc9a0c8276a4212c80842b72ab7d10082381420da
+m_shift.py.log 306d3d5683a04f6ef4f3c8f5480d59a4a32457c32c562098a16ce228ef83e1b4
+receipt.py.log 0c243a3f5519163e889d308b59e3b8f4c4ea71698bf68ace4be06b921a9d1a4a
+selection.py.log b260da9fac6966ce1ff8cb770b1b3803ff52be173903e5c59a00a7d9b230fdc8
+supplement.py.log 9431c5f62ef31c72d6b47d6420e192d39f634f6e08c74b31fd3fd141e0b4f6d6
+failure 0.0007666678874528003
+independently tested Gaussian arguments 24839
+exact receipt T4 odd even 276245544277/1000000000000000 71893007963/500000000000000
+bulk scalar, supplement, active scalar points True True 242
+supp, certified distances False (np.int64(4103), np.int64(9399)) (np.int64(4241), np.int64(9415))
+supp, certified distances True (np.int64(4099), np.int64(9377)) (np.int64(4237), np.int64(9394))
+sector, upper, active rank, cutoff, survival, area, far 0 1.566117138168376e-08 (0, 0, 5.875, 2.75, 8) 162703846.5610721 3.2046327270207596e-18 1.507026105847609e-08 5.909103232076703e-10
+sector, upper, active rank, cutoff, survival, area, far 1 8.022710918591216e-09 (0, 0, 5.75, 2.75, 4) 91643079.83927359 4.348466268158608e-18 7.2797944962444606e-09 7.429164223467553e-10
+symmetric T4 odd, even 0.000261850750913 0.000132441733382

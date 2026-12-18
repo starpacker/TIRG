@@ -613,3 +613,5 @@
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) [审查入口](goal03r3/VALIDATION.md)列出 204 与拒绝隐坐标两链、连续启动重算及冷启动范围。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 对 204 及拒绝隐坐标版加入中点收缩、变分鞅，联合回执 cluster.txt。
+
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 时窗误差分解和被丢弃的取向后验给出等权对照 W_R 约 26.3234。

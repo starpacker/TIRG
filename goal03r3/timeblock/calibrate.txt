@@ -1,0 +1,13 @@
+finite sign, t, exact energy/64, clipping, shared excess 1 0 0.0012344543165139232 -0.07212326861637652 0.2604761910832797
+finite sign, t, exact energy/64, clipping, shared excess 1 1/8 0.0016651327670212292 -0.07600454861019014 0.2604761910832797
+finite sign, t, exact energy/64, clipping, shared excess 1 1 0.00467988192057237 -0.10329836335278575 0.2604761910832797
+finite sign, t, exact energy/64, clipping, shared excess -1 0 0.017020781151930956 0.008684728886761611 0.04325031847355282
+finite sign, t, exact energy/64, clipping, shared excess -1 1/8 0.01901704382449437 0.009032986647037743 0.04325031847355282
+finite sign, t, exact energy/64, clipping, shared excess -1 1 0.032990882532438266 0.01022660982389038 0.04325031847355282
+Gaussian parity, t, exact energy 1 0 4.4979871024959e-5
+Gaussian parity, t, exact energy 1 1/8 4.6854032317666e-5
+Gaussian parity, t, exact energy 1 1 5.9973161366612e-5
+Gaussian parity, t, exact energy -1 0 0.065712020525813
+Gaussian parity, t, exact energy -1 1/8 0.068450021381055
+Gaussian parity, t, exact energy -1 1 0.087616027367751
+affine budgets, gains OK
