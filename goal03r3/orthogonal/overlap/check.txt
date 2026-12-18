@@ -1,0 +1,4 @@
+plain versus mass-reflected costs 15/56 45/224
+adjacent harmonic, projection, marginal exception 486 exact tests
+paired matrix, both energy charts, parity tilt: exact
+two-point projected and unrestricted penalties 0 1/100

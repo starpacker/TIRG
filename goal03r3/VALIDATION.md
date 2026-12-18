@@ -1,5 +1,7 @@
 # 现行验证入口
 
+[84 个分项及联合定价](diagnostics/joint_full.txt)全部通过。与旧回执逐有理数比较，重算后重新生成全部数值。独立进程在更换诊断模块文件名之前已载入相同代码，后续以新模块名再次核对终值。另有[逐层越界的验证](stacked_clock/PROOF.md)，各自的区间原始数据在同目录，按顺序运行 intervals.py、circle.py、independent.py、operators.py、positive.py、local_gate.py。分窗脚本独立核查使用保存的 circle.txt 中整数半径。三维相互作用仅重算时钟和转移预算，未声称精确积分原电影边缘。
+
 当前入口 [联合复算](JOINT.md)以 replay_joint.py 为准。保留之前逐轮上游的验证范围与各自的价格文件。
 
 [四端重建](QUANTITATIVE.md)与 [71 分项和联合复算](diagnostics/quantitative.txt)，以 replay_quantitative.py 为准。

@@ -1,0 +1,92 @@
+cone 138 406
+cone 138 406
+passive t, negative log, round 1 19.01418455516646 19.0
+passive t, negative log, round 2 29.73107258988027 29.7
+passive t, negative log, round 3 39.20451523278717 39.2
+passive t, negative log, round 4 48.02863138233134 48.0
+passive t, negative log, round 6 64.29729912999831 64.2
+passive t, negative log, round 8 79.15701784476688 79.1
+passive t, negative log, round 10 92.94141367415145 92.9
+passive t, negative log, round 12 105.87049723063225 105.8
+passive t, negative log, round 14 118.09686819127987 118.0
+passive t, negative log, round 17 135.35384146702503 135.3
+passive t, negative log, round 20 151.54208365303828 151.5
+passive t, negative log, round 25 176.6340272133816 176.6
+passive t, negative log, round 30 199.8516166938002 199.8
+passive t, negative log, round 36 225.77118463113507 225.7
+passive t, negative log, round 42 249.98907295590482 249.9
+passive t, negative log, round 50 280.1549242028254 280.1
+passive t, negative log, round 60 315.13356608678754 315.1
+passive t, negative log, round 72 353.9569653633094 353.9
+passive t, negative log, round 85 392.9565017757439 392.9
+passive t, negative log, round 100 434.81788864303013 434.8
+passive t, negative log, round 120 486.49562260809694 486.4
+passive t, negative log, round 140 534.4167448585359 534.4
+passive t, negative log, round 160 579.3144551902253 579.3
+passive t, negative log, round 185 631.9637483526478 631.9
+passive t, negative log, round 210 681.423934011548 681.4
+passive t, negative log, round 240 737.299716236486 737.2
+passive t, negative log, round 270 790.0053414496371 790.0
+passive t, negative log, round 300 840.0344669114769 840.0
+passive t, negative log, round 330 887.7638457212045 887.7
+active t, log cost lower 1 11.281
+active t, log cost lower 2 16.439
+active t, log cost lower 3 20.774
+active t, log cost lower 4 24.641
+active t, log cost lower 6 31.457
+active t, log cost lower 8 37.439
+active t, log cost lower 10 42.732
+active t, log cost lower 12 47.473
+active t, log cost lower 14 51.794
+active t, log cost lower 17 57.686
+active t, log cost lower 20 62.943
+active t, log cost lower 25 70.638
+active t, log cost lower 30 77.297
+active t, log cost lower 36 84.265
+active t, log cost lower 42 90.365
+active t, log cost lower 50 97.478
+active t, log cost lower 60 105.062
+active t, log cost lower 72 112.706
+active t, log cost lower 85 119.673
+active t, log cost lower 100 126.433
+active t, log cost lower 120 133.783
+active t, log cost lower 140 139.816
+active t, log cost lower 160 144.782
+active t, log cost lower 185 149.857
+active t, log cost lower 210 154.0
+active t, log cost lower 240 157.971
+active t, log cost lower 270 161.172
+active t, log cost lower 300 163.713
+active t, log cost lower 330 165.755
+joint hit, clock excess, normal excess, direction log tail 1.0386279000530515e-18 3.049703236150666e-17 1.1763190863600097e-20 1.7347054752771994e-16
+bucket 0 1 root degree 80 density degree 160 L1 upper 5.3584221126370966e-73
+bucket 1 2 root degree 89 density degree 178 L1 upper 4.562993986766653e-72
+bucket 2 3 root degree 97 density degree 194 L1 upper 1.4414580697965038e-72
+bucket 3 4 root degree 103 density degree 206 L1 upper 1.3050594035264817e-72
+bucket 4 6 root degree 113 density degree 226 L1 upper 3.2729608221061375e-72
+bucket 6 8 root degree 121 density degree 242 L1 upper 1.1333303943963096e-72
+bucket 8 10 root degree 127 density degree 254 L1 upper 1.7875151081874859e-72
+bucket 10 12 root degree 132 density degree 264 L1 upper 4.0454649561079824e-72
+bucket 12 14 root degree 137 density degree 274 L1 upper 3.9130662375327723e-72
+bucket 14 17 root degree 145 density degree 290 L1 upper 2.28861137577464e-72
+bucket 17 20 root degree 151 density degree 302 L1 upper 2.425176937638946e-72
+bucket 20 25 root degree 162 density degree 324 L1 upper 1.682860430434492e-72
+bucket 25 30 root degree 170 density degree 340 L1 upper 1.890473836812193e-72
+bucket 30 36 root degree 179 density degree 358 L1 upper 4.0250968042571564e-72
+bucket 36 42 root degree 187 density degree 374 L1 upper 4.935374939783618e-72
+bucket 42 50 root degree 199 density degree 398 L1 upper 3.110468081102677e-72
+bucket 50 60 root degree 212 density degree 424 L1 upper 3.5456148193389156e-72
+bucket 60 72 root degree 226 density degree 452 L1 upper 5.561574272784008e-72
+bucket 72 85 root degree 241 density degree 482 L1 upper 2.5069075022206564e-72
+bucket 85 100 root degree 257 density degree 514 L1 upper 2.641458864924099e-72
+bucket 100 120 root degree 278 density degree 556 L1 upper 5.068050442553325e-72
+bucket 120 140 root degree 296 density degree 592 L1 upper 5.589702378500564e-72
+bucket 140 160 root degree 314 density degree 628 L1 upper 4.299456954701911e-72
+bucket 160 185 root degree 338 density degree 676 L1 upper 5.396746305191935e-72
+bucket 185 210 root degree 359 density degree 718 L1 upper 5.787212024464458e-72
+bucket 210 240 root degree 387 density degree 774 L1 upper 4.722087950035189e-72
+bucket 240 270 root degree 412 density degree 824 L1 upper 3.7560259603949377e-72
+bucket 270 300 root degree 436 density degree 872 L1 upper 4.4486845645414374e-72
+bucket 300 330 root degree 460 density degree 920 L1 upper 5.247132999043353e-72
+largest degree, per orientation L1, log 920 [1.019580248309932009869853349243179123071017915593126478e-70, 1.019580248309932009869853349243179123071017915593126478e-70] [161.1615654882499039010572079294849058038963837487427989, 161.1615654882499039010572079294849058038963837487427989]
+directional lower error, upper error [9.825353980372150166922589395962308120000532228124857456e-18, 9.825353980372150166922589395962308120000532228124857456e-18] [0.000000000000000183295901508092113373499579788281186973176112453352145, 0.000000000000000183295901508092113373499579788281186973176112453352145]

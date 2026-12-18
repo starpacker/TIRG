@@ -623,3 +623,5 @@
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 局部傅里叶范数、双批检验、拒绝功率与前缀熵同时收紧四端。见 goal03r3/QUANTITATIVE.md。
 
 2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 见 goal03r3/JOINT.md。配分 Z₂>1.2929168，完整反向条件诊断另需 3 exp(−18) 风险。
+
+2026-12-18 [03R.3 离散量化](goal03r3/ITERATION_LOG.md) 见 goal03r3/stacked_clock/PROOF.md。逐步正核允许单一对偶积分，无未知双延拓差。
