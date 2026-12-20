@@ -1,0 +1,26 @@
+{
+  "archive_code": {
+    "src/bounded_finite_drive.py": "3fc656f7ed98637587ce2a7257ed2314d669e0e1b678955fbbe40f0cd7294d39",
+    "src/direction_affine_field.py": "142f440ea4728a5e28b6c4d5900d8fec0037c7bd25a31b29ba75065576473bcb",
+    "src/parity_reference.py": "4fd476ed41e96e627304f0268bc8bdc62fe36e244f0640b5e1b557f88afb2d86"
+  },
+  "sign": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1
+    ]
+  ],
+  "rational_control": {
+    "Lf": "-22/3125",
+    "residual": "268369643/16128000000",
+    "EV2": "211599083/16128000000",
+    "EV4_shared": "1248388979298431921/4096770048000000000000",
+    "Ex4_movie_only": "18925/63521199"
+  }
+}

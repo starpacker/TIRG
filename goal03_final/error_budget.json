@@ -1,0 +1,138 @@
+{
+  "scope": "development. Signed intervals in nat. No new trajectory, no confirmation.",
+  "gate_D": false,
+  "reopen": false,
+  "method": "FAIL dual-record prior refresh, n <= 8",
+  "physics": "INCONCLUSIVE",
+  "budget_stop": "Irreducible fourth charge exceeds both existing KL uppers",
+  "physical_laws": {
+    "A": {
+      "I_h_start": [
+        "2.03103100518E-8",
+        "0.002343757453728"
+      ],
+      "I_0_start": [
+        "0",
+        "0.003625176"
+      ],
+      "I_0_ss": [
+        "0",
+        "0.026087"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.002343757453728",
+        "0.0036251556896899482"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.003625176",
+        "0.026087"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.002343757453728",
+        "0.0260869796896899482"
+      ]
+    },
+    "B": {
+      "I_h_start": [
+        "0.0000296983135809245",
+        "0.005742588387861"
+      ],
+      "I_0_start": [
+        "0",
+        "0.083606088"
+      ],
+      "I_0_ss": [
+        "3.75156E-12",
+        "0.026087"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.005742588387861",
+        "0.0835763896864190755"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.08360608799624844",
+        "0.026087"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.00574258838410944",
+        "0.0260573016864190755"
+      ]
+    }
+  },
+  "sampling_and_selection": {
+    "discrete": "0.01178939827514",
+    "continuous_start_and_tail_already_in_discrete": "0.000531",
+    "continuous_ss_B_added": "0.00063",
+    "combined": "0.01241939827514",
+    "conservative_if_extra_cold_contrast_selected": "0.01304939827514",
+    "fresh_samples": 0,
+    "conditional": true,
+    "exclusions": [
+      "validity of static source, family and inherited guards",
+      "no confirmation inference",
+      "ideal integral and stationary assumptions"
+    ]
+  },
+  "truncation": {
+    "scope": "I_h_start only, both arms, true unexpanded path",
+    "cap": 122,
+    "hit_upper": "1.038628E-18",
+    "excess_upper": "3.0497033E-17",
+    "log_tail_upper": "1.7347055E-16",
+    "allowed": "1.8E-16",
+    "H055_path_TV_each": "0.000000006422000000000001",
+    "clock_and_observation_tail": "moments.json / families / normalized_2d_moment_upper",
+    "finite_UV": "123 real modes, no continuum UV extrapolation",
+    "polynomial": "Exact inequalities for each tested degree, no discarded polynomial remainder"
+  },
+  "numerical": {
+    "primary": "mpmath.iv 60 dps + rational endpoints at 24 decimal places. See certificate.py and moments.py.",
+    "independent": "independent/check.py and transfer/replay.py",
+    "noise_absolute_padding": "3e-18",
+    "OU": "double precision comparison only",
+    "upstream_global_rounding_bound": null
+  },
+  "moment_uncertainty": {
+    "file": "certificate.json",
+    "trials": "trials / Lf and C0_through_C16",
+    "uniform_population_bounds": "degrees / any_p_second_lower, any_p_fourth_lower",
+    "coefficient_box_charge_for_width": "2 sum_ij |c_i c_j| e_(i+j); simultaneous e only",
+    "no_sample_inverse": true,
+    "new_empirical_claims": false
+  },
+  "contrast": {
+    "R": [
+      "-7.39244673222074080512684",
+      "14.792840703116311313561942"
+    ],
+    "W_R": [
+      "22.18528743533705211868878",
+      "22.185287435337052118688781"
+    ],
+    "W_no_shared_item_arithmetic": [
+      "17.807447224730875094637711",
+      "17.807447224730875094637712"
+    ],
+    "OLS_equal_five_decade_halfwidth": "11.561937495125313039467657",
+    "illustration_only": {
+      "W_boundary": "0.319803485138061900558054",
+      "equal_ratio": "1.112490462193937857078868"
+    },
+    "if_old_upper_and_best_possible_Lf_from_Q_only": "0.310436688477994352525125",
+    "if_old_upper_and_best_possible_Lf_for_two_fixed_trials": "9.248359468421576918346228"
+  },
+  "paired_contrast_covariance": null,
+  "stationary_log_width": null,
+  "stationary_log_width_reason": "No stationary A positive certified lower",
+  "critical_slope": null,
+  "calibration_and_physics_bias": {
+    "critical_location": null,
+    "calibrated_tau": null,
+    "static_exponents": null,
+    "UV_dependence": null,
+    "finite_size": null,
+    "dependence": null,
+    "fit_stability": null
+  },
+  "null_means": "not established, never charged at zero"
+}

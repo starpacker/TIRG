@@ -1,0 +1,209 @@
+{
+  "scope": "two-record refresh, fixed coefficients, per-arm raw certificate",
+  "inherited_joint_failure_upper": "0.01178939827514",
+  "inputs": "baseline noise, b_time transfer TV, joint JS/Q and I at 2d2c700",
+  "dependent_on": "inherited cap event, selection and numerical guards",
+  "static_ratio_upper": "3.1612363636357597620",
+  "joint_record_overlap_upper": "0.0000038408780063643",
+  "whitened_tail_upper": "0.0457412854063151038",
+  "low_density_in_ball_upper": "0.0003431234478254459",
+  "bulk_lower": "0.9539155911458594504",
+  "passive_to_m_KL_upper": "0.1587626666666666667",
+  "passive_mean_U_upper": "88.7391216765764417318",
+  "methods": {
+    "ball": {
+      "0": {
+        "EV2_lower": "0.9999961591219936357",
+        "EV4_lower": "0.9999923182439872714",
+        "fourth_fee_lower": "128.9990090534743580113",
+        "A": {
+          "optimistic_Lf_upper": "0.0022481572521000001",
+          "raw_gap_lower": "130.9967532144662452827",
+          "raw_above_old_upper": true
+        },
+        "B": {
+          "optimistic_Lf_upper": "0.0050204218187000001",
+          "raw_gap_lower": "130.9939809498996452827",
+          "raw_above_old_upper": true
+        },
+        "raw_WR_lower": "31.3116961399200463259",
+        "old_intersection_WR_lower": "0.3104366884779943525",
+        "B_field_odd_Lf_upper": "0.0027739456882000001",
+        "B_field_odd_intersection_WR_lower_perfect_A": "1.4552786090304754692"
+      },
+      "1": {
+        "EV2_lower": "0.0016204529290759159",
+        "EV4_lower": "0.0007140626999819208",
+        "fourth_fee_lower": "0.0921140882976677914",
+        "A": {
+          "optimistic_Lf_upper": "0.0022481572521000001",
+          "raw_gap_lower": "0.0931068369037196233",
+          "raw_above_old_upper": true
+        },
+        "B": {
+          "optimistic_Lf_upper": "0.0050204218187000001",
+          "raw_gap_lower": "0.0921140882976677914",
+          "raw_above_old_upper": true
+        },
+        "raw_WR_lower": "9.6726613508758618855",
+        "old_intersection_WR_lower": "0.3104366884779943525",
+        "B_field_odd_Lf_upper": "0.0027739456882000001",
+        "B_field_odd_intersection_WR_lower_perfect_A": "1.4552786090304754692"
+      },
+      "2": {
+        "EV2_lower": "0.0007179035779882851",
+        "EV4_lower": "0.0002519574322250538",
+        "fourth_fee_lower": "0.0325025087570319513",
+        "A": {
+          "optimistic_Lf_upper": "0.0022481572521000001",
+          "raw_gap_lower": "0.0325025087570319513",
+          "raw_above_old_upper": true
+        },
+        "B": {
+          "optimistic_Lf_upper": "0.0050204218187000001",
+          "raw_gap_lower": "0.0325025087570319513",
+          "raw_above_old_upper": true
+        },
+        "raw_WR_lower": "6.7609643965987310098",
+        "old_intersection_WR_lower": "0.3104366884779943525",
+        "B_field_odd_Lf_upper": "0.0027739456882000001",
+        "B_field_odd_intersection_WR_lower_perfect_A": "1.4552786090304754692"
+      },
+      "4": {
+        "EV2_lower": "0.0002557983102314181",
+        "EV4_lower": "0.0000722498280973833",
+        "fourth_fee_lower": "0.0093202278245624579",
+        "A": {
+          "optimistic_Lf_upper": "0.0022481572521000001",
+          "raw_gap_lower": "0.0093202278245624579",
+          "raw_above_old_upper": true
+        },
+        "B": {
+          "optimistic_Lf_upper": "0.0050204218187000001",
+          "raw_gap_lower": "0.0093202278245624579",
+          "raw_above_old_upper": true
+        },
+        "raw_WR_lower": "3.7373334298084461559",
+        "old_intersection_WR_lower": "0.3104366884779943525",
+        "B_field_odd_Lf_upper": "0.0027739456882000001",
+        "B_field_odd_intersection_WR_lower_perfect_A": "1.4552786090304754692"
+      },
+      "8": {
+        "EV2_lower": "0.0000760907061037476",
+        "EV4_lower": "0.0000145088776856256",
+        "fourth_fee_lower": "0.0018716452214457151",
+        "A": {
+          "optimistic_Lf_upper": "0.0022481572521000001",
+          "raw_gap_lower": "0.0018716452214457151",
+          "raw_above_old_upper": false
+        },
+        "B": {
+          "optimistic_Lf_upper": "0.0050204218187000001",
+          "raw_gap_lower": "0.0018716452214457151",
+          "raw_above_old_upper": false
+        },
+        "raw_WR_lower": "1.2394085134242446348",
+        "old_intersection_WR_lower": "0.3104366884779943525",
+        "B_field_odd_Lf_upper": "0.0027739456882000001",
+        "B_field_odd_intersection_WR_lower_perfect_A": "1.0312956709632477339"
+      }
+    },
+    "reverse_relative_entropy": {
+      "0": {
+        "EV2_lower": "0.9999961591219936357",
+        "EV4_lower": "0.9999923182439872714",
+        "fourth_fee_lower": "128.9990090534743580113",
+        "A": {
+          "optimistic_Lf_upper": "0.0022481572521000001",
+          "raw_gap_lower": "130.9967532144662452827",
+          "raw_above_old_upper": true
+        },
+        "B": {
+          "optimistic_Lf_upper": "0.0050204218187000001",
+          "raw_gap_lower": "130.9939809498996452827",
+          "raw_above_old_upper": true
+        },
+        "raw_WR_lower": "31.3116961399200463259",
+        "old_intersection_WR_lower": "0.3104366884779943525",
+        "B_field_odd_Lf_upper": "0.0027739456882000001",
+        "B_field_odd_intersection_WR_lower_perfect_A": "1.4552786090304754692"
+      },
+      "1": {
+        "EV2_lower": "0.0047161606122780153",
+        "EV4_lower": "0.0020896204026518877",
+        "fourth_fee_lower": "0.2695610319420935204",
+        "A": {
+          "optimistic_Lf_upper": "0.0022481572521000001",
+          "raw_gap_lower": "0.2767451959145495512",
+          "raw_above_old_upper": true
+        },
+        "B": {
+          "optimistic_Lf_upper": "0.0050204218187000001",
+          "raw_gap_lower": "0.2739729313479495512",
+          "raw_above_old_upper": true
+        },
+        "raw_WR_lower": "12.8564250760936864374",
+        "old_intersection_WR_lower": "0.3104366884779943525",
+        "B_field_odd_Lf_upper": "0.0027739456882000001",
+        "B_field_odd_intersection_WR_lower_perfect_A": "1.4552786090304754692"
+      },
+      "2": {
+        "EV2_lower": "0.0020934612806582520",
+        "EV4_lower": "0.0007467983448625689",
+        "fourth_fee_lower": "0.0963369864872713929",
+        "A": {
+          "optimistic_Lf_upper": "0.0022481572521000001",
+          "raw_gap_lower": "0.0982757517964878970",
+          "raw_above_old_upper": true
+        },
+        "B": {
+          "optimistic_Lf_upper": "0.0050204218187000001",
+          "raw_gap_lower": "0.0963369864872713929",
+          "raw_above_old_upper": true
+        },
+        "raw_WR_lower": "9.8105627359670815310",
+        "old_intersection_WR_lower": "0.3104366884779943525",
+        "B_field_odd_Lf_upper": "0.0027739456882000001",
+        "B_field_odd_intersection_WR_lower_perfect_A": "1.4552786090304754692"
+      },
+      "4": {
+        "EV2_lower": "0.0007506392228689332",
+        "EV4_lower": "0.0002245897668333893",
+        "fourth_fee_lower": "0.0289720799215072322",
+        "A": {
+          "optimistic_Lf_upper": "0.0022481572521000001",
+          "raw_gap_lower": "0.0289720799215072322",
+          "raw_above_old_upper": true
+        },
+        "B": {
+          "optimistic_Lf_upper": "0.0050204218187000001",
+          "raw_gap_lower": "0.0289720799215072322",
+          "raw_above_old_upper": true
+        },
+        "raw_WR_lower": "6.4562076411972686626",
+        "old_intersection_WR_lower": "0.3104366884779943525",
+        "B_field_odd_Lf_upper": "0.0027739456882000001",
+        "B_field_odd_intersection_WR_lower_perfect_A": "1.4552786090304754692"
+      },
+      "8": {
+        "EV2_lower": "0.0002284306448397536",
+        "EV4_lower": "0.0000568015435417597",
+        "fourth_fee_lower": "0.0073273991168870125",
+        "A": {
+          "optimistic_Lf_upper": "0.0022481572521000001",
+          "raw_gap_lower": "0.0073273991168870125",
+          "raw_above_old_upper": true
+        },
+        "B": {
+          "optimistic_Lf_upper": "0.0050204218187000001",
+          "raw_gap_lower": "0.0073273991168870125",
+          "raw_above_old_upper": true
+        },
+        "raw_WR_lower": "3.2490340526947146344",
+        "old_intersection_WR_lower": "0.3104366884779943525",
+        "B_field_odd_Lf_upper": "0.0027739456882000001",
+        "B_field_odd_intersection_WR_lower_perfect_A": "1.4552786090304754692"
+      }
+    }
+  }
+}

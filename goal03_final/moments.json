@@ -1,0 +1,77 @@
+{
+  "law": "discrete startup, raw odd weights. Bounds, not estimated entries.",
+  "V_16_upper": "60427182.735502399607188074172425",
+  "normalized_power_32_upper": "1751844.25107025163701497393644",
+  "families": {
+    "A": {
+      "degree": 4,
+      "dim": 375,
+      "normalized_2d_moment_upper": {
+        "H055_core": "348.03444382060834048657213",
+        "tv_on_bounded": "4.208721920000000000000001",
+        "readout_tail_L_le_36": "0.000000000052310246565658",
+        "clock_tail": "0.000001560847827673241126",
+        "sum": "352.243167301508478406378913"
+      },
+      "raw_monomial_second_upper": "0.002195142610050792826333",
+      "pure_noise_Gram_lower": "0.000000000000016068880673",
+      "b_abs_upper_per_unit_l1": "0.001570831909877599259148",
+      "mixed_odd_b_is_zero": true,
+      "abs_Gij_upper": "0.002195142610050792826333",
+      "leakage_abs_per_unit_l1_for_x_minus_fixed_f": "0.001570824814250551059052",
+      "directional_b_squared_over_G_upper": "0.001124078626050000000001",
+      "fixed_observable_b": [
+        "0.000007502233937899999999",
+        "0.002496006254566379927004"
+      ],
+      "fixed_observable_second": [
+        "0.000000050070798211650188",
+        "0.005542358940430000000001"
+      ]
+    },
+    "B": {
+      "degree": 3,
+      "dim": 125,
+      "normalized_2d_moment_upper": {
+        "H055_core": "46.508058841897839852720587",
+        "tv_on_bounded": "0.026304512000000000000001",
+        "readout_tail_L_le_36": "0.000000000000324824045772",
+        "clock_tail": "0.000000000000070885460439",
+        "sum": "46.534363353898235562226797"
+      },
+      "raw_monomial_second_upper": "0.005464432835010868529874",
+      "pure_noise_Gram_lower": "0.000000000036654169791838",
+      "b_abs_upper_per_unit_l1": "0.002753001988842080437064",
+      "mixed_odd_b_is_zero": true,
+      "abs_Gij_upper": "0.005464432835010868529874",
+      "leakage_abs_per_unit_l1_for_x_minus_fixed_f": "0.003692659894649782608741",
+      "directional_b_squared_over_G_upper": "0.001386972844100000000001",
+      "fixed_observable_b": [
+        "0.000009015619373299999999",
+        "0.000087132409819275216561"
+      ],
+      "fixed_observable_second": [
+        "0.000000058603449252797295",
+        "0.000005473832363200000001"
+      ]
+    }
+  },
+  "A_odd_CSV": {
+    "l1_upper": "201786.746700844026463342000001",
+    "second": [
+      "0.000006509044745070119532",
+      "89381577.841846978162768656458563"
+    ],
+    "forward_mean": [
+      "-316.973060708074173411203884",
+      "316.973060708074173411203884"
+    ],
+    "normalized_abs_mean_over_rms": "0.033527281817200749625103",
+    "normalized_abs_residual_projection_over_rms": "0.033527130370641624598121"
+  },
+  "B_field_odd_only": {
+    "kappa_upper": "0.000693486422050000000001",
+    "Lf_ceiling": "0.002773945688200000000001",
+    "old_B_upper_even_with_exact_A_WR_floor": "1.455278609030475469294612"
+  }
+}

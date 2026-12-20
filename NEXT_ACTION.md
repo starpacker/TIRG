@@ -1,3 +1,7 @@
+## 2026-12-20 · [Goal 03 Final](GOAL03_FINAL_REPORT.md)
+
+本轮按任务规定停止，不自动切换下一目标。核查可运行 python -B -X utf8 goal03_final/verify.py --full。下方 03R.4 任务为历史快照。保持确认集封存，未获重开。
+
 ## 03R.4 · 11
 
 执行 python -B -X utf8 goal03r4_next/radial_suite.py 与 python -B -X utf8 goal03r4_next/gate_suite.py --first。后续只缺历史位移与交叉即可复核本轮受限支撑，其后还须重算完整 KL 和机制宽度。

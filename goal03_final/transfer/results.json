@@ -1,0 +1,109 @@
+{
+  "units": "nat per five-frame movie",
+  "signed_outer_intervals": {
+    "A": {
+      "I_h_start": [
+        "2.03103100518E-8",
+        "0.002343757453728"
+      ],
+      "I_0_start": [
+        "0",
+        "0.003625176"
+      ],
+      "I_0_ss": [
+        "0",
+        "0.026087"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.002343757453728",
+        "0.0036251556896899482"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.003625176",
+        "0.026087"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.002343757453728",
+        "0.0260869796896899482"
+      ]
+    },
+    "B": {
+      "I_h_start": [
+        "0.0000296983135809245",
+        "0.005742588387861"
+      ],
+      "I_0_start": [
+        "0",
+        "0.083606088"
+      ],
+      "I_0_ss": [
+        "3.75156E-12",
+        "0.026087"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.005742588387861",
+        "0.0835763896864190755"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.08360608799624844",
+        "0.026087"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.00574258838410944",
+        "0.0260573016864190755"
+      ]
+    }
+  },
+  "trial_discrete": {
+    "A": {
+      "I": [
+        "2.03103100518E-8",
+        "0.002343757453728"
+      ],
+      "L_f_min": "2.0310309983139354E-8",
+      "L_f_max": "0.00224815725210",
+      "Q_max": "0.00112407862605",
+      "scale_fraction": "5770949183/4263353031100"
+    },
+    "B": {
+      "I": [
+        "0.0000296983135809245",
+        "0.005742588387861"
+      ],
+      "L_f_min": "0.000029698166582765139055",
+      "L_f_max": "0.00502042181870",
+      "Q_max": "0.00251021090935",
+      "scale_fraction": "90156193733/54738323632"
+    }
+  },
+  "tail": {
+    "scope": "I_h_start only, both arms, true unexpanded path",
+    "cap": 122,
+    "hit_upper": "1.038628E-18",
+    "excess_upper": "3.0497033E-17",
+    "log_tail_upper": "1.7347055E-16",
+    "allowed": "1.8E-16"
+  },
+  "conditional_failure_union": {
+    "discrete": "0.01178939827514",
+    "continuous_start_and_tail_already_in_discrete": "0.000531",
+    "continuous_ss_B_added": "0.00063",
+    "combined": "0.01241939827514"
+  },
+  "conditional_on": "See AUDIT.md. Static events and inherited numerical/selection guards.",
+  "normalized_sha256_text_inputs": {
+    "goal03r4_next/fifth_bounds.json": "28f44be52f37156f865371b5080b11de6f0e4cfca9f1886b3870c26ca9d20d6d",
+    "goal03r3/CERTIFICATE.json": "cd3235c4f303682886f2410ad8e3e14973640aac554c420a2f5b583d4647959e",
+    "goal03r4_next/upper_a/price.json": "20cc08060541aa3708c6397f7f5f2ac53bb3bdc43e8b3c91e5f6cc5f32e3f818",
+    "goal03r4_next/joint_fiber/price.json": "620cafadd7ae7a16cbdd5a9b1c4f4a8ce3a7961242812ccb8de55e10b192fa13",
+    "goal03r4_next/a_dynamic/multi_quote.txt": "cb546645c8628b5ce2a6a203ddbf735b938a29f06c1e14416a52ac5317ba5d75",
+    "goal03r4_next/gauge/static_exact.jsonl": "1eb762d6e0d4811763c737982bfeb85e579a787ab94882b012f3a12879b340b4",
+    "goal03r4_next/gauge/fullgate.jsonl": "fffb3bef0bee742cf40a5baaf4c164f9b2e0916323c36d2177d404ed00176d28",
+    "goal03r4_next/gauge/aligned.jsonl": "55f53176364fe6ea223f47a28152be559dd3663f0663cf7f844163cb051c1a6e",
+    "goal03r4_next/dynamic_review/prefix.tsv": "4391cb12063b9c99bbf6955163d1e8b596a00943480f19e42399cfd56b287850",
+    "goal03r4_next/a_lower/layer/quote_layer.txt": "7a69ec68a4c4fc8bf5505ffa76712d35e4af85853e0a32e48d0e2f9d4022b66b",
+    "goal03r4_next/b_time/price.txt": "d24ae2ee0121d8c66025a9f0326908d5d7144252be21bd17bde246fe9a90d669",
+    "goal03r3/stacked_clock/intervals.txt": "61e8616391c918df8adf6291efec68b81e52c024984d09662a40e8a68426a678",
+    "goal03r3/cold/checked.json": "8485ae19ffb40762a847b59cd464fc02333d450ab15840de2b19cc06355d77aa"
+  }
+}

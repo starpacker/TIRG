@@ -1,0 +1,6 @@
+Preserved historical stdout. Original UTF-16 file stored locally in the WIP backup.
+design, expansion, back, K2, multiplication, cube
+0 2.220446049250313e-16 30.399685346116286 2.289995588259137 36797.14028855557 80.66961693442067 515.6560648555871
+Historical command  python -B -X utf8 goal03r4_next/gate_velocity/test.py
+Failure recorded in the previous session  AssertionError at max(err)<1.e-10
+Not rerun, no FFT values used here.

@@ -1,0 +1,23 @@
+{
+  "kind": "analytic lower bounds, endpoint radius conditional as in fifth_bounds",
+  "trace": 4.167795382223709,
+  "action_mean_upper": 0.15105066666666667,
+  "step_error_upper": 0.005681005847453488,
+  "clean_mode_covariance_eigenvalue_lower": 6e-05,
+  "A_raw_odd_dimension": 186,
+  "A_shift_invariant_odd_dimension": 106,
+  "B_raw_odd_dimension": 62,
+  "B_shift_invariant_odd_dimension": 30,
+  "A_diagonal_min": 1.60688806731924e-14,
+  "A_diagonal_with_third_min": 2.606764322053028e-14,
+  "B_diagonal": 3.6654169791838054e-11,
+  "B_diagonal_with_second": 5.444536857817291e-11,
+  "A_max_raw_weight_even_contamination": 8.045095e-08,
+  "A_pure_noise_variance_lower": 6.509044745148055e-06,
+  "A_odd_variance_lower": 1.0559257957902152e-05,
+  "A_distance_to_nuisance_lower": 0.003070766526432,
+  "radius_squared_for_ball_only": "112406847089/100000000000000",
+  "A_ball_support_lower": 0.000102953989669,
+  "actual_interacting_leakage": null,
+  "actual_interacting_mean": null
+}

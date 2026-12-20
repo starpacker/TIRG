@@ -1,3 +1,7 @@
+## 2026-12-20 · [Goal 03 Final](GOAL03_FINAL_REPORT.md)
+
+三维临界额外慢化和算符混合仍未定。连续稳态 B 有条件正下端，A 没有。指定双记录先验刷新核的多项式证书失败。不重开，Gate D 未通过。
+
 ## 03R.4 · 11
 
 [后窗径向速度](goal03r4_next/tangent_radial/PROOF.md)及[原门源项](goal03r4_next/gate_source/PROOF.md)已复算。该源项条件 RMS≤.002383359，另付 TV .000009790348。启动盒端点仍见 07。
