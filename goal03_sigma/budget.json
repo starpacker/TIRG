@@ -1,0 +1,180 @@
+{
+  "physics": "INCONCLUSIVE",
+  "method": "METHOD FAIL: stationary radial pricing of the first omitted insertion",
+  "gate_D": false,
+  "reopen": false,
+  "confirmation_opened": false,
+  "new_physical_draws": 0,
+  "order": {
+    "retained_global_D": 2,
+    "first_unresolved_D": 3,
+    "raises_per_D_at_most": 2,
+    "time_translates_and_equal_legs_combined": 60,
+    "higher_order_attempts": 0
+  },
+  "calibration": {
+    "formal_second_order_pass": true,
+    "zero_drive": "exact reversible zero",
+    "K00": [
+      "0.0000412937770018880219157",
+      "0.0000412937770018880219158"
+    ],
+    "finite": [
+      "0.0000421031285625703070444",
+      "0.0000421031285625703070445"
+    ],
+    "signed_loss": [
+      "-0.0000008093515606822851288",
+      "-0.0000008093515606822851286"
+    ],
+    "reference_interval_width_upper": "0.00000000000000000000000000443"
+  },
+  "M1_checkpoint": {
+    "units": "expectation divided by h^2 unless marked raw",
+    "K00_inherited_lower": "0.0000054000000000000000000",
+    "signed_loss_center": [
+      "-0.0000008093515606822851288",
+      "-0.0000008093515606822851286"
+    ],
+    "direct_center": [
+      "0.0000421031285625703070444",
+      "0.0000421031285625703070445"
+    ],
+    "analytic_residual_envelope": {
+      "radial_sixth_upper": "499597412.1093750000000000000000000",
+      "weighted_derivative_per_slot": "57813.2722138148571428571428572",
+      "ou_gap_bound": "1.2021662038594512183225528",
+      "physical_remainder_abs_upper": {
+        "before_first": "21520380127945809646013287.962",
+        "near": "63951708451890132819.460",
+        "far": "2982204021072596867.229"
+      },
+      "full_remainder_abs_upper": "21520447061858282608742974.650"
+    },
+    "joint_signed_J_from_inherited_KL": [
+      "-24269230.4549823668499365828070445",
+      "24269230.4548981605928114421929556"
+    ],
+    "finite_O_over_h2_outer_from_inherited_KL": [
+      "-24269230.4549402637213740125000000",
+      "24269230.4549402637213740125000000"
+    ],
+    "truncation": "no omitted term outside the exact three-insertion integral",
+    "static_functional_K00_minus_H00": [
+      "-0.0000358937770018880219158",
+      "246.9599587062229981119780843"
+    ],
+    "static_functional_and_near_propagation_assumed_in_optimistic_test": "zero error as a diagnostic only",
+    "allowed_loss_remainder_optimistic_upper": "0.0000062093515606822851288",
+    "necessary_far_one_sided_bill_proof": {
+      "lag_word": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "weight": "-2/9",
+      "split_product": "-35/72",
+      "rates": [
+        "5987/500",
+        "8961/500",
+        "2387/100"
+      ],
+      "normalized_half_difference": [
+        "0.0001477610252495951227641",
+        "0.0001477610252495951227642"
+      ],
+      "raw_half_difference": [
+        "0.0000000023641764039935219",
+        "0.0000000023641764039935220"
+      ]
+    },
+    "ratio_floor_to_optimistic_loss_budget": "23.7965307336148162514257282",
+    "best_possible_guarantee_ceiling_under_zero_other_bills": "-0.0001415516736889128376354",
+    "best_possible_direct_guarantee_ceiling_under_zero_other_bills": "-0.0001056578966870248157196",
+    "actual_signed_residual_point_value": null,
+    "actual_finite_signal_sign": null,
+    "new_KL_lower": null,
+    "M_upper": "3400",
+    "limited_to": "Independent upper for the far block or symmetric radius for full residual over radial relaxation"
+  },
+  "sampling": {
+    "conditional_static_failure_upper": "0.002736",
+    "new_stochastic_inputs": 0,
+    "inherited_law_risk": {
+      "discrete": "0.01178939827514",
+      "continuous_start_and_tail_already_in_discrete": "0.000531",
+      "continuous_ss_B_added": "0.00063",
+      "combined": "0.01241939827514",
+      "conservative_if_extra_cold_contrast_selected": "0.01304939827514",
+      "fresh_samples": 0,
+      "conditional": true,
+      "exclusions": [
+        "validity of static source, family and inherited guards",
+        "no confirmation inference",
+        "ideal integral and stationary assumptions"
+      ]
+    },
+    "conditional_union_via_addition": "0.0151553982751400000000000"
+  },
+  "numerics": {
+    "new_proof": "fraction arithmetic, exact integer square root, directed decimal endpoints",
+    "additional_floating_allowance_for_new_rational_bounds": 0,
+    "historical_conditions": "static/AUDIT.md",
+    "precheck_float_only": "check/diagnostics.json"
+  },
+  "unchanged_information_and_signed_errors_nat": {
+    "A": {
+      "I_h_start": [
+        "2.03103100518E-8",
+        "0.002343757453728"
+      ],
+      "I_0_start": [
+        "0",
+        "0.003625176"
+      ],
+      "I_0_ss": [
+        "0",
+        "0.026087"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.002343757453728",
+        "0.0036251556896899482"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.003625176",
+        "0.026087"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.002343757453728",
+        "0.0260869796896899482"
+      ]
+    },
+    "B": {
+      "I_h_start": [
+        "0.0000296983135809245",
+        "0.005742588387861"
+      ],
+      "I_0_start": [
+        "0",
+        "0.083606088"
+      ],
+      "I_0_ss": [
+        "3.75156E-12",
+        "0.026087"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.005742588387861",
+        "0.0835763896864190755"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.08360608799624844",
+        "0.026087"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.00574258838410944",
+        "0.0260573016864190755"
+      ]
+    }
+  }
+}

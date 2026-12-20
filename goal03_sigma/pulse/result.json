@@ -1,0 +1,13 @@
+{
+  "scope": "stationary radial relaxation only, not a physical path law",
+  "mean_R": "1013/1200",
+  "triad": "-7/96000",
+  "amplitude_over_sqrt2": "125/6",
+  "last_lag_weight": "-2/9",
+  "branching": "-35/72",
+  "time_volume": "7/576",
+  "propagation_lower": "22613/25000",
+  "normalized_half_difference_lower": "1450926805909/10368000000000000",
+  "normalized_price_strict_lower": "0.00013994",
+  "raw_price_strict_lower": "6997/3125000000000"
+}

@@ -1,3 +1,7 @@
+## 2026-12-21 · [Goal 03.Σ](GOAL03_SIGMA_REPORT.md)
+
+本任务按首个三维检查点停止。可运行 python -B -X utf8 goal03_sigma/verify.py 复核。若另立研究任务，应先说明新增动力学约束如何限制十阶历史相关，或如何保留跨段单侧抵消。下方为历史快照。
+
 ## 2026-12-20 · [Goal 03 Final](GOAL03_FINAL_REPORT.md)
 
 本轮按任务规定停止，不自动切换下一目标。核查可运行 python -B -X utf8 goal03_final/verify.py --full。下方 03R.4 任务为历史快照。保持确认集封存，未获重开。
