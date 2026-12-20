@@ -1,0 +1,82 @@
+{
+  "constants": {
+    "convolution_square": "1135/486",
+    "kappa_change": "729/6160",
+    "far_max": "457606255120587/42930562109375000"
+  },
+  "risk": {
+    "cases": 5940,
+    "rank_and_chernoff_exponent_floor_1e4": [
+      [
+        0,
+        184432
+      ],
+      [
+        3,
+        194127
+      ],
+      [
+        8,
+        187801
+      ],
+      [
+        20,
+        193897
+      ],
+      [
+        64,
+        191623
+      ],
+      [
+        800,
+        389577
+      ],
+      [
+        4000,
+        407480
+      ],
+      [
+        30000,
+        467550
+      ],
+      [
+        80000,
+        226778
+      ]
+    ]
+  },
+  "integrals": {
+    "6": {
+      "Wp": "2381/5000",
+      "integral_ceil_1e13": 116491639872,
+      "tail_ceil_1e25": 1799240,
+      "relative_slack_floor_ppm": 1017
+    },
+    "8": {
+      "Wp": "1883/2500",
+      "integral_ceil_1e13": 1035206115027,
+      "tail_ceil_1e25": 6602328726,
+      "relative_slack_floor_ppm": 588
+    },
+    "10": {
+      "Wp": "5267/5000",
+      "integral_ceil_1e13": 16822165545463,
+      "tail_ceil_1e25": 24992286366546,
+      "relative_slack_floor_ppm": 117
+    },
+    "12": {
+      "Wp": "847/625",
+      "integral_ceil_1e13": 383687372578654,
+      "tail_ceil_1e25": 96284783008588641,
+      "relative_slack_floor_ppm": 145
+    },
+    "14": {
+      "Wp": "3309/2000",
+      "integral_ceil_1e13": 11507238098144954,
+      "tail_ceil_1e25": 375421295138755438809,
+      "relative_slack_floor_ppm": 837
+    }
+  },
+  "ranks_verified": 2970,
+  "auxiliary_columns": "iid Gaussian and upstream absolute errors <=1e-6 assumed"
+}

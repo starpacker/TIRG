@@ -1,0 +1,82 @@
+{
+  "baseline": "66a2947",
+  "gate_D": false,
+  "reopen": false,
+  "physical_new_draws": 0,
+  "confirmation_opened": false,
+  "camera_A_stationary": {
+    "F_abs_upper": "242",
+    "RMS_upper": "1.223",
+    "physical_far_single_Y0_6_abs_upper": "0.00133007591208",
+    "curvature_loss_tail_abs_after_8": "0.000000002838941517441695",
+    "integrated_loss_before_8": null,
+    "signal_sign": null
+  },
+  "camera_B_stationary": {
+    "mean_lower": "0.00000132943691500000000",
+    "M2_upper": "0.00105106923109230809379",
+    "lower_improvement_factor_floor": 896
+  },
+  "sampling": {
+    "ten_family_upper": "0.000091",
+    "B_stationary_joint_upper": "0.000719633",
+    "three_laws_and_ten": "0.01251039827514",
+    "with_curvature": "0.01524639827514",
+    "guards": "iid auxiliary Gaussians, old static and numerical conditions; the tabulated family only"
+  },
+  "physical_laws": {
+    "A": {
+      "I_h_start": [
+        "2.03103100518E-8",
+        "0.002343757453728"
+      ],
+      "I_0_start": [
+        "0",
+        "0.003625176"
+      ],
+      "I_0_ss": [
+        "0",
+        ".021881"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.002343757453728",
+        "0.0036251556896899482"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.003625176",
+        "0.021881"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.002343757453728",
+        "0.0218809796896899482"
+      ]
+    },
+    "B": {
+      "I_h_start": [
+        "0.0000296983135809245",
+        "0.005742588387861"
+      ],
+      "I_0_start": [
+        "0",
+        "0.083606088"
+      ],
+      "I_0_ss": [
+        "0.00000000336305",
+        ".021798"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.005742588387861",
+        "0.0835763896864190755"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.08360608463695",
+        "0.021798"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.005742585024811",
+        "0.0217683016864190755"
+      ]
+    }
+  },
+  "scope": "nats per original film. ss uppers recovered from goal03r4/steady.py. KL endpoints for starts inherited unchanged. No signed A lower."
+}

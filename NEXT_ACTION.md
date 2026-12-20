@@ -1,3 +1,7 @@
+## 2026-12-21 · [三维真实传播与五帧二矩](goal03_dynamic/REPORT.md)
+
+复算 python -B -X utf8 goal03_dynamic/verify.py --full。对真实二形式生成元建立加权能量估计，将回溯主体转为静态余项和试探解。不要分开给纯势项或零模重复分裂付绝对值。
+
 ## 2026-12-21 · [Goal 03.Σ](GOAL03_SIGMA_REPORT.md)
 
 本任务按首个三维检查点停止。可运行 python -B -X utf8 goal03_sigma/verify.py 复核。若另立研究任务，应先说明新增动力学约束如何限制十阶历史相关，或如何保留跨段单侧抵消。下方为历史快照。

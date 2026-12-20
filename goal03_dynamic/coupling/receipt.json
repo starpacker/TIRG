@@ -1,0 +1,29 @@
+{
+  "source": "goal03r21/static.npy",
+  "sha256": "73b9b76ecb342657418d1a127586a0ad92937d76473718a4a3f1c1f9cfb6ecbf",
+  "shape": [
+    163840,
+    19
+  ],
+  "frozen_files": 8,
+  "modules": {
+    "fast": "goal03r16/fast.py",
+    "mixed": "goal03r15/mixed.py",
+    "probe": "goal03r15/probe.py",
+    "matrix": "goal03r14/matrix.py",
+    "hess": "goal03r21/hess.py",
+    "price": "goal03r21/price.py",
+    "force": "goal03r21/force.py",
+    "diss": "goal03r21/diss.py"
+  },
+  "columns_zero_based": {
+    "6": "op(N)",
+    "7..12": "R Z-shift powers 0..5",
+    "13..15": "HS(N) Z-shift powers 0..2",
+    "16..18": "whitened minima M,M+.8I,D+I"
+  },
+  "conditional": "Independent Gaussian input and absolute column errors <=1e-6 required",
+  "no_new_draws": true,
+  "recomputed_samples": 0,
+  "consistency": true
+}
