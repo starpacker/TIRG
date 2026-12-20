@@ -1,0 +1,12 @@
+{
+  "law": "gamma ONLY; one term alone, no bound for physical residual",
+  "monomials_before_average": 17342,
+  "orbits": 10929,
+  "projected_L2_by_uniform_count_lower": {
+    "2": "0.00000188472948442480",
+    "3": "0.00000062592729861584",
+    "4": "0.00000000000000000000"
+  },
+  "combined_L2_lower": "0.00000198594818981077",
+  "outside_two_insertions_L2_lower": "0.00000190823106144568"
+}

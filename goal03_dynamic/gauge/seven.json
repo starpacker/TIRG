@@ -1,0 +1,8 @@
+{
+  "degree": 7,
+  "zero_min": 1,
+  "orbits": 12908,
+  "gamma_only": true,
+  "projected_L2_lower": "0.00000308473777778310",
+  "outside_two_insertions_L2_lower": "0.00000298799957899235"
+}

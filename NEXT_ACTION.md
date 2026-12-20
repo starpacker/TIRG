@@ -1,3 +1,7 @@
+## 2026-12-21 · [三形式消元与真实稳态共同约束](goal03_dynamic/gauge/REPORT.md)
+
+在原一次分裂支撑上解三形式线性系统。把曝光 E、回溯 ι_D H₁ 与 −ι_D δ₀ J 在同一 Wick 词上先相加再估计。检验比较系数和真实余项的差别。
+
 ## 2026-12-21 · [有限曝光的旋度能量与 B 二矩](goal03_dynamic/energy/REPORT.md)
 
 重算 goal03_dynamic/energy/verify.py 后，处理真实余项剩余的多动量插入与静态耦合。保持三律分账，不解封确认集。

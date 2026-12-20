@@ -1,3 +1,7 @@
+## 2026-12-21 · [三形式消元与真实稳态共同约束](goal03_dynamic/gauge/REPORT.md)
+
+共同生成元约束、3564 个新增辅助表秩、完整 2628 个轨道的有符号静态系数、两层三形式消去与支撑外诊断已复算。命令 python -B -X utf8 goal03_dynamic/gauge/verify.py --full。
+
 ## 2026-12-21 · [有限曝光的旋度能量与 B 二矩](goal03_dynamic/energy/REPORT.md)
 
 保留真实流速的非零壳耗散与可见两腿的分位数界。A 用真实漂移加权的二形式估计，把全回溯改为单时刻余项，并用三形式消去一次变化中两个零模分量。复算 python -B -X utf8 goal03_dynamic/energy/verify.py。

@@ -1,0 +1,1857 @@
+{
+ "scope": "single centered far history only, all lags, no chain independence",
+ "reciprocal_denominator": 120,
+ "terms": [
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reciprocal_weights": [
+    30,
+    0,
+    90,
+    0
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00605800512772"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "reciprocal_weights": [
+    26,
+    0,
+    64,
+    30
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.01973443991887"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    2
+   ],
+   "reciprocal_weights": [
+    26,
+    0,
+    51,
+    43
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.02961219345455"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    3
+   ],
+   "reciprocal_weights": [
+    23,
+    0,
+    37,
+    60
+   ],
+   "multiplicity": 20,
+   "abs_moment": "0.02451521269365"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "reciprocal_weights": [
+    19,
+    0,
+    21,
+    80
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.01305445815050"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "reciprocal_weights": [
+    13,
+    0,
+    9,
+    98
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.00553704765264"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    6
+   ],
+   "reciprocal_weights": [
+    13,
+    0,
+    5,
+    102
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00184479315078"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "reciprocal_weights": [
+    24,
+    0,
+    66,
+    30
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00573120922694"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "reciprocal_weights": [
+    20,
+    0,
+    44,
+    56
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.00857201845064"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    2
+   ],
+   "reciprocal_weights": [
+    22,
+    0,
+    38,
+    60
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.01293776810486"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    3
+   ],
+   "reciprocal_weights": [
+    18,
+    0,
+    22,
+    80
+   ],
+   "multiplicity": 20,
+   "abs_moment": "0.01667940961798"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    4
+   ],
+   "reciprocal_weights": [
+    13,
+    0,
+    10,
+    97
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.01143947459091"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    5
+   ],
+   "reciprocal_weights": [
+    13,
+    0,
+    5,
+    102
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.00455952323455"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    6
+   ],
+   "reciprocal_weights": [
+    13,
+    0,
+    0,
+    107
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00076534668058"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reciprocal_weights": [
+    16,
+    43,
+    61,
+    0
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00380562664149"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "reciprocal_weights": [
+    16,
+    32,
+    52,
+    20
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.01486963533877"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    2
+   ],
+   "reciprocal_weights": [
+    14,
+    30,
+    36,
+    40
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.02552787709721"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    3
+   ],
+   "reciprocal_weights": [
+    10,
+    30,
+    20,
+    60
+   ],
+   "multiplicity": 20,
+   "abs_moment": "0.02994900056892"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "reciprocal_weights": [
+    10,
+    30,
+    14,
+    66
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.02740894151636"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "reciprocal_weights": [
+    8,
+    28,
+    9,
+    75
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.01507750150905"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    6
+   ],
+   "reciprocal_weights": [
+    8,
+    20,
+    4,
+    88
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00575173860160"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "reciprocal_weights": [
+    13,
+    30,
+    47,
+    30
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00534952866107"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "reciprocal_weights": [
+    13,
+    30,
+    36,
+    41
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.01024015100518"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    2
+   ],
+   "reciprocal_weights": [
+    10,
+    30,
+    20,
+    60
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.01794419649355"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    3
+   ],
+   "reciprocal_weights": [
+    11,
+    30,
+    19,
+    60
+   ],
+   "multiplicity": 20,
+   "abs_moment": "0.03015242419926"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    4
+   ],
+   "reciprocal_weights": [
+    8,
+    28,
+    9,
+    75
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.03278184241913"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    5
+   ],
+   "reciprocal_weights": [
+    8,
+    20,
+    4,
+    88
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.01469143833348"
+  },
+  {
+   "early_displacement": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    6
+   ],
+   "reciprocal_weights": [
+    8,
+    20,
+    0,
+    92
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00301964747015"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reciprocal_weights": [
+    17,
+    30,
+    73,
+    0
+   ],
+   "multiplicity": 2,
+   "abs_moment": "0.00476178283544"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "reciprocal_weights": [
+    15,
+    30,
+    55,
+    20
+   ],
+   "multiplicity": 12,
+   "abs_moment": "0.01741369820165"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    2
+   ],
+   "reciprocal_weights": [
+    13,
+    30,
+    37,
+    40
+   ],
+   "multiplicity": 30,
+   "abs_moment": "0.02931839700696"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    3
+   ],
+   "reciprocal_weights": [
+    9,
+    30,
+    21,
+    60
+   ],
+   "multiplicity": 40,
+   "abs_moment": "0.03340230376432"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "reciprocal_weights": [
+    9,
+    20,
+    14,
+    77
+   ],
+   "multiplicity": 30,
+   "abs_moment": "0.02974469763352"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "reciprocal_weights": [
+    9,
+    20,
+    9,
+    82
+   ],
+   "multiplicity": 12,
+   "abs_moment": "0.01582532893990"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    6
+   ],
+   "reciprocal_weights": [
+    7,
+    20,
+    4,
+    89
+   ],
+   "multiplicity": 2,
+   "abs_moment": "0.00551670295537"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "reciprocal_weights": [
+    12,
+    30,
+    48,
+    30
+   ],
+   "multiplicity": 2,
+   "abs_moment": "0.00612364595785"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "reciprocal_weights": [
+    12,
+    30,
+    36,
+    42
+   ],
+   "multiplicity": 12,
+   "abs_moment": "0.01166021872213"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    2
+   ],
+   "reciprocal_weights": [
+    9,
+    29,
+    22,
+    60
+   ],
+   "multiplicity": 30,
+   "abs_moment": "0.01983226364996"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    3
+   ],
+   "reciprocal_weights": [
+    10,
+    30,
+    20,
+    60
+   ],
+   "multiplicity": 40,
+   "abs_moment": "0.03400480310841"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    4
+   ],
+   "reciprocal_weights": [
+    9,
+    20,
+    10,
+    81
+   ],
+   "multiplicity": 30,
+   "abs_moment": "0.03366695172140"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    5
+   ],
+   "reciprocal_weights": [
+    7,
+    20,
+    4,
+    89
+   ],
+   "multiplicity": 12,
+   "abs_moment": "0.01406961157251"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    6
+   ],
+   "reciprocal_weights": [
+    7,
+    20,
+    0,
+    93
+   ],
+   "multiplicity": 2,
+   "abs_moment": "0.00289246892755"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reciprocal_weights": [
+    7,
+    60,
+    53,
+    0
+   ],
+   "multiplicity": 2,
+   "abs_moment": "0.00230000801379"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "reciprocal_weights": [
+    6,
+    58,
+    36,
+    20
+   ],
+   "multiplicity": 12,
+   "abs_moment": "0.01078403750176"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    2
+   ],
+   "reciprocal_weights": [
+    5,
+    49,
+    26,
+    40
+   ],
+   "multiplicity": 30,
+   "abs_moment": "0.02663187779875"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    3
+   ],
+   "reciprocal_weights": [
+    5,
+    40,
+    19,
+    56
+   ],
+   "multiplicity": 40,
+   "abs_moment": "0.04072901092510"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "reciprocal_weights": [
+    5,
+    40,
+    14,
+    61
+   ],
+   "multiplicity": 30,
+   "abs_moment": "0.03729784982864"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "reciprocal_weights": [
+    4,
+    40,
+    8,
+    68
+   ],
+   "multiplicity": 12,
+   "abs_moment": "0.02323370885476"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    6
+   ],
+   "reciprocal_weights": [
+    4,
+    40,
+    4,
+    72
+   ],
+   "multiplicity": 2,
+   "abs_moment": "0.00960098877273"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "reciprocal_weights": [
+    5,
+    57,
+    37,
+    21
+   ],
+   "multiplicity": 2,
+   "abs_moment": "0.00528400770924"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "reciprocal_weights": [
+    5,
+    48,
+    27,
+    40
+   ],
+   "multiplicity": 12,
+   "abs_moment": "0.01146583837824"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    2
+   ],
+   "reciprocal_weights": [
+    4,
+    40,
+    18,
+    58
+   ],
+   "multiplicity": 30,
+   "abs_moment": "0.02558666875443"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    3
+   ],
+   "reciprocal_weights": [
+    5,
+    40,
+    15,
+    60
+   ],
+   "multiplicity": 40,
+   "abs_moment": "0.03967343362930"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    4
+   ],
+   "reciprocal_weights": [
+    5,
+    44,
+    11,
+    60
+   ],
+   "multiplicity": 30,
+   "abs_moment": "0.03835527701136"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    5
+   ],
+   "reciprocal_weights": [
+    5,
+    49,
+    6,
+    60
+   ],
+   "multiplicity": 12,
+   "abs_moment": "0.02442318067030"
+  },
+  {
+   "early_displacement": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    6
+   ],
+   "reciprocal_weights": [
+    4,
+    40,
+    0,
+    76
+   ],
+   "multiplicity": 2,
+   "abs_moment": "0.00576385966060"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reciprocal_weights": [
+    7,
+    60,
+    53,
+    0
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00170046846156"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "reciprocal_weights": [
+    5,
+    60,
+    35,
+    20
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.00813699419144"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    2
+   ],
+   "reciprocal_weights": [
+    5,
+    50,
+    25,
+    40
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.02187999164444"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    3
+   ],
+   "reciprocal_weights": [
+    5,
+    40,
+    19,
+    56
+   ],
+   "multiplicity": 20,
+   "abs_moment": "0.03349764194428"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "reciprocal_weights": [
+    5,
+    40,
+    14,
+    61
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.03067567786384"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "reciprocal_weights": [
+    4,
+    40,
+    8,
+    68
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.01910860201554"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    6
+   ],
+   "reciprocal_weights": [
+    4,
+    40,
+    4,
+    72
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00789634898848"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "reciprocal_weights": [
+    5,
+    60,
+    35,
+    20
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00402828543866"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "reciprocal_weights": [
+    5,
+    48,
+    27,
+    40
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.00945599505148"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    2
+   ],
+   "reciprocal_weights": [
+    4,
+    40,
+    18,
+    58
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.02104379775043"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    3
+   ],
+   "reciprocal_weights": [
+    5,
+    40,
+    15,
+    60
+   ],
+   "multiplicity": 20,
+   "abs_moment": "0.03262948066326"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    4
+   ],
+   "reciprocal_weights": [
+    5,
+    44,
+    11,
+    60
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.03169412610748"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    5
+   ],
+   "reciprocal_weights": [
+    5,
+    50,
+    5,
+    60
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.02008191832136"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    6
+   ],
+   "reciprocal_weights": [
+    4,
+    40,
+    0,
+    76
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00474049584663"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reciprocal_weights": [
+    0,
+    82,
+    38,
+    0
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00101147090951"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    40,
+    20
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.00534274169903"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    2
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    24,
+    36
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.01324169353622"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    3
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    16,
+    44
+   ],
+   "multiplicity": 20,
+   "abs_moment": "0.02186017948280"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    12,
+    48
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.02469551301940"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    7,
+    53
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.01803060751400"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    0,
+    0,
+    0,
+    6
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    3,
+    57
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00878184060817"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    37,
+    23
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00254170025393"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    20,
+    40
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.00628032485931"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    2
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    15,
+    45
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.02040066185792"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    3
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    12,
+    48
+   ],
+   "multiplicity": 20,
+   "abs_moment": "0.03018900451000"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    4
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    7,
+    53
+   ],
+   "multiplicity": 15,
+   "abs_moment": "0.02835992674243"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    5
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    3,
+    57
+   ],
+   "multiplicity": 6,
+   "abs_moment": "0.01541669262832"
+  },
+  {
+   "early_displacement": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "late_displacement": [
+    1,
+    0,
+    0,
+    6
+   ],
+   "reciprocal_weights": [
+    0,
+    60,
+    0,
+    60
+   ],
+   "multiplicity": 1,
+   "abs_moment": "0.00369182405640"
+  }
+ ],
+ "absolute_moment": "1.40338707838227",
+ "area_price": "0.00006825519805",
+ "one_channel": "0.00009578846297"
+}

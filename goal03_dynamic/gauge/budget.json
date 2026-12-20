@@ -1,0 +1,80 @@
+{
+  "scope": "same fixed active continuous stationary law and five frames",
+  "camera_KL_nats": {
+    "A": {
+      "I_h_start": [
+        "2.03103100518E-8",
+        "0.002343757453728"
+      ],
+      "I_0_start": [
+        "0",
+        "0.003625176"
+      ],
+      "I_0_ss": [
+        "0",
+        ".021881"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.002343757453728",
+        "0.0036251556896899482"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.003625176",
+        "0.021881"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.002343757453728",
+        "0.0218809796896899482"
+      ]
+    },
+    "B": {
+      "I_h_start": [
+        "0.0000296983135809245",
+        "0.005742588387861"
+      ],
+      "I_0_start": [
+        "0",
+        "0.083606088"
+      ],
+      "I_0_ss": [
+        "2.22073E-8",
+        ".021798"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.005742588387861",
+        "0.0835763896864190755"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.0836060657927",
+        "0.021798"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.005742566180561",
+        "0.0217683016864190755"
+      ]
+    }
+  },
+  "joint_failure_upper": "0.0153007182751400000000",
+  "history_one_channel": "0.00008911352761700214691",
+  "trial_without_new_gauge": {
+    "other_orders_abs_upper": "0.0000079329517058705500",
+    "true_mu_P": [
+      "-0.0000088661922050677750",
+      "0.0000113180416861224780"
+    ],
+    "before_dynamic_lower": "-0.0000049840040386983687"
+  },
+  "trial_after_new_gauge": {
+    "true_mu_Pprime": [
+      "0.00000123311799255164",
+      "0.00000133754867782997"
+    ],
+    "before_dynamic_lower": "0.00000511530615892104",
+    "sufficient_physical_remainder_L2_strict": "0.00000400258697881146",
+    "comparator_second_order_L2_lower_only": "0.0000041706198858853771",
+    "physical_remainder": null,
+    "physical_sign": null
+  },
+  "phase03_reopen": false,
+  "gate_D": false
+}
