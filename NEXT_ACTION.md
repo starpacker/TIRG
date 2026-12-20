@@ -1,3 +1,7 @@
+## 2026-12-21 · [有限曝光的旋度能量与 B 二矩](goal03_dynamic/energy/REPORT.md)
+
+重算 goal03_dynamic/energy/verify.py 后，处理真实余项剩余的多动量插入与静态耦合。保持三律分账，不解封确认集。
+
 ## 2026-12-21 · [三维真实传播与五帧二矩](goal03_dynamic/REPORT.md)
 
 复算 python -B -X utf8 goal03_dynamic/verify.py --full。对真实二形式生成元建立加权能量估计，将回溯主体转为静态余项和试探解。不要分开给纯势项或零模重复分裂付绝对值。

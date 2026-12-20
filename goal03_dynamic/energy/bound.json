@@ -1,0 +1,23 @@
+{
+  "eta": "3/10",
+  "weight": "1317/50000",
+  "min_pair_dissipation": "253009/50000",
+  "radial_third_upper": "275.506124418233439278",
+  "weighted_radial_mean_upper": "5.406819996861220557",
+  "max_curl_shell_weight": "0.997929672602080673",
+  "weighted_curl_dual_upper": "2.061043478918799801",
+  "uniform_L2_price": "0.916229288955286504",
+  "price_for_min_pair_energy": {
+    "9": "0.916229288955286504",
+    "27": "0.490444186173168890",
+    "54": "0.340865455817334887",
+    "63": "0.314818436889027200",
+    "90": "0.262260495274572742",
+    "162": "0.194611188435859270"
+  },
+  "illustrative_L2_sufficient_if_static_term_zero": "0.000005893721217051738",
+  "illustrative_D_inverse_norm_if_static_term_zero": "0.000002620032063968286",
+  "delta_B_zero_lag_multiplier": "-18/25",
+  "actual_finite_lag_residual_L2": null,
+  "actual_A_sign": null
+}
