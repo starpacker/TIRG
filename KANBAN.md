@@ -1,3 +1,7 @@
+## 2026-12-22 · [稳态隐场比较与解析配分界](goal03_dynamic/density_stationary_lsi/PROOF.md)
+
+已得比较势、分量曲率、加权 Fisher 与参考配分。下一步是把条件熵与多模漂移的条件协方差联系起来。
+
 ## 2026-12-22 · [固定号下的 B 通道和可见提议方向](goal03_dynamic/density_mh_label/PROOF.md)
 
 已验 B 固定号、U,V,W 及真实提议分向代价。静态检验尚未完成，不用其试算数替代总体界。

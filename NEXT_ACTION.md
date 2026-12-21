@@ -1,3 +1,7 @@
+## 2026-12-22 · [稳态隐场比较与解析配分界](goal03_dynamic/density_stationary_lsi/PROOF.md)
+
+用共享六个可见坐标、独立隐藏坐标的静态积分扣掉不可预测部分。同时按真实生成元核对高幅矩尾。
+
 ## 2026-12-22 · [固定号下的 B 通道和可见提议方向](goal03_dynamic/density_mh_label/PROOF.md)
 
 按 density_mh_gate/FREEZE.md 收取两个静态检验的全部支出，再调用 density_mh_prepmodes/cost.py 和固定号恢复程序。

@@ -1,3 +1,7 @@
+## 2026-12-22 · [稳态隐场比较与解析配分界](goal03_dynamic/density_stationary_lsi/PROOF.md)
+
+独立复核反例、各半径稳定项、三次势和 [适应配分](goal03_dynamic/density_stationary_weight/PROOF.md)。原势加半径 5 稳定项后中心配分≤1.034563。与三次势为两个不同参考律。复算 [Fisher 筛查](goal03_dynamic/density_fisher_loss/SCREEN.md) 四个方向投影。
+
 ## 2026-12-22 · [固定号下的 B 通道和可见提议方向](goal03_dynamic/density_mh_label/PROOF.md)
 
 逐项复算 T4 上尾与 B 见证二矩。另给出 [创新注入](goal03_dynamic/density_mh_inject/signed/PROOF.md)、[双窗反推](goal03_dynamic/density_mh_prepcheck/PROOF.md)、[分方向代价](goal03_dynamic/density_mh_prepmodes/PROOF.md) 的有理数接口，待与已冻结独立静态检验合并。

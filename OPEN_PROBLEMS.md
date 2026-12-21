@@ -1,3 +1,7 @@
+## 2026-12-22 · [稳态隐场比较与解析配分界](goal03_dynamic/density_stationary_lsi/PROOF.md)
+
+高次漂移在大幅场不受小 KL 单独控制。需要单独控制可见记录和稳态改变所致的尾损失。
+
 ## 2026-12-22 · [固定号下的 B 通道和可见提议方向](goal03_dynamic/density_mh_label/PROOF.md)
 
 真正的时偶号信息下端、相机历史残项及稳态和步长偏差仍开。

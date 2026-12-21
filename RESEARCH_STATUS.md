@@ -1,3 +1,7 @@
+## 2026-12-22 · [稳态隐场比较与解析配分界](goal03_dynamic/density_stationary_lsi/PROOF.md)
+
+真实三维连续稳态到保留三次 Wick 势的辅助律 KL≤.000247240 nat，控制平均隐场条件熵。未改原生成元，未把该值当作电影的 KL。
+
 ## 2026-12-22 · [固定号下的 B 通道和可见提议方向](goal03_dynamic/density_mh_label/PROOF.md)
 
 原离散启动盒 B 的条件区间收至 [3.04297170368e−5, .005694900852] nat。沿用 FIFTH 的 A 端得 W_R≤22.119951。未重开。
