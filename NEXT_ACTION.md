@@ -1,3 +1,7 @@
+## 2026-12-22 · [隐藏流再分解与有限帧距 B](goal03_dynamic/density_hodge_product/REPORT.md)
+
+用真实正反半群对 D 和 D−2U 作 OU 展开，在同刻合并漂移差并以方向后验支付多余的传播。留出 2P 与粗余速的导数费用。
+
 ## 2026-12-22 · [含噪相机的稳态局部概率流分离](goal03_dynamic/density_hidden_stein/REPORT.md)
 
 对实际 .004 原读数计算 B 三角测试与 A 隐藏传播的上下端。用第二次 Hodge 分解和有符号 Wick 收缩缩小未知余速，另检验创新条件协方差的矩阵界。

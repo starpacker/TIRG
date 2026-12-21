@@ -1,3 +1,7 @@
+## 2026-12-22 · [隐藏流再分解与有限帧距 B](goal03_dynamic/density_hodge_product/REPORT.md)
+
+完成 B 有限帧距配对、密度能量复核、二次 Hodge 余速球和正反历史重计。推进 A 三模 .004 反向响应上端及跨时刻抵消。
+
 ## 2026-12-22 · [含噪相机的稳态局部概率流分离](goal03_dynamic/density_hidden_stein/REPORT.md)
 
 完成含噪瞬时流的严格分离和连续稳态五帧上界更新。推进有限 .004 中心差预测、二次 Hodge 剩余及条件历史矩阵。确认保持封存。
