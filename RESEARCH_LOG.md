@@ -1,3 +1,7 @@
+## 2026-12-22 · [稳态非线性尾与隐场复制的预先冻结](goal03_dynamic/density_steady_tail/PROOF.md)
+
+对后验尾的两种有理半轴覆盖作独立复算。另已核实 [三次势配分](goal03_dynamic/density_steady_chi/PROOF.md) 与 [漂移及得分](goal03_dynamic/density_replica_check/REVIEW.md)，[冻结](goal03_dynamic/density_replica/PLAN.md) 隐场复制积分。
+
 ## 2026-12-22 · [稳态隐场比较与解析配分界](goal03_dynamic/density_stationary_lsi/PROOF.md)
 
 独立复核反例、各半径稳定项、三次势和 [适应配分](goal03_dynamic/density_stationary_weight/PROOF.md)。原势加半径 5 稳定项后中心配分≤1.034563。与三次势为两个不同参考律。复算 [Fisher 筛查](goal03_dynamic/density_fisher_loss/SCREEN.md) 四个方向投影。

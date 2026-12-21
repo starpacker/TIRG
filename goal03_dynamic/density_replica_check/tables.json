@@ -1,0 +1,16 @@
+[
+ {
+  "table_sha256": "34e2f1e6c4bdbcd531a95603c4ab9cda6c5a8e7975ac5c23fc91df456f6b7c51",
+  "triples": 620,
+  "pairs": 117,
+  "center_times_1e15": 1773199067948092,
+  "true_center_times_1e15": 2782836379948092
+ },
+ {
+  "table_sha256": "5ea77fbe9568280d9a3eacd6ce0f056440e78136a66278bcd1bfc0ed21033ebd",
+  "triples": 620,
+  "pairs": 114,
+  "center_times_1e15": 1773199067948092,
+  "true_center_times_1e15": 2782836379948092
+ }
+]

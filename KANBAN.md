@@ -1,3 +1,7 @@
+## 2026-12-22 · [稳态非线性尾与隐场复制的预先冻结](goal03_dynamic/density_steady_tail/PROOF.md)
+
+已验同刻后验尾、三次势二矩、白化变化量及辅助点运算保护。复制检验待执行。
+
 ## 2026-12-22 · [稳态隐场比较与解析配分界](goal03_dynamic/density_stationary_lsi/PROOF.md)
 
 已得比较势、分量曲率、加权 Fisher 与参考配分。下一步是把条件熵与多模漂移的条件协方差联系起来。

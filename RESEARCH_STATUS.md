@@ -1,3 +1,7 @@
+## 2026-12-22 · [稳态非线性尾与隐场复制的预先冻结](goal03_dynamic/density_steady_tail/PROOF.md)
+
+连续稳态相机 A、B 的五帧方向 KL 条件上端分别降至 .000089488356、.000170023001 nat。A 上端仍高于 B 下端。未重开。
+
 ## 2026-12-22 · [稳态隐场比较与解析配分界](goal03_dynamic/density_stationary_lsi/PROOF.md)
 
 真实三维连续稳态到保留三次 Wick 势的辅助律 KL≤.000247240 nat，控制平均隐场条件熵。未改原生成元，未把该值当作电影的 KL。

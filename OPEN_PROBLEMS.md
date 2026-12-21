@@ -1,3 +1,7 @@
+## 2026-12-22 · [稳态非线性尾与隐场复制的预先冻结](goal03_dynamic/density_steady_tail/PROOF.md)
+
+需要验证真实稳态漂移的高幅部分、条件协方差扣减及余速转移的联合精度。
+
 ## 2026-12-22 · [稳态隐场比较与解析配分界](goal03_dynamic/density_stationary_lsi/PROOF.md)
 
 高次漂移在大幅场不受小 KL 单独控制。需要单独控制可见记录和稳态改变所致的尾损失。

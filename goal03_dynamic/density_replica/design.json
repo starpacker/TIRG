@@ -1,0 +1,14 @@
+{
+ "loss.py": "5edf2ace17da45bb3198456e4ec862d7010393c071c640d74c26ac5c9b89fbaa",
+ "group.c": "8b78f30a00ae87fae5c66a9a2c5146d898fafb2e9a1eeae2df850daa19323a98",
+ "core.py": "7c1e9984d8f6e6ca3516c2d3a9fd4d8d7e7812bdc1e810ad25921ae7afbc9d55",
+ "pilot.py": "f9fddb302019eccd69d6aa83e9cd251c6d9763baa3e5ebfbc4a95bcb2eea9976",
+ "field.c": "27c918bb19f571dfb968810ac6eacee2a5e1d7a1f2b20155aff83dabe74d0834",
+ "../density_steady_exc/jet.h": "f9f1fc06f074608cb0a5f282d74630dfca83e2394e91901278ace653252668af",
+ "../density_mh_gate/space.h": "aa6b7340890f7a7edbe21c8df63ec39fcebec5fd91e9f287ebb3992e33c800f7",
+ "../density_mh_gate/space.py": "ce9bf2b8c0cf99e69a92397ca8a698a4ca1d4c86a44dc033f2930879d42ee2f0",
+ "../density_stationary_lsi/bins.json": "ccd3e3c129c2bd24ad35048420258a4b598f22b5209c502293fd27b5bb82566e",
+ "PLAN.md": "85348597e29e39ce9123e3adfe49df1c06a18c9acdb25636cd7eba0b791272a4",
+ "0": "34e2f1e6c4bdbcd531a95603c4ab9cda6c5a8e7975ac5c23fc91df456f6b7c51",
+ "1": "5ea77fbe9568280d9a3eacd6ce0f056440e78136a66278bcd1bfc0ed21033ebd"
+}

@@ -1,3 +1,7 @@
+## 2026-12-22 · [稳态非线性尾与隐场复制的预先冻结](goal03_dynamic/density_steady_tail/PROOF.md)
+
+执行 density_replica/loss.py run，独立积分均匀模，使用真实生成元的零均值修正与可见记录的互信息合并。
+
 ## 2026-12-22 · [稳态隐场比较与解析配分界](goal03_dynamic/density_stationary_lsi/PROOF.md)
 
 用共享六个可见坐标、独立隐藏坐标的静态积分扣掉不可预测部分。同时按真实生成元核对高幅矩尾。
