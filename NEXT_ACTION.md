@@ -1,3 +1,7 @@
+## 2026-12-21 · [反演对称实验的判错上界与独立重启成本](goal03_dynamic/detect/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/detect/verify.py。以真实切向流的指数混合界控制保留窗口联合律与乘积律的相对熵，另外计算初始化误差。
+
 ## 2026-12-21 · [同向鞅分解与可见流有符号壳权](goal03_dynamic/joint/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/joint/verify.py --full。沿 090、091、164、166 的固定盒界，使用真实静态端点计算重复成本。保持不同初始律的区别。
