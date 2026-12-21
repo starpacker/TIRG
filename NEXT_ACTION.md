@@ -1,3 +1,7 @@
+## 2026-12-21 · [保持原漂移的正定比较扩散](goal03_dynamic/stein/REPORT.md)
+
+读取 stein/PROOF.md 与 applied.json。将零模条件化的谱矩和位移方向约束全部在同一新耦合内回代。逐项保留已定价与未定价的物理误差。
+
 ## 2026-12-21 · [六零模全额回代和真实大场耗散](goal03_dynamic/tail/REPORT.md)
 
 复算 python -B -X utf8 goal03_dynamic/tail/verify.py --full。继续从有限盒的高斯双散度和正定协方差入手，分开计算辅助漂移与噪声价格。
