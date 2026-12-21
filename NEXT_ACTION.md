@@ -1,3 +1,7 @@
+## 2026-12-21 · [两端重分配与有符号双传播](goal03_dynamic/collapse/REPORT.md)
+
+复算 python -B -X utf8 goal03_dynamic/collapse/verify.py --full。用有旋度的显式高斯参考流近似隐藏反馈，以真实余流矩支付不匹配，另在传播式中保留同一稳态得分。
+
 ## 2026-12-21 · [分时三腿与加权真实漂移](goal03_dynamic/orbit_new/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/orbit_new/verify.py --full。将 84 行按早晚时距再合并，量化共同端点及中途插入的实际成本。

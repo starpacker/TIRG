@@ -1,0 +1,13 @@
+{
+  "moment_entries": 60,
+  "distinct_even": 648,
+  "max_power_V2": 28,
+  "marked_masks": 192,
+  "triangle_matrix_entries": 17100,
+  "endpoint_matrix_entries": 189,
+  "reassigned_rows": 45,
+  "reproduced": [
+    "moments.json",
+    "transport.json"
+  ]
+}
