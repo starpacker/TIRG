@@ -1,3 +1,7 @@
+## 2026-12-22 · [连续稳态 A 在原五帧距下的条件正界](goal03_dynamic/density_stationary/REPORT.md)
+
+python -B -X utf8 goal03_dynamic/density_stationary/verify.py。继续对条件定号作独立概念复核。研究基于可见前缀的两律混合与滤波方差上界，分离当前相机投影、隐藏历史和非线性 KL 尾项。
+
 ## 2026-12-22 · [连续时间的有符号证书](goal03_dynamic/density_time_guard/PROOF.md)
 
 复算 density_time_guard/verify.py --algebra 与 density_interp_three/audit.py。下一步对双早槽第三力列逐频率回代，核对六阶回落压缩和大 Gram 累加，与其余支路按三壳合并。

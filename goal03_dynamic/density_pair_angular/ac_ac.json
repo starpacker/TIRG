@@ -1,0 +1,29 @@
+{
+ "words": "4d73093962b676c68aabcf22cad7e7afd9b0b524b0eae1f69897aeb81fdf20ec",
+ "D": "ece29f010a3ef3e5fd5af07e961f81c5eb7a7f348728c4128a7f745d9c499ea6",
+ "L": "447268e8a26fc4f62e55120348b50ac5ac613b9cb2dbf154248fbbc6d4f36e83",
+ "rows": 493587,
+ "rank": 10,
+ "raw": "eeeefbdcd9ee6ea81598ce730a9768066e6963e86b856000a3db79ab694aa7f3",
+ "X": "d3f3faa33a6d2d2b71cf355ebab590e286d911ab5dd4bbf9e24374be1d6d648a",
+ "peak": 0.023199843076846575,
+ "G": "ad4f2354575cd1d886aa8c2fdba0446451c5aa7fc407f52b81783e37818a4ac5",
+ "mark": {
+  "24": {
+   "M": "fa7a4e97a7f17b043d5bf7db2f7077bfda5932619210ae4a3d135d9c949ffcdb",
+   "tilted": "f993201cdc9a35bbf782d015d48fac48780e08c7e78a9db5a3b8e76699d5c713"
+  },
+  "34": {
+   "M": "9abb1aef509b4b10e252e9b7fd35b2f2b2ba25cf95c51a241dcbe81e1d59de06",
+   "tilted": "36a72b5d588fa5a753e5e27bc3e1ee781a403ecd94fb307ce05fdda8f9169412"
+  },
+  "88": {
+   "M": "667a6152137de87658aef8a606c4c8a2fcdfbb733650fc71c97c13dd9b645f7a",
+   "tilted": "5d6195a1b741300e5f33e3cdde8887b5f803d16a1e4c42a2a61dbc23db12d8aa"
+  },
+  "98": {
+   "M": "e1ba2d3d7ef38614ae9ec3796ade0d46f52ddf20986b55b568741d4a4b9f911a",
+   "tilted": "ee74e9fef2db4bbcc39547a3007ed4feba108b34cd9fb56b429145a01255b320"
+  }
+ }
+}
