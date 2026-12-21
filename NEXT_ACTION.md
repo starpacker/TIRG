@@ -1,3 +1,7 @@
+## 2026-12-21 · [六零模全额回代和真实大场耗散](goal03_dynamic/tail/REPORT.md)
+
+复算 python -B -X utf8 goal03_dynamic/tail/verify.py --full。继续从有限盒的高斯双散度和正定协方差入手，分开计算辅助漂移与噪声价格。
+
 ## 2026-12-21 · [全部六零模时间权与反向生成元](goal03_dynamic/six/REPORT.md)
 
 从真实零模漂移推导单变量测试函数，结合加权速度分部约束六零模相关。按 six/kernel.json 的 84 组回代，保留所有未控制项。复算 python -B -X utf8 goal03_dynamic/six/verify.py。
