@@ -1,3 +1,7 @@
+## 2026-12-21 · [六次、七次及返回低阶的统一费用](goal03_dynamic/density_second/REPORT.md)
+
+完成七次及第二六次低阶反馈和升阶。剩余八至十次需按新试探重算。
+
 ## 2026-12-21 · [固定观测下的联合低阶均值](goal03_dynamic/density_reprice/REPORT.md)
 
 合并首次消元的 11591 个低阶项，保留升阶和历史末端。

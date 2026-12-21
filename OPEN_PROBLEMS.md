@@ -1,3 +1,7 @@
+## 2026-12-21 · [六次、七次及返回低阶的统一费用](goal03_dynamic/density_second/REPORT.md)
+
+能否通过共用六个保留模，在可用内存内迭代全部八次反馈？
+
 ## 2026-12-21 · [固定观测下的联合低阶均值](goal03_dynamic/density_reprice/REPORT.md)
 
 新增七次试探与第二六次试探如何在同一稳态上计价？

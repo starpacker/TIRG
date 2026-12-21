@@ -1,3 +1,7 @@
+## 2026-12-21 · [六次、七次及返回低阶的统一费用](goal03_dynamic/density_second/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/density_second/verify.py --full。用两轮六次和七次试探合成八次源，不能再加旧回落或常数。
+
 ## 2026-12-21 · [固定观测下的联合低阶均值](goal03_dynamic/density_reprice/REPORT.md)
 
 用 python -B -X utf8 goal03_dynamic/density_reprice/verify.py --full 重验低阶共用部分。保持这组控制固定，下一步处理新增回落。

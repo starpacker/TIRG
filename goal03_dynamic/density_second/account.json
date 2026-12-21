@@ -1,0 +1,18 @@
+{
+ "unit": "1e-6",
+ "center_lo": "-0.080144204419583538",
+ "low": "0.000000000000311562",
+ "six": "0.016052109617747286",
+ "seven": "0.026623706221448826",
+ "fee": "0.387003449134891106",
+ "lower": {
+  "359": "3.750087822104270018",
+  "72": "6.261699032961820728",
+  "135": "4.766478463973956058",
+  "151": "4.366735452957659578"
+ },
+ "unpriced": "static octets, nonets, decets after v6,v7,w6 and histories with fewer than five uniform slots",
+ "full_sign": null,
+ "reopen": false,
+ "gate_D": false
+}
