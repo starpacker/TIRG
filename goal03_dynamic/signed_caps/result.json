@@ -1,0 +1,23 @@
+{
+ "units": "E[O_Sigma]/h^2 on the single 3D continuous stationary box",
+ "baseline_risk_including_comparisons": "0.01603135127514",
+ "supplemented_risk_including_comparisons": "0.01876699727514000000000",
+ "seven_lower": "-0.0000065563449811517874258",
+ "combined_partial_lower": {
+  "original": "0.0000000219075788658498242",
+  "72": "0.0000025335187897234005342",
+  "135": "0.0000010382982207355358642",
+  "151": "0.0000006385552097192393842"
+ },
+ "all_nonconstant_orbits_paid": 19,
+ "unpaid": [
+  "T_h outside the constant and 19 nonconstant projections",
+  "J_dyn except J6"
+ ],
+ "full_sign": null,
+ "movie_table": "goal03_dynamic/b_support/latest.json",
+ "new_physical_draws": 0,
+ "confirmation": false,
+ "reopen": false,
+ "gate_D": false
+}

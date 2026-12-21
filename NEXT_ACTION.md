@@ -1,3 +1,7 @@
+## 2026-12-21 · [A 的 19 个投影与六零模历史合计仍为正](goal03_dynamic/signed_caps/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/signed_caps/verify.py --full。若联合重新估七项与更多投影，从 partial_lower 起算，避免重复扣七项。
+
 ## 2026-12-21 · [中点耗散与原曲率的联合尾界](goal03_dynamic/gram_tail/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/gram_tail/verify.py。用合并后的曲率保留系数，避免把 T0 重复加回。
