@@ -1,3 +1,7 @@
+## 2026-12-21 · [保留零谐波的耗散与高阶矩](goal03_dynamic/tilted/REPORT.md)
+
+由乘积场零谐波恢复真实大振幅耗散。比较矩阵按均匀模条件化，二次核配对分环和链。加入 137 条联合角度约束及 24 组逆向力检验，全部 344 项用真实双端方程重算。python -B -X utf8 goal03_dynamic/tilted/replay.py --full 通过。另有最早场腿同时移动的分部界。
+
 ## 2026-12-21 · [共同静态边界上的晚端伴随约束](goal03_dynamic/late/REPORT.md)
 
 将晚端 M_i 和早端 M 通过共同的 M(0) 合并。真实切流跨模项由 Jacobian 单列和真实时距计价。升阶同价对照 2.483677e−5。独立核对 36 个价格和四个总项，python -B -X utf8 goal03_dynamic/late/verify.py --full。

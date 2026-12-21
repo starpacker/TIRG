@@ -1,0 +1,14 @@
+{
+ "fixed_zero_checks": [
+  -7,
+  -2,
+  0,
+  1,
+  3,
+  9
+ ],
+ "paired_coefficients": 61,
+ "diagram_identities": 105,
+ "angular_cells": 2048,
+ "decimal_bounds": 30
+}
