@@ -1,3 +1,7 @@
+## 2026-12-21 · [原六零模十阶传播族已有局部余量](goal03_dynamic/free_mean/REPORT.md)
+
+通过中点场平移保留真实耗散，重算 114 条矩支撑线。按时距合并共同质量及 211 个全部或部分转移的双传播面。原辅助积分统计量的分数幂反演提高曲率下端，同一单侧事件不另增风险。复算用 python -B -X utf8 goal03_dynamic/free_mean/replay.py --full。
+
 ## 2026-12-21 · [可见投影损失与同一标记力的方向约束](goal03_dynamic/diagonal_force/REPORT.md)
 
 标记力的 36,270 个交叉项在同一个角测度上估计，15 个带权力平方均改善。复算 192 个反向得分锥、344 个核和连续投影控制，python -B -X utf8 goal03_dynamic/diagonal_force/verify.py --full 通过。

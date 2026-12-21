@@ -1,0 +1,19 @@
+{
+ "scope": "3D stationary continuous A, one development box, h=.004",
+ "normalization": "E[O_Sigma]/h^2",
+ "K00_lower": "0.000009290008610435203709",
+ "signed_loss_upper": "-0.0000008093515606822851286",
+ "six_zero_dynamic_upper": "0.000008370761561622730000",
+ "K00_minus_six_lower": "0.000000919247048812473709",
+ "partial_lower": "0.000000919247048812473709",
+ "previous_K00_partial_lower": "-0.000000886530057787742300",
+ "unpriced": "J_stat + H_h - K00 + J_dyn_except_six",
+ "remaining_lower": null,
+ "full_sign": null,
+ "KL_A_lower": "0",
+ "conditional_failure_including_comparisons": "0.01540271827514",
+ "new_physical_draws": 0,
+ "confirmation": false,
+ "gate_D": false,
+ "reopen": false
+}

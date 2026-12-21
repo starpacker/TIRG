@@ -1,3 +1,7 @@
+## 2026-12-21 · [原六零模十阶传播族已有局部余量](goal03_dynamic/free_mean/REPORT.md)
+
+复算 free_mean/replay.py --full。固定现有分组，对准备段按同一 OU Poisson 算子压缩，另验五零模反向传播及共同同刻边界。若重分组，逐项标明交集。
+
 ## 2026-12-21 · [可见投影损失与同一标记力的方向约束](goal03_dynamic/diagonal_force/REPORT.md)
 
 对同一时距联立早晚端的 M 矩，保留指数在 Bernstein 基上的积分。利用中点场加常数不改变主动项检查耗散中的可回收部分。
