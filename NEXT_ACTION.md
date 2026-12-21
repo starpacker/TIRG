@@ -1,3 +1,7 @@
+## 2026-12-21 · [真实得分方程与双漂移交叉项](goal03_dynamic/score_apply/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/score_apply/verify.py --full。在真稳态倒序过程加入隐藏位移，以同旋度显式流驱动，按投影算成本及大场尾。
+
 ## 2026-12-21 · [两端重分配与有符号双传播](goal03_dynamic/collapse/REPORT.md)
 
 复算 python -B -X utf8 goal03_dynamic/collapse/verify.py --full。用有旋度的显式高斯参考流近似隐藏反馈，以真实余流矩支付不匹配，另在传播式中保留同一稳态得分。
