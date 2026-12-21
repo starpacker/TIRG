@@ -1,0 +1,14 @@
+{
+ "gram": {
+  "cubic_orbits": 53,
+  "quartic_orbits": 781,
+  "pivots": 522,
+  "traces": 122
+ },
+ "form": {
+  "B": "89.073975390287083",
+  "controls": 1500,
+  "principal_minors": 135,
+  "half_lines": 2
+ }
+}

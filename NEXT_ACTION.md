@@ -1,3 +1,7 @@
+## 2026-12-21 · [用真实稳态消去低频残差](goal03_dynamic/density_negative/REPORT.md)
+
+用 density_common 试验公共列与两次完全缩并。分析零和可分与不可分的高阶 Wick 词，接入 density_mark 四均匀槽标记。复算入口为 density_negative/verify.py --full。
+
 ## 2026-12-21 · [完整同刻支撑和四均匀槽端点](goal03_dynamic/density_top/REPORT.md)
 
 检验公共列实际可达的残差、按原始零和子集重排收缩、按真实稳态谱消元复算五次层和相同传播末端。
