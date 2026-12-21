@@ -1,3 +1,7 @@
+## 2026-12-21 · [九组功率在同一个真实稳态下的约束](goal03_dynamic/zero_bridge/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/zero_bridge/verify.py --full。按同一非重叠分解推进剩余项，不重复加高斯中心。
+
 ## 2026-12-21 · [稳态准备的八次约化和三套传播检验](goal03_dynamic/static_bridge/REPORT.md)
 
 沿 T_h 的零模条件投影，用一维 Stein 恒等式消去可解部分。B 的五帧传播回到原两组静态支撑和正反鞅联合约束。保持 A/B 既定读出并分账。

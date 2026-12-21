@@ -1,3 +1,7 @@
+## 2026-12-21 · [九组功率在同一个真实稳态下的约束](goal03_dynamic/zero_bridge/REPORT.md)
+
+用得分平方与共同乘子消去横向总功率。五零模按二次场重组，114 组合复原 2784 条历史与 110639 项。zero_bridge/verify.py --full 通过。
+
 ## 2026-12-21 · [稳态准备的八次约化和三套传播检验](goal03_dynamic/static_bridge/REPORT.md)
 
 按真实 L 的平稳条件提取同刻多项式，独立复算 19 个投影与 18 个正主元。五零模准备与边界合并使系数总变差下降超过 29.8 倍。中帧全响应有符号误差上端 2.404335。复算用 python -B -X utf8 goal03_dynamic/static_bridge/verify.py --full。

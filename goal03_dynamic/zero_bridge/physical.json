@@ -1,0 +1,36 @@
+{
+ "number_of_nonconstant_orbits_paid": 12,
+ "shells": {
+  "pair003": 6,
+  "pair122": 24,
+  "pair022": 12,
+  "pair112": 24,
+  "pair012": 24,
+  "pair002": 6,
+  "pair111": 8,
+  "pair011": 12,
+  "pair001": 6
+ },
+ "price_per_direction": {
+  "pair001": "0.00000004574405292642211",
+  "pair002": "0.00000000231212546139910",
+  "pair003": "0.00000000085076384160548",
+  "pair011": "0.00000000732337024850992",
+  "pair012": "0.00000000915563232578407",
+  "pair022": "0.00000000105998274254487",
+  "pair111": "0.00000000254492791839491",
+  "pair112": "0.00000000164929372749834",
+  "pair122": "0.00000000107750293157044"
+ },
+ "multiplier": "0.00000139915921650568916",
+ "excess_gaussian_power": "0.00011753977644918688730",
+ "velocity_price": "0.00000002664798142227292",
+ "zero_coordinate_debit": "0.00000023195733902290059",
+ "Y_and_powers_lower": "0.00000055058178337558673",
+ "curvature_fraction_retained": "0.98291372773257066572216",
+ "physical_partial_lower": "0.00000131109721570340170",
+ "unpaid": "T_h outside the 12 nonconstant orbits and constant, plus dynamic terms other than J6",
+ "full_sign": null,
+ "gate_D": false,
+ "reopen": false
+}
