@@ -1,3 +1,7 @@
+## 2026-12-21 · [可见投影损失与同一标记力的方向约束](goal03_dynamic/diagonal_force/REPORT.md)
+
+标记力的 36,270 个交叉项在同一个角测度上估计，15 个带权力平方均改善。复算 192 个反向得分锥、344 个核和连续投影控制，python -B -X utf8 goal03_dynamic/diagonal_force/verify.py --full 通过。
+
 ## 2026-12-21 · [保留零谐波的耗散与高阶矩](goal03_dynamic/tilted/REPORT.md)
 
 由乘积场零谐波恢复真实大振幅耗散。比较矩阵按均匀模条件化，二次核配对分环和链。加入 137 条联合角度约束及 24 组逆向力检验，全部 344 项用真实双端方程重算。python -B -X utf8 goal03_dynamic/tilted/replay.py --full 通过。另有最早场腿同时移动的分部界。
