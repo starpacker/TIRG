@@ -1,0 +1,23 @@
+{
+ "6": {
+  "words": 9,
+  "calls": 27,
+  "rows": 1788,
+  "updates": 5631,
+  "max_error_ratio": "0.936000000000000000"
+ },
+ "7": {
+  "words": 11,
+  "calls": 33,
+  "rows": 5892,
+  "updates": 22857,
+  "max_error_ratio": "0.916618993697283366"
+ },
+ "8": {
+  "words": 11,
+  "calls": 33,
+  "rows": 114,
+  "updates": 852,
+  "max_error_ratio": "0.577110800029735516"
+ }
+}

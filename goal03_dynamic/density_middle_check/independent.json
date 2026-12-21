@@ -1,0 +1,33 @@
+{
+ "native": {
+  "6": {
+   "words": 5,
+   "calls": 15,
+   "coeffs": 2079,
+   "max_radius": 237684487594,
+   "max_ratio": "0.775386684599865502"
+  },
+  "7": {
+   "words": 7,
+   "calls": 21,
+   "coeffs": 111,
+   "max_radius": 277298568883,
+   "max_ratio": "0.513050301540893975"
+  },
+  "8": {
+   "words": 7,
+   "calls": 21,
+   "coeffs": 105,
+   "max_radius": 2218388550616,
+   "max_ratio": "0.483776084776312625"
+  }
+ },
+ "artifact": {
+  "rows": 164771,
+  "updates": 94465044,
+  "rms": "85.182818445096491221",
+  "negative": "7.021981703114610868",
+  "distinct_spectra": 1353,
+  "max_radius": 4765293
+ }
+}

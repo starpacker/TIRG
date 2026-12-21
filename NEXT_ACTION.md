@@ -1,3 +1,7 @@
+## 2026-12-21 · [第六阶真实反馈与所有跨阶项](goal03_dynamic/density_self/REPORT.md)
+
+按 density_self/verify.py --full 重建。继续复核 density_seven 的第七阶源、求解七次反馈，并将返回项接到低阶联合定价。
+
 ## 2026-12-21 · [高次回落、共同方向限制与四均匀槽标记](goal03_dynamic/density_common/REPORT.md)
 
 按 density_middle 的 6,7,8 到 6 的单独通道核验，再用 density_self 消去六次自反馈，核对回落和升阶费用。

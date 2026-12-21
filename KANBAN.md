@@ -1,3 +1,7 @@
+## 2026-12-21 · [第六阶真实反馈与所有跨阶项](goal03_dynamic/density_self/REPORT.md)
+
+完成第六阶全空间求解、二至五次带符号反馈与逆范控制，公开整数向量及残差。继续七次和剩余上行通道。
+
 ## 2026-12-21 · [高次回落、共同方向限制与四均匀槽标记](goal03_dynamic/density_common/REPORT.md)
 
 完成高次回落与共同方向的严格限制。完整重算 density_drop 和 density_mark。继续对六次和七次自反馈求解。
