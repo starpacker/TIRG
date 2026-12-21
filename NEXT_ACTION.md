@@ -1,3 +1,7 @@
+## 2026-12-22 · [历史的正频率修正与 MH 接受门](goal03_dynamic/density_hist_extend/REPORT.md)
+
+重放 density_hist_extend/replay.py。延伸联合能量分配，利用高频剩余支集与有限阶伴随源的分离，同时独立核验两侧动态。
+
 ## 2026-12-22 · [相位高阶回代与历史合账](goal03_dynamic/density_hist_combine/REPORT.md)
 
 运行 density_lag_sparse/replay.py 与 density_hist_combine/compose.py，下一步将原双积分拆成同刻接触和真实运动，独立定价后只替换一次。
