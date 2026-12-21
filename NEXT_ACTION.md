@@ -1,3 +1,7 @@
+## 2026-12-21 · [同向鞅分解与可见流有符号壳权](goal03_dynamic/joint/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/joint/verify.py --full。沿 090、091、164、166 的固定盒界，使用真实静态端点计算重复成本。保持不同初始律的区别。
+
 ## 2026-12-21 · [隐藏二次流约束真实五帧方向 KL](goal03_dynamic/feedback/REPORT.md)
 
 先运行 python -B -X utf8 goal03_dynamic/feedback/verify.py --full。以壳权有符号多项式继续约束可见流，另查同耦合下的低阶下端和高阶历史。
