@@ -1,0 +1,160 @@
+{
+ "law": "H(.55), original T4 sources, fixed sign per history, mixed sign at film level",
+ "units": "bound in nat = min(1e-6*constant_micro + beta_squared*physical_beta^2) + K*Tstar",
+ "X": "1340674796216e-12",
+ "C": "700729499703e-12",
+ "K": "1469046885552e-12",
+ "rows": [
+  {
+   "anchor_tenths_of_milli": 180,
+   "constant_micro": "169215821840032e-12",
+   "beta_squared": "882860992338e-12",
+   "test_22_5_micro": "616164199210897e-12",
+   "pre_static_micro": [
+    "272973254831e-12",
+    "2130059505526e-12"
+   ],
+   "post_static_micro": [
+    "172878134216e-12",
+    "4221022819429e-12"
+   ],
+   "sources_micro": "139450309764883e-12"
+  },
+  {
+   "anchor_tenths_of_milli": 190,
+   "constant_micro": "172283385070313e-12",
+   "beta_squared": "873032006942e-12",
+   "test_22_5_micro": "614255838584598e-12",
+   "pre_static_micro": [
+    "284726900687e-12",
+    "1950409711510e-12"
+   ],
+   "post_static_micro": [
+    "157964678014e-12",
+    "4409788068756e-12"
+   ],
+   "sources_micro": "142523108578778e-12"
+  },
+  {
+   "anchor_tenths_of_milli": 200,
+   "constant_micro": "175273623834987e-12",
+   "beta_squared": "864372422045e-12",
+   "test_22_5_micro": "612862162495227e-12",
+   "pre_static_micro": [
+    "292450949797e-12",
+    "1946285969235e-12"
+   ],
+   "post_static_micro": [
+    "164614325410e-12",
+    "4406211095412e-12"
+   ],
+   "sources_micro": "145541154221486e-12"
+  },
+  {
+   "anchor_tenths_of_milli": 210,
+   "constant_micro": "178463134413906e-12",
+   "beta_squared": "856145068581e-12",
+   "test_22_5_micro": "611886575382634e-12",
+   "pre_static_micro": [
+    "299343360789e-12",
+    "2066959098265e-12"
+   ],
+   "post_static_micro": [
+    "168957739956e-12",
+    "4821591841376e-12"
+   ],
+   "sources_micro": "148229635128236e-12"
+  },
+  {
+   "anchor_tenths_of_milli": 220,
+   "constant_micro": "181583146966833e-12",
+   "beta_squared": "848811204546e-12",
+   "test_22_5_micro": "611293819267953e-12",
+   "pre_static_micro": [
+    "317907979199e-12",
+    "2963374907075e-12"
+   ],
+   "post_static_micro": [
+    "203461119381e-12",
+    "5033185181076e-12"
+   ],
+   "sources_micro": "150335566514984e-12"
+  },
+  {
+   "anchor_tenths_of_milli": 225,
+   "constant_micro": "183107825886718e-12",
+   "beta_squared": "845392879712e-12",
+   "test_22_5_micro": "611087971240458e-12",
+   "pre_static_micro": [
+    "321788368931e-12",
+    "2881731582995e-12"
+   ],
+   "post_static_micro": [
+    "208264802538e-12",
+    "5152804900493e-12"
+   ],
+   "sources_micro": "151821437757330e-12"
+  },
+  {
+   "anchor_tenths_of_milli": 230,
+   "constant_micro": "184651133561078e-12",
+   "beta_squared": "842111970594e-12",
+   "test_22_5_micro": "610970318674100e-12",
+   "pre_static_micro": [
+    "326417018433e-12",
+    "2803323110974e-12"
+   ],
+   "post_static_micro": [
+    "222021739962e-12",
+    "5288435957316e-12"
+   ],
+   "sources_micro": "153296880707526e-12"
+  },
+  {
+   "anchor_tenths_of_milli": 240,
+   "constant_micro": "187745260685579e-12",
+   "beta_squared": "835970344825e-12",
+   "test_22_5_micro": "610955247752902e-12",
+   "pre_static_micro": [
+    "334305707871e-12",
+    "2657691876233e-12"
+   ],
+   "post_static_micro": [
+    "231053130219e-12",
+    "5570815478756e-12"
+   ],
+   "sources_micro": "156252000704435e-12"
+  },
+  {
+   "anchor_tenths_of_milli": 250,
+   "constant_micro": "190826267748265e-12",
+   "beta_squared": "830316906485e-12",
+   "test_22_5_micro": "611174201656268e-12",
+   "pre_static_micro": [
+    "356632651273e-12",
+    "2524015473617e-12"
+   ],
+   "post_static_micro": [
+    "223276902845e-12",
+    "5842030482130e-12"
+   ],
+   "sources_micro": "159195182616054e-12"
+  },
+  {
+   "anchor_tenths_of_milli": 260,
+   "constant_micro": "193916063936235e-12",
+   "beta_squared": "825128872065e-12",
+   "test_22_5_micro": "611637555418800e-12",
+   "pre_static_micro": [
+    "342654644426e-12",
+    "2404102710463e-12"
+   ],
+   "post_static_micro": [
+    "178789363472e-12",
+    "6154561210341e-12"
+   ],
+   "sources_micro": "162163666058134e-12"
+  }
+ ],
+ "omitted": "truth TV, signed trial switch and inherited exceptions, restricted support conversion, label costs"
+}

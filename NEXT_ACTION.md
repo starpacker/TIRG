@@ -1,3 +1,7 @@
+## 2026-12-22 · [固定号下的 B 通道和可见提议方向](goal03_dynamic/density_mh_label/PROOF.md)
+
+按 density_mh_gate/FREEZE.md 收取两个静态检验的全部支出，再调用 density_mh_prepmodes/cost.py 和固定号恢复程序。
+
 ## 2026-12-22 · [有符号制备核与真实拒绝分数的全场控制](goal03_dynamic/density_mh_signed/PROOF.md)
 
 运行 density_mh_gate/static_test.py 的冻结标记和矩阵测试。若中断，用同一 --work 重启，核对锁与每块原始列。按全回执反解两列风险。

@@ -1,0 +1,27 @@
+{
+  "B_drive_information_upper": "0.000683096980563183",
+  "B_lower": "0.0000304297170368346914",
+  "B_upper": "0.005694900851436510",
+  "B_mean_lower": "0.0000090610243124291346",
+  "B_second": "0.0000053962104138964976",
+  "W_upper": "22.119950909369679389",
+  "terms": {
+    "group12": {
+      "combined": "0.005789037445605246",
+      "net_gate": "0.001376642336579911",
+      "reference": "0.000000305902320502",
+      "initial": "0.000613023721404591",
+      "all_steps": "0.000098548210993099",
+      "gate": "0.000319604576896828"
+    },
+    "single_TV_cost": "0.0000000001310798343080"
+  },
+  "symmetry_relaxation": {
+    "label_information": "0.000480576989682028",
+    "product": "0.005766923876184345",
+    "KL_over_label": "4.000641056876430213"
+  },
+  "inherited_failure_union": "0.01178939827514",
+  "added_failure_allowance": "0",
+  "confirmation_opened": false
+}

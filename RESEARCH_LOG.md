@@ -1,3 +1,7 @@
+## 2026-12-22 · [固定号下的 B 通道和可见提议方向](goal03_dynamic/density_mh_label/PROOF.md)
+
+逐项复算 T4 上尾与 B 见证二矩。另给出 [创新注入](goal03_dynamic/density_mh_inject/signed/PROOF.md)、[双窗反推](goal03_dynamic/density_mh_prepcheck/PROOF.md)、[分方向代价](goal03_dynamic/density_mh_prepmodes/PROOF.md) 的有理数接口，待与已冻结独立静态检验合并。
+
 ## 2026-12-22 · [有符号制备核与真实拒绝分数的全场控制](goal03_dynamic/density_mh_signed/PROOF.md)
 
 有理四态全 32 词核对和区间上端通过。[真实继承分数的全场界](goal03_dynamic/density_mh_rareaudit/PROOF.md) 给 WA^(6/5)<9.426，另见 [真实门的独立装配和舍入](goal03_dynamic/density_mh_gateaudit/REVIEW.md)。
