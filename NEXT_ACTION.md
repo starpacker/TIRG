@@ -1,3 +1,7 @@
+## 2026-12-21 · [高均匀模历史与四次同刻层](goal03_dynamic/density_peak/REPORT.md)
+
+执行 density_overlap 原始同刻源和历史末端联合生成元求解，核对五次层。并行处理反向流与密度梯度以及四均匀槽的可达图。
+
 ## 2026-12-21 · [十阶五个均匀槽的分段传播](goal03_dynamic/density_five/REPORT.md)
 
 用 density_eight 和 density_nine 构造相同标签，在 density_peak 做联合 Gram 与四次层合账。
