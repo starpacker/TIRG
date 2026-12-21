@@ -1,3 +1,7 @@
+## 2026-12-21 · [九、十阶有符号全量交叉](goal03_dynamic/density_signed/REPORT.md)
+
+比较公共槽输出的频率分布和真实 7959 列约束交叉，再定价伴随残差。保留不足五个普通均匀槽的历史缺口。
+
 ## 2026-12-21 · [完整同刻项与多次返流后的联合预算](goal03_dynamic/density_budget/REPORT.md)
 
 python -B -X utf8 goal03_dynamic/density_budget/verify.py --full 重建跨阶分支。使用 signed7、signed8 和共享槽压缩核，对照未取绝对值的全量负范。
