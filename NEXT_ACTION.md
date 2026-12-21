@@ -1,3 +1,7 @@
+## 2026-12-21 · [从主动项提取可精确积分的二次力](goal03_dynamic/density_compensate/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/density_compensate/verify.py。联合 C=35 补偿、非负谱逆和保留总质量的约束。
+
 ## 2026-12-21 · [八次全轨道反馈与十次升阶的严格反推](goal03_dynamic/density_oct/REPORT.md)
 
 从仓库根运行 python -B -X utf8 goal03_dynamic/density_oct/verify.py --full。后续取 candidate8_3 与原源有向合并，重算九十次价格及回传校正。

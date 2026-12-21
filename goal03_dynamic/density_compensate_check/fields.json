@@ -1,0 +1,21 @@
+{
+ "shape": {
+  "positive": 522,
+  "zero_leg_count": 122,
+  "min_pivot_1e12": 10046177,
+  "bins": 829,
+  "cubic_orbits": 53,
+  "quartic_orbits": 781
+ },
+ "energy": {
+  "cells": 280,
+  "controls": 1400,
+  "shells": 9,
+  "min_margin_1e20": 186,
+  "direct_square_margin_1e20": 1194819276816009,
+  "disc_1e15": 426969944209815,
+  "I": "117.702598569027441",
+  "b": "43.278024329371240",
+  "eta": "5058483/8000000"
+ }
+}

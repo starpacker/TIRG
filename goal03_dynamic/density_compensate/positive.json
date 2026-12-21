@@ -1,0 +1,9 @@
+{
+ "C": 35,
+ "representatives": 39,
+ "momentum_bins": 829,
+ "positive_pivots": 522,
+ "zero_leg_coeffs": 122,
+ "triples": 1177,
+ "quartets": 25490
+}
