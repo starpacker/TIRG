@@ -1,0 +1,23 @@
+﻿{
+ "unit": "1e-6",
+ "orbits": 234894,
+ "upper_test_scope": "fixed lower coefficients and frozen control space only",
+ "rows": {
+  "reference": {
+   "center": "-0.48396490484320195924294",
+   "sobolev": "0.39948479118965060240666",
+   "partial": "99427/12500",
+   "success_if_ZI_below": "349.67403786395679256981673",
+   "optimum_at_fixed_midpoint_below": "349.67403823614970410000001",
+   "min_pivot": "0.00000005939755898031468"
+  },
+  "current": {
+   "center": "-0.48565397951654206303392",
+   "sobolev": "0.39940042436829215212206",
+   "partial": "227246594271879699/25000000000000000",
+   "success_if_ZI_below": "464.09291461547564122453579",
+   "optimum_at_fixed_midpoint_below": "464.09291504430208127761001",
+   "min_pivot": "0.00000006840669345324494"
+  }
+ }
+}

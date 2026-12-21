@@ -1,3 +1,7 @@
+## 2026-12-21 · [全场密度梯度上界与 782 个稳态校正](goal03_dynamic/density_gauge/REPORT.md)
+
+两套有理程序检查 1200 个系数与无穷尾。增加 680 列、重配 782 列后，2,153,784 个非常数轨道的负一阶范数上端 .145564626。完整复算见 python -B -X utf8 goal03_dynamic/density_gauge/verify.py --full。
+
 ## 2026-12-21 · [以真实稳态方程限制低频密度偏差](goal03_dynamic/spectral_gap/REPORT.md)
 
 用 876 个真实方程证明带负号的逆算子 Gram 矩阵正定。逐速率独立核对 542496096 个有序组合，复算两组截点和主动三次项的 522 个正主元。运行 python -B -X utf8 goal03_dynamic/spectral_gap/verify.py --full。

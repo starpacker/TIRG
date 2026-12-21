@@ -1,0 +1,16 @@
+﻿{
+ "first": {
+  "cap": "72793377265144853/500000000000000",
+  "principal_minors": 135,
+  "cells": 90,
+  "coefficients": 450,
+  "tails": 2
+ },
+ "main": {
+  "cap": "31898609808232759/250000000000000",
+  "principal_minors": 135,
+  "cells": 240,
+  "coefficients": 1200,
+  "tails": 2
+ }
+}

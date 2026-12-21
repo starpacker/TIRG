@@ -1,0 +1,53 @@
+{
+ "checked": {
+  "ZI_strict_below": "1481.50165873342773786",
+  "sigma_strict_below": "3.14726593580422510",
+  "spectral": {
+   "90": {
+    "C": "1011/1000",
+    "I_strict_below": "84.79227762225717832",
+    "direct_L2_I_strict_below": "81.65633747615211236"
+   },
+   "109": {
+    "C": "1013/1000",
+    "I_strict_below": "101.43965579901191543",
+    "direct_L2_I_strict_below": "98.87490729865136598"
+   }
+  },
+  "energy_bounded": false
+ },
+ "extended": {
+  "ZI_strict_below": "1998.49012855692647286",
+  "sigma_strict_below": "3.68213805744352489",
+  "spectral": {
+   "90": {
+    "C": "1011/1000",
+    "I_strict_below": "86.08079546290985771",
+    "direct_L2_I_strict_below": "83.74988866799174826"
+   },
+   "109": {
+    "C": "1013/1000",
+    "I_strict_below": "103.29303792612452977",
+    "direct_L2_I_strict_below": "101.41544628040053707"
+   }
+  },
+  "energy_bounded": false
+ },
+ "refitted": {
+  "ZI_strict_below": "3491.06385221541652578",
+  "sigma_strict_below": "4.14493364345229304",
+  "spectral": {
+   "90": {
+    "C": "1011/1000",
+    "I_strict_below": "87.71385346567717478",
+    "direct_L2_I_strict_below": "84.99518024378752961"
+   },
+   "109": {
+    "C": "1013/1000",
+    "I_strict_below": "105.65819325608894849",
+    "direct_L2_I_strict_below": "102.92661629825571663"
+   }
+  },
+  "energy_bounded": false
+ }
+}

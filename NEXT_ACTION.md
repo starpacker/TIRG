@@ -1,3 +1,7 @@
+## 2026-12-21 · [全场密度梯度上界与 782 个稳态校正](goal03_dynamic/density_gauge/REPORT.md)
+
+在 density_band 复算截点 133 的有符号矩阵。用 density_factor 重建整数残差，先检验正定性，再与 I 上端联立。
+
 ## 2026-12-21 · [以真实稳态方程限制低频密度偏差](goal03_dynamic/spectral_gap/REPORT.md)
 
 用 density_flow 与 density_select 逐轨道合并梯度价格，核对 density_gauge 的全场证书，联合复核真实能量与所需条件。

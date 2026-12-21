@@ -1,0 +1,20 @@
+{
+ "sigma_ceiling": "8842266293/5000000000",
+ "required_product_below": "4.13",
+ "field": {
+  "field_y0": "-509/200",
+  "shell72": "179/200",
+  "mass": "643573/40000",
+  "quartic": "658685053621/1600000000",
+  "F_lower": "6.6078545639082580"
+ },
+ "small_slope_max": "11/50",
+ "test_slack_lower": "0.0288082248657278",
+ "necessary_form_k_lower": "2.3395975606389993",
+ "small_slope_product_lower": "4.6878760475693470",
+ "unclipped_product_lower": "4.2516386351634253",
+ "general_cap_min": "8/5",
+ "general_cap_product_lower": "4.2916286802674704",
+ "arbitrary_weighted_directional_test_excluded": false,
+ "physical_sign": null
+}
