@@ -1,0 +1,33 @@
+{
+ "7": {
+  "first_pair_count": 1004586,
+  "by_last": {
+   "3": {
+    "B": 298,
+    "words": 278455,
+    "rates": 3867
+   },
+   "2": {
+    "B": 7863,
+    "words": 268349,
+    "rates": 59907
+   }
+  },
+  "total_B": 8161,
+  "total_candidates": 546804,
+  "total_rates": 63774
+ },
+ "8": {
+  "first_pair_count": 14405363,
+  "by_last": {
+   "3": {
+    "B": 7863,
+    "words": 7204782,
+    "rates": 101345
+   }
+  },
+  "total_B": 7863,
+  "total_candidates": 7204782,
+  "total_rates": 101345
+ }
+}

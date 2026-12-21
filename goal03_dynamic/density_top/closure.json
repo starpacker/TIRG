@@ -1,0 +1,67 @@
+{
+ "degrees": {
+  "1": {
+   "all": 1,
+   "previous": 0,
+   "zero": 0
+  },
+  "2": {
+   "all": 10,
+   "previous": 0,
+   "zero": 0
+  },
+  "3": {
+   "all": 41,
+   "previous": 1,
+   "zero": 13
+  },
+  "4": {
+   "all": 653,
+   "previous": 2,
+   "zero": 129
+  },
+  "5": {
+   "all": 4716,
+   "previous": 2,
+   "zero": 6029
+  },
+  "6": {
+   "all": 79289,
+   "previous": 5,
+   "zero": 86677
+  },
+  "7": {
+   "all": 133945,
+   "previous": 1,
+   "zero": 2227243
+  },
+  "8": {
+   "all": 1840096,
+   "previous": 70,
+   "zero": 29302132
+  }
+ },
+ "nonconstant": 2058751,
+ "nonconstant_zero": 31622223,
+ "controls": {
+  "5": {
+   "stems": 298,
+   "columns": 70,
+   "derivative_multiplicity": {
+    "1": 247,
+    "2": 50,
+    "3": 1
+   }
+  },
+  "6": {
+   "stems": 7863,
+   "columns": 1512,
+   "derivative_multiplicity": {
+    "1": 6693,
+    "2": 1137,
+    "3": 27,
+    "4": 6
+   }
+  }
+ }
+}

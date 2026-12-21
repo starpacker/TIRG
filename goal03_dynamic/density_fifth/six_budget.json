@@ -1,0 +1,82 @@
+{
+ "burnside": {
+  "0": {
+   "raw": 1,
+   "orbits": 1,
+   "with_zeros": 1,
+   "all_targets": 1
+  },
+  "1": {
+   "raw": 0,
+   "orbits": 0,
+   "with_zeros": 1,
+   "all_targets": 1
+  },
+  "2": {
+   "raw": 61,
+   "orbits": 9,
+   "with_zeros": 10,
+   "all_targets": 62
+  },
+  "3": {
+   "raw": 1116,
+   "orbits": 44,
+   "with_zeros": 54,
+   "all_targets": 1178
+  },
+  "4": {
+   "raw": 24313,
+   "orbits": 728,
+   "with_zeros": 782,
+   "all_targets": 25491
+  },
+  "5": {
+   "raw": 442418,
+   "orbits": 9963,
+   "with_zeros": 10745,
+   "all_targets": 467909
+  },
+  "6": {
+   "raw": 7181689,
+   "orbits": 155221,
+   "with_zeros": 165966,
+   "all_targets": 7649598
+  },
+  "7": {
+   "raw": 104382730,
+   "orbits": 2195222,
+   "with_zeros": 2361188,
+   "all_targets": 112032328
+  },
+  "8": {
+   "raw": 1375670796,
+   "orbits": 28781040,
+   "with_zeros": 31142228,
+   "all_targets": 1487703124
+  }
+ },
+ "six": {
+  "rows": {
+   "1": {
+    "keys": 7863,
+    "productive": 7863,
+    "rates": 7863,
+    "suffixes": 7863
+   },
+   "2": {
+    "keys": 9512,
+    "productive": 9512,
+    "rates": 63503,
+    "suffixes": 262225
+   },
+   "3": {
+    "keys": 275,
+    "productive": 275,
+    "rates": 3556,
+    "suffixes": 254539
+   }
+  },
+  "total_suffixes": 524627,
+  "rates": 74922
+ }
+}

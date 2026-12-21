@@ -1,0 +1,29 @@
+{
+ "layers": {
+  "7": {
+   "verified_atoms": 63774,
+   "max_width": 13528634,
+   "counts_by_survivors": {
+    "5": 7863,
+    "4": 298
+   },
+   "potential_columns": {
+    "6": 1512,
+    "5": 70
+   }
+  },
+  "8": {
+   "verified_atoms": 101345,
+   "max_width": 32735082,
+   "counts_by_survivors": {
+    "5": 7863
+   },
+   "potential_columns": {
+    "6": 1512
+   }
+  }
+ },
+ "shared_survivors": 7863,
+ "exact_vertex_checks": 246,
+ "grid": 10000000000000000000000000000000000000000000000000000000
+}

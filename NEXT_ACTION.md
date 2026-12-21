@@ -1,3 +1,7 @@
+## 2026-12-21 · [完整同刻支撑和四均匀槽端点](goal03_dynamic/density_top/REPORT.md)
+
+检验公共列实际可达的残差、按原始零和子集重排收缩、按真实稳态谱消元复算五次层和相同传播末端。
+
 ## 2026-12-21 · [反向流和密度梯度的联合平方](goal03_dynamic/density_current/REPORT.md)
 
 继续复核 density_overlap 的 9010 列和 density_project 的有符号谱投影。与高阶静态源和四均匀槽历史协同。
