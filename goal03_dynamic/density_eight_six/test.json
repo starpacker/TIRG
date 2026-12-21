@@ -1,0 +1,15 @@
+{
+ "scope": "deterministic algebra only",
+ "source": {
+  "rows": 1035,
+  "sha256": "b23ba851f5ef64fb9e6c76fbbdb7b661e9940de37dfe9960d476143ad51a2d73",
+  "paths": [
+   3486,
+   34007
+  ],
+  "raw_labels": 208362
+ },
+ "outputs": 4855,
+ "sha256": "14268c9bd20f55918cfe049f847656e928635c7ece2f51e2867bb8f2c6fc0804",
+ "max_radius": 1
+}

@@ -1,3 +1,7 @@
+## 2026-12-21 · [八次全轨道反馈与十次升阶的严格反推](goal03_dynamic/density_oct/REPORT.md)
+
+从仓库根运行 python -B -X utf8 goal03_dynamic/density_oct/verify.py --full。后续取 candidate8_3 与原源有向合并，重算九十次价格及回传校正。
+
 ## 2026-12-21 · [六次、七次及返回低阶的统一费用](goal03_dynamic/density_second/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/density_second/verify.py --full。用两轮六次和七次试探合成八次源，不能再加旧回落或常数。

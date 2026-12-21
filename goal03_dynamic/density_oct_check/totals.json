@@ -1,0 +1,12 @@
+{
+ "contexts": 64606353,
+ "full_lift_updates": 785623223,
+ "raw_contexts": 3088671144,
+ "raw_triples": 37526894640,
+ "max_pairs": 62,
+ "edges": 819159814,
+ "sevens": 15958033,
+ "weighted": 41655687472,
+ "weighted7": 784226296,
+ "mass48": 41855154432
+}

@@ -1,0 +1,17 @@
+{
+ "prefix": [
+  1,
+  10,
+  251,
+  7510,
+  216533,
+  5357344
+ ],
+ "contexts": 64606353,
+ "octets": 31142228,
+ "incidences": 819159814,
+ "oriented_edges": 39101693730,
+ "oriented_words": 1487703124,
+ "b6": "1a74c7eda578fefc90d78537ca05aba9e01dc4c8246adfd55c929ab681e92928",
+ "b8": "bd72f173f8e508cd6a7fb9f0560c0c3eb2a162176ec82fc45e7a6c2b1ee383d3"
+}
