@@ -1,3 +1,7 @@
+## 2026-12-22 · [相位高阶回代与历史合账](goal03_dynamic/density_hist_combine/REPORT.md)
+
+运行 density_lag_sparse/replay.py 与 density_hist_combine/compose.py，下一步将原双积分拆成同刻接触和真实运动，独立定价后只替换一次。
+
 ## 2026-12-22 · [历史源的低频稳态约束](goal03_dynamic/density_hist_band/REPORT.md)
 
 对照真实 A 帧距的带符号源与整体七八阶残差，在重点扇区加入真实生成元试探，显式控制射入九十阶的所有项。

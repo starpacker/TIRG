@@ -1,3 +1,7 @@
+## 2026-12-22 · [相位高阶回代与历史合账](goal03_dynamic/density_hist_combine/REPORT.md)
+
+同一历史条件下两端漂移耦合存在多少可证抵消？能否在 MH 的正反支路也保留该结构？
+
 ## 2026-12-22 · [历史源的低频稳态约束](goal03_dynamic/density_hist_band/REPORT.md)
 
 A 下端的七阶负范质量集中于部分轨道。其余高阶估计能否通过新的 μL 试探显著压缩？

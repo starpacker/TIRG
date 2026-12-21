@@ -1,3 +1,7 @@
+## 2026-12-22 · [相位高阶回代与历史合账](goal03_dynamic/density_hist_combine/REPORT.md)
+
+已完成两次稀疏校正和历史定价。进行中有真实分时运动、条件协方差损失、原 MH 启动误差。无新数据。
+
 ## 2026-12-22 · [历史源的低频稳态约束](goal03_dynamic/density_hist_band/REPORT.md)
 
 已完成低频源的带约束估计。进行中为高阶稀疏试探、定向四顶点和后验尾。
