@@ -1,0 +1,180 @@
+{
+  "scope": "One fixed 3D box. ss continuous stationary. start as in upstream. Nats.",
+  "V": [
+    "0.99457071053353338463061",
+    "1.17143107134210938934000"
+  ],
+  "whole_path_KL": [
+    "0.01591313136853653415408976",
+    "0.01874289714147375022944"
+  ],
+  "camera_KL_nats": {
+    "A": {
+      "I_h_start": [
+        "2.03103100518E-8",
+        "0.002343757453728"
+      ],
+      "I_0_start": [
+        "0",
+        "0.003625176"
+      ],
+      "I_0_ss": [
+        "0",
+        "0.00458626550571164"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.002343757453728",
+        "0.0036251556896899482"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.003625176",
+        "0.00458626550571164"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.002343757453728",
+        "0.0045862451954015882"
+      ]
+    },
+    "B": {
+      "I_h_start": [
+        "0.0000296983135809245",
+        "0.005742588387861"
+      ],
+      "I_0_start": [
+        "0",
+        "0.083606088"
+      ],
+      "I_0_ss": [
+        "2.10273750653583647E-7",
+        "0.00456338585576835"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.005742588387861",
+        "0.0835763896864190755"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.083605877726249346416353",
+        "0.00456338585576835"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.005742378114110346416353",
+        "0.0045336875421874255"
+      ]
+    }
+  },
+  "contrast_log_A_minus_twice_log_B": {
+    "I_h_start": {
+      "R": [
+        "-7.392446732221",
+        "14.792840703117"
+      ],
+      "width_upper": "22.185287435338"
+    },
+    "I_0_start": {
+      "R": [
+        "-inf",
+        "+inf"
+      ],
+      "width_upper": "+inf"
+    },
+    "I_0_ss": {
+      "R": [
+        "-inf",
+        "25.36502195982"
+      ],
+      "width_upper": "+inf"
+    }
+  },
+  "A_witness": {
+    "trial": "reachable fit",
+    "static_floor": "0.000008883651762545",
+    "direct_L2_sufficient": "0.000008207918459527",
+    "centered_L2_multiplier": "0.0684766275352896185",
+    "conditional_L2_if_center_nonnegative": "0.000129732612167076",
+    "center": null,
+    "physical_L2": null,
+    "sign": null
+  },
+  "B_witness_M2": "0.00001681049113806346409",
+  "auxiliary_checks": 28422,
+  "conditional_failure_upper": "0.01536071827514",
+  "new_physical_draws": 0,
+  "confirmation": false,
+  "reopen": false,
+  "gate_D": false,
+  "six_zero_sector_only": "0.00000837076156162273",
+  "conditional_failure_including_comparisons": "0.01540271827514",
+  "path_fraction_upper": {
+    "A": "0.288206349806148817",
+    "B": "0.286768565537709503"
+  },
+  "rate": {
+    "A": {
+      "stationary_KL_liminf_lower": "0",
+      "stationary_KL_per_T_upper": "1.02691755848789454",
+      "whole_minus_visible_per_T_lower": "0.10072655889297135",
+      "fraction_upper": "0.9001765279990383"
+    },
+    "B": {
+      "stationary_KL_liminf_lower": "9.984870522E-8",
+      "stationary_KL_per_T_upper": "1.02519216692644443",
+      "whole_minus_visible_per_T_lower": "0.10240574743271140",
+      "fraction_upper": "0.898508152645895"
+    }
+  },
+  "B_witness": {
+    "mean_lower": "0.000001329436915",
+    "second_upper": "0.00001681049113806346409",
+    "m_lower": "1.05136875326E-7",
+    "alpha_upper": "0.916290989784658869",
+    "sufficient_LLR": 8715219,
+    "sufficient_score": 17430435,
+    "chernoff_lower": "5.2568440426E-8"
+  },
+  "record_B": {
+    "eta": "0.224129674132122806788342",
+    "asinh_coefficient_squared": "7069610043858868900000000000000000000000/1130370330368024048502252651880706709232199",
+    "n": 77769417,
+    "period": "0.472",
+    "stationary_time": "36707164.368",
+    "Gibbs_time": "36707201.032",
+    "Gibbs_n": 77769420,
+    "pad": 4400,
+    "risk_upper": "0.199999999163642566",
+    "KL_liminf": "9.984870522E-8",
+    "Chernoff_liminf": "2.4962176742E-8"
+  },
+  "necessary": {
+    "A": {
+      "restarts": {
+        "bias": [
+          "0.047868363265221967",
+          "0.047868363265221968"
+        ],
+        "joint_JS": {},
+        "last_odd_excluded": 307,
+        "risk_lower": "0.200486060740124802",
+        "next_odd_binary_risk_upper": "0.199722393208293615",
+        "necessary": 308
+      },
+      "ticks": 203,
+      "time": "0.812"
+    },
+    "B": {
+      "restarts": {
+        "bias": [
+          "0.047748903838670964",
+          "0.047748903838670965"
+        ],
+        "joint_JS": {},
+        "last_odd_excluded": 309,
+        "risk_lower": "0.200311803503114847",
+        "next_odd_binary_risk_upper": "0.199552893406201078",
+        "necessary": 310
+      },
+      "ticks": 203,
+      "time": "0.812"
+    }
+  },
+  "K00_lower": "0.000009290008610435203709"
+}

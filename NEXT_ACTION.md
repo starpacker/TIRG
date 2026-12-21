@@ -1,3 +1,7 @@
+## 2026-12-21 · [原相机投影至少损失近一成方向信息](goal03_dynamic/paired_caps/REPORT.md)
+
+先对同一读出建立静态 OU Poisson 约化并计算真实生成元商空间的低阶投影，同时独立核算五零模组的有符号准备项。继续区分两套分组。
+
 ## 2026-12-21 · [原六零模十阶传播族已有局部余量](goal03_dynamic/free_mean/REPORT.md)
 
 复算 free_mean/replay.py --full。固定现有分组，对准备段按同一 OU Poisson 算子压缩，另验五零模反向传播及共同同刻边界。若重分组，逐项标明交集。

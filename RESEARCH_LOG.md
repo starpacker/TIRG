@@ -1,3 +1,7 @@
+## 2026-12-21 · [原相机投影至少损失近一成方向信息](goal03_dynamic/paired_caps/REPORT.md)
+
+保留 Hodge 残差共同输出得二范上端 .13695326。两个新静态支撑把投影损失和全场率联立，独立复核多边形及短时积分。B 同一读出二矩降至 .000016810492，单记录 KL 率下极限至少 9.984870522e−8。复算用 python -B -X utf8 goal03_dynamic/paired_caps/verify.py --full。
+
 ## 2026-12-21 · [原六零模十阶传播族已有局部余量](goal03_dynamic/free_mean/REPORT.md)
 
 通过中点场平移保留真实耗散，重算 114 条矩支撑线。按时距合并共同质量及 211 个全部或部分转移的双传播面。原辅助积分统计量的分数幂反演提高曲率下端，同一单侧事件不另增风险。复算用 python -B -X utf8 goal03_dynamic/free_mean/replay.py --full。
