@@ -1,3 +1,7 @@
+## 2026-12-22 · [连续时间的有符号证书](goal03_dynamic/density_time_guard/PROOF.md)
+
+复算 density_time_guard/verify.py --algebra 与 density_interp_three/audit.py。下一步对双早槽第三力列逐频率回代，核对六阶回落压缩和大 Gram 累加，与其余支路按三壳合并。
+
 ## 2026-12-21 · [原三维连续稳态的首次全支路筛查](goal03_dynamic/density_first_total/REPORT.md)
 
 先运行 python -B -X utf8 goal03_dynamic/density_first_total/budget.py --check。以同一批冻结表重算动量分解后的高阶力矩，给 A1、A2、A3 建立逐格正范积分上端，并追溯首标记核的谱插值和算术误差。
