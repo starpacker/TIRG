@@ -1,3 +1,7 @@
+## 2026-12-21 · [反向流和密度梯度的联合平方](goal03_dynamic/density_current/REPORT.md)
+
+继续复核 density_overlap 的 9010 列和 density_project 的有符号谱投影。与高阶静态源和四均匀槽历史协同。
+
 ## 2026-12-21 · [高均匀模历史与四次同刻层](goal03_dynamic/density_peak/REPORT.md)
 
 执行 density_overlap 原始同刻源和历史末端联合生成元求解，核对五次层。并行处理反向流与密度梯度以及四均匀槽的可达图。
