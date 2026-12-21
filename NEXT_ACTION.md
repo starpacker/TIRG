@@ -1,3 +1,7 @@
+## 2026-12-22 · [只向方向后验的强尾收取全场代价](goal03_dynamic/density_movie/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/density_movie/interval.py 及 controls.py。接续测试真实生成元对应的投影概率流、不同壳的反对称功率交叉以及可见控制函数，先估可达 KL 改进。
+
 ## 2026-12-22 · [连续稳态 A 在原五帧距下的条件正界](goal03_dynamic/density_stationary/REPORT.md)
 
 python -B -X utf8 goal03_dynamic/density_stationary/verify.py。继续对条件定号作独立概念复核。研究基于可见前缀的两律混合与滤波方差上界，分离当前相机投影、隐藏历史和非线性 KL 尾项。
