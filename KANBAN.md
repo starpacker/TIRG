@@ -1,3 +1,7 @@
+## 2026-12-22 · [按真实生成元再校正历史预测的密度误差](goal03_dynamic/density_hist_poisson/REPORT.md)
+
+完成全六阶 Galerkin 修正与余项联合定价。五帧历史仍是稳态 A 的主要上端来源。继续检查 MH 共同预测的独立成本。
+
 ## 2026-12-22 · [交换两端的滤波恒等式和原门的隐藏相位](goal03_dynamic/density_fisher_cost/PROOF.md)
 
 完成 1024 格独立核验和非可逆 OU 的滤波 Fisher 校准。两条原 MH 分支已给出待计算条件范的定量预算，最终数值未知。

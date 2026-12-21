@@ -1,0 +1,9 @@
+{
+ "rows": 21059,
+ "paths": 852796,
+ "largest_error": 3037632,
+ "largest_before_shift": 356898538627064016,
+ "selected_oriented": 919711,
+ "max_power": 20,
+ "all_match": true
+}

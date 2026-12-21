@@ -1,3 +1,7 @@
+## 2026-12-22 · [按真实生成元再校正历史预测的密度误差](goal03_dynamic/density_hist_poisson/REPORT.md)
+
+从仓库根运行 python -B -X utf8 goal03_dynamic/density_hist_poisson/replay.py。再核查原 MH 有符号低阶投影的正反共同部分与未估计代价。
+
 ## 2026-12-22 · [交换两端的滤波恒等式和原门的隐藏相位](goal03_dynamic/density_fisher_cost/PROOF.md)
 
 执行 python -B -X utf8 goal03_dynamic/density_fisher_p/combine.py。固定主动稳态解的正反滤波公式，检验高阶生成元投影能否再次收紧历史项。
