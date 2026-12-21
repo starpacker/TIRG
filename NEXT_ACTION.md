@@ -1,3 +1,7 @@
+## 2026-12-21 · [十阶五个均匀槽的分段传播](goal03_dynamic/density_five/REPORT.md)
+
+用 density_eight 和 density_nine 构造相同标签，在 density_peak 做联合 Gram 与四次层合账。
+
 ## 2026-12-21 · [用真实半群和 7959 个稳态方向控制十阶六零模历史](goal03_dynamic/density_high/REPORT.md)
 
 核对 density_five 的三种奇阶、停腿及相反腿缩并，完整验证 terminal Gram 和 144 费用。并行重配所有四次静态项。
