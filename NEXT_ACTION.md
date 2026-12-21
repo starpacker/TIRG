@@ -1,3 +1,7 @@
+## 2026-12-21 · [首标记的一至九阶投影](goal03_dynamic/density_insert/REPORT.md)
+
+运行 density_insert/verify.py、density_insert_contact/verify.py 和 density_lag_four/verify.py --algebra。沿真实 Duhamel 式继续处理 J4 高阶，同时按公共余词计算同刻八至十阶的完整平方。
+
 ## 2026-12-21 · [真实末力的有符号合账](goal03_dynamic/density_full_drift/REPORT.md)
 
 运行 density_full_drift/verify.py 与 density_drift_audit/dual.py。以 density_lag_sum 为起点，按同一方向和滞后展开标记，将未读的早腿通过末力并保留接触修正，单列下一真实传播的误差。
