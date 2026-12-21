@@ -1,3 +1,7 @@
+## 2026-12-21 · [真实稳态流与观测壳的共同约束](goal03_dynamic/hodge/REPORT.md)
+
+真实流与同旋度的二次代表相差一个梯度。用得分 Bochner 公式给出独立耗散下端，用同一投影恒等式联合约束可见与隐藏流。两套控制算术和原脚本完整复现。三律误差已分开。
+
 ## 2026-12-21 · [两次插入的有符号联合投影](goal03_dynamic/reachable/REPORT.md)
 
 全支撑消元、曝光双插入、回溯、3,910 个轨道每层的联合投影以及 19,841 列对偶回代均通过。运行 python -B -X utf8 goal03_dynamic/reachable/verify.py --full。

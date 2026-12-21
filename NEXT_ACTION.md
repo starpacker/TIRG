@@ -1,3 +1,7 @@
+## 2026-12-21 · [真实稳态流与观测壳的共同约束](goal03_dynamic/hodge/REPORT.md)
+
+先运行 python -B -X utf8 goal03_dynamic/hodge/verify.py --full。再把零均值的 L 作用于二次多项式并与耗散投影合并。用同一真实速度的方向限制处理有限历史，禁止把未知中心当零。
+
 ## 2026-12-21 · [两次插入的有符号联合投影](goal03_dynamic/reachable/REPORT.md)
 
 令 H=R₀²dB，U=δ₀H，研究 v−U 的物理二范及余项与该梯度的内积，并在代码中核验目标的方向、抽样与误差预算。
