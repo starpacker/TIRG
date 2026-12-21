@@ -1,0 +1,31 @@
+{
+  "verified": 42,
+  "precision_bits": 160,
+  "momenta": 829,
+  "far_dimension": 16080,
+  "min_relative_slack_floor_1e18": 1325513649,
+  "split81": [
+    {
+      "rep": [
+        0,
+        0,
+        3
+      ],
+      "n": 6,
+      "D_upper": "0.018031437027846",
+      "F_z0_unit_rho_upper": "0.000025367846753",
+      "coherent_upper": "0.006843595503712"
+    },
+    {
+      "rep": [
+        1,
+        2,
+        2
+      ],
+      "n": 24,
+      "D_upper": "0.018031437027846",
+      "F_z0_unit_rho_upper": "0.000024804358464",
+      "coherent_upper": "0.007430146589045"
+    }
+  ]
+}

@@ -1,3 +1,7 @@
+## 2026-12-21 · [分时三腿与加权真实漂移](goal03_dynamic/orbit_new/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/orbit_new/verify.py --full。将 84 行按早晚时距再合并，量化共同端点及中途插入的实际成本。
+
 ## 2026-12-21 · [保持原漂移的正定比较扩散](goal03_dynamic/stein/REPORT.md)
 
 读取 stein/PROOF.md 与 applied.json。将零模条件化的谱矩和位移方向约束全部在同一新耦合内回代。逐项保留已定价与未定价的物理误差。
