@@ -1,0 +1,30 @@
+{
+  "scope": "comparison only. Exact static reduction retained for either choice",
+  "reachable": {
+    "base": {
+      "coefficient_proxy_upper": "0.00003933027338094665",
+      "dual_bound_at_proxy_upper": "0.00000913815144029948",
+      "measured_gamma_two_blocks": [
+        "0.00001180972128173676",
+        "0.00001180972128173680"
+      ],
+      "static_lower": "0.00000507983573873904",
+      "sufficient_full_mu_L2": "0.00000397483234643117"
+    },
+    "fit": {
+      "coefficient_proxy_upper": "0.00020854924701784469",
+      "dual_bound_at_proxy_upper": "0.00000913419272839727",
+      "measured_gamma_two_blocks": [
+        "0.00000913447629975972",
+        "0.00000913447629975974"
+      ],
+      "static_lower": "0.00000503232129350029",
+      "sufficient_full_mu_L2": "0.00000393765359428818"
+    }
+  },
+  "necessary_proxy_for_gamma_below_4e_minus_6": "0.21967458906362697637",
+  "all_polynomial_J_of_degree_at_most_six_gamma_lower": "0.0000021083645498761197",
+  "physical_remainder": null,
+  "gate_D": false,
+  "reopen": false
+}

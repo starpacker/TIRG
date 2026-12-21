@@ -1,0 +1,17 @@
+{
+  "scope": "all reachable three-forms, exact degree 4,5 static cancellation, gamma only",
+  "column_count": {
+    "5": 409,
+    "6": 19432
+  },
+  "orbit_rows": 7820,
+  "dual_norm_upper": "1.00000000000000018965",
+  "test_lower": "0.00000265916707616916",
+  "static_test_lower": "0.00000647990445729721",
+  "intercept_lower": "0.00000913907153346637",
+  "penalty_upper": "0.00002339401910513136",
+  "price_by_degree": {
+    "5": "0.00000189359957102270",
+    "6": "0.00002331725563945882"
+  }
+}

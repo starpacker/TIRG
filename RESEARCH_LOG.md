@@ -1,3 +1,7 @@
+## 2026-12-21 · [两次插入的有符号联合投影](goal03_dynamic/reachable/REPORT.md)
+
+全支撑消元、曝光双插入、回溯、3,910 个轨道每层的联合投影以及 19,841 列对偶回代均通过。运行 python -B -X utf8 goal03_dynamic/reachable/verify.py --full。
+
 ## 2026-12-21 · [三形式消元与真实稳态共同约束](goal03_dynamic/gauge/REPORT.md)
 
 共同生成元约束、3564 个新增辅助表秩、完整 2628 个轨道的有符号静态系数、两层三形式消去与支撑外诊断已复算。命令 python -B -X utf8 goal03_dynamic/gauge/verify.py --full。

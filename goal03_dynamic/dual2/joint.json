@@ -1,0 +1,12 @@
+{
+  "scope": "gamma L2 only. Seven/eight total legs, at least one/two uniform, after gradients. All J with <=6 total legs.",
+  "source_orbits": 7820,
+  "witness_terms": 19256,
+  "input_orbits": 19258,
+  "non_source_input_orbits": 11438,
+  "numerator_floor_units": 13553684431023537337700785901967113002934758153911758,
+  "numerator_ceil_units": 13553684431023545218074490740511077858433002489372042,
+  "input_scale": 4800000000000000000000000000000000,
+  "dual_norm_ceil": 1339277050844526369435087,
+  "projected_L2_lower": "0.0000021083645498761197"
+}

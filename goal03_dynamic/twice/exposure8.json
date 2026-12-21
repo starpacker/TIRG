@@ -1,0 +1,21 @@
+{
+  "order": 8,
+  "min_uniform": 2,
+  "sign": "finite minus origin",
+  "slots": 39093,
+  "distinct_words": 7752,
+  "words_by_uniform": {
+    "2": 7637,
+    "3": 114,
+    "4": 1
+  },
+  "expansions_by_late_outer_early": {
+    "002": 69512,
+    "011": 71146,
+    "020": 191132,
+    "101": 38656,
+    "110": 102002,
+    "200": 69512
+  },
+  "max_width_units_1e32": 458
+}

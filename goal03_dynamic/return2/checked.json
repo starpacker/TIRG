@@ -1,0 +1,38 @@
+{
+  "H1_wedge_keys": 25344,
+  "closedness_intervals": 35086,
+  "trial_QA_orbit_checks": {
+    "4": 130,
+    "5": 2451
+  },
+  "extra_zero_orbits": 0,
+  "direction": "finite minus origin, +i_D H1, no gauge subtraction",
+  "unit": "1/100000000000000000000000000000000",
+  "grouping": "raw oriented coefficients before averaging, full word includes differential slot",
+  "8": {
+    "keys": 50403,
+    "zero_hist": {
+      "2": 49794,
+      "3": 605,
+      "4": 4
+    },
+    "slot_zero": 7752,
+    "sorted_sha256": "58b342ec3850a7165a6a2b8305012cb4822722cf4911d715f45815f55e70de96",
+    "max_width": "86060771027714709/100000000000000000000000000000000"
+  },
+  "7": {
+    "keys": 50403,
+    "zero_hist": {
+      "1": 49794,
+      "2": 605,
+      "3": 4
+    },
+    "slot_zero": 7752,
+    "sorted_sha256": "a398ac4500e346cc79875695beeb9732217d1557386cd0cbb3039cdca517b4ce",
+    "max_width": "1134649753491079/800000000000000000000000000000"
+  },
+  "double_contraction_zero": {
+    "9": 115,
+    "10": 115
+  }
+}
