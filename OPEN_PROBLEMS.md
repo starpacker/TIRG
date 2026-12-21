@@ -1,3 +1,7 @@
+## 2026-12-22 · [A 的稳态相位电流](goal03_dynamic/density_phase_current/REPORT.md)
+
+需要把可见稳态概率流传到固定 h=.004，保留正反传播交叉项，另付含余速的双积分。该导数不能直接代替电影 KL。
+
 ## 2026-12-22 · [对称方向与历史收缩](goal03_dynamic/density_movie_sector/REPORT.md)
 
 连续稳态 A 单独贡献约 26.24 的对数宽度。需要强于二阶时间曲率读数的带符号一阶响应及其有限帧距误差。

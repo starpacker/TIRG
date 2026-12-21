@@ -1,3 +1,7 @@
+## 2026-12-22 · [A 的稳态相位电流](goal03_dynamic/density_phase_current/REPORT.md)
+
+完成稳态相位 c、频带交叉独立回乘及跨模功率备选。正在合并实际帧距与观测噪声。
+
 ## 2026-12-22 · [对称方向与历史收缩](goal03_dynamic/density_movie_sector/REPORT.md)
 
 完成两个方向几何、可见控制十组词和 138 个动量块复核。进行中为原相机的一阶模态电流与稳态伴随残差。

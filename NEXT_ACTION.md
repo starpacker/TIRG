@@ -1,3 +1,7 @@
+## 2026-12-22 · [A 的稳态相位电流](goal03_dynamic/density_phase_current/REPORT.md)
+
+复算 density_phase_current/verify.py。用 density_phase_time/PROOF.md 的积分接口构造完整 h=.004 时差读数，禁止确认集访问。
+
 ## 2026-12-22 · [对称方向与历史收缩](goal03_dynamic/density_movie_sector/REPORT.md)
 
 复算 density_movie_sector/refit.py。用同一真实生成元查验四腿相位、跨模功率的一阶电流和非高斯反馈。不得开放确认。

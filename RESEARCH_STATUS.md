@@ -1,3 +1,7 @@
+## 2026-12-22 · [A 的稳态相位电流](goal03_dynamic/density_phase_current/REPORT.md)
+
+三维连续稳态原 A 有可见概率流。10⁶ μ Re(X_a X_d² B_c) ∈ [3.10216630,10.55972094]，为两时反序差半斜率。固定盒，数值前提见链接。
+
 ## 2026-12-22 · [对称方向与历史收缩](goal03_dynamic/density_movie_sector/REPORT.md)
 
 连续稳态五帧方向 KL 上端 A .001321828、B .001400197 nat。保留下端后 W_R≤38.869043。条件账，未重开。
