@@ -1,0 +1,31 @@
+{
+  "scope": "only (a,c,d,d) at (3,0,0,0) with six centered zero legs, r>2h",
+  "early_unweighted_L3": "0.01616278909786237850218",
+  "unweighted_cost": "0.00001338126601397038042",
+  "late_squared": "7.02054497961482886000000",
+  "early_weighted_squared_at_3h": "0.00073662734433615056770",
+  "time_moments": [
+    [
+      "0.15796202975971402540728",
+      "0.15796202975971403555195"
+    ],
+    [
+      "0.00142336551333763089950",
+      "0.00142336551333763098379"
+    ],
+    [
+      "0.00001292158290077987964",
+      "0.00001292158290077988035"
+    ]
+  ],
+  "integrated_early": "0.00011152944115156547993",
+  "uniform_cut_upper": "0.00000490845780879111037",
+  "integrated_cut_upper": "0.00000480551076422543412",
+  "inherited_failure": "0.01536071827514",
+  "additional_draws": 0,
+  "model": "same continuous stationary 3D active box",
+  "other_channels": null,
+  "full_sign": null,
+  "reopen": false,
+  "gate_D": false
+}

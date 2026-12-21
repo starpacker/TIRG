@@ -1,3 +1,7 @@
+## 2026-12-21 · [用真实半群控制十阶历史单项](goal03_dynamic/lag_early/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/lag_early/verify.py。下一步在原 60 个时间词上枚举六零模的所有传播段，先按切点前相同历史合并有符号系数，再估计其余项。
+
 ## 2026-12-21 · [按动量合并十阶相关与真实流校正](goal03_dynamic/channel/REPORT.md)
 
 从 python -B -X utf8 goal03_dynamic/channel/verify.py --full 恢复。对晚帧做二维积分对偶，对早帧直接界三轴向量三阶矩。比较新界和原乐观余量，同时注明只覆盖一个通道。
