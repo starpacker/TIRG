@@ -1,3 +1,7 @@
+## 2026-12-21 · [原相机的隐藏三模曲率已有确定性双侧界](goal03_dynamic/density_triad/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/density_triad/verify.py。继续验证全部早读数组的 D 第三次插入，量化压缩前后的频率与分时误差。
+
 ## 2026-12-21 · [真实稳态伴随与有符号频带合账](goal03_dynamic/density_union/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/density_union/verify.py。量化四槽以下全阶 Wick 正规排序的符号及未闭合传播。可另以 Fenchel 剩余正项共同计价频带尾部。

@@ -1,0 +1,17 @@
+{
+ "dynamic": {
+  "N": "5.379780651694726679",
+  "current": "0.903591228960039928",
+  "ball": "0.239048704624614751",
+  "explicit": "0.091998292162505652",
+  "history": "1.234638225747160330"
+ },
+ "partition": {
+  "new_inputs": 13,
+  "old_inputs": 11655,
+  "old_controls": 9010,
+  "other_seven": 7,
+  "low_orbits": 11592,
+  "structural_zero": "3d3d3d"
+ }
+}
