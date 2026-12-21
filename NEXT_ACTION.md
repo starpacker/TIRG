@@ -1,3 +1,7 @@
+## 2026-12-21 · [第四次漂移的三类分时支路](goal03_dynamic/density_lag_two/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/density_lag_two/verify.py --algebra。以 six.json 的时间 Gram 研究中间读数和两段传播，纳入 A1 m5 后用 density_shared_cam/paired.py 和 density_mark_project/cost.py 算共同诊断。独立核查后再支付所有数值误差。
+
 ## 2026-12-21 · [八至十阶的全量有符号合并](goal03_dynamic/density_exact_end/REPORT.md)
 
 先运行 python -B -X utf8 goal03_dynamic/density_exact_end/verify.py --small。随后按第四次力处早读数个数分三组，保留六至九阶时间列和输出动量。仅在输入、输出及传播区间互斥时合账。
