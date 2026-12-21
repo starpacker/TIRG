@@ -1,0 +1,30 @@
+{
+ "products": {
+  "max_dot": 2251799813685248,
+  "products": 18,
+  "threshold_tests": 7
+ },
+ "small": {
+  "bits": 32,
+  "max_row": 365704791677,
+  "limit": 70368744177664,
+  "denominator": 18446744073709551616,
+  "lower_numerator": 70003039385987
+ },
+ "oracle": {
+  "20": 244,
+  "27": 4086592,
+  "31": 1029257416,
+  "36": 1078524107584
+ },
+ "large": {
+  "n": 3889,
+  "shift": 12,
+  "negative_minor_rejected": true,
+  "bits": 32,
+  "max_row": 131685760535897,
+  "limit": 4503599627370496,
+  "denominator": 18446744073709551616,
+  "lower_numerator": 4371913866834599
+ }
+}

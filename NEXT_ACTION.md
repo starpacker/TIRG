@@ -1,3 +1,7 @@
+## 2026-12-21 · [真实稳态能量覆盖 A 的 92 个选定同刻投影](goal03_dynamic/density_band/REPORT.md)
+
+用 density_score_bound 在原 123 个实方向核验漂移差二矩，把它代入 density_center 的密度平移公式，分别复算 359 与补充风险预算。
+
 ## 2026-12-21 · [全场密度梯度上界与 782 个稳态校正](goal03_dynamic/density_gauge/REPORT.md)
 
 在 density_band 复算截点 133 的有符号矩阵。用 density_factor 重建整数残差，先检验正定性，再与 I 上端联立。

@@ -1,0 +1,15 @@
+{
+ "I_upper": "31898609808232759/250000000000000",
+ "Z_upper": "25.096378682198847871",
+ "energy_upper": "3202.158364732446766757",
+ "sigma_upper": "4.908806237997059899",
+ "F_unit": "1e-6",
+ "residual_magnitude_upper": "8.237155238573968080",
+ "selected_plus_J6_lower": "0.363563463751922211",
+ "without_extra_lower": "-2.148047747105628499",
+ "static_remaining": true,
+ "dynamic_remaining": true,
+ "full_sign": null,
+ "reopen": false,
+ "gate_D": false
+}

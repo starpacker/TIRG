@@ -1,3 +1,7 @@
+## 2026-12-21 · [真实稳态能量覆盖 A 的 92 个选定同刻投影](goal03_dynamic/density_band/REPORT.md)
+
+3,889 个低频对称轨道，7,001,154 个生成元输出。独立整数核验 9,810,644,185 个乘积。Z≤1.02+𝓔/133 与得分比上界给有限能量；重算 python -B -X utf8 goal03_dynamic/density_band/verify.py --full。
+
 ## 2026-12-21 · [全场密度梯度上界与 782 个稳态校正](goal03_dynamic/density_gauge/REPORT.md)
 
 两套有理程序检查 1200 个系数与无穷尾。增加 680 列、重配 782 列后，2,153,784 个非常数轨道的负一阶范数上端 .145564626。完整复算见 python -B -X utf8 goal03_dynamic/density_gauge/verify.py --full。
