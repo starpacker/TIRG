@@ -1,3 +1,7 @@
+## 2026-12-22 · [两台稳态相机的五帧区间](goal03_dynamic/density_tri_lag/REPORT.md)
+
+复算 density_tri_lag/movie.py。优先在给定可见位置下对隐藏漂移分部，将可见 U 投影转成 Hodge 中心和剩余梯度。同步核验历史创新和曲率尾。
+
 ## 2026-12-22 · [真实帧距的 A 相位响应](goal03_dynamic/density_phase_movie/REPORT.md)
 
 先验算 density_phase_movie/reprice.py，继续给原 B 三腿同一读数的静态与双积分定价，再合并两通道。离散启动与真实稳态仍须分开。
