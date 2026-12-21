@@ -1,3 +1,7 @@
+## 2026-12-22 · [原噪声和实际帧距下的方向预测强度分离](goal03_dynamic/density_odd_center/REPORT.md)
+
+完成 h=.004 有限噪声中心差的判序与复核。继续原 KL 上端的历史、方向后验和同刻投影。确认集封存。
+
 ## 2026-12-22 · [隐藏流再分解与有限帧距 B](goal03_dynamic/density_hodge_product/REPORT.md)
 
 完成 B 有限帧距配对、密度能量复核、二次 Hodge 余速球和正反历史重计。推进 A 三模 .004 反向响应上端及跨时刻抵消。
