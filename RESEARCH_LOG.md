@@ -1,3 +1,7 @@
+## 2026-12-22 · [有符号制备核与真实拒绝分数的全场控制](goal03_dynamic/density_mh_signed/PROOF.md)
+
+有理四态全 32 词核对和区间上端通过。[真实继承分数的全场界](goal03_dynamic/density_mh_rareaudit/PROOF.md) 给 WA^(6/5)<9.426，另见 [真实门的独立装配和舍入](goal03_dynamic/density_mh_gateaudit/REVIEW.md)。
+
 ## 2026-12-22 · [真实拒绝原子与可见创新的联合支撑](goal03_dynamic/density_mh_visible/PROOF.md)
 
 复算原时钟与拒绝门。沿相同提议把继承鞅、当前隐门和非线性可见正交补放入同一支持函数。另见 [中场两侧条件矩](goal03_dynamic/density_mh_memory/PROOF.md) 的四态精确五帧、零驱动和高斯检查。

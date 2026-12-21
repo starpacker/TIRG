@@ -1,3 +1,7 @@
+## 2026-12-22 · [有符号制备核与真实拒绝分数的全场控制](goal03_dynamic/density_mh_signed/PROOF.md)
+
+运行 density_mh_gate/static_test.py 的冻结标记和矩阵测试。若中断，用同一 --work 重启，核对锁与每块原始列。按全回执反解两列风险。
+
 ## 2026-12-22 · [真实拒绝原子与可见创新的联合支撑](goal03_dynamic/density_mh_visible/PROOF.md)
 
 用同一 Gibbs 边缘检验交叉的四角矩阵，并按全场可证上一范价格作单独的尾部检验。重开与确认限制不变。

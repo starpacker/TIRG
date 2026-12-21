@@ -1,0 +1,25 @@
+{
+ "crude_large_upper": 156433,
+ "crude_local_upper": 80,
+ "crude_local_error_e12": 245,
+ "narrow_errors_e12": {
+  "fourth_sum": 3001,
+  "exponent": 131,
+  "G": 181,
+  "Qm": 38,
+  "t": 38,
+  "u": 2654,
+  "v": 2828,
+  "K2t": 5020,
+  "K3m": 4080,
+  "dx": 989,
+  "dz": 1510,
+  "sqrt_mu": 17554,
+  "p2root": 4145,
+  "variance_fee": 10080,
+  "narrow": 31145
+ },
+ "narrow_max": 30000,
+ "log_weight_error_e12": 132,
+ "inflation": "0.00001"
+}
