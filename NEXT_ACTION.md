@@ -1,3 +1,7 @@
+## 2026-12-21 · [B 真实后验鞅与三模方向 KL](goal03_dynamic/b_support/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/b_support/verify.py --full，最新结果为 latest.json。继续 A 的同刻轨道与异时余项，不将稳态结果写入原启动区间。
+
 ## 2026-12-21 · [九组功率在同一个真实稳态下的约束](goal03_dynamic/zero_bridge/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/zero_bridge/verify.py --full。按同一非重叠分解推进剩余项，不重复加高斯中心。

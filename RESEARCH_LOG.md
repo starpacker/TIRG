@@ -1,3 +1,7 @@
+## 2026-12-21 · [B 真实后验鞅与三模方向 KL](goal03_dynamic/b_support/REPORT.md)
+
+以同一帧距组合原两条静态约束，后验鞅和生成元功率递推限制传播费用，四边两向鞅限制二矩。独立复核 63 个切点，核对尾积分、曲率和时间格，b_support/verify.py --full 通过。
+
 ## 2026-12-21 · [九组功率在同一个真实稳态下的约束](goal03_dynamic/zero_bridge/REPORT.md)
 
 用得分平方与共同乘子消去横向总功率。五零模按二次场重组，114 组合复原 2784 条历史与 110639 项。zero_bridge/verify.py --full 通过。
