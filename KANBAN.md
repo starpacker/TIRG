@@ -1,3 +1,7 @@
+## 2026-12-22 · [交换两端的滤波恒等式和原门的隐藏相位](goal03_dynamic/density_fisher_cost/PROOF.md)
+
+完成 1024 格独立核验和非可逆 OU 的滤波 Fisher 校准。两条原 MH 分支已给出待计算条件范的定量预算，最终数值未知。
+
 ## 2026-12-22 · [真实能量的频率分摊与 B 三模双向预测](goal03_dynamic/density_hist_scale/REPORT.md)
 
 完成有符号两槽、各阶未取频率、正负能量分摊、A 高阶审查与 B 预测合并。继续处理有限时隐藏预测。

@@ -1,3 +1,7 @@
+## 2026-12-22 · [交换两端的滤波恒等式和原门的隐藏相位](goal03_dynamic/density_fisher_cost/PROOF.md)
+
+执行 python -B -X utf8 goal03_dynamic/density_fisher_p/combine.py。固定主动稳态解的正反滤波公式，检验高阶生成元投影能否再次收紧历史项。
+
 ## 2026-12-22 · [真实能量的频率分摊与 B 三模双向预测](goal03_dynamic/density_hist_scale/REPORT.md)
 
 执行 python -B -X utf8 goal03_dynamic/density_hist_scale/replay.py。由前后向滤波推导隐藏坐标上的历史得分界，结合隐藏散度试探。原 MH 离散启动另沿对数均值路径核算。
