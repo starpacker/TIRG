@@ -1,0 +1,107 @@
+{
+  "scope": "One fixed 3D box. ss continuous stationary. start as in upstream. Nats.",
+  "V": [
+    "0.99457071053353338463061",
+    "1.17143107134210938934000"
+  ],
+  "whole_path_KL": [
+    "0.01591313136853653415408976",
+    "0.01874289714147375022944"
+  ],
+  "camera_KL_nats": {
+    "A": {
+      "I_h_start": [
+        "2.03103100518E-8",
+        "0.002343757453728"
+      ],
+      "I_0_start": [
+        "0",
+        "0.003625176"
+      ],
+      "I_0_ss": [
+        "0",
+        "0.007492560926656"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.002343757453728",
+        "0.0036251556896899482"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.003625176",
+        "0.007492560926656"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.002343757453728",
+        "0.0074925406163459482"
+      ]
+    },
+    "B": {
+      "I_h_start": [
+        "0.0000296983135809245",
+        "0.005742588387861"
+      ],
+      "I_0_start": [
+        "0",
+        "0.083606088"
+      ],
+      "I_0_ss": [
+        "3.984272159203635E-8",
+        "0.007446817709765"
+      ],
+      "time_step_0_start_minus_h_start": [
+        "-0.005742588387861",
+        "0.0835763896864190755"
+      ],
+      "initial_0_ss_minus_0_start": [
+        "-0.08360604815727840796365",
+        "0.007446817709765"
+      ],
+      "direct_0_ss_minus_h_start": [
+        "-0.00574254854513940796365",
+        "0.0074171193961840755"
+      ]
+    }
+  },
+  "contrast_log_A_minus_twice_log_B": {
+    "I_h_start": {
+      "R": [
+        "-7.392446732221",
+        "14.792840703117"
+      ],
+      "width_upper": "22.185287435338"
+    },
+    "I_0_start": {
+      "R": [
+        "-inf",
+        "+inf"
+      ],
+      "width_upper": "+inf"
+    },
+    "I_0_ss": {
+      "R": [
+        "-inf",
+        "29.1828075599"
+      ],
+      "width_upper": "+inf"
+    }
+  },
+  "A_witness": {
+    "trial": "reachable fit",
+    "static_floor": "0.00000503232129350029",
+    "direct_L2_sufficient": "0.0000046495387193521828",
+    "centered_L2_multiplier": "0.12192983046035",
+    "conditional_L2_if_center_nonnegative": "0.0000412722733600186185",
+    "center": null,
+    "physical_L2": null,
+    "sign": null
+  },
+  "B_witness_M2": "0.00008871896498747114694",
+  "auxiliary_checks": 28422,
+  "conditional_failure_upper": "0.01536071827514",
+  "new_physical_draws": 0,
+  "confirmation": false,
+  "reopen": false,
+  "gate_D": false,
+  "six_zero_sector_only": "0.00011970232188370071",
+  "conditional_failure_including_comparisons": "0.01540271827514"
+}

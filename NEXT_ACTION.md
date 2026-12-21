@@ -1,3 +1,7 @@
+## 2026-12-21 · [隐藏二次流约束真实五帧方向 KL](goal03_dynamic/feedback/REPORT.md)
+
+先运行 python -B -X utf8 goal03_dynamic/feedback/verify.py --full。以壳权有符号多项式继续约束可见流，另查同耦合下的低阶下端和高阶历史。
+
 ## 2026-12-21 · [真实得分方程与双漂移交叉项](goal03_dynamic/score_apply/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/score_apply/verify.py --full。在真稳态倒序过程加入隐藏位移，以同旋度显式流驱动，按投影算成本及大场尾。
