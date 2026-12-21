@@ -1,3 +1,7 @@
+## 2026-12-21 · [均匀场高阶同刻项与五零模估价限制](goal03_dynamic/cubic_mean/REPORT.md)
+
+复算 python -B -X utf8 goal03_dynamic/cubic_mean/verify.py --full。80 项联合估计已包含前七项，从 12 项后余量起算。五零模含准备部分，不与主账相加。
+
 ## 2026-12-21 · [A 的 19 个投影与六零模历史合计仍为正](goal03_dynamic/signed_caps/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/signed_caps/verify.py --full。若联合重新估七项与更多投影，从 partial_lower 起算，避免重复扣七项。

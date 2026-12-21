@@ -1,0 +1,21 @@
+{
+ "unit": "1e-6",
+ "controls": 102,
+ "nonconstant_orbits": 234894,
+ "distinct_shells": 4991,
+ "price": "a_tri/joint HS with normalized plane mixtures, j<p<=min(14,2j)",
+ "rows": {
+  "reference": {
+   "partial_lower": "7.95416000000000000000000",
+   "price_fraction_still_infeasible": "3/5",
+   "min_schur_pivot": "0.00001536476675508157208"
+  },
+  "current": {
+   "partial_lower": "9.08986377087518796000000",
+   "price_fraction_still_infeasible": "3/5",
+   "min_schur_pivot": "0.00001536476675508157208"
+  }
+ },
+ "physical_counterexample": false,
+ "gate_D": false
+}

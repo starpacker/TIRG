@@ -1,0 +1,26 @@
+{
+ "unit": "1e-6",
+ "stationary_controls": 102,
+ "nonconstant_wick_orbits": 234894,
+ "coefficient_error": "1/100000000000000000000",
+ "rows": {
+  "reference": {
+   "center_lower": "-0.44733238653209278465266",
+   "rms_upper": "4.88732873024906277126079",
+   "partial_lower": "99427/12500",
+   "success_if_sigma_below": "1.53597763273135759982829",
+   "no_pass_if_sigma_at_least": "15359776427/10000000000",
+   "min_schur": "0.00000073146577146960106"
+  },
+  "current": {
+   "center_lower": "-0.45368566464241575429959",
+   "rms_upper": "4.88346418716800090473771",
+   "partial_lower": "227246594271879699/25000000000000000",
+   "success_if_sigma_below": "1.76845324860281819856188",
+   "no_pass_if_sigma_at_least": "8842266293/5000000000",
+   "min_schur": "0.00000084325162021062932"
+  }
+ },
+ "density_assumed": false,
+ "full_sign": null
+}

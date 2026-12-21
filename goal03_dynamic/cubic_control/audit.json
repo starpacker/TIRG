@@ -1,0 +1,31 @@
+{
+ "checked_columns": {
+  "0": {
+   "word": "063d585d",
+   "outputs": 2231
+  },
+  "7": {
+   "word": "3d",
+   "outputs": 66
+  },
+  "27": {
+   "word": "1d4358",
+   "outputs": 844
+  },
+  "30": {
+   "word": "00183d3d3d5d5d6f",
+   "outputs": 2732
+  },
+  "57": {
+   "word": "023d3d3d4374",
+   "outputs": 2118
+  },
+  "101": {
+   "word": "1d3d3d3d4358",
+   "outputs": 1270
+  }
+ },
+ "all_input_images": 3101,
+ "labels": 102,
+ "no_duplicates": true
+}
