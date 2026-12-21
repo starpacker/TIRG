@@ -1,3 +1,7 @@
+## 2026-12-21 · [共同静态边界上的晚端伴随约束](goal03_dynamic/late/REPORT.md)
+
+将晚端 M_i 和早端 M 通过共同的 M(0) 合并。真实切流跨模项由 Jacobian 单列和真实时距计价。升阶同价对照 2.483677e−5。独立核对 36 个价格和四个总项，python -B -X utf8 goal03_dynamic/late/verify.py --full。
+
 ## 2026-12-21 · [中心化得分、短时投影与全时长损失](goal03_dynamic/shifted/REPORT.md)
 
 从真实伴随方程先消去已提出的线性衰减，单独控制 Jacobian 零行。整列与分行各 12 组证明均经独立重组。新壳角度用于 344 组双传播及两台相机隐藏场反馈。复算 python -B -X utf8 goal03_dynamic/shifted/verify.py --full。
