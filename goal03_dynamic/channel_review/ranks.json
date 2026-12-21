@@ -1,0 +1,5 @@
+{
+  "rank_checks": 14430,
+  "source_sha256": "73b9b76ecb342657418d1a127586a0ad92937d76473718a4a3f1c1f9cfb6ecbf",
+  "condition": "old Gaussian table, error <=1e-6 per column, binary64 basic operations"
+}

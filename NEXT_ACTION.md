@@ -1,3 +1,7 @@
+## 2026-12-21 · [按动量合并十阶相关与真实流校正](goal03_dynamic/channel/REPORT.md)
+
+从 python -B -X utf8 goal03_dynamic/channel/verify.py --full 恢复。对晚帧做二维积分对偶，对早帧直接界三轴向量三阶矩。比较新界和原乐观余量，同时注明只覆盖一个通道。
+
 ## 2026-12-21 · [真实稳态流与观测壳的共同约束](goal03_dynamic/hodge/REPORT.md)
 
 先运行 python -B -X utf8 goal03_dynamic/hodge/verify.py --full。再把零均值的 L 作用于二次多项式并与耗散投影合并。用同一真实速度的方向限制处理有限历史，禁止把未知中心当零。
