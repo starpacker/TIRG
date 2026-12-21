@@ -1,3 +1,7 @@
+## 2026-12-21 · [八至十阶的全量有符号合并](goal03_dynamic/density_exact_end/REPORT.md)
+
+先运行 python -B -X utf8 goal03_dynamic/density_exact_end/verify.py --small。随后按第四次力处早读数个数分三组，保留六至九阶时间列和输出动量。仅在输入、输出及传播区间互斥时合账。
+
 ## 2026-12-21 · [首标记的一至九阶投影](goal03_dynamic/density_insert/REPORT.md)
 
 运行 density_insert/verify.py、density_insert_contact/verify.py 和 density_lag_four/verify.py --algebra。沿真实 Duhamel 式继续处理 J4 高阶，同时按公共余词计算同刻八至十阶的完整平方。
