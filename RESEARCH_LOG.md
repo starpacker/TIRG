@@ -1,3 +1,7 @@
+## 2026-12-22 · [离散原片与连续稳态的两套总体界](goal03_dynamic/density_mh_gate/REPORT.md)
+
+完整收取 1,048,576 和 33,554,432 静态场的两列原始记录，回放首尾和唯一满价块，域外 TV 仍付 .000013973612。另逐臂收取 65536 个共享可见组，各复核三块。两套参考律、风险与目标分开。
+
 ## 2026-12-22 · [稳态非线性尾与隐场复制的预先冻结](goal03_dynamic/density_steady_tail/PROOF.md)
 
 对后验尾的两种有理半轴覆盖作独立复算。另已核实 [三次势配分](goal03_dynamic/density_steady_chi/PROOF.md) 与 [漂移及得分](goal03_dynamic/density_replica_check/REVIEW.md)，[冻结](goal03_dynamic/density_replica/PLAN.md) 隐场复制积分。

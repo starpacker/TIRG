@@ -1,3 +1,7 @@
+## 2026-12-22 · [离散原片与连续稳态的两套总体界](goal03_dynamic/density_mh_gate/REPORT.md)
+
+在 density_zero_isoperimetry 里对均匀模作确定性积分，把 122 维余项用等周扩张覆盖。另对受限指数期望作独立静态积分。严守原模型和确认封存。
+
 ## 2026-12-22 · [稳态非线性尾与隐场复制的预先冻结](goal03_dynamic/density_steady_tail/PROOF.md)
 
 执行 density_replica/loss.py run，独立积分均匀模，使用真实生成元的零均值修正与可见记录的互信息合并。
