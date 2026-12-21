@@ -1,0 +1,70 @@
+{
+  "continuous_stationary_necessary_both": {
+    "time_strictly_above": "0.796507",
+    "ticks": 200,
+    "frames": 201,
+    "grid_time": "0.8",
+    "Chernoff_per_time_ub": "0.292857767835527348"
+  },
+  "risk": "0.2",
+  "guard": "0.000001",
+  "padding_ticks_each_end": 4000,
+  "base": {
+    "product_llr": {
+      "n": 15632025,
+      "gap_ticks": 3056,
+      "gap": "12.224",
+      "product_risk_ub": "0.185253144833266383",
+      "dependence_ub": "0.000706142251737962",
+      "binary_KL_lb": "0.0007061462811313",
+      "stationary_frames": 47833993445,
+      "stationary_time": "191335973.776",
+      "Gibbs_KL_ub": "4.7664E-14",
+      "Gibbs_frames": 47834001445,
+      "Gibbs_time_with_preparation": "191336005.824"
+    },
+    "asinh": {
+      "n": 31190942,
+      "gap_ticks": 3150,
+      "gap": "12.6",
+      "product_risk_ub": "0.185683759091874985",
+      "dependence_ub": "0.000664725900759191",
+      "binary_KL_lb": "0.000664727765758974",
+      "stationary_frames": 98376227919,
+      "stationary_time": "393504911.672",
+      "Gibbs_KL_ub": "4.7664E-14",
+      "Gibbs_frames": 98376235919,
+      "Gibbs_time_with_preparation": "393504943.72"
+    }
+  },
+  "boost": {
+    "product_llr": {
+      "n": 15627649,
+      "gap_ticks": 2728,
+      "gap": "10.912",
+      "product_risk_ub": "0.185304642423346506",
+      "dependence_ub": "0.00070112075770516",
+      "binary_KL_lb": "0.000701124440020542",
+      "stationary_frames": 42694734341,
+      "stationary_time": "170778937.36",
+      "Gibbs_KL_ub": "9.44E-16",
+      "Gibbs_frames": 42694742341,
+      "Gibbs_time_with_preparation": "170778969.408"
+    },
+    "asinh": {
+      "n": 31176620,
+      "gap_ticks": 2812,
+      "gap": "11.248",
+      "product_risk_ub": "0.185768234444003479",
+      "dependence_ub": "0.000656752284264813",
+      "binary_KL_lb": "0.000656755125123037",
+      "stationary_frames": 87793359109,
+      "stationary_time": "351173436.432",
+      "Gibbs_KL_ub": "9.44E-16",
+      "Gibbs_frames": 87793367109,
+      "Gibbs_time_with_preparation": "351173468.48"
+    }
+  },
+  "gate_D": false,
+  "reopen": false
+}

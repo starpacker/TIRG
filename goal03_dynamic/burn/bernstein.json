@@ -1,0 +1,10 @@
+{
+ "terms": 231,
+ "frequencies": 72,
+ "pivots": 49,
+ "min_pivot": "32918725090177741/120280110675450000000000",
+ "directional": 46,
+ "physical": 1242,
+ "margin": "4/625",
+ "residual": 0
+}

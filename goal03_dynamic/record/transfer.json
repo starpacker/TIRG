@@ -1,0 +1,13 @@
+{
+  "eta": "0.224129674132122806788342",
+  "period": "0.472",
+  "stationary_time": "60760631.76",
+  "Gibbs_time": "60760667.744",
+  "n": 128730153,
+  "Gibbs_n": 128730156,
+  "stationary_risk_ub": "0.199999998992051344",
+  "KL_per_time_lb": "6.032134254E-8",
+  "Chernoff_per_time_lb": "1.5080335794E-8",
+  "reopen": false,
+  "gate_D": false
+}

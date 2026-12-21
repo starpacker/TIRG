@@ -1,0 +1,14 @@
+{
+ "real_coefficients": 1008,
+ "principal_minors": 359,
+ "zeros": [
+  16,
+  0,
+  0,
+  4,
+  0,
+  0,
+  1
+ ],
+ "residual": 0
+}
