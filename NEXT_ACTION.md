@@ -1,3 +1,7 @@
+## 2026-12-21 · [用真实稳态方程消去公共十阶历史](goal03_dynamic/balance/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/balance/verify.py。以 prices.json 的 344 行单位价格为输入，加入轨道条件矩后重算有符号权。
+
 ## 2026-12-21 · [反演对称实验的判错上界与独立重启成本](goal03_dynamic/detect/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/detect/verify.py。以真实切向流的指数混合界控制保留窗口联合律与乘积律的相对熵，另外计算初始化误差。

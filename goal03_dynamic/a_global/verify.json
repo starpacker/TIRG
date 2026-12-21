@@ -1,0 +1,6 @@
+{
+  "time_weights": 30,
+  "leading_rectangles": 6,
+  "wick_identities": 3,
+  "replay_guard": "1e-15"
+}
