@@ -1,3 +1,7 @@
+## 2026-12-21 · [真实末力的有符号合账](goal03_dynamic/density_full_drift/REPORT.md)
+
+运行 density_full_drift/verify.py 与 density_drift_audit/dual.py。以 density_lag_sum 为起点，按同一方向和滞后展开标记，将未读的早腿通过末力并保留接触修正，单列下一真实传播的误差。
+
 ## 2026-12-21 · [全部曝光的第一反向转移](goal03_dynamic/density_full_mark/REPORT.md)
 
 运行 density_full_mark/verify.py --work $m6，再以 gradient.py 生成标记文件。按导数位置展开 D，核对 0 至 6 阶与时间顺序独立程序，再统一计价至十阶。另按标记和滞后合并分时余项。
