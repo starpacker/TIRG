@@ -1,0 +1,14 @@
+{
+ "low_degree_signed_values": 11592,
+ "by_rank": {
+  "1": 1,
+  "2": 10,
+  "3": 54,
+  "4": 782,
+  "5": 10745
+ },
+ "terms": 1364478,
+ "max_terms": 1677,
+ "error_units": 14855327,
+ "all_signed_integers_match": true
+}

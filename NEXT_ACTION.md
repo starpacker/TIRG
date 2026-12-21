@@ -1,3 +1,7 @@
+## 2026-12-21 · [固定观测下的联合低阶均值](goal03_dynamic/density_reprice/REPORT.md)
+
+用 python -B -X utf8 goal03_dynamic/density_reprice/verify.py --full 重验低阶共用部分。保持这组控制固定，下一步处理新增回落。
+
 ## 2026-12-21 · [同一生成元的七次消元与六次回落](goal03_dynamic/density_pair7/REPORT.md)
 
 执行 python -B -X utf8 goal03_dynamic/density_pair7/verify.py --keep 后接空目录，用 back6 定义六次增量。低阶表与旧同刻源按符号联立。

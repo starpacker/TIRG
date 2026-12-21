@@ -1,0 +1,115 @@
+{
+ "scope": "input coverage only, before action",
+ "by_rank": {
+  "2": {
+   "source": 10,
+   "overlap": 10,
+   "missing": 0,
+   "uncovered_negative": 0.0
+  },
+  "3": {
+   "source": 54,
+   "overlap": 48,
+   "missing": 6,
+   "uncovered_negative": 0.002722365154360247
+  },
+  "4": {
+   "source": 782,
+   "overlap": 667,
+   "missing": 115,
+   "uncovered_negative": 0.006533443588548628
+  },
+  "5": {
+   "source": 10745,
+   "overlap": 4776,
+   "missing": 5969,
+   "uncovered_negative": 0.07038426302527832
+  }
+ },
+ "missing": 6090,
+ "old_control_degrees": {
+  "4": 667,
+  "5": 4776,
+  "6": 2965,
+  "7": 94,
+  "8": 217,
+  "1": 1,
+  "2": 10,
+  "3": 48,
+  "9": 75,
+  "10": 155,
+  "11": 2
+ },
+ "candidates": {
+  "0": {
+   "negative_not_in_span": 0.07073925104756189,
+   "additional_cubic_candidates": 0,
+   "dense_G_MiB": 619.63
+  },
+  "50": {
+   "negative_not_in_span": 0.04641171219959754,
+   "additional_cubic_candidates": 232278,
+   "dense_G_MiB": 626.52
+  },
+  "100": {
+   "negative_not_in_span": 0.0384094047921402,
+   "additional_cubic_candidates": 460590,
+   "dense_G_MiB": 633.46
+  },
+  "200": {
+   "negative_not_in_span": 0.029264858392631328,
+   "additional_cubic_candidates": 914255,
+   "dense_G_MiB": 647.44
+  },
+  "300": {
+   "negative_not_in_span": 0.02387926182788297,
+   "additional_cubic_candidates": 1361646,
+   "dense_G_MiB": 661.57
+  },
+  "500": {
+   "negative_not_in_span": 0.01696841670924729,
+   "additional_cubic_candidates": 2226441,
+   "dense_G_MiB": 690.29
+  },
+  "750": {
+   "negative_not_in_span": 0.012274520029959494,
+   "additional_cubic_candidates": 3291870,
+   "dense_G_MiB": 727.06
+  },
+  "1000": {
+   "negative_not_in_span": 0.00951849613382485,
+   "additional_cubic_candidates": 4347781,
+   "dense_G_MiB": 764.77
+  },
+  "1500": {
+   "negative_not_in_span": 0.006280333918779075,
+   "additional_cubic_candidates": 6423541,
+   "dense_G_MiB": 843.06
+  },
+  "2000": {
+   "negative_not_in_span": 0.00435434237497001,
+   "additional_cubic_candidates": 8472428,
+   "dense_G_MiB": 925.17
+  },
+  "3000": {
+   "negative_not_in_span": 0.0021689919371640116,
+   "additional_cubic_candidates": 12486181,
+   "dense_G_MiB": 1100.83
+  },
+  "4000": {
+   "negative_not_in_span": 0.0009851583146270578,
+   "additional_cubic_candidates": 16389729,
+   "dense_G_MiB": 1291.75
+  },
+  "5000": {
+   "negative_not_in_span": 0.0002936453896842006,
+   "additional_cubic_candidates": 20263085,
+   "dense_G_MiB": 1497.93
+  },
+  "6090": {
+   "negative_not_in_span": 0.0,
+   "additional_cubic_candidates": 24396653,
+   "dense_G_MiB": 1740.04
+  }
+ }
+}
