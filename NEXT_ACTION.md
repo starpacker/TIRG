@@ -1,3 +1,7 @@
+## 2026-12-21 · [中心化得分、短时投影与全时长损失](goal03_dynamic/shifted/REPORT.md)
+
+对晚端 M_i(z)=μ[X_i P_{hz}(f_i Y⁶)] 加入分段总导数，逐槽验证切流交叉项。重点检查两剩余槽均在 t 的双传播项和早端价格能否有符号抵消。
+
 ## 2026-12-21 · [全时长的严格方向信息损失和有限块比较](goal03_dynamic/rates/REPORT.md)
 
 根目录运行 python -B -X utf8 goal03_dynamic/rates/verify.py。并行追踪有中心得分、非零模耗散和晚端双漂移约束。

@@ -1,0 +1,62 @@
+{
+ "9_4": {
+  "corners": 8,
+  "leaves": 147,
+  "depth": 25
+ },
+ "9_3": {
+  "corners": 8,
+  "leaves": 295,
+  "depth": 19
+ },
+ "9_2": {
+  "corners": 8,
+  "leaves": 145,
+  "depth": 19
+ },
+ "9_1": {
+  "corners": 8,
+  "leaves": 172,
+  "depth": 17
+ },
+ "18_4": {
+  "corners": 8,
+  "leaves": 157,
+  "depth": 20
+ },
+ "18_3": {
+  "corners": 8,
+  "leaves": 216,
+  "depth": 23
+ },
+ "18_2": {
+  "corners": 8,
+  "leaves": 142,
+  "depth": 17
+ },
+ "18_1": {
+  "corners": 8,
+  "leaves": 182,
+  "depth": 19
+ },
+ "45_4": {
+  "corners": 8,
+  "leaves": 125,
+  "depth": 17
+ },
+ "45_3": {
+  "corners": 8,
+  "leaves": 170,
+  "depth": 23
+ },
+ "45_2": {
+  "corners": 8,
+  "leaves": 145,
+  "depth": 16
+ },
+ "45_1": {
+  "corners": 8,
+  "leaves": 185,
+  "depth": 17
+ }
+}
