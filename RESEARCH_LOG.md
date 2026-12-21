@@ -1,3 +1,7 @@
+## 2026-12-21 · [稳态准备的八次约化和三套传播检验](goal03_dynamic/static_bridge/REPORT.md)
+
+按真实 L 的平稳条件提取同刻多项式，独立复算 19 个投影与 18 个正主元。五零模准备与边界合并使系数总变差下降超过 29.8 倍。中帧全响应有符号误差上端 2.404335。复算用 python -B -X utf8 goal03_dynamic/static_bridge/verify.py --full。
+
 ## 2026-12-21 · [原相机投影至少损失近一成方向信息](goal03_dynamic/paired_caps/REPORT.md)
 
 保留 Hodge 残差共同输出得二范上端 .13695326。两个新静态支撑把投影损失和全场率联立，独立复核多边形及短时积分。B 同一读出二矩降至 .000016810492，单记录 KL 率下极限至少 9.984870522e−8。复算用 python -B -X utf8 goal03_dynamic/paired_caps/verify.py --full。

@@ -1,0 +1,31 @@
+{
+ "base_H_factor": {
+  "nonzero_rates": 49,
+  "leading_h3": "15.7108718850359248194560000",
+  "raw_zero": "-764.2200000000000000000000000",
+  "finite_minus_zero": [
+   "9.8772914208216626659391922",
+   "9.8772914208216626659391923"
+  ]
+ },
+ "first_static_H": "-0.0000039572390683736985851",
+ "second_static_H": "0.0000009434652486242910204",
+ "first_contact_cancelled": true,
+ "first_finite_cancelled": true,
+ "second_contact": "0.0000412937770018880219157",
+ "second_stationary_addition": {
+  "nonzero_rates": 677,
+  "leading_h3": "-0.0000802865056618749401750",
+  "raw_zero": "0.0005443188124822806322392",
+  "finite_minus_zero": [
+   "-0.0000369762422457550057617",
+   "-0.0000369762422457550057616"
+  ]
+ },
+ "cutoff_to_second_Gaussian": [
+  "0.0000008093515606822851286",
+  "0.0000008093515606822851288"
+ ],
+ "calibration_matches": true,
+ "physical_mu_transfer_unpriced": true
+}

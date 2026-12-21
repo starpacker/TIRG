@@ -1,0 +1,16 @@
+{
+ "projection_size": 19,
+ "control_size": 17,
+ "rounding_norm": "0.0000000000000000000000000000000753",
+ "fixed_center_floor": "0.0000340545313837069176620",
+ "variable_center_floor": "0.0000089098892637256763005",
+ "best_projected_center": "-0.0000004968201258696317296",
+ "response_scale": "0.0397395601714824243129973",
+ "assumed_available_K_minus_six": "919247048812473709/1000000000000000000000000",
+ "necessary_multiplier_upper": "0.0618630527776113728758365",
+ "test_Gaussian_mean": "-0.8393439367753199408864712",
+ "test_variance": "84.0609505513507045857474801",
+ "density_mismatch_lower": "0.0915467243213940444064965",
+ "common_L2_method_fails": true,
+ "physical_sign": null
+}
