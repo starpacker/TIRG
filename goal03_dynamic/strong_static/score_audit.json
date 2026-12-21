@@ -1,0 +1,12 @@
+{
+ "labels": 12,
+ "charts": 192,
+ "leaves": 1026,
+ "depth": 20,
+ "constants": [
+  "3/20",
+  "15000/5516551",
+  "50000/701839"
+ ],
+ "data_matches": true
+}

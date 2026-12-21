@@ -1,3 +1,7 @@
+## 2026-12-21 · [面对角耗散与同向传播的十阶联合界](goal03_dynamic/strong_score/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/strong_score/verify.py --full。测试有中心的 Fisher 不等式和联合弱生成元矩。
+
 ## 2026-12-21 · [生成元全局收缩与连续记录的正方向信息率](goal03_dynamic/record/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/record/verify.py。下一步保留真实非零模耗散改造隐藏流控制和 Stein 位移矩，继续收紧 A 的十阶历史。
