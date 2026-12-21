@@ -1,0 +1,18 @@
+{
+ "secondary": {
+  "center": 0,
+  "rms": 2.9476728532561585,
+  "sobolev": 0.2720382016459696,
+  "columns": 12234
+ },
+ "combined": {
+  "center": 0.43129373161474405,
+  "rms": 13.188640656526434,
+  "sobolev": 1.2292712489555775,
+  "columns": 12240
+ },
+ "tagged_S": 24675,
+ "tagged_R": 73929,
+ "explicit_full_center": 0.4328027566751823,
+ "once_reduced_full_center": 0.26901890300098885
+}

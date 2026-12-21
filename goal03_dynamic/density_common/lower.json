@@ -1,0 +1,21 @@
+{
+ "controls": 1582,
+ "rank": 7,
+ "unit": "1e-6",
+ "scope": "full rank seven against common controls",
+ "gram": {
+  "width_numerator": 198016280447705182245846404928303879347112528601403047939,
+  "width_squared_divisor": 37414441915671114706014331717536845303191873100185600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+  "width_bound": "1e-35",
+  "entries_before_Gram": 596140
+ },
+ "reference_lower": "6017/1000",
+ "certificate": {
+  "bits": 36,
+  "max_row": 32916207392886,
+  "limit": 4503599627370496,
+  "denominator": 4722366482869645213696,
+  "lower_numerator": 4470683419977610
+ },
+ "guaranteed_after_width": "6.016999999999"
+}

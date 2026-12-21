@@ -1,0 +1,20 @@
+{
+ "ordered_vertex_words": {
+  "6": 22,
+  "7": 3,
+  "8": 71
+ },
+ "independently_expanded_rate_atoms": {
+  "7": {
+   "(4, False)": 1,
+   "(4, True)": 8,
+   "(5, False)": 62,
+   "(5, True)": 98
+  },
+  "8": {
+   "(5, False)": 33,
+   "(5, True)": 235
+  }
+ },
+ "all_exact": true
+}

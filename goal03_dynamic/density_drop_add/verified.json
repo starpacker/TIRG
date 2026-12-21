@@ -1,0 +1,15 @@
+{
+ "inputs": 101,
+ "tests": [
+  {
+   "scale": 1000000000000000000,
+   "outputs": 1388,
+   "all_enclosed": true
+  },
+  {
+   "scale": 1000000000000000000000000,
+   "outputs": 1388,
+   "all_enclosed": true
+  }
+ ]
+}

@@ -1,3 +1,7 @@
+## 2026-12-21 · [高次回落、共同方向限制与四均匀槽标记](goal03_dynamic/density_common/REPORT.md)
+
+完成高次回落与共同方向的严格限制。完整重算 density_drop 和 density_mark。继续对六次和七次自反馈求解。
+
 ## 2026-12-21 · [用真实稳态消去低频残差](goal03_dynamic/density_negative/REPORT.md)
 
 完成五次层与真实末端的共同消元、受平稳方程限制的带符号逆二次型、反向流极化。原四种风险事件分别回算。

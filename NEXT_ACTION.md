@@ -1,3 +1,7 @@
+## 2026-12-21 · [高次回落、共同方向限制与四均匀槽标记](goal03_dynamic/density_common/REPORT.md)
+
+按 density_middle 的 6,7,8 到 6 的单独通道核验，再用 density_self 消去六次自反馈，核对回落和升阶费用。
+
 ## 2026-12-21 · [用真实稳态消去低频残差](goal03_dynamic/density_negative/REPORT.md)
 
 用 density_common 试验公共列与两次完全缩并。分析零和可分与不可分的高阶 Wick 词，接入 density_mark 四均匀槽标记。复算入口为 density_negative/verify.py --full。
