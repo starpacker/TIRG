@@ -1,3 +1,7 @@
+## 2026-12-21 · [同一生成元的七次消元与六次回落](goal03_dynamic/density_pair7/REPORT.md)
+
+执行 python -B -X utf8 goal03_dynamic/density_pair7/verify.py --keep 后接空目录，用 back6 定义六次增量。低阶表与旧同刻源按符号联立。
+
 ## 2026-12-21 · [第六阶真实反馈与所有跨阶项](goal03_dynamic/density_self/REPORT.md)
 
 按 density_self/verify.py --full 重建。继续复核 density_seven 的第七阶源、求解七次反馈，并将返回项接到低阶联合定价。
