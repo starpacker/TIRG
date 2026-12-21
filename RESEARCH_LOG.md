@@ -1,3 +1,7 @@
+## 2026-12-21 · [用真实半群和 7959 个稳态方向控制十阶六零模历史](goal03_dynamic/density_high/REPORT.md)
+
+R=144 的两套矩阵残差检验和全部频率计数均通过。𝓔≤154.964218，σ≤1.046968。经动量扇区半群与有符号回推，六零模代价比原 8.370762 缩小八倍。新三次项合旧 80 项的均值严格负。复算 python -B -X utf8 goal03_dynamic/density_high/verify.py --full。
+
 ## 2026-12-21 · [原 359 的 92 项与稳态密度多项式测试](goal03_dynamic/density_center/REPORT.md)
 
 全场漂移平方上端 12.258742，带真实概率流下界得到 𝓔≤875.286。独立使用十个多项式方向及真实稳态校正，确定性地给出 𝓔≤542.246，Z≤5.097034。python -B -X utf8 goal03_dynamic/density_center/verify.py --full。

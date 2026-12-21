@@ -1,0 +1,10 @@
+{
+ "matrix_sha256": "bbedee846ab87e34bbe8193697d76069101bdce318b42fd3cdae3d01f4ed54ec",
+ "bits": 35,
+ "shift": 12,
+ "triangular_entries": 31676820,
+ "products": 84059721340,
+ "row_max": 226711011871348,
+ "limit": 288230376151711744,
+ "denominator": 1180591620717411303424
+}
