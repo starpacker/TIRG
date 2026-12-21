@@ -1,3 +1,7 @@
+## 2026-12-21 · [真实稳态伴随与有符号频带合账](goal03_dynamic/density_union/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/density_union/verify.py。量化四槽以下全阶 Wick 正规排序的符号及未闭合传播。可另以 Fenchel 剩余正项共同计价频带尾部。
+
 ## 2026-12-21 · [九、十阶有符号全量交叉](goal03_dynamic/density_signed/REPORT.md)
 
 比较公共槽输出的频率分布和真实 7959 列约束交叉，再定价伴随残差。保留不足五个普通均匀槽的历史缺口。

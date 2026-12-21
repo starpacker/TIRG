@@ -1,0 +1,71 @@
+{
+ "base": {
+  "unit": "1e-6 F",
+  "degrees_to_8": "0.6322204328430439988205",
+  "omitted": "0.1456881566380912453264",
+  "grid": "0.0000000000018080310000",
+  "marked": "1.2346382257471603300000",
+  "increment": [
+   "-13.3819376717697674889886",
+   "-1.0377414100389013584974"
+  ],
+  "partial": {
+   "359": "1.5670764498705997610114",
+   "72": "4.0786876607281504710114",
+   "135": "2.5834670917402858010114",
+   "151": "2.1837240807239893210114"
+  },
+  "unpriced": "histories with fewer than five ordinary uniform slots",
+  "complete_sign": null,
+  "gate_D": false,
+  "reopen": false,
+  "new_trajectories": 0,
+  "confirmation": false
+ },
+ "stronger": {
+  "unit": "1e-6 F",
+  "degrees_to_8": "0.6322204328430439988205",
+  "omitted": "0.1328651244810767653666",
+  "grid": "0.0000000000018080310000",
+  "marked": "1.2346382257471603300000",
+  "increment": [
+   "-13.3691146396127530090288",
+   "-1.0505644421959158384572"
+  ],
+  "partial": {
+   "359": "1.5798994820276142409712",
+   "72": "4.0915106928851649509712",
+   "135": "2.5962901238973002809712",
+   "151": "2.1965471128810038009712"
+  },
+  "unpriced": "histories with fewer than five ordinary uniform slots",
+  "complete_sign": null,
+  "gate_D": false,
+  "reopen": false,
+  "new_trajectories": 0,
+  "confirmation": false
+ },
+ "boost": {
+  "unit": "1e-6 F",
+  "degrees_to_8": "0.6322204328430439988205",
+  "omitted": "0.1328651244810767653666",
+  "grid": "0.0000000000018080310000",
+  "marked": "1.2346382257471603300000",
+  "increment": [
+   "-13.3184993027940283451512",
+   "-1.0900350721310785202913"
+  ],
+  "partial": {
+   "359": "1.6305148188463389048488",
+   "72": "4.1421260297038896148488",
+   "135": "2.6469054607160249448488",
+   "151": "2.2471624496997284648488"
+  },
+  "unpriced": "histories with fewer than five ordinary uniform slots",
+  "complete_sign": null,
+  "gate_D": false,
+  "reopen": false,
+  "new_trajectories": 0,
+  "confirmation": false
+ }
+}
