@@ -1,3 +1,7 @@
+## 2026-12-22 · [真实能量的频率分摊与 B 三模双向预测](goal03_dynamic/density_hist_scale/REPORT.md)
+
+执行 python -B -X utf8 goal03_dynamic/density_hist_scale/replay.py。由前后向滤波推导隐藏坐标上的历史得分界，结合隐藏散度试探。原 MH 离散启动另沿对数均值路径核算。
+
 ## 2026-12-22 · [历史的正频率修正与 MH 接受门](goal03_dynamic/density_hist_extend/REPORT.md)
 
 重放 density_hist_extend/replay.py。延伸联合能量分配，利用高频剩余支集与有限阶伴随源的分离，同时独立核验两侧动态。
