@@ -1,3 +1,7 @@
+## 2026-12-21 · [原 359 的 92 项与稳态密度多项式测试](goal03_dynamic/density_center/REPORT.md)
+
+以 density_resolve/split.json 的同一能量上端复核 J6 的四阶 Wick 传递。对 J5 开展奇阶与分裂腿接触的同刻回推。
+
 ## 2026-12-21 · [真实稳态能量覆盖 A 的 92 个选定同刻投影](goal03_dynamic/density_band/REPORT.md)
 
 用 density_score_bound 在原 123 个实方向核验漂移差二矩，把它代入 density_center 的密度平移公式，分别复算 359 与补充风险预算。

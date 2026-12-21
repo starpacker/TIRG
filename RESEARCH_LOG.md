@@ -1,3 +1,7 @@
+## 2026-12-21 · [原 359 的 92 项与稳态密度多项式测试](goal03_dynamic/density_center/REPORT.md)
+
+全场漂移平方上端 12.258742，带真实概率流下界得到 𝓔≤875.286。独立使用十个多项式方向及真实稳态校正，确定性地给出 𝓔≤542.246，Z≤5.097034。python -B -X utf8 goal03_dynamic/density_center/verify.py --full。
+
 ## 2026-12-21 · [真实稳态能量覆盖 A 的 92 个选定同刻投影](goal03_dynamic/density_band/REPORT.md)
 
 3,889 个低频对称轨道，7,001,154 个生成元输出。独立整数核验 9,810,644,185 个乘积。Z≤1.02+𝓔/133 与得分比上界给有限能量；重算 python -B -X utf8 goal03_dynamic/density_band/verify.py --full。
