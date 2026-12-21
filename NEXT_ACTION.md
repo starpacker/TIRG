@@ -1,3 +1,7 @@
+## 2026-12-21 · [中点耗散与原曲率的联合尾界](goal03_dynamic/gram_tail/REPORT.md)
+
+运行 python -B -X utf8 goal03_dynamic/gram_tail/verify.py。用合并后的曲率保留系数，避免把 T0 重复加回。
+
 ## 2026-12-21 · [B 真实后验鞅与三模方向 KL](goal03_dynamic/b_support/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/b_support/verify.py --full，最新结果为 latest.json。继续 A 的同刻轨道与异时余项，不将稳态结果写入原启动区间。
