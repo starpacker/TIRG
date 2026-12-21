@@ -1,0 +1,22 @@
+{
+  "reopen": false,
+  "gate_D": false,
+  "additional_risk": 0,
+  "signed_conservation": [
+    "0.00021430933092878688091",
+    "0.00021430933092878688093"
+  ],
+  "raw_to_grouped_lower": "17.25865721067167581808230",
+  "static_abs_upper": "0.00000379549504156297469",
+  "drift_l1_upper": "0.00004463291398880463967",
+  "actual_drift_price": null,
+  "sector_sign": null,
+  "full_F_sign": null,
+  "diagnostic_only": {
+    "optimistic_reference": "124187/20000000000",
+    "hypothetical_common_correlation_cap": "27/500",
+    "if_proved_then_sector_upper": "0.00000620567239695842523",
+    "break_even_common_cap_lower": "0.05408239666006340607246"
+  },
+  "inherited_laws": "../channel/account.json"
+}

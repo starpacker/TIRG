@@ -1,3 +1,7 @@
+## 2026-12-21 · [全部六零模时间权与反向生成元](goal03_dynamic/six/REPORT.md)
+
+从真实零模漂移推导单变量测试函数，结合加权速度分部约束六零模相关。按 six/kernel.json 的 84 组回代，保留所有未控制项。复算 python -B -X utf8 goal03_dynamic/six/verify.py。
+
 ## 2026-12-21 · [用真实半群控制十阶历史单项](goal03_dynamic/lag_early/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/lag_early/verify.py。下一步在原 60 个时间词上枚举六零模的所有传播段，先按切点前相同历史合并有符号系数，再估计其余项。
