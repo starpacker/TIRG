@@ -1,3 +1,7 @@
+## 2026-12-21 · [全时长的严格方向信息损失和有限块比较](goal03_dynamic/rates/REPORT.md)
+
+根目录运行 python -B -X utf8 goal03_dynamic/rates/verify.py。并行追踪有中心得分、非零模耗散和晚端双漂移约束。
+
 ## 2026-12-21 · [面对角耗散与同向传播的十阶联合界](goal03_dynamic/strong_score/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/strong_score/verify.py --full。测试有中心的 Fisher 不等式和联合弱生成元矩。
