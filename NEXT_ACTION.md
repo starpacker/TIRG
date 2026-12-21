@@ -1,3 +1,7 @@
+## 2026-12-21 · [以真实稳态方程限制低频密度偏差](goal03_dynamic/spectral_gap/REPORT.md)
+
+用 density_flow 与 density_select 逐轨道合并梯度价格，核对 density_gauge 的全场证书，联合复核真实能量与所需条件。
+
 ## 2026-12-21 · [均匀场高阶同刻项与五零模估价限制](goal03_dynamic/cubic_mean/REPORT.md)
 
 复算 python -B -X utf8 goal03_dynamic/cubic_mean/verify.py --full。80 项联合估计已包含前七项，从 12 项后余量起算。五零模含准备部分，不与主账相加。

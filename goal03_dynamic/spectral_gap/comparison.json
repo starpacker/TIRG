@@ -1,0 +1,14 @@
+{
+ "109": {
+  "inverse_diagonal_lower": "-201417930125893/10000000000",
+  "inverse_diagonal_upper": "-50354482531473/2500000000",
+  "raised_only_lower": "4936947749757/1000000000",
+  "distance_to_raised": "519/500"
+ },
+ "110": {
+  "inverse_diagonal_lower": "569247724417183/5000000000",
+  "inverse_diagonal_upper": "1138495448834367/10000000000",
+  "raised_only_lower": "269713250749883/2000000000",
+  "distance_to_raised": "19/500"
+ }
+}

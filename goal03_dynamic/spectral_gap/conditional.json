@@ -1,0 +1,14 @@
+{
+ "90": {
+  "C": "1011/1000",
+  "if_normalized_energy_below": "67.954788208247995",
+  "gives_sigma_below": "44211331215070454964047/25000000000000000000000",
+  "energy_measured": false
+ },
+ "109": {
+  "C": "1013/1000",
+  "if_normalized_energy_below": "82.247981641830079",
+  "gives_sigma_below": "44211331215070454964047/25000000000000000000000",
+  "energy_measured": false
+ }
+}

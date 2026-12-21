@@ -1,0 +1,12 @@
+{
+ "checked": {
+  "low_ordered_words": 11711150,
+  "rates": 86,
+  "orbits": 316
+ },
+ "higher": {
+  "low_ordered_words": 542496096,
+  "rates": 121,
+  "orbits": 876
+ }
+}

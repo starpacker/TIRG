@@ -1,0 +1,14 @@
+{
+ "potential": [
+  "50.6932247112653755",
+  "50.6932247112653756"
+ ],
+ "mean_energy": "17.0396574797440000",
+ "entropy_price_upper": "33.3005286481992747",
+ "positive_surplus": "0.3530385833221009",
+ "actual_transverse": "74.7156009015046931",
+ "deficit_with_Fisher": "41.0620336699833176",
+ "comparison_sigma2_lower": "306.8282064207313056",
+ "stationary_density_estimated": false,
+ "gate_D": false
+}

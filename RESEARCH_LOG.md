@@ -1,3 +1,7 @@
+## 2026-12-21 · [以真实稳态方程限制低频密度偏差](goal03_dynamic/spectral_gap/REPORT.md)
+
+用 876 个真实方程证明带负号的逆算子 Gram 矩阵正定。逐速率独立核对 542496096 个有序组合，复算两组截点和主动三次项的 522 个正主元。运行 python -B -X utf8 goal03_dynamic/spectral_gap/verify.py --full。
+
 ## 2026-12-21 · [均匀场高阶同刻项与五零模估价限制](goal03_dynamic/cubic_mean/REPORT.md)
 
 正反向重建 120 个目标、75 个轨道。直接位移法和密度法分别计算 234894 个升阶轨道的代价。112 条五零模解析恒等式通过。cubic_mean/verify.py --full 已完整复算。
