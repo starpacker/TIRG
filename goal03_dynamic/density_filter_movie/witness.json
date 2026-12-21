@@ -1,0 +1,9 @@
+{
+  "one_martingale_lower": "0.00000140100072801401815",
+  "drift_projection_upper": "0.000179798971222500454",
+  "all_clean_lower": "0.00000016976081965794941",
+  "sensor_floor": "0.00000000288899940339188",
+  "second_lower": "0.00000017264981906134129",
+  "contribution_lower": "0.00000000011171765565700",
+  "contribution_upper": "0.000000087410736407230"
+}
