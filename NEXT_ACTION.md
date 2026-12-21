@@ -1,3 +1,7 @@
+## 2026-12-21 · [原三维连续稳态的首次全支路筛查](goal03_dynamic/density_first_total/REPORT.md)
+
+先运行 python -B -X utf8 goal03_dynamic/density_first_total/budget.py --check。以同一批冻结表重算动量分解后的高阶力矩，给 A1、A2、A3 建立逐格正范积分上端，并追溯首标记核的谱插值和算术误差。
+
 ## 2026-12-21 · [第四次漂移的三类分时支路](goal03_dynamic/density_lag_two/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/density_lag_two/verify.py --algebra。以 six.json 的时间 Gram 研究中间读数和两段传播，纳入 A1 m5 后用 density_shared_cam/paired.py 和 density_mark_project/cost.py 算共同诊断。独立核查后再支付所有数值误差。
