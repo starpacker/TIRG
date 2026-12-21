@@ -1,3 +1,7 @@
+## 2026-12-21 · [完整同刻项与多次返流后的联合预算](goal03_dynamic/density_budget/REPORT.md)
+
+python -B -X utf8 goal03_dynamic/density_budget/verify.py --full 重建跨阶分支。使用 signed7、signed8 和共享槽压缩核，对照未取绝对值的全量负范。
+
 ## 2026-12-21 · [从主动项提取可精确积分的二次力](goal03_dynamic/density_compensate/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/density_compensate/verify.py。联合 C=35 补偿、非负谱逆和保留总质量的约束。

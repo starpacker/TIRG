@@ -1,3 +1,7 @@
+## 2026-12-21 · [完整同刻项与多次返流后的联合预算](goal03_dynamic/density_budget/REPORT.md)
+
+新旧腿共享位置分解与平稳伴随误差可否同时控制九、十次方向？
+
 ## 2026-12-21 · [从主动项提取可精确积分的二次力](goal03_dynamic/density_compensate/REPORT.md)
 
 固定常数与高阶响应重叠多少，流的平移梯度能否用同样补偿？
