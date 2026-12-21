@@ -1,3 +1,7 @@
+## 2026-12-22 · [真实拒绝原子与可见创新的联合支撑](goal03_dynamic/density_mh_visible/PROOF.md)
+
+能否控制完整 16 步在该一阶方向的交叉和正交余量，同时付清小拒绝概率处的一范？
+
 ## 2026-12-22 · [按真实生成元再校正历史预测的密度误差](goal03_dynamic/density_hist_poisson/REPORT.md)
 
 如何利用隐藏初态 Fisher 信息及门的可逆性，在给定同一电影后保留剩余方向差的抵消。

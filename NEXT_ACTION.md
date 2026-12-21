@@ -1,3 +1,7 @@
+## 2026-12-22 · [真实拒绝原子与可见创新的联合支撑](goal03_dynamic/density_mh_visible/PROOF.md)
+
+用同一 Gibbs 边缘检验交叉的四角矩阵，并按全场可证上一范价格作单独的尾部检验。重开与确认限制不变。
+
 ## 2026-12-22 · [按真实生成元再校正历史预测的密度误差](goal03_dynamic/density_hist_poisson/REPORT.md)
 
 从仓库根运行 python -B -X utf8 goal03_dynamic/density_hist_poisson/replay.py。再核查原 MH 有符号低阶投影的正反共同部分与未估计代价。

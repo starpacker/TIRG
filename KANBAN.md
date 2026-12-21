@@ -1,3 +1,7 @@
+## 2026-12-22 · [真实拒绝原子与可见创新的联合支撑](goal03_dynamic/density_mh_visible/PROOF.md)
+
+七个复算入口已核对。等待全域继承项、极少数场例外和风险合并。没有使用新的物理电影。
+
 ## 2026-12-22 · [按真实生成元再校正历史预测的密度误差](goal03_dynamic/density_hist_poisson/REPORT.md)
 
 完成全六阶 Galerkin 修正与余项联合定价。五帧历史仍是稳态 A 的主要上端来源。继续检查 MH 共同预测的独立成本。
