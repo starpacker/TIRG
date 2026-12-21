@@ -1,3 +1,7 @@
+## 2026-12-21 · [全部曝光的第一反向转移](goal03_dynamic/density_full_mark/REPORT.md)
+
+运行 density_full_mark/verify.py --work $m6，再以 gradient.py 生成标记文件。按导数位置展开 D，核对 0 至 6 阶与时间顺序独立程序，再统一计价至十阶。另按标记和滞后合并分时余项。
+
 ## 2026-12-21 · [原相机的隐藏三模曲率已有确定性双侧界](goal03_dynamic/density_triad/REPORT.md)
 
 运行 python -B -X utf8 goal03_dynamic/density_triad/verify.py。继续验证全部早读数组的 D 第三次插入，量化压缩前后的频率与分时误差。
