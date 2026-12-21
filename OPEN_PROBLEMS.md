@@ -1,3 +1,7 @@
+## 2026-12-22 · [真实帧距的 A 相位响应](goal03_dynamic/density_phase_movie/REPORT.md)
+
+A 下界提高 21037 倍后，对数跨度仍约 16.29。可见历史与共同后验的上端亟需更强投影限制。
+
 ## 2026-12-22 · [A 的稳态相位电流](goal03_dynamic/density_phase_current/REPORT.md)
 
 需要把可见稳态概率流传到固定 h=.004，保留正反传播交叉项，另付含余速的双积分。该导数不能直接代替电影 KL。

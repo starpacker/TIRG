@@ -1,3 +1,7 @@
+## 2026-12-22 · [真实帧距的 A 相位响应](goal03_dynamic/density_phase_movie/REPORT.md)
+
+全量高阶重放与独立流复核完成。五帧 A 的相位信号在实际帧距定正。B 原三腿读数的传播和联合误差正在复算。
+
 ## 2026-12-22 · [A 的稳态相位电流](goal03_dynamic/density_phase_current/REPORT.md)
 
 完成稳态相位 c、频带交叉独立回乘及跨模功率备选。正在合并实际帧距与观测噪声。

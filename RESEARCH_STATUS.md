@@ -1,3 +1,7 @@
+## 2026-12-22 · [真实帧距的 A 相位响应](goal03_dynamic/density_phase_movie/REPORT.md)
+
+真实稳态 A 的五帧方向 KL 条件下端升至 1.11717655×10⁻¹⁰ nat。仍配原 B 下端和对称性上端时 W_R≤28.914967。单盒，未重开。
+
 ## 2026-12-22 · [A 的稳态相位电流](goal03_dynamic/density_phase_current/REPORT.md)
 
 三维连续稳态原 A 有可见概率流。10⁶ μ Re(X_a X_d² B_c) ∈ [3.10216630,10.55972094]，为两时反序差半斜率。固定盒，数值前提见链接。

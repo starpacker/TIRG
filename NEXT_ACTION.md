@@ -1,3 +1,7 @@
+## 2026-12-22 · [真实帧距的 A 相位响应](goal03_dynamic/density_phase_movie/REPORT.md)
+
+先验算 density_phase_movie/reprice.py，继续给原 B 三腿同一读数的静态与双积分定价，再合并两通道。离散启动与真实稳态仍须分开。
+
 ## 2026-12-22 · [A 的稳态相位电流](goal03_dynamic/density_phase_current/REPORT.md)
 
 复算 density_phase_current/verify.py。用 density_phase_time/PROOF.md 的积分接口构造完整 h=.004 时差读数，禁止确认集访问。
