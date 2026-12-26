@@ -1,0 +1,14 @@
+{
+  "scope": "rigorous weighted Bernstein upper via exact repaired rotation blocks & Mahler absorption, not global contraction",
+  "C_raw": 88,
+  "denominator": 40000000000,
+  "old_repair": 5515,
+  "min_repair": 1515,
+  "C_effective": "7541879807/80000000",
+  "effective_approx": 94.2734975875,
+  "positive_pivots": 81,
+  "independent_identities": 145,
+  "alpha": "1832676793101/1600000000000",
+  "one_sided_L_r_minus1p25": 22.19091137909,
+  "one_sided_exact": "2219091137909/100000000000"
+}
