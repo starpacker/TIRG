@@ -1,0 +1,13 @@
+['1/25', True, 0.11870680425407787]
+['1/20', True, 0.10551657832782708]
+['3/50', True, 0.09132964645215685]
+['7/100', True, 0.07560430176856035]
+['2/25', True, 0.05667870586407209]
+['9/100', False, None]
+['1/10', False, None]
+['3/25', False, None]
+['7/50', False, None]
+['4/25', False, None]
+['1/5', False, None]
+good [(Fraction(1, 25), 0.11870680425407787), (Fraction(1, 20), 0.10551657832782708), (Fraction(3, 50), 0.09132964645215685)]
+{'scope': 'exact rational C1 piecewise quadratic metric f, reflection comparison for 257 modes at rprime=-1.25', 'scans': [['1/25', True, 0.11870680425407787], ['1/20', True, 0.10551657832782708], ['3/50', True, 0.09132964645215685], ['7/100', True, 0.07560430176856035], ['2/25', True, 0.05667870586407209], ['9/100', False, None], ['1/10', False, None], ['3/25', False, None], ['7/50', False, None], ['4/25', False, None], ['1/5', False, None]], 'lambda_exact': '3/50', 'R': '7', 'dx': '1/20', 'slope_den': 1000000000000, 'slope_min': 0.091329646452, 'W1_prefactor': 10.949347105220303, 'max_Bernstein_exact': '-2398076999/24000000000000000', 'verified_cells': 140, 'verified_coefficients': 700}
