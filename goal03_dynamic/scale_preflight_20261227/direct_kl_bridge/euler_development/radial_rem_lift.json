@@ -1,0 +1,26 @@
+[
+  {
+    "scope": "Gaussian-start nonlinear Euler diagnostic; radial homogeneous inverse trace unbiased under independent probes; not physical KL",
+    "seed": 202612270348,
+    "n": 8,
+    "probes": 4,
+    "raw_MSE": 0.013916992512921104,
+    "product_lift_MSE": 4.675097484722606e-05,
+    "radial_lift_MSE": 0.00023053296461656437,
+    "trace_probe_variance_mean": 2.2779676530930628e-05,
+    "max_radial_identity_error": 3.3306690738754696e-16,
+    "elapsed": 26.626342058181763
+  },
+  {
+    "scope": "Gaussian-start nonlinear Euler diagnostic; radial homogeneous inverse trace unbiased under independent probes; not physical KL",
+    "seed": 202612270349,
+    "n": 8,
+    "probes": 4,
+    "raw_MSE": 0.03531099880791494,
+    "product_lift_MSE": 7.117384566116576e-05,
+    "radial_lift_MSE": 6.0342424915913774e-05,
+    "trace_probe_variance_mean": 2.135454808910904e-05,
+    "max_radial_identity_error": 3.885780586188048e-16,
+    "elapsed": 25.808228492736816
+  }
+]

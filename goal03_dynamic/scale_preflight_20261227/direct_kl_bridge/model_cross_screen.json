@@ -1,0 +1,14 @@
+{
+  "scope": "24 archived Gaussian fields, local low-Hodge modeled reverse and original physical Jacobian, not uniform or actual full model",
+  "hidden_max_sym": [
+    -3.8894802435675757,
+    -1.9163499946263016
+  ],
+  "cross_operator": [
+    1.8884141297332617,
+    3.4454944598766812,
+    5.6147297831535266
+  ],
+  "true_forward_cross_max": 4.658662342085608,
+  "correction_cross_max": 5.106453371551946
+}

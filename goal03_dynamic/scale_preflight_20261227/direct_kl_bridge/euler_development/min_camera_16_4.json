@@ -1,0 +1,38 @@
+[
+  {
+    "scope": "Gaussian initial original drift Euler, low Hodge model; restricted 30-dimensional source plus noise minimum-norm tangent control; trace probes diagnostic",
+    "seed": 202612270346,
+    "n": 16,
+    "dt": 0.0005,
+    "probes": 4,
+    "exact_trace": false,
+    "raw_MSE": 0.02525035630089966,
+    "noise_only_product_lift_MSE": 0.00012458349680318602,
+    "minimum_norm_lift_MSE": 6.348609644269871e-05,
+    "noise_only_control_norm_sq": 5.844524815453288e-05,
+    "min_control_norm_sq": 7.746637972743312e-07,
+    "mean_null": 0.01770583252415325,
+    "trace_probe_variance_mean": 1.382359479442241e-07,
+    "max_JVP_check_error": 1.0907469588997132e-13,
+    "cond_M_max": 159.8479976188295,
+    "seconds": 60.68986749649048
+  },
+  {
+    "scope": "Gaussian initial original drift Euler, low Hodge model; restricted 30-dimensional source plus noise minimum-norm tangent control; trace probes diagnostic",
+    "seed": 202612270347,
+    "n": 16,
+    "dt": 0.0005,
+    "probes": 4,
+    "exact_trace": false,
+    "raw_MSE": 0.03519826019033586,
+    "noise_only_product_lift_MSE": 8.494301966533715e-05,
+    "minimum_norm_lift_MSE": 3.70125347967796e-05,
+    "noise_only_control_norm_sq": 3.522740780693867e-05,
+    "min_control_norm_sq": 4.325022567349503e-07,
+    "mean_null": -0.07661430796951388,
+    "trace_probe_variance_mean": 9.807386132729134e-08,
+    "max_JVP_check_error": 6.667566889231868e-14,
+    "cond_M_max": 159.38664303863968,
+    "seconds": 59.89562940597534
+  }
+]

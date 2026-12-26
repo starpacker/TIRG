@@ -1,0 +1,40 @@
+[
+  {
+    "scope": "finite six-unit numerical burn, Gaussian-source pullback plus restricted minimum-norm tangent, trace probes diagnostic; not stationary continuum",
+    "seed": 202612270350,
+    "n": 8,
+    "dtburn": 0.01,
+    "burn": 6.0,
+    "movie_dt": 0.0005,
+    "past_control_steps": 20,
+    "probes": 4,
+    "raw_MSE": 0.017028641567353432,
+    "noise_only_MSE": 0.00020657466417639287,
+    "min_norm_MSE": 3.284538818393754e-05,
+    "noise_only_compensation_norm_sq": 0.0001329134321195073,
+    "min_compensation_norm_sq": 8.463176125430187e-07,
+    "mean_null": -0.002882135278371053,
+    "trace_probe_variance_mean": 1.6790077644230395e-07,
+    "cond_max": 166.3538003798825,
+    "seconds": 38.68508958816528
+  },
+  {
+    "scope": "finite six-unit numerical burn, Gaussian-source pullback plus restricted minimum-norm tangent, trace probes diagnostic; not stationary continuum",
+    "seed": 202612270351,
+    "n": 8,
+    "dtburn": 0.01,
+    "burn": 6.0,
+    "movie_dt": 0.0005,
+    "past_control_steps": 20,
+    "probes": 4,
+    "raw_MSE": 0.04652135848807555,
+    "noise_only_MSE": 0.00011534657258509203,
+    "min_norm_MSE": 4.034036710002502e-05,
+    "noise_only_compensation_norm_sq": 0.0001620118545571793,
+    "min_compensation_norm_sq": 7.357298047552296e-07,
+    "mean_null": -0.03158180052962734,
+    "trace_probe_variance_mean": 1.2027701351930222e-07,
+    "cond_max": 166.08989179681578,
+    "seconds": 35.061328411102295
+  }
+]
