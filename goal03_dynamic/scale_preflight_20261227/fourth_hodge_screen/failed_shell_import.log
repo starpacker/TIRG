@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/tmp/tirg-scale-preflight-20261227/fourth_hodge_screen/shell_action.py", line 2, in <module>
+    import rank6_exact as r
+ImportError: dynamic module does not define module export function (PyInit_rank6_exact)
