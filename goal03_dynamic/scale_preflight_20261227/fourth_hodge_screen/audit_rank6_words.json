@@ -1,0 +1,7 @@
+{
+  "scope": "independent exact rational rank-six coefficient word audit (100 words, not all coefficients)",
+  "words": 100,
+  "coefficients": 689,
+  "max_error_over_allowance": 0.03240887888824077,
+  "status": "PASS"
+}

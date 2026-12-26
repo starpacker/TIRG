@@ -1,0 +1,21 @@
+{
+  "scope": "diagnostic top-rank coefficient importance sampling only; not a Gaussian or physical proof",
+  "by": {
+    "6": {
+      "samples": 1500,
+      "mass": 1.5007047647511452e-06,
+      "gradient_mass": 1.9089259820591565e-07,
+      "fraction": 0.12720196716212231,
+      "ess": 1322.0949922551954,
+      "proposal_mass": 5.670192720737811e-09
+    },
+    "7": {
+      "samples": 1500,
+      "mass": 4.852487733217322e-11,
+      "gradient_mass": 1.1297394135934686e-11,
+      "fraction": 0.23281654188632495,
+      "ess": 1241.02191538712,
+      "proposal_mass": 5.930314407815766e-14
+    }
+  }
+}

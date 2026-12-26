@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/tirg-scale-preflight-20261227/fourth_hodge_screen/audit_rank6_words.py", line 56, in <module>
+    err=abs(R*2**52-c[0]);assert err<=c[1]
+                                 ^^^^^^^^^
+AssertionError

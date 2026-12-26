@@ -1,0 +1,25 @@
+{
+  "scope": "original A/B camera Jacobian local-frozen Gaussian surrogate only, no physical path or KL",
+  "n": 24,
+  "cameras": {
+    "A": {
+      "min_eigen_min": 0.002416557211571169,
+      "max_eigen_max": 0.43139567889085284,
+      "condition_min_med_max": [
+        146.65134046869227,
+        168.25070627702857,
+        178.4142779911321
+      ]
+    },
+    "B": {
+      "min_eigen_min": 0.002416567585765813,
+      "max_eigen_max": 0.4313973740465638,
+      "condition_min_med_max": [
+        146.64622916483646,
+        168.25842608886398,
+        178.41491348960537
+      ]
+    }
+  },
+  "universal_gram_condition_bound": 22358.82904881408
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "joint tensor-norm transfer; physical action smaller than tensor norm, no claim of signed cancellation",
+  "gamma2": "0.000007729504825004483",
+  "gamma4": "0.000000124558197482788",
+  "mu_product_L2": "0.012560079230805386168",
+  "partial_new_center_radius": "0.007986012830579230627",
+  "old_e_upper": "0.003277551862011931659",
+  "improves": false
+}

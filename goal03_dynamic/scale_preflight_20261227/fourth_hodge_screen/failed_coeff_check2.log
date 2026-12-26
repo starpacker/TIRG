@@ -1,0 +1,6 @@
+MISMATCH ((-2, 0, -2), (-1, 0, 0), (0, -2, 0), (0, 0, -2), (1, 0, 1), (1, 0, 2), (1, 2, 1)) (1, 2, 1) -5587342338320.836 [-5745262039884, 17280] 157919701563.16437
+Traceback (most recent call last):
+  File "/tmp/tirg-scale-preflight-20261227/fourth_hodge_screen/audit_rank6_words.py", line 57, in <module>
+    if err>c[1]:print("MISMATCH",W,z,float(R*2**52),c[:],float(err),flush=True);raise AssertionError("coefficient")
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: coefficient

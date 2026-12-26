@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "all rank6 native signed coefficients independently replayed plus alternate outward grid bins",
+  "counts": [
+    2361188,
+    112032328,
+    16035022
+  ],
+  "bin_differences": {
+    "R": {
+      "bins": 297,
+      "max_grid_difference": 257512,
+      "max_relative_difference": 4.710958891110645e-15
+    },
+    "P": {
+      "bins": 297,
+      "max_grid_difference": 258702,
+      "max_relative_difference": 3.9387021313410193e-14
+    },
+    "T": {
+      "bins": 283,
+      "max_grid_difference": 1004748,
+      "max_relative_difference": 1.2938734237575148e-11
+    }
+  }
+}

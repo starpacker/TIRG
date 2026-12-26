@@ -1,0 +1,38 @@
+{
+  "scope": "direct conditional KL bridge remainder fee only, reference likelihood unpriced; diagnostic resolution uses OU leading coefficient",
+  "chiL4": "0.181262862486227796043839",
+  "U_L4": "1.154897627706494466885242",
+  "full_reference_vL4": "1.336160490192722262929080",
+  "caps": {
+    "10": {
+      "correction_clip": "0.000821405632917528200654",
+      "correction_reverse_error_norm": "0.004098957494929459859654",
+      "direct_kl_fee": "0.000000268823240723814288",
+      "full_clip": "0.044633121388801396164390",
+      "direct_KL_fee_full_clip": "0.000036726921781539195675"
+    },
+    "100": {
+      "correction_clip": "0.000082140563291752820066",
+      "correction_reverse_error_norm": "0.003359692425303684479066",
+      "direct_kl_fee": "0.000000180600531082287257",
+      "full_clip": "0.004463312138880139616439",
+      "direct_KL_fee_full_clip": "0.000000958735607684908878"
+    },
+    "1000": {
+      "correction_clip": "0.000008214056329175282007",
+      "correction_reverse_error_norm": "0.003285765918341106941007",
+      "direct_kl_fee": "0.000000172740122722111646",
+      "full_clip": "0.000446331213888013961644",
+      "direct_KL_fee_full_clip": "0.000000221876882607584643"
+    },
+    "10000": {
+      "correction_clip": "0.000000821405632917528201",
+      "correction_reverse_error_norm": "0.003278373267644849187201",
+      "direct_kl_fee": "0.000000171963700512133856",
+      "full_clip": "0.000044633121388801396165",
+      "direct_KL_fee_full_clip": "0.000000176590609022933264"
+    }
+  },
+  "illustrative_model_error_norm_target": "0.000262763042988657177715",
+  "current_e_over_target": "12.473412641036492189986528"
+}

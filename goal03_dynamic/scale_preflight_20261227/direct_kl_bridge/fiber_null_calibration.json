@@ -1,0 +1,45 @@
+{
+  "scope": "exact synthetic nonlinear Gaussian camera; all residual moments computed rationally, not physical estimate",
+  "by": {
+    "0": {
+      "controls": 2,
+      "f_quadratic": "13365/147536",
+      "f_min": "164521/184420",
+      "residual_MSE": 0.07608475219607418,
+      "without_null_MSE": 0.07608475219607418,
+      "certified_chi_square_price": 0.08528728855282912
+    },
+    "1": {
+      "controls": 8,
+      "f_quadratic": "13365/147536",
+      "f_min": "164521/184420",
+      "residual_MSE": 0.040437618438112395,
+      "without_null_MSE": 0.07608475219607418,
+      "certified_chi_square_price": 0.04532859387164367
+    },
+    "2": {
+      "controls": 19,
+      "f_quadratic": "13365/147536",
+      "f_min": "164521/184420",
+      "residual_MSE": 0.005866741963185491,
+      "without_null_MSE": 0.07608475219607418,
+      "certified_chi_square_price": 0.006576331002429285
+    },
+    "3": {
+      "controls": 36,
+      "f_quadratic": "13365/147536",
+      "f_min": "164521/184420",
+      "residual_MSE": 0.005022995189080859,
+      "without_null_MSE": 0.07608475219607418,
+      "certified_chi_square_price": 0.005630532106966844
+    },
+    "4": {
+      "controls": 60,
+      "f_quadratic": "13365/147536",
+      "f_min": "164521/184420",
+      "residual_MSE": 0.004740853943852629,
+      "without_null_MSE": 0.07608475219607418,
+      "certified_chi_square_price": 0.00531426556078131
+    }
+  }
+}

@@ -1,0 +1,6 @@
+20 138 0.019950711605427628
+40 276 0.03240887888824077
+60 413 0.03240887888824077
+80 551 0.03240887888824077
+100 689 0.03240887888824077
+{'scope': 'independent exact rational rank-six coefficient word audit (100 words, not all coefficients)', 'words': 100, 'coefficients': 689, 'max_error_over_allowance': 0.03240887888824077, 'status': 'PASS'}
