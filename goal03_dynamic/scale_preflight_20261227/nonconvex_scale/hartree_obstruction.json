@@ -1,0 +1,183 @@
+{
+  "scope": "exact algebra/rational root bracket in Hartree closure ONLY, no exact physical critical exclusion or authorization to alter protocol",
+  "original_proxy_mass_interval": [
+    2.3319914904320296,
+    3.743921585976305
+  ],
+  "rows": [
+    {
+      "R": 3,
+      "kappa": 1.0,
+      "N": 123,
+      "m_min_bracket": [
+        2.2848669676724858,
+        2.2848669676724858
+      ],
+      "m_min_exact": [
+        "724103245752920186411001710575/316912650057057350374175801344",
+        "181025811438230046602750427645/79228162514264337593543950336"
+      ],
+      "desired_m": 2.974,
+      "max_hartree_cubic_left": [
+        3.419166007734115,
+        3.419166007734115
+      ],
+      "source_right": [
+        2.265551461214097,
+        2.265551461214097
+      ],
+      "no_Hartree_solution_at_original_proxy": false,
+      "prospective_hprime_for_fixed_b_m": [
+        -0.001467535880763469,
+        -0.001467535880763469
+      ],
+      "prospective_bare_mass_for_b_m": 0.9999412301117754,
+      "bare_zero_mean_Hartree_counterterm": -2.265551461214097
+    },
+    {
+      "R": 4,
+      "kappa": 1.3333333333333333,
+      "N": 257,
+      "m_min_bracket": [
+        3.7385208845455398,
+        3.7385208845455398
+      ],
+      "m_min_exact": [
+        "592392280407490549033761365825/158456325028528675187087900672",
+        "1184784560814981098067522731655/316912650057057350374175801344"
+      ],
+      "desired_m": 2.974,
+      "max_hartree_cubic_left": [
+        2.961084622453964,
+        2.961084622453964
+      ],
+      "source_right": [
+        4.222261355494116,
+        4.222261355494116
+      ],
+      "no_Hartree_solution_at_original_proxy": true,
+      "prospective_hprime_for_fixed_b_m": [
+        -2.020341455049672,
+        -2.020341455049672
+      ],
+      "prospective_bare_mass_for_b_m": -0.24964958040330093,
+      "bare_zero_mean_Hartree_counterterm": -2.0568293973423133
+    },
+    {
+      "R": 5,
+      "kappa": 1.6666666666666667,
+      "N": 515,
+      "m_min_bracket": [
+        5.944747956377364,
+        5.944747956377364
+      ],
+      "m_min_exact": [
+        "1883965828776826404733503801475/316912650057057350374175801344",
+        "235495728597103300591687975185/39614081257132168796771975168"
+      ],
+      "desired_m": 2.974,
+      "max_hartree_cubic_left": [
+        2.6484746011745455,
+        2.6484746011745455
+      ],
+      "source_right": [
+        7.708658152730283,
+        7.708658152730283
+      ],
+      "no_Hartree_solution_at_original_proxy": true,
+      "prospective_hprime_for_fixed_b_m": [
+        -5.568902277174728,
+        -5.568902277174728
+      ],
+      "prospective_bare_mass_for_b_m": -0.8890974416771733,
+      "bare_zero_mean_Hartree_counterterm": -2.14959633459339
+    },
+    {
+      "R": 6,
+      "kappa": 2.0,
+      "N": 925,
+      "m_min_bracket": [
+        8.784636636554293,
+        8.784636636554293
+      ],
+      "m_min_exact": [
+        "2783962476278736129143203742235/316912650057057350374175801344",
+        "86998827383710504035725116945/9903520314283042199192993792"
+      ],
+      "desired_m": 2.974,
+      "max_hartree_cubic_left": [
+        2.417715470071328,
+        2.417715470071328
+      ],
+      "source_right": [
+        12.772961482407721,
+        12.772961482407721
+      ],
+      "no_Hartree_solution_at_original_proxy": true,
+      "prospective_hprime_for_fixed_b_m": [
+        -10.695369631741055,
+        -10.695369631741055
+      ],
+      "prospective_bare_mass_for_b_m": -1.260073185902184,
+      "bare_zero_mean_Hartree_counterterm": -2.257961920011269
+    },
+    {
+      "R": 8,
+      "kappa": 2.6666666666666665,
+      "N": 2109,
+      "m_min_bracket": [
+        15.218029488160031,
+        15.218029488160031
+      ],
+      "m_min_exact": [
+        "2411393026869619732718825172135/158456325028528675187087900672",
+        "4822786053739239465437650344275/316912650057057350374175801344"
+      ],
+      "desired_m": 2.974,
+      "max_hartree_cubic_left": [
+        2.0938030162044057,
+        2.0938030162044057
+      ],
+      "source_right": [
+        25.466147129757633,
+        25.466147129757633
+      ],
+      "no_Hartree_solution_at_original_proxy": true,
+      "prospective_hprime_for_fixed_b_m": [
+        -23.512883328868746,
+        -23.512883328868746
+      ],
+      "prospective_bare_mass_for_b_m": -1.5814283081947822,
+      "bare_zero_mean_Hartree_counterterm": -2.193014045480224
+    },
+    {
+      "R": 9,
+      "kappa": 3.0,
+      "N": 3071,
+      "m_min_bracket": [
+        19.55071813597539,
+        19.55071813597539
+      ],
+      "m_min_exact": [
+        "6195869894990533506435843739055/316912650057057350374175801344",
+        "1548967473747633376608960934765/79228162514264337593543950336"
+      ],
+      "desired_m": 2.974,
+      "max_hartree_cubic_left": [
+        1.9740564149693092,
+        1.9740564149693092
+      ],
+      "source_right": [
+        35.06728228533263,
+        35.06728228533263
+      ],
+      "no_Hartree_solution_at_original_proxy": true,
+      "prospective_hprime_for_fixed_b_m": [
+        -33.176182509332634,
+        -33.176182509332634
+      ],
+      "prospective_bare_mass_for_b_m": -1.6928431898411123,
+      "bare_zero_mean_Hartree_counterterm": -2.2495672074650432
+    }
+  ]
+}

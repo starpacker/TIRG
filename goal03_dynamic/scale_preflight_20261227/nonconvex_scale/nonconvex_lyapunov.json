@@ -1,0 +1,293 @@
+{
+  "scope": "exact global radial drift for finite active cutoff, arbitrary negative r; supports invariant existence/all moments and qualitative Harris exponential ergodicity, no quantitative burn rate or KL",
+  "rows": [
+    {
+      "R": 3,
+      "N": 123,
+      "kappa": "1",
+      "rprime": "1",
+      "quartic_dissipation_exact": "9757/60000",
+      "quartic_dissipation": 0.16261666666666666,
+      "Lyapunov_linear_C_exact": "2407722/9757",
+      "exp_quartic_lambda": "9757/480000",
+      "exp_drift_negative_for_V_ge": 40,
+      "stationary_norm_bounds": {
+        "4": 5.244269650610836,
+        "6": 5.26545905042435,
+        "8": 5.286395682251316,
+        "12": 5.327538050918804,
+        "16": 5.367748737661012
+      }
+    },
+    {
+      "R": 4,
+      "N": 257,
+      "kappa": "4/3",
+      "rprime": "-6",
+      "quartic_dissipation_exact": "9757/45000",
+      "quartic_dissipation": 0.21682222222222222,
+      "Lyapunov_linear_C_exact": "5965723/9757",
+      "exp_quartic_lambda": "9757/360000",
+      "exp_drift_negative_for_V_ge": 84,
+      "stationary_norm_bounds": {
+        "4": 7.1372767334253515,
+        "6": 7.14596468197772,
+        "8": 7.154613270128047,
+        "12": 7.1717940677581895,
+        "16": 7.188822458855862
+      }
+    },
+    {
+      "R": 4,
+      "N": 257,
+      "kappa": "4/3",
+      "rprime": "-4",
+      "quartic_dissipation_exact": "9757/45000",
+      "quartic_dissipation": 0.21682222222222222,
+      "Lyapunov_linear_C_exact": "5470723/9757",
+      "exp_quartic_lambda": "9757/360000",
+      "exp_drift_negative_for_V_ge": 71,
+      "stationary_norm_bounds": {
+        "4": 6.698256928477631,
+        "6": 6.7078916203642125,
+        "8": 6.717477904031457,
+        "12": 6.736507544270114,
+        "16": 6.7553503374697055
+      }
+    },
+    {
+      "R": 4,
+      "N": 257,
+      "kappa": "4/3",
+      "rprime": "-3/2",
+      "quartic_dissipation_exact": "9757/45000",
+      "quartic_dissipation": 0.21682222222222222,
+      "Lyapunov_linear_C_exact": "5105098/9757",
+      "exp_quartic_lambda": "9757/360000",
+      "exp_drift_negative_for_V_ge": 57,
+      "stationary_norm_bounds": {
+        "4": 6.16932853378029,
+        "6": 6.1801011094846094,
+        "8": 6.190813944749461,
+        "12": 6.212063476227692,
+        "16": 6.233083138053991
+      }
+    },
+    {
+      "R": 4,
+      "N": 257,
+      "kappa": "4/3",
+      "rprime": "-1/2",
+      "quartic_dissipation_exact": "9757/45000",
+      "quartic_dissipation": 0.21682222222222222,
+      "Lyapunov_linear_C_exact": "5037598/9757",
+      "exp_quartic_lambda": "9757/360000",
+      "exp_drift_negative_for_V_ge": 52,
+      "stationary_norm_bounds": {
+        "4": 5.966619492403604,
+        "6": 5.977806947089128,
+        "8": 5.9889305596878595,
+        "12": 6.010989626314497,
+        "16": 6.032803255377195
+      }
+    },
+    {
+      "R": 4,
+      "N": 257,
+      "kappa": "4/3",
+      "rprime": "0",
+      "quartic_dissipation_exact": "9757/45000",
+      "quartic_dissipation": 0.21682222222222222,
+      "Lyapunov_linear_C_exact": "5020723/9757",
+      "exp_quartic_lambda": "9757/360000",
+      "exp_drift_negative_for_V_ge": 49,
+      "stationary_norm_bounds": {
+        "4": 5.867557213637107,
+        "6": 5.878939531362015,
+        "8": 5.890256117954509,
+        "12": 5.912695595177675,
+        "16": 5.934882459972413
+      }
+    },
+    {
+      "R": 5,
+      "N": 515,
+      "kappa": "5/3",
+      "rprime": "-6",
+      "quartic_dissipation_exact": "9757/36000",
+      "quartic_dissipation": 0.27102777777777776,
+      "Lyapunov_linear_C_exact": "10810210/9757",
+      "exp_quartic_lambda": "9757/288000",
+      "exp_drift_negative_for_V_ge": 88,
+      "stationary_norm_bounds": {
+        "4": 7.486212261015574,
+        "6": 7.491684618221151,
+        "8": 7.49714305489433,
+        "12": 7.50801850272442,
+        "16": 7.518839268670331
+      }
+    },
+    {
+      "R": 5,
+      "N": 515,
+      "kappa": "5/3",
+      "rprime": "-4",
+      "quartic_dissipation_exact": "9757/36000",
+      "quartic_dissipation": 0.27102777777777776,
+      "Lyapunov_linear_C_exact": "10414210/9757",
+      "exp_quartic_lambda": "9757/288000",
+      "exp_drift_negative_for_V_ge": 79,
+      "stationary_norm_bounds": {
+        "4": 7.182652629573549,
+        "6": 7.188454319780018,
+        "8": 7.194240444314325,
+        "12": 7.2057663898277635,
+        "16": 7.21723124326675
+      }
+    },
+    {
+      "R": 5,
+      "N": 515,
+      "kappa": "5/3",
+      "rprime": "-3/2",
+      "quartic_dissipation_exact": "9757/36000",
+      "quartic_dissipation": 0.27102777777777776,
+      "Lyapunov_linear_C_exact": "10121710/9757",
+      "exp_quartic_lambda": "9757/288000",
+      "exp_drift_negative_for_V_ge": 68,
+      "stationary_norm_bounds": {
+        "4": 6.815128672755642,
+        "6": 6.821317318228095,
+        "8": 6.827488459309226,
+        "12": 6.839778690206071,
+        "16": 6.852000277344204
+      }
+    },
+    {
+      "R": 5,
+      "N": 515,
+      "kappa": "5/3",
+      "rprime": "-1/2",
+      "quartic_dissipation_exact": "9757/36000",
+      "quartic_dissipation": 0.27102777777777776,
+      "Lyapunov_linear_C_exact": "10067710/9757",
+      "exp_quartic_lambda": "9757/288000",
+      "exp_drift_negative_for_V_ge": 64,
+      "stationary_norm_bounds": {
+        "4": 6.672567798959504,
+        "6": 6.678899821047482,
+        "8": 6.685213632637257,
+        "12": 6.697787110954756,
+        "16": 6.710289194484576
+      }
+    },
+    {
+      "R": 5,
+      "N": 515,
+      "kappa": "5/3",
+      "rprime": "0",
+      "quartic_dissipation_exact": "9757/36000",
+      "quartic_dissipation": 0.27102777777777776,
+      "Lyapunov_linear_C_exact": "10054210/9757",
+      "exp_quartic_lambda": "9757/288000",
+      "exp_drift_negative_for_V_ge": 62,
+      "stationary_norm_bounds": {
+        "4": 6.6023471575872765,
+        "6": 6.608747889444203,
+        "8": 6.615130077363052,
+        "12": 6.627839319572283,
+        "16": 6.640475867535497
+      }
+    },
+    {
+      "R": 6,
+      "N": 925,
+      "kappa": "2",
+      "rprime": "-6",
+      "quartic_dissipation_exact": "9757/30000",
+      "quartic_dissipation": 0.3252333333333333,
+      "Lyapunov_linear_C_exact": "18684200/9757",
+      "exp_quartic_lambda": "9757/240000",
+      "exp_drift_negative_for_V_ge": 97,
+      "stationary_norm_bounds": {
+        "4": 7.9590326956487845,
+        "6": 7.96259897488987,
+        "8": 7.96615992643788,
+        "12": 7.973265921671488,
+        "16": 7.980350830736798
+      }
+    },
+    {
+      "R": 6,
+      "N": 925,
+      "kappa": "2",
+      "rprime": "-4",
+      "quartic_dissipation_exact": "9757/30000",
+      "quartic_dissipation": 0.3252333333333333,
+      "Lyapunov_linear_C_exact": "18354200/9757",
+      "exp_quartic_lambda": "9757/240000",
+      "exp_drift_negative_for_V_ge": 89,
+      "stationary_norm_bounds": {
+        "4": 7.735180498338574,
+        "6": 7.738879867355292,
+        "8": 7.74257353530485,
+        "12": 7.749943850601254,
+        "16": 7.757291608248831
+      }
+    },
+    {
+      "R": 6,
+      "N": 925,
+      "kappa": "2",
+      "rprime": "-3/2",
+      "quartic_dissipation_exact": "9757/30000",
+      "quartic_dissipation": 0.3252333333333333,
+      "Lyapunov_linear_C_exact": "18110450/9757",
+      "exp_quartic_lambda": "9757/240000",
+      "exp_drift_negative_for_V_ge": 81,
+      "stationary_norm_bounds": {
+        "4": 7.4623110742316925,
+        "6": 7.466167422970717,
+        "8": 7.470017634053858,
+        "12": 7.477699734470855,
+        "16": 7.485357556590751
+      }
+    },
+    {
+      "R": 6,
+      "N": 925,
+      "kappa": "2",
+      "rprime": "-1/2",
+      "quartic_dissipation_exact": "9757/30000",
+      "quartic_dissipation": 0.3252333333333333,
+      "Lyapunov_linear_C_exact": "18065450/9757",
+      "exp_quartic_lambda": "9757/240000",
+      "exp_drift_negative_for_V_ge": 78,
+      "stationary_norm_bounds": {
+        "4": 7.3555716389695895,
+        "6": 7.359487163811797,
+        "8": 7.363396389199386,
+        "12": 7.37119603598969,
+        "16": 7.378970766714401
+      }
+    },
+    {
+      "R": 6,
+      "N": 925,
+      "kappa": "2",
+      "rprime": "0",
+      "quartic_dissipation_exact": "9757/30000",
+      "quartic_dissipation": 0.3252333333333333,
+      "Lyapunov_linear_C_exact": "18054200/9757",
+      "exp_quartic_lambda": "9757/240000",
+      "exp_drift_negative_for_V_ge": 76,
+      "stationary_norm_bounds": {
+        "4": 7.302753988889869,
+        "6": 7.306698226886649,
+        "8": 7.31063608777536,
+        "12": 7.318492774112284,
+        "16": 7.326324238257812
+      }
+    }
+  ]
+}
