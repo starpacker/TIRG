@@ -1,0 +1,10 @@
+{
+  "real_coordinate_count": 123,
+  "off_diagonal_covariances_checked": 7503,
+  "off_diagonal_diag_zero": true,
+  "mean_abs_upper": "0.001419109492867",
+  "variance_upper": "2.339887986814074",
+  "gaussian_fourth_variance_upper": "2.609064585693386",
+  "true_stationary_clock_expectation_upper": "0.024216085512361",
+  "conditional_input_density_radius": ".425192"
+}

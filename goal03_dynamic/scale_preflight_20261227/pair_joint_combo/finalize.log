@@ -1,0 +1,54 @@
+144 source metadata PASS
+{'charge': 1252864, 'orbits': 16271396, 'diagonal': [1054646536641, 24388131486394], 'matrix_sha256': 'bbedee846ab87e34bbe8193697d76069101bdce318b42fd3cdae3d01f4ed54ec'}
+144 exact matrix hash PASS bbedee846ab87e34bbe8193697d76069101bdce318b42fd3cdae3d01f4ed54ec
+7 1562475
+8 3812930
+grid complete
+{
+  "scope": "stationary derivative of fixed positive pair-only combination; no finite lag or KL change",
+  "weights": {
+    "ad": "22893/400000",
+    "ac": "14053/400000",
+    "dc": "1/4"
+  },
+  "center": [
+    "1.582399469080242010443",
+    "1.582399469080618431561"
+  ],
+  "low_high_defect": "0.01530989197805371546",
+  "cost": {
+    "-1": {
+      "params": [
+        -5231557,
+        -875968,
+        -1011843,
+        910495,
+        -10403101
+      ],
+      "denominator": 10000000,
+      "direct": "-10.41234041383261972897",
+      "inverse": "12.08933559373664421473",
+      "charge": "1.34092372873765893195",
+      "bound": "0.22616584836452936304"
+    },
+    "1": {
+      "params": [
+        -4505384,
+        -917633,
+        -839652,
+        754524,
+        10403102
+      ],
+      "denominator": 10000000,
+      "direct": "-10.79281446317710145845",
+      "inverse": "12.21348721483378686972",
+      "charge": "1.13596845447077735514",
+      "bound": "2.73367781552944950215"
+    }
+  },
+  "signed_micro": [
+    "0.22616584836452936304",
+    "2.73367781552944950215"
+  ],
+  "strict_positive": true
+}

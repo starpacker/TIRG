@@ -1,0 +1,80 @@
+{
+  "centered": {
+    "mass": 2.974,
+    "shift": 0.824,
+    "mean_zero": 0.001419109492866404,
+    "mean_sq": 2.0138717527435424e-06,
+    "gaussian_variance": 2.3398879868140736,
+    "gaussian_second": 2.3398900006858265,
+    "gaussian_expected_clock": 0.01871912000548661,
+    "gaussian_mu_second_transfer_using_radius_.425192": 11.294012583230298,
+    "gaussian_mu_clock_transfer": 0.09035210066584239,
+    "variance_centered_bound": 2.609064585693385,
+    "std_raw_second_bound": 1.6160244980133434,
+    "sharp_true_mu_second_upper": 3.027010689045116,
+    "sharp_true_mu_expected_clock_upper": 0.024216085512360926,
+    "shellvar": {
+      "0": 0.07257049075193761,
+      "9": 0.22417576587039917,
+      "18": 0.31458302306724995,
+      "27": 0.1607319583307785,
+      "36": 0.11798834612189371,
+      "45": 0.411803512402877,
+      "54": 0.380741200475868,
+      "72": 0.18920192541330666,
+      "81": 0.4680917643797631
+    }
+  },
+  "unshifted_same_q": {
+    "mass": 2.974,
+    "shift": 0.0,
+    "mean_zero": 2.265551461214097,
+    "mean_sq": 5.132723423409329,
+    "gaussian_variance": 1.7528354382700992,
+    "gaussian_second": 6.885558861679429,
+    "gaussian_expected_clock": 0.055084470893435426,
+    "gaussian_mu_second_transfer_using_radius_.425192": 33.23471975331623,
+    "gaussian_mu_clock_transfer": 0.2658777580265298,
+    "variance_centered_bound": 0.4051748018665059,
+    "std_raw_second_bound": 1.952859759540974,
+    "sharp_true_mu_second_upper": 7.715899208558175,
+    "sharp_true_mu_expected_clock_upper": 0.061727193668465394,
+    "shellvar": {
+      "0": 0.08439549896677342,
+      "9": 0.31433391876870526,
+      "18": 0.427965577948695,
+      "27": 0.18724243528060316,
+      "36": 0.11508450179875002,
+      "45": 0.29845717277128153,
+      "54": 0.1868404625208625,
+      "72": 0.05027729039738191,
+      "81": 0.08823857981704647
+    }
+  },
+  "even_drift_gaussian_curvature_only": {
+    "mass": 1.339488,
+    "shift": 0.824,
+    "mean_zero": -0.15531693049733106,
+    "mean_sq": 0.024123348899112763,
+    "gaussian_variance": 3.6754257925071134,
+    "gaussian_second": 3.699549141406226,
+    "gaussian_expected_clock": 0.029596393131249808,
+    "gaussian_mu_second_transfer_using_radius_.425192": 17.856717428201392,
+    "gaussian_mu_clock_transfer": 0.14285373942561114,
+    "variance_centered_bound": 13.469833296716228,
+    "std_raw_second_bound": 3.817969347831206,
+    "sharp_true_mu_second_upper": 5.322919164349273,
+    "sharp_true_mu_expected_clock_upper": 0.04258335331479418,
+    "shellvar": {
+      "0": 0.22651618116057362,
+      "9": 0.41447563304887536,
+      "18": 0.5294187567182765,
+      "27": 0.261868538121108,
+      "36": 0.18102094485735543,
+      "45": 0.6166544728990179,
+      "54": 0.5557062324063473,
+      "72": 0.260092560561739,
+      "81": 0.6296724727338203
+    }
+  }
+}
