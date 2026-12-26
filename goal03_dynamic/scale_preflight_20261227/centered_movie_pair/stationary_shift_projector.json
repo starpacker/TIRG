@@ -1,0 +1,37 @@
+{
+  "scope": "exact physical stationarity null; Gaussian shift operator gap ordinary floating screen; second-order \u03bd3 projection diagnostics, no actual KL",
+  "gap": {
+    "mode_singulars_T4": [
+      0.9454080810271864,
+      0.9115265620260409,
+      0.8168187706389349
+    ],
+    "degree1_gap": 0.006823989871601696,
+    "degree4_gap": 0.025140990553817244
+  },
+  "rows": [
+    {
+      "seed": 202612270522,
+      "filtered_norm2": 4.916684489682677e-09,
+      "shift_defect_norm2": 2.267723669241553e-10,
+      "defect_SE": 1.4982042346181431e-10,
+      "adjoint_norm2": 1.1194151988390355e-10,
+      "inner_product": 1.329980853528402e-10,
+      "post_quarter_step_norm2": 4.857181791999e-09,
+      "post_quarter_step_SE": 1.2011726825079422e-09,
+      "exact_identity_sample_ratio": 0.5864827675292634
+    },
+    {
+      "seed": 202612270523,
+      "filtered_norm2": 6.568956889288271e-09,
+      "shift_defect_norm2": 7.324069496465985e-11,
+      "defect_SE": 2.5056859960451993e-11,
+      "adjoint_norm2": 2.499342706529755e-11,
+      "inner_product": 7.726144261981742e-11,
+      "post_quarter_step_norm2": 6.531888257169943e-09,
+      "post_quarter_step_SE": 2.5913068839022084e-09,
+      "exact_identity_sample_ratio": 1.054897726695489
+    }
+  ],
+  "elapsed": 67.39489078521729
+}

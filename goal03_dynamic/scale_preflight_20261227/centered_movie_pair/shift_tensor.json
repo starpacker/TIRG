@@ -1,0 +1,24 @@
+{
+  "scope": "matrix-free Gaussian Hermite stationary shift projector; actual frozen camera covariance, known quartic witness and synthetic rank6 coefficient block; no physical KL",
+  "quartic": {
+    "iterations": 17,
+    "info": 0,
+    "initial_defect": 0.0008882077221011882,
+    "terminal_defect": 3.0206071416440206e-15,
+    "initial_norm": 0.0013232819964052063,
+    "projected_norm": 0.0004349167197852386,
+    "orthogonality": 2.713152409173931e-22
+  },
+  "rank6": {
+    "iterations": 23,
+    "info": 0,
+    "initial_defect": 91.22624064713287,
+    "terminal_defect": 5.843835945552918e-10,
+    "initial_norm": 125.26877659310584,
+    "projected_norm": 107.49683876315373,
+    "orthogonality": 2.4868995751603507e-14
+  },
+  "adjoint_error": 0.0,
+  "full_rank6_dimension": 15625,
+  "block_rank6_dimension": 4096
+}
