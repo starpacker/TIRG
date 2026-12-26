@@ -1,0 +1,8 @@
+{
+  "scope": "archived 32 Gaussian rows diagnostic, full hidden residual before conditional projection; not a true bound",
+  "n": 32,
+  "full": 0.08502530611709284,
+  "hidden_residual": 0.07337463500782408,
+  "pure_visible": 0.040851265579798006,
+  "MG": 0.07375923645417111
+}

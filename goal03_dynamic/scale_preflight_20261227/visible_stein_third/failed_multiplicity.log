@@ -1,0 +1,17 @@
+(-1, -2, 0) {'D_words': 2412, 'M_entries': 2407, 'pure_visible_initial': 5, 'pure_visible_after': 15, 'gamma_M2': '0.002760121654847198408'}
+(-1, -1, 0) {'D_words': 2947, 'M_entries': 2942, 'pure_visible_initial': 5, 'pure_visible_after': 15, 'gamma_M2': '0.005263306652947624757'}
+(-1, 0, 0) {'D_words': 3165, 'M_entries': 3160, 'pure_visible_initial': 5, 'pure_visible_after': 15, 'gamma_M2': '0.008131501060913046894'}
+(1, 0, 0) {'D_words': 3165, 'M_entries': 3160, 'pure_visible_initial': 5, 'pure_visible_after': 15, 'gamma_M2': '0.008131501060913046894'}
+(1, 1, 0) {'D_words': 2947, 'M_entries': 2942, 'pure_visible_initial': 5, 'pure_visible_after': 15, 'gamma_M2': '0.005263306652947624757'}
+(1, 2, 0) {'D_words': 2412, 'M_entries': 2407, 'pure_visible_initial': 5, 'pure_visible_after': 15, 'gamma_M2': '0.002760121654847198408'}
+Traceback (most recent call last):
+  File "/tmp/tirg-scale-preflight-20261227/visible_stein_third/conditional_lift.py", line 112, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/tirg-scale-preflight-20261227/visible_stein_third/conditional_lift.py", line 107, in main
+    X=potential_project(allW)
+      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tirg-scale-preflight-20261227/visible_stein_third/conditional_lift.py", line 90, in potential_project
+    assert sum(q[j]*(x-p)for j,x in rows.items())==0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/tirg-scale-preflight-20261227/visible_stein_third/hidden_residual_screen.py", line 27, in <module>
+    mapping=np.array([list(map(tuple,a)).index(k)for k in vectors]);data=np.load(base/'residual_reference_eval.npz')
+                      ^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/ctypes/__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: function name must be string, bytes object or integer

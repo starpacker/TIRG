@@ -1,0 +1,7 @@
+(-1, -2, 0) {'D_words': 2412, 'M_entries': 2407, 'pure_visible_initial': 5, 'pure_visible_after': 15, 'gamma_M2': '0.002760121654847198408'}
+(-1, -1, 0) {'D_words': 2947, 'M_entries': 2942, 'pure_visible_initial': 5, 'pure_visible_after': 15, 'gamma_M2': '0.005263306652947624757'}
+(-1, 0, 0) {'D_words': 3165, 'M_entries': 3160, 'pure_visible_initial': 5, 'pure_visible_after': 15, 'gamma_M2': '0.008131501060913046894'}
+(1, 0, 0) {'D_words': 3165, 'M_entries': 3160, 'pure_visible_initial': 5, 'pure_visible_after': 15, 'gamma_M2': '0.008131501060913046894'}
+(1, 1, 0) {'D_words': 2947, 'M_entries': 2942, 'pure_visible_initial': 5, 'pure_visible_after': 15, 'gamma_M2': '0.005263306652947624757'}
+(1, 2, 0) {'D_words': 2412, 'M_entries': 2407, 'pure_visible_initial': 5, 'pure_visible_after': 15, 'gamma_M2': '0.002760121654847198408'}
+{'scope': 'exact Gaussian hidden projection of first actual-drift conditional Stein polynomial and gradient removal; NOT true physical current bound', 'M_gamma2': {'1': '0.026094985586233485381', '2': '0.006214873151182254735'}, 'M_gamma_norm': '0.179749433204713444280', 'visible_solenoidal_gamma2': {'1': '0.000000000000000000000', '3': '0.000001159401630761814', '5': '0.000000000010563300178'}, 'total_visible_solenoidal_gamma2': '0.000001159412194061992'}

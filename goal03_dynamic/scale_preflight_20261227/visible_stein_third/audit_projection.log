@@ -1,0 +1,7 @@
+(-1, -2, 0) 15 independent reverse projection PASS
+(-1, -1, 0) 15 independent reverse projection PASS
+(-1, 0, 0) 15 independent reverse projection PASS
+(1, 0, 0) 15 independent reverse projection PASS
+(1, 1, 0) 15 independent reverse projection PASS
+(1, 2, 0) 15 independent reverse projection PASS
+All visible coefficients, including zeros, and final exact solenoidal projection verified.
