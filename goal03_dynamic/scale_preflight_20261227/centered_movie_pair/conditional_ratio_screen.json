@@ -1,0 +1,164 @@
+[
+  {
+    "seed": 202612270456,
+    "rows": [
+      {
+        "policy": 0,
+        "conditional_signed_square": [
+          8.365024701962168e-06,
+          1.3583957429034907e-05
+        ],
+        "conditional_signed_derivative_square": [
+          -6.417585383433492e-05,
+          0.00023563882977480405
+        ],
+        "conditional_cross": [
+          -1.7888918172429115e-05,
+          3.688485777337941e-05
+        ],
+        "conditional_posterior_derivative_numerator_square": [
+          -0.00010431870237066914,
+          0.00017824822989283534
+        ]
+      },
+      {
+        "policy": 1,
+        "conditional_signed_square": [
+          3.795453495626731e-05,
+          3.608739802961635e-05
+        ],
+        "conditional_signed_derivative_square": [
+          0.00037153082913078835,
+          0.0002820749572498834
+        ],
+        "conditional_cross": [
+          -0.00012490166760187516,
+          0.00010115285969832063
+        ],
+        "conditional_posterior_derivative_numerator_square": [
+          3.2437286262897536e-05,
+          3.043045628468643e-05
+        ]
+      },
+      {
+        "policy": 2,
+        "conditional_signed_square": [
+          1.1381142497310916e-07,
+          7.620637043654262e-06
+        ],
+        "conditional_signed_derivative_square": [
+          -2.3766652307168868e-05,
+          0.00027930051081981094
+        ],
+        "conditional_cross": [
+          8.075559587207592e-07,
+          3.3756529535835936e-05
+        ],
+        "conditional_posterior_derivative_numerator_square": [
+          -1.888606964362654e-05,
+          0.00020042415713228545
+        ]
+      },
+      {
+        "policy": 3,
+        "conditional_signed_square": [
+          6.078091678469917e-06,
+          8.695691245687696e-06
+        ],
+        "conditional_signed_derivative_square": [
+          5.043507925202313e-05,
+          7.594464980173669e-05
+        ],
+        "conditional_cross": [
+          -1.6904035115863287e-05,
+          2.5609454741135072e-05
+        ],
+        "conditional_posterior_derivative_numerator_square": [
+          4.5140169243739365e-06,
+          5.399654551745339e-06
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 202612270457,
+    "rows": [
+      {
+        "policy": 0,
+        "conditional_signed_square": [
+          1.1783824818157328e-05,
+          1.1051424172521617e-05
+        ],
+        "conditional_signed_derivative_square": [
+          8.864387120896264e-05,
+          0.0001019194770263792
+        ],
+        "conditional_cross": [
+          -3.921712721146139e-05,
+          3.241768967958003e-05
+        ],
+        "conditional_posterior_derivative_numerator_square": [
+          -4.7205219685295196e-05,
+          8.099034111220402e-05
+        ]
+      },
+      {
+        "policy": 1,
+        "conditional_signed_square": [
+          -1.1139332591799609e-05,
+          2.010503952213365e-05
+        ],
+        "conditional_signed_derivative_square": [
+          -9.609003532368785e-05,
+          0.00010949166185139289
+        ],
+        "conditional_cross": [
+          3.393224100409255e-05,
+          4.444825314071323e-05
+        ],
+        "conditional_posterior_derivative_numerator_square": [
+          3.651099297192428e-06,
+          1.9832233152251194e-05
+        ]
+      },
+      {
+        "policy": 2,
+        "conditional_signed_square": [
+          -8.612885308621426e-07,
+          7.453417525323123e-06
+        ],
+        "conditional_signed_derivative_square": [
+          -2.449609198751723e-05,
+          0.00010590471537460711
+        ],
+        "conditional_cross": [
+          -4.6845858998221325e-06,
+          2.5350996705086865e-05
+        ],
+        "conditional_posterior_derivative_numerator_square": [
+          -5.702680369521707e-05,
+          5.473412967194436e-05
+        ]
+      },
+      {
+        "policy": 3,
+        "conditional_signed_square": [
+          1.3775432583685003e-05,
+          1.5209383512719804e-05
+        ],
+        "conditional_signed_derivative_square": [
+          8.557149840013637e-05,
+          8.937826309060068e-05
+        ],
+        "conditional_cross": [
+          -3.433888562480671e-05,
+          3.6865645968239525e-05
+        ],
+        "conditional_posterior_derivative_numerator_square": [
+          2.1133451287867915e-06,
+          1.6939412319725884e-06
+        ]
+      }
+    ]
+  }
+]
