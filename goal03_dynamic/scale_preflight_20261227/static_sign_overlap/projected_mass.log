@@ -1,0 +1,172 @@
+low ready
+In file included from /tmp/tirg-active/goal03_dynamic/density_adjoint4/support.c:2,
+                 from /tmp/tirg-active/goal03_dynamic/density_adjoint4/integer.c:2:
+In function ‘evaluate6’,
+    inlined from ‘stream’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:127:27:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘stream’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 4 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘stream’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:127:27:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘stream’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 4 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘stream’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:127:27:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘stream’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 5 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘sample’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:153:36:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘sample’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 4 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘sample’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:153:36:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘sample’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 4 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘sample’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:153:36:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘sample’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 5 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+odd trial² 0.017667500383927845 direct -14.804027399912647013
+In file included from /tmp/tirg-active/goal03_dynamic/density_adjoint4/support.c:2,
+                 from /tmp/tirg-active/goal03_dynamic/density_adjoint4/integer.c:2:
+In function ‘evaluate6’,
+    inlined from ‘stream’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:127:27:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘stream’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 4 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘stream’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:127:27:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘stream’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 4 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘stream’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:127:27:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘stream’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 5 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘sample’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:153:36:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘sample’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 4 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘sample’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:153:36:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘sample’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 4 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘sample’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:153:36:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘sample’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 5 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+even trial² 0.018353335547964769 direct -14.849934877552619569
+In file included from /tmp/tirg-active/goal03_dynamic/density_adjoint4/support.c:2,
+                 from /tmp/tirg-active/goal03_dynamic/density_adjoint4/integer.c:2:
+In function ‘evaluate6’,
+    inlined from ‘stream’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:127:27:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘stream’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 4 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘stream’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:127:27:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘stream’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 4 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘stream’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:127:27:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘stream’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 5 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘sample’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:153:36:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘sample’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 4 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘sample’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:153:36:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘sample’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 4 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+In function ‘evaluate6’,
+    inlined from ‘sample’ at /tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:153:36:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:65:55: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+   65 |         for(int l=0,k=0;l<6;l++)if(l!=i&&l!=j)out[k++]=H[l];
+      |                                               ~~~~~~~~^~~~~
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c: In function ‘sample’:
+/tmp/tirg-active/goal03_dynamic/density_adjoint4/stream.c:64:12: note: at offset 5 into destination object ‘out’ of size 4
+   64 |         u8 out[4];
+      |            ^~~
+zero trial² 0.000000000000000000 direct -14.749035525277528159

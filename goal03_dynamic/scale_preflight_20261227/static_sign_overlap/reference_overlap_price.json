@@ -1,0 +1,12 @@
+{
+  "scope": "original centered \u00b1g stationary sign-posterior using verified nu3 and true stationary entropy; no camera time arrow KL change",
+  "nu3_odd_poly_L2": "0.244961871316021729496",
+  "radial_odd_L2": "2058169921184561853/500000000000000000000000",
+  "tilt": "23/4",
+  "radial_gamma4": "249/1000000000000000000000000",
+  "reference_J_upper": "60008335108212961942641/1000000000000000000000000",
+  "true_static_J_upper": "14268012529452215794207/200000000000000000000000",
+  "true_forward_path_sign_posterior_second_upper": "19111229631924415794207/200000000000000000000000",
+  "old_static_projected": "216869761620752799681/1000000000000000000000",
+  "true_mu_nu3_KL_upper": "12243/100000000"
+}
