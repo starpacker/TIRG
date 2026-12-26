@@ -1,0 +1,8 @@
+{
+  "seed": 202612270586,
+  "h": 0.008,
+  "lyapunov_identity_max_residual": 2.2737367544323206e-13,
+  "row_single_equal": true,
+  "minimum_monotone_alpha": 227.8279003590118,
+  "max_residual": 5.111130591677114e-07
+}
