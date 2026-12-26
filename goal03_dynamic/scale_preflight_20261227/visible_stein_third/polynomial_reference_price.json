@@ -1,0 +1,126 @@
+{
+  "scope": "rigorous but coarse score price conditional polynomial degree m; this does not price conditional expectation or true projected current",
+  "eta_global_bound": 9,
+  "central_factor": "(7/8)^m",
+  "rows": {
+    "2": {
+      "cut": "1/2",
+      "tail_probability": "0.632454523114098556",
+      "moment": 2,
+      "score_error_L2_upper": "23.401630994014317634",
+      "true_hidden_score_total_L2_upper": "23.409956566139813045"
+    },
+    "4": {
+      "cut": "1",
+      "tail_probability": "0.158113630778524639",
+      "moment": 2,
+      "score_error_L2_upper": "23.401630994014317634",
+      "true_hidden_score_total_L2_upper": "23.409956566139813045"
+    },
+    "6": {
+      "cut": "3/2",
+      "tail_probability": "0.070272724790455396",
+      "moment": 2,
+      "score_error_L2_upper": "23.401630994014317634",
+      "true_hidden_score_total_L2_upper": "23.409956566139813045"
+    },
+    "8": {
+      "cut": "2",
+      "tail_probability": "0.039528407694631160",
+      "moment": 2,
+      "score_error_L2_upper": "22.718347466345182294",
+      "true_hidden_score_total_L2_upper": "22.726673038470677705"
+    },
+    "12": {
+      "cut": "3",
+      "tail_probability": "0.017568181197613849",
+      "moment": 2,
+      "score_error_L2_upper": "18.343679195017562848",
+      "true_hidden_score_total_L2_upper": "18.352004767143058259"
+    },
+    "16": {
+      "cut": "4",
+      "tail_probability": "0.009882101923657790",
+      "moment": 2,
+      "score_error_L2_upper": "15.739532036736598747",
+      "true_hidden_score_total_L2_upper": "15.747857608862094158"
+    },
+    "32": {
+      "cut": "8",
+      "tail_probability": "0.002470525480914448",
+      "moment": 2,
+      "score_error_L2_upper": "10.948697110450594132",
+      "true_hidden_score_total_L2_upper": "10.957022682576089543"
+    },
+    "64": {
+      "cut": "16",
+      "tail_probability": "0.000183795200933850",
+      "moment": 4,
+      "score_error_L2_upper": "5.699634619406525307",
+      "true_hidden_score_total_L2_upper": "5.707960191532020717"
+    },
+    "128": {
+      "cut": "32",
+      "tail_probability": "0.000009461329530199",
+      "moment": 6,
+      "score_error_L2_upper": "2.714644915340104649",
+      "true_hidden_score_total_L2_upper": "2.722970487465600060"
+    },
+    "256": {
+      "cut": "64",
+      "tail_probability": "0.000000123567628750",
+      "moment": 8,
+      "score_error_L2_upper": "0.917700885403725938",
+      "true_hidden_score_total_L2_upper": "0.926026457529221349"
+    },
+    "512": {
+      "cut": "128",
+      "tail_probability": "0.000000000287704736",
+      "moment": 10,
+      "score_error_L2_upper": "0.201586630261835926",
+      "true_hidden_score_total_L2_upper": "0.209912202387331337"
+    },
+    "1024": {
+      "cut": "256",
+      "tail_probability": "0.000000000000081811",
+      "moment": 16,
+      "score_error_L2_upper": "0.026177419405959752",
+      "true_hidden_score_total_L2_upper": "0.034502991531455163"
+    },
+    "2048": {
+      "cut": "512",
+      "tail_probability": "0.000000000000000002",
+      "moment": 16,
+      "score_error_L2_upper": "0.001636088712872485",
+      "true_hidden_score_total_L2_upper": "0.009961660838367896"
+    },
+    "4096": {
+      "cut": "1024",
+      "tail_probability": "0.000000000000000001",
+      "moment": 16,
+      "score_error_L2_upper": "0.000102255544554531",
+      "true_hidden_score_total_L2_upper": "0.008427827670049941"
+    },
+    "8192": {
+      "cut": "2048",
+      "tail_probability": "0.000000000000000001",
+      "moment": 16,
+      "score_error_L2_upper": "0.000006390971534667",
+      "true_hidden_score_total_L2_upper": "0.008331963097030078"
+    },
+    "16384": {
+      "cut": "4096",
+      "tail_probability": "0.000000000000000001",
+      "moment": 16,
+      "score_error_L2_upper": "0.000000399435720993",
+      "true_hidden_score_total_L2_upper": "0.008325971561216404"
+    },
+    "32768": {
+      "cut": "8192",
+      "tail_probability": "0.000000000000000001",
+      "moment": 16,
+      "score_error_L2_upper": "0.000000024964734662",
+      "true_hidden_score_total_L2_upper": "0.008325597090230072"
+    }
+  }
+}
