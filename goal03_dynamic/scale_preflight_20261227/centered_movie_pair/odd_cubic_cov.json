@@ -1,0 +1,14 @@
+{
+  "scope": "exact conditional rank 1/2 of odd cubic polygon log times symmetric endpoint odd potential; rank3 cancels by reversal; numerical development",
+  "seed": 202612270512,
+  "dt": 0.002,
+  "pred": -0.0005974785880967842,
+  "rank1": -0.0001587253682644036,
+  "rank2": -0.0004387532198323806,
+  "reversal": 0.0005974785880967851,
+  "zero_visible": -2.3869388453626184e-18,
+  "MC": -0.0007001466717816699,
+  "MC_SE": 6.393065849840362e-05,
+  "z": -1.6059287687056967,
+  "elapsed": 36.42562675476074
+}

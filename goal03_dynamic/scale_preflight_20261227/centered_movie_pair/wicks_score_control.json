@@ -1,0 +1,64 @@
+[
+  {
+    "scope": "finite nu3 exponential-Euler development; full Wick quadratic/linear score product conditional Gaussian tilt",
+    "seed": 202612270508,
+    "dt": 0.001,
+    "outer": 16,
+    "pairs": 6,
+    "variance": [
+      2.0303319615074026e-05,
+      6.544482179894013e-06,
+      8.283432228655958e-06,
+      2.8595935045712285e-05,
+      2.2513074313135472e-05
+    ],
+    "gains": [
+      1.0,
+      3.102356925571587,
+      2.4510757201388214
+    ],
+    "null_mean": [
+      -0.0006717529050043969,
+      -0.0006511932043551772
+    ],
+    "null_SE": [
+      0.0005058247073967156,
+      0.0004894703271469895
+    ],
+    "derivative_step_audit": [
+      3.421195076368233e-13
+    ],
+    "elapsed": 31.121519088745117
+  },
+  {
+    "scope": "finite nu3 exponential-Euler development; full Wick quadratic/linear score product conditional Gaussian tilt",
+    "seed": 202612270509,
+    "dt": 0.0005,
+    "outer": 16,
+    "pairs": 6,
+    "variance": [
+      2.229868978005994e-05,
+      5.513683897289218e-06,
+      5.838612653348483e-06,
+      1.6535121471699903e-05,
+      1.4584058140238652e-05
+    ],
+    "gains": [
+      1.0,
+      4.044245226140549,
+      3.8191760789734
+    ],
+    "null_mean": [
+      -0.00043576192674570167,
+      -0.00035718399533647065
+    ],
+    "null_SE": [
+      0.0004352479667235772,
+      0.0003969793396114781
+    ],
+    "derivative_step_audit": [
+      4.8252844862123334e-12
+    ],
+    "elapsed": 62.03376746177673
+  }
+]

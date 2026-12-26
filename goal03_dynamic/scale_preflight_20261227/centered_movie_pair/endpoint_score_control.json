@@ -1,0 +1,80 @@
+[
+  {
+    "scope": "finite nu3 exponential-Euler development, exact endpoint tilt identity, symmetric numerical derivative only, not physical KL",
+    "seed": 202612270506,
+    "dt": 0.001,
+    "outer": 12,
+    "pairs": 6,
+    "variance": [
+      0.00020669452436958467,
+      2.6472849157790904e-05,
+      2.6497602929069102e-05,
+      2.722316486739333e-05,
+      4.1494949861136405e-06,
+      2.0571911506578183e-05,
+      3.329036735727181e-40
+    ],
+    "gains": [
+      0.12807716720378884,
+      1.0,
+      0.9990658109209176,
+      0.9724383364955071,
+      6.379776152612009
+    ],
+    "product_null_mean": 0.00047625972504715435,
+    "product_null_SE": 0.0005503315595320475,
+    "audits": [
+      {
+        "zero_error": 1.1102230246251565e-16,
+        "even_agreement": 0.0,
+        "step_error": 1.6880309541660032e-13
+      }
+    ],
+    "mean_product_components": [
+      1.1643322465137454e-05,
+      0.0,
+      -2.4233598594260625e-05,
+      4.9774121205164416e-05
+    ],
+    "elapsed": 21.01258611679077
+  },
+  {
+    "scope": "finite nu3 exponential-Euler development, exact endpoint tilt identity, symmetric numerical derivative only, not physical KL",
+    "seed": 202612270507,
+    "dt": 0.0005,
+    "outer": 12,
+    "pairs": 6,
+    "variance": [
+      0.00018111621672820094,
+      2.815761226750503e-05,
+      2.8395622404366387e-05,
+      3.0198143567633437e-05,
+      2.3640264002142902e-06,
+      3.615689517804438e-05,
+      6.795826715691348e-40
+    ],
+    "gains": [
+      0.15546709607876164,
+      1.0,
+      0.9916180693815412,
+      0.9324285847056023,
+      11.910870481375609
+    ],
+    "product_null_mean": -0.0009291987565729928,
+    "product_null_SE": 0.0005543037216363501,
+    "audits": [
+      {
+        "zero_error": 1.1102230246251565e-16,
+        "even_agreement": 0.0,
+        "step_error": 6.38998077541475e-13
+      }
+    ],
+    "mean_product_components": [
+      -1.4131550685722794e-05,
+      0.0,
+      5.067016256808203e-06,
+      -8.677094941322196e-06
+    ],
+    "elapsed": 37.40783762931824
+  }
+]
