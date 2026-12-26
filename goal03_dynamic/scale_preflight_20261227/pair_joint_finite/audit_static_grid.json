@@ -1,0 +1,10 @@
+{
+  "all_attempted": {
+    "ad": 5720926,
+    "ac": 4651298,
+    "dc": 4342744
+  },
+  "total": 14714968,
+  "grid_match": true,
+  "source_mean_error_upper_micro": "60699243/12500000000"
+}
