@@ -1,0 +1,34 @@
+[
+  {
+    "scope": "finite nonlinear Gaussian-past exponential Euler burn, low Hodge reverse, same OU standardized hidden polynomial pulled back to Gaussian innovations; approximate stationary diagnostic only",
+    "seed": 202612270341,
+    "n": 32,
+    "burn": 6.0,
+    "dtburn": 0.01,
+    "movie_dt": 0.0005,
+    "initial_zero_mode_mean": 0.8766475677554243,
+    "initial_nonzero_power_mean": 2.8856800624400694,
+    "initial_difference_from_OU_rms": 0.05334199238778897,
+    "raw_MSE": 0.029036248482858972,
+    "pulled_back_product_lift_MSE": 0.00017917636920185083,
+    "camera_compensation_variance": 0.00018850543084939525,
+    "mean_null": 0.03656069125116871,
+    "seconds": 23.74072790145874
+  },
+  {
+    "scope": "finite nonlinear Gaussian-past exponential Euler burn, low Hodge reverse, same OU standardized hidden polynomial pulled back to Gaussian innovations; approximate stationary diagnostic only",
+    "seed": 202612270342,
+    "n": 32,
+    "burn": 6.0,
+    "dtburn": 0.005,
+    "movie_dt": 0.0005,
+    "initial_zero_mode_mean": 0.7946265176010867,
+    "initial_nonzero_power_mean": 3.142069609090619,
+    "initial_difference_from_OU_rms": 0.05485179298737551,
+    "raw_MSE": 0.05064016552975316,
+    "pulled_back_product_lift_MSE": 0.00016599498026018922,
+    "camera_compensation_variance": 0.00019503371789995243,
+    "mean_null": -0.022348680885958882,
+    "seconds": 44.499666690826416
+  }
+]

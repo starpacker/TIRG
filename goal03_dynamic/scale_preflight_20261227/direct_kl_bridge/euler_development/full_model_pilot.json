@@ -1,0 +1,36 @@
+[
+  {
+    "scope": "tiny Gaussian-start original drift Euler development only; full modeled polynomial versus low-rank modeled polynomial; no physical stationary KL",
+    "seed": 202612270338,
+    "n": 8,
+    "dt": 0.0005,
+    "R0_rms": 0.002187798215071591,
+    "velocity_full_minus_low_rms": 0.019131573448366614,
+    "v_full_rms": 1.0380809077908062,
+    "full_raw_MSE": 0.01913153833488975,
+    "low_raw_MSE": 0.018990647425316427,
+    "full_minus_low_likelihood_MSE": 6.9120499498792675e-06,
+    "full_product_lift_MSE": 0.00026417650410169097,
+    "low_product_lift_MSE": 0.0002333710029074288,
+    "full_minus_low_poly_MSE": 7.86147434460426e-06,
+    "low_poly_MSE": 2.9480994502179103e-06,
+    "elapsed": 27.969362020492554
+  },
+  {
+    "scope": "tiny Gaussian-start original drift Euler development only; full modeled polynomial versus low-rank modeled polynomial; no physical stationary KL",
+    "seed": 202612270339,
+    "n": 8,
+    "dt": 0.0005,
+    "R0_rms": 0.0017852306199602386,
+    "velocity_full_minus_low_rms": 0.017239604909981457,
+    "v_full_rms": 1.0728141512746598,
+    "full_raw_MSE": 0.04568218163558963,
+    "low_raw_MSE": 0.04538421886631637,
+    "full_minus_low_likelihood_MSE": 1.4498387090115645e-05,
+    "full_product_lift_MSE": 0.00018042060146335908,
+    "low_product_lift_MSE": 0.00014862348873758758,
+    "full_minus_low_poly_MSE": 1.1914490331100787e-05,
+    "low_poly_MSE": 4.3815028301240876e-06,
+    "elapsed": 27.393829584121704
+  }
+]

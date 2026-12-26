@@ -1,0 +1,32 @@
+{
+  "scope": "conditional projection under exact linear Gaussian OU movie only; degree-six development polynomial, no physical law or KL",
+  "mode": "camera",
+  "seed": 202612270336,
+  "outer": 64,
+  "antithetic_pairs": 8,
+  "all": {
+    "conditional_mean_squared_unbiased_estimate": 1.4397430949031872e-06,
+    "diagnostic_standard_error": 5.785795728578522e-07,
+    "mean_conditional_probe_variance": 1.633680425674898e-05,
+    "mean_replica_squared": 1.7776547351652166e-05
+  },
+  "held_without_visible_fit": {
+    "conditional_mean_squared_unbiased_estimate": 1.8333860972615927e-06,
+    "diagnostic_standard_error": 9.399423175730865e-07,
+    "mean_conditional_probe_variance": 1.591342235048362e-05,
+    "mean_replica_squared": 1.7746808447745214e-05
+  },
+  "held_with_sparse_fit": {
+    "conditional_mean_squared_unbiased_estimate": 3.0407934169941757e-06,
+    "diagnostic_standard_error": 1.182344508676681e-06,
+    "mean_conditional_probe_variance": 1.5913422350483622e-05,
+    "mean_replica_squared": 1.8954215767477797e-05
+  },
+  "weights": [
+    -0.00029431347276245444,
+    0.0009379711724599473,
+    -0.000473066165393878,
+    3.2761048820599183e-06
+  ],
+  "seconds": 33.27201986312866
+}
