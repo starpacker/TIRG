@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tmp/tirg-scale-preflight-20261227/direct_kl_bridge/euler_development/ou_cubic_hidden_lift.py", line 53, in <module>
+    out=[run(202612270314,n,npb=4),run(202612270315,n,npb=4)]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tirg-scale-preflight-20261227/direct_kl_bridge/euler_development/ou_cubic_hidden_lift.py", line 35, in run
+    uc=-aa[:,obs]/np.sqrt(2*dt);uDot+=dot(uc,xi[j,:,obs])
+                                      ^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tirg-scale-preflight-20261227/direct_kl_bridge/euler_development/pilot_forward.py", line 28, in dot
+    def dot(x,y):return np.sum((x.conj()*y).real,axis=-1)
+                                ~~~~~~~~^~
+ValueError: operands could not be broadcast together with shapes (16,6) (6,16) 
