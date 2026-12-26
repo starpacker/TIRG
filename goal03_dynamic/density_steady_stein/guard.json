@@ -1,0 +1,15 @@
+{
+  "tables": {
+    "axis_error": 5.7044719821946606e-15,
+    "reference_error": 4.372883766368171e-16,
+    "rv_error": 1.1102230246251565e-16,
+    "occupancy": 4
+  },
+  "point": {
+    "stress_states": 24,
+    "screen_states": 488,
+    "med_guard": 1.2074260388606069e-11,
+    "screen_max_guard": 4.0691845182762444e-06,
+    "largest_ratio": 9.827720569727087e-05
+  }
+}
