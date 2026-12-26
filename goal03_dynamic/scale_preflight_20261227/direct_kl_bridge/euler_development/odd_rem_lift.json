@@ -1,0 +1,26 @@
+[
+  {
+    "scope": "Gaussian-start nonlinear Euler diagnostic; exact odd endpoint tangent null in continuum quadrature, numeric integration error recorded",
+    "seed": 202612270330,
+    "n": 8,
+    "raw_MSE": 0.04585909035355494,
+    "product_lift_MSE": 4.255739481205192e-05,
+    "odd_lift_MSE": 3.6480172141137936e-05,
+    "remaining_poly_MSE": 2.6062394978053637e-05,
+    "remaining_even_MSE": 1.2538723878063246e-05,
+    "max_rotation_error": 1.1319070680748666e-16,
+    "elapsed": 11.292412757873535
+  },
+  {
+    "scope": "Gaussian-start nonlinear Euler diagnostic; exact odd endpoint tangent null in continuum quadrature, numeric integration error recorded",
+    "seed": 202612270331,
+    "n": 8,
+    "raw_MSE": 0.021360808237603314,
+    "product_lift_MSE": 5.684035831386907e-05,
+    "odd_lift_MSE": 6.5347664738912e-05,
+    "remaining_poly_MSE": 2.4313261208563283e-05,
+    "remaining_even_MSE": 4.390368405994987e-06,
+    "max_rotation_error": 2.0881733842070815e-16,
+    "elapsed": 11.089321374893188
+  }
+]

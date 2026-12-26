@@ -1,0 +1,40 @@
+[
+  {
+    "scope": "Gaussian-start nonlinear Euler diagnostic; auxiliary rotation conditional-null expected over independent hidden Gaussian probes; no physical KL",
+    "seed": 202612270327,
+    "n": 16,
+    "dt": 0.0005,
+    "nprobe": 2,
+    "raw_MSE": 0.05717372444730864,
+    "invalid_cubic_only_subtraction_MSE": 0.0009429657429022258,
+    "polynomial_approximation_error_MSE": 6.09528648241236e-06,
+    "cubic_lifted_MSE": 0.0010675874141940242,
+    "second_lifted_MSE": 0.0006107141665584523,
+    "conditional_probe_mean_MSE": 0.0004566787039441893,
+    "compensation_variance_price": [
+      5.043594329151666e-05,
+      5.420770498423457e-05
+    ],
+    "max_rotation_identity_error": 3.77223759173706e-09,
+    "seconds": 20.203635215759277
+  },
+  {
+    "scope": "Gaussian-start nonlinear Euler diagnostic; auxiliary rotation conditional-null expected over independent hidden Gaussian probes; no physical KL",
+    "seed": 202612270328,
+    "n": 16,
+    "dt": 0.0005,
+    "nprobe": 2,
+    "raw_MSE": 0.04575738356402268,
+    "invalid_cubic_only_subtraction_MSE": 0.00048757349350364966,
+    "polynomial_approximation_error_MSE": 6.741107007534799e-06,
+    "cubic_lifted_MSE": 0.0006223839203812296,
+    "second_lifted_MSE": 0.00021784814889478613,
+    "conditional_probe_mean_MSE": 0.00012590599079700037,
+    "compensation_variance_price": [
+      6.836727387220011e-05,
+      6.546925298371477e-05
+    ],
+    "max_rotation_identity_error": 4.693549954942755e-09,
+    "seconds": 21.122508764266968
+  }
+]

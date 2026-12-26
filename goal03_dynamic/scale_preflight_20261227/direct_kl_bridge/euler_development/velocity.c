@@ -24,3 +24,23 @@ void Uadj(int n,int nr,const Row*rows,const Z*Y,const Z*X,Z*out){
   }
  }
 }
+void Vjvp(int n,int nr,const Row*rows,const double*linear,const Z*Y,const Z*H,Z*out){
+ for(int b=0;b<n;b++){
+  const Z*y=Y+123*b,*h=H+123*b;Z*v=out+123*b;
+  for(int k=0;k<123;k++)v[k]=-linear[k]*h[k];
+  for(int r=0;r<nr;r++){
+   const Row*t=rows+r;
+   v[t->k]+=(t->u-t->p)*(h[t->i]*y[t->j]+y[t->i]*h[t->j]);
+  }
+ }
+}
+void Vadj(int n,int nr,const Row*rows,const double*linear,const Z*Y,const Z*X,Z*out){
+ for(int b=0;b<n;b++){
+  const Z*y=Y+123*b,*x=X+123*b;Z*v=out+123*b;
+  for(int k=0;k<123;k++)v[k]=-linear[k]*x[k];
+  for(int r=0;r<nr;r++){
+   const Row*t=rows+r;Z z=(t->u-t->p)*x[t->k];
+   v[t->i]+=z*conj(y[t->j]);v[t->j]+=z*conj(y[t->i]);
+  }
+ }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "seed": 202612270314,
+    "n": 64,
+    "dt": 0.0005,
+    "probes": 4,
+    "scope": "Gaussian initial Euler with low-Hodge velocity; exact tangent divergence in expectation over independent trace probes; not stationary KL",
+    "raw_MSE": 0.03839857076855096,
+    "invalid_OU_score_only_MSE": 0.0008204974480315308,
+    "lifted_residual_MSE": 0.0008018977201711502,
+    "mean_null": -0.014916986692308183,
+    "trace_probe_variance_mean": 5.583474151606415e-07,
+    "second_product_hidden_lift_MSE": 6.890172366565664e-05,
+    "seconds": 15.928235054016113
+  },
+  {
+    "seed": 202612270315,
+    "n": 64,
+    "dt": 0.0005,
+    "probes": 4,
+    "scope": "Gaussian initial Euler with low-Hodge velocity; exact tangent divergence in expectation over independent trace probes; not stationary KL",
+    "raw_MSE": 0.052067193089494826,
+    "invalid_OU_score_only_MSE": 0.0009354489909668562,
+    "lifted_residual_MSE": 0.0009232618217931539,
+    "mean_null": -0.0011897151087169166,
+    "trace_probe_variance_mean": 6.256568620453546e-07,
+    "second_product_hidden_lift_MSE": 7.285799350380017e-05,
+    "seconds": 18.27392816543579
+  }
+]

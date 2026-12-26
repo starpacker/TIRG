@@ -1,0 +1,22 @@
+[
+  {
+    "seed": 202612270312,
+    "n": 256,
+    "scope": "exact polynomial parity projection on Gaussian source; not actual conditional residual",
+    "total": 4.3771834468847576e-05,
+    "odd": 2.5689978537243833e-05,
+    "even": 1.772424278735411e-05,
+    "odd_fraction": 0.5917410874461134,
+    "seconds": 17.915441751480103
+  },
+  {
+    "seed": 202612270313,
+    "n": 256,
+    "scope": "exact polynomial parity projection on Gaussian source; not actual conditional residual",
+    "total": 4.050005804292572e-05,
+    "odd": 2.551985455736406e-05,
+    "even": 1.7584790803749873e-05,
+    "odd_fraction": 0.5920441832560889,
+    "seconds": 15.450915575027466
+  }
+]

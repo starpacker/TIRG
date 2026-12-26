@@ -1,0 +1,10 @@
+{
+  "scope": "finite polynomial directional adjoint check, numeric",
+  "max_error": 2.521045872061478e-12,
+  "values": [
+    -0.010545258740335406,
+    -0.022233079767111953,
+    -0.02453570838700822
+  ],
+  "status": "PASS"
+}

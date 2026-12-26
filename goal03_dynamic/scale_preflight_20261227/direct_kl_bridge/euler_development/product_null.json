@@ -1,0 +1,32 @@
+[
+  {
+    "scope": "Gaussian start numerical Euler, lifted true discrete polynomial null, no physical bound",
+    "seed": 202612270312,
+    "n": 256,
+    "dt": 0.0005,
+    "raw_MSE": 0.035528611776622074,
+    "cubic_lifted_MSE": 0.000791859176621055,
+    "second_product_lift_MSE": 0.00012138727998139921,
+    "polynomial_approximation_error_MSE": 8.149161386251164e-06,
+    "remaining_polynomial_MSE": 4.701309583287715e-05,
+    "mean_second_null": -0.0003759829022726602,
+    "mean_R": 0.03315728020322366,
+    "mean_S_sq": 0.03240531439867833,
+    "seconds": 14.268783330917358
+  },
+  {
+    "scope": "Gaussian start numerical Euler, lifted true discrete polynomial null, no physical bound",
+    "seed": 202612270313,
+    "n": 256,
+    "dt": 0.0005,
+    "raw_MSE": 0.03597898561185585,
+    "cubic_lifted_MSE": 0.0008222987891988439,
+    "second_product_lift_MSE": 0.00013187442495128345,
+    "polynomial_approximation_error_MSE": 7.5053067195596765e-06,
+    "remaining_polynomial_MSE": 5.3007685582374775e-05,
+    "mean_second_null": 0.0019515513690233324,
+    "mean_R": 0.033406979732418456,
+    "mean_S_sq": 0.03731008247046512,
+    "seconds": 15.372650623321533
+  }
+]

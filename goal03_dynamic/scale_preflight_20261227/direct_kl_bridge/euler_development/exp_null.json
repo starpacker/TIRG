@@ -1,0 +1,34 @@
+[
+  {
+    "scope": "bounded exponential product rule, Gaussian-initial nonlinear Euler development only",
+    "seed": 202612270312,
+    "n": 256,
+    "dt": 0.0005,
+    "raw_MSE": 0.035528611776622074,
+    "cubic_lift_MSE": 0.000791859176621055,
+    "second_lift_MSE": 0.00012138727998139921,
+    "exponential_lift_MSE": 0.00011077298019035543,
+    "polynomial_approximation_MSE": 8.149161386251164e-06,
+    "Stein_vs_clock_mismatch_MSE": 3.539190556039544e-05,
+    "clock_directional_derivative_MSE": 2.197262126612084e-08,
+    "mean_exponential_null": 0.0019410617138650305,
+    "cap_hits": 0,
+    "seconds": 16.57067346572876
+  },
+  {
+    "scope": "bounded exponential product rule, Gaussian-initial nonlinear Euler development only",
+    "seed": 202612270313,
+    "n": 256,
+    "dt": 0.0005,
+    "raw_MSE": 0.03597898561185585,
+    "cubic_lift_MSE": 0.0008222987891988439,
+    "second_lift_MSE": 0.00013187442495128345,
+    "exponential_lift_MSE": 0.00012525003478673296,
+    "polynomial_approximation_MSE": 7.5053067195596765e-06,
+    "Stein_vs_clock_mismatch_MSE": 3.2648359353545066e-05,
+    "clock_directional_derivative_MSE": 2.430585208406593e-08,
+    "mean_exponential_null": -0.02653622904872804,
+    "cap_hits": 0,
+    "seconds": 15.050699234008789
+  }
+]
