@@ -1,0 +1,8 @@
+{
+  "seed": 202612270599,
+  "R": 5,
+  "h": 0.004,
+  "passive_alpha": 499.0238595167814,
+  "residual": 2.9738259418685502e-08,
+  "deterministic_single_batch_equal": true
+}

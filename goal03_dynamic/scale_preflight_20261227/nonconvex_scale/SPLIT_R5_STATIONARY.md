@@ -1,0 +1,19 @@
+# Independent fixed-kernel R5 check and scalable symmetric split proposal
+
+User asked whether to authorize separate critical conjugate-field calibration; original h_ext=0 retained while awaiting direction. No new field.
+
+First-order constant-Gaussian passive-implicit active-explicit kernel R5 r'=-1, h=.004, seed598 n24, block-lag .016, all met before base. True fixed numerical invariant expectations of zero-shifted first/second/shell estimated via uncensored lag correction (all observed corrections zero). Connected S0=.19847546, S1=.06682471, ratio2.97009±.35499 nominal delta SE, ξ/L=.22338975. Derived approximate ξ SE .020. This independently supports the sub-original-range tendency, but is less precise than finer explicit scan .185725±.008831 descriptive; do not select only lower estimate. Different numerical steps/kernels and noisy estimates, no quantitatively priced physical continuum. It weakens any claim of strict R5 no-go; none is made.
+
+## Second-order split without active derivative certificate
+
+A cleaner scalable scheme than high-degree active weighted Bernstein: split active drift D_a and passive stochastic drift B_c. Define tamed active vector a_h(x)=D_a(x)/(1+h²(1+||x||²)²). This is only numerical integration, same physical drift in limit. Let A_{h/2} be deterministic explicit midpoint Runge–Kutta step for a_h of duration h/2. Passive trapezoid K_h^c uses
+    Y=a x+c Z+β/2[D_c(x)+D_c(Y)].
+Full transition X→A_{h/2}→K_h^c→A_{h/2}. Passive implicit map strongly monotone for any finite cutoff and sufficiently small h; active half-step deterministic. Gaussian preimage mean is computed from deterministically transformed old field, covariance constant c², so maximal reflected coupling coalesces both passive root and deterministic postprocess. Independent root single/batch check at R5 seed599 exact; residual2.97e−8, monotone lower499.02 (h=.004).
+
+Local weak order: on smooth polynomial-growth tests at fixed finite cutoff a_h=D_a+O(h² polynomial), midpoint local deterministic weak order2, passive trapezoid weak order2 already proved (with D_a=0), symmetric composition Taylor yields I+hL+h²L²/2+O(h³ polynomial). No physical cap or new potential.
+
+Fixed-h invariant: passive transformed radius V_c=||F_c(x)||_{c^-2} has geometric drift outside compact, by previous exact passive identity. For fixed h, deterministic active increment O_h(||x||^-2) at infinity, while F_c is cubic with derivative O_h(||x||²). Thus each active substep shifts transformed radius by bounded O_h(1), smaller than passive radius decrease O_h(V_c^(1/3)); standard exponential Foster drift and Gaussian compact coupling ensure unique fixed numerical invariant and finite meeting moments.
+
+Toward uniform h moments: normalized quadratic Lyapunov W=h||F_c||_{c^-2} has derivative x+O(h||x||+h||x||³+h²||x||⁵) and polynomial second derivative. Active RK2 shift is O(h η_h(1+||x||²)) with η_h=(1+h²(1+||x||²)²)^-1, uniformly bounded. Its W change is (h/2)η_h<x,D_a> + O(h^(3/2)(1+||x||⁴)) from bounds sup hη_h||x||=O(√h), sup h²η_h||x||³=O(√h). Passive radial negative quartic dominates cubic active term outside large region. To turn this into uniform stationary polynomial moments for W^p, compare stationary pre/post deterministic half-step distributions (bounded changes in x and asymptotic relative W difference), absorb p-specific errors for h sufficiently small, then use passive Gaussian power Lyapunov. This argument needs a full higher-power replay before claiming an invariant order2 theorem for the **new** split; only fixed-h ergodicity and local weak order are established here. Earlier fully implicit R4 trapezoid invariant order2 proof remains separate.
+
+Fresh independent R5 h=.004 seed600 n16 stationary symmetric split test running. No external field introduced. No confirmation/data mining, no physical no-go proof. 
