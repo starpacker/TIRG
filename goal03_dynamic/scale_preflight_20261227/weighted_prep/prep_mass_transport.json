@@ -1,0 +1,72 @@
+[
+  {
+    "scope": "exact Gaussian transport for ideal \u03bd3 mass tilt, residual score diagnostics; no true stationary \u03bc derivative",
+    "seed": 202612270534,
+    "n": 2048,
+    "residual_score_var": [
+      0.014409840728782248,
+      0.0191390128370142
+    ],
+    "raw_score_var": [
+      0.2714880389046667,
+      0.29134898008024096
+    ],
+    "score_gain": [
+      18.840460766675644,
+      15.222779908312821
+    ],
+    "norm2_slope_direct": [
+      -0.5429760778093226,
+      -0.5826979601604927
+    ],
+    "norm2_slope_transport": [
+      -0.5752217437777631,
+      -0.6176957442917277
+    ],
+    "transport_component": [
+      -0.6485315929888836,
+      -0.7104860696375612
+    ],
+    "score_component": [
+      0.07330984921111995,
+      0.092790325345834
+    ],
+    "gradient_directional_error": 1.086192247257145e-10,
+    "elapsed": 1.4127867221832275
+  },
+  {
+    "scope": "exact Gaussian transport for ideal \u03bd3 mass tilt, residual score diagnostics; no true stationary \u03bc derivative",
+    "seed": 202612270535,
+    "n": 2048,
+    "residual_score_var": [
+      0.017783571868521184,
+      0.014884006981684145
+    ],
+    "raw_score_var": [
+      0.2917029302953828,
+      0.305136684958498
+    ],
+    "score_gain": [
+      16.402943820961415,
+      20.500977010692814
+    ],
+    "norm2_slope_direct": [
+      -0.5834058605907705,
+      -0.6102733699170046
+    ],
+    "norm2_slope_transport": [
+      -0.6083159027364075,
+      -0.6122573224681428
+    ],
+    "transport_component": [
+      -0.6918707322914646,
+      -0.6907433441706741
+    ],
+    "score_component": [
+      0.08355482955505618,
+      0.07848602170253227
+    ],
+    "gradient_directional_error": 2.608612215126982e-10,
+    "elapsed": 1.4460225105285645
+  }
+]
