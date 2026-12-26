@@ -1,0 +1,56 @@
+[
+  {
+    "scope": "continuous second-order polynomial projected exactly in hidden Gaussian variables, time Gauss-Legendre J3 diagnostic; unnormalized \u03bd3 leading control only, NOT physical KL",
+    "seed": 202612270522,
+    "outer": 32,
+    "mean": [
+      3.192194344867111e-05,
+      -5.006990203311159e-06,
+      -2.8445369888674475e-05,
+      -1.568957311463802e-05,
+      -1.721998975795255e-05
+    ],
+    "square": [
+      3.399454168397126e-07,
+      7.466992633279694e-10,
+      9.985988483464666e-08,
+      1.2728988530311546e-07,
+      1.440969917470904e-08
+    ],
+    "square_SE": [
+      9.486618779843516e-08,
+      3.595516066340661e-10,
+      2.7855415845038678e-08,
+      3.735686279878415e-08,
+      5.670235744359166e-09
+    ],
+    "elapsed": 9.601223230361938
+  },
+  {
+    "scope": "continuous second-order polynomial projected exactly in hidden Gaussian variables, time Gauss-Legendre J3 diagnostic; unnormalized \u03bd3 leading control only, NOT physical KL",
+    "seed": 202612270523,
+    "outer": 32,
+    "mean": [
+      -5.893063050641497e-05,
+      3.1527243291608045e-07,
+      2.8942582370190116e-05,
+      2.0263231925294994e-05,
+      -9.409543778013773e-06
+    ],
+    "square": [
+      1.736240833797065e-07,
+      1.8473072988297228e-10,
+      4.6589310148737934e-08,
+      5.939724797887646e-08,
+      7.877988913731856e-09
+    ],
+    "square_SE": [
+      3.4504897634370067e-08,
+      3.446959741459026e-11,
+      8.678528246757036e-09,
+      1.2221142929634285e-08,
+      4.2845231179263325e-09
+    ],
+    "elapsed": 8.894673347473145
+  }
+]

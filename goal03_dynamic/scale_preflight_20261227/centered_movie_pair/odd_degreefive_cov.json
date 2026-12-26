@@ -1,0 +1,19 @@
+{
+  "scope": "exact conditional cubic\u00d7quintic dynamic product on polygon Gaussian development; no physical KL",
+  "seed": 202612270516,
+  "dt": 0.002,
+  "raw_kernel_error": 1.0842021724855044e-19,
+  "predicted_by_rank": [
+    6.237420149011712e-06,
+    -4.689652008595552e-05,
+    1.2488082429526614e-08
+  ],
+  "prediction": -4.064661185451428e-05,
+  "full_rank3_difference": 3.5323920878464494e-20,
+  "reversal_error": 4.830734777309682e-22,
+  "zero_mean_camera": 6.481919628863533e-19,
+  "MC": -7.563836900382164e-05,
+  "MC_SE": 2.0291617567186418e-05,
+  "z": -1.7244439499930522,
+  "elapsed": 53.351502895355225
+}
