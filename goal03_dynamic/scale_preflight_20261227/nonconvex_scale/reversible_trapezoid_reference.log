@@ -1,0 +1,2 @@
+sample 512 0.13421964645385742
+{'scope': 'passive reversible reference MH acceptance numerical pilot; source only reference', 'seed': 202612270602, 'acceptance': 0.9979166666666667, 'mean_probability': np.float64(0.9930386731425279), 'root_residual': 9.977581440797734e-13, 'proposal_count': 512, 'elapsed': 3.766157627105713}

@@ -1,0 +1,33 @@
+# Near-reversible-aligned passive control: exact MH correction of implicit trapezoid
+
+Auxiliary reference only; physical active original r=1, R3 and h_ext=0 unchanged. (Reference Gibbs can have constant H_ref; it is never inserted into actual model.) Earlier explicit tilted Gibbs MALA reference rejected ~13.4% and worsened already OU-cancelled rewards; want better shared-noise path alignment.
+
+Define passive potential V_H(x)=½<x,(K+r)x>+u∫x⁴/24−H_ref x0. Passive stochastic trapezoid proposal
+    F(y)=a x+β D_c(x)/2+c z=M(x)+c z
+where F(y)=y−β D_c(y)/2, D_c=−∇V_H+Qx. It is invertible, strongly monotone in β metric. Exact ideal proposal log density
+    log q(y|x)=−½||c^-1(F(y)−M(x))||²+log det F'(y)+const.
+For real Fourier orthonormal coordinates, F' similar to SPD
+    I−β(m-r)/2+(u/4) β^(1/2) M_(y²) β^(1/2).
+M entries are Fourier coefficient of y² at k−l, computed exact trigonometric quadrature (grid>4R); Hermitian complex Fourier basis is a unitary complexification of real basis, determinant same. Explicit actual reverse density and MH ratio including this determinant give a genuinely reversible **ideal** kernel at target Gibbs V_H. Reference initial Gibbs exact-in-law rejection via Gaussian mean H_ref/m_prop and variance1/(K+m_prop); envelope exp[3(max(m_prop-r,0))²/(2u)].
+
+Numerical audit seed602 R3 r1, h=.004, H_ref=2.1, m_prop=1.5, n12×120 transitions: 12 reference draws from512 Gaussian proposals, observed MH acceptance .9979167, mean acceptance probability .9930387, root residual≤9.98e−13. This is much closer to common Gaussian innovation than prior explicit reference. Not physical source change. Finite precision root means MH formula exact for ideal map, not arithmetic proof; strict error can be priced with monotone inverse and local log density Lipschitz bound, then rejection indicator mismatch probability at most acceptance probability error. No certified reference arithmetic correction here.
+
+R3 fresh seed603 actual active ±g symmetric tamed-active/passive-trapezoid paths with row-local lag correction, same physical field zero; two ideal stationary reversible Gibbs references H_ref=±2.1 shared innovations. Average sign-even A and sign-odd B; subtract Rao–Blackwellized reference one-step reward (conditional mean over MH acceptance given proposal). Ideal reference stationary time-odd reward expectation is zero, even after exact OU stationary correction; control preserves active fixed numerical mean ideally. No camera channels added; original frozen weights and frame .004. Independent n16, k1.2/m3.6. Running; assess marginal and paired variance improvement before more experiments, retain negative result. No physical KL lower or upper inferred from control until continuum/arithmetic errors priced.
+
+## Ideal continuous antithetic weak-drive variance theorem at original finite box
+
+The actual original positive-mass drift family B_ε=B_0+εD_a^0 has uniform one-sided contraction for |ε|≤.02 by the existing weighted Bernstein certificate (the active Young factor scales ε²). A reversible auxiliary family C_ε=B_0+ε H_1 e0 (or C_ε=B_0) is uniformly strongly contractive as well. Construct both stationary families from the same two-sided Brownian pullback, coupling all signs and reference at ε=0: X_0=Y_0 pointwise (same passive process). Itô additive noise, polynomial dissipativity uniform over compact ε interval, and tangent semigroup contraction imply stationary pullback derivatives through any fixed finite order exist in Lp with uniform moment bounds. For clarity first derivative J solves dJ/dt=DB_ε(X)J+D_a^0(X), unique pullback integral, norm bounded by ∫e^(−λ(t-s))||D_a^0(X_s)||ds; second derivative K has linear homogeneous part DB_ε and forcing D²B_ε[J,J]+2 DD_a^0 J, also finite moments. Justify differentiability via finite-start difference quotients, contraction, polynomial moment domination and convergence. Same argument for auxiliary drift and polynomial finite-time witness F, with independent camera noise shared across paths.
+
+For sign-even A (observed law under ±ε exactly equal), define
+    H_ε = ½[F(X_ε)+F(X_-ε)−F(Y_ε)−F(Y_-ε)].
+Reference stationary reversible means are zero, hence E H_ε=E_actual F. At ε=0 identically H_0=0 and derivative cancels. Twice differentiable L² finite-time path reward yields
+    ||H_ε||₂ ≤ (ε²/2) sup_{|s|≤|ε|}(||F''(X_s)||₂+||F''(Y_s)||₂),
+via central second-difference integral. Thus variance O(ε⁴) at fixed original finite box, not O(1) or O(ε²). For sign-odd B half-difference with same references, ||H_ε^B||₂=O(|ε|), variance O(ε²). This is ideal **continuous stationary pullback coupling** with no density/hidden-score approximation, not a uniform large-R theorem. Does not assert signal leading coefficient nonzero or certify KL upper. Numerical finite burn/ref stationary initialization must converge to common pullback, approximate solver and MH reversibility errors priced separately; the current pilot may not realize ideal bound.
+
+## Certification strategy for the reference if a gain appears
+
+Exact-in-law proposal roots can be enclosed by strong monotonicity and adaptive interval arithmetic, since F inverse globally unique. MH log proposal ratio evaluated with interval Cholesky of positive matrix; refine dyadic Gaussian/uniform draws and arithmetic until acceptance threshold disjoint (ties probability zero). Rejection initial Gibbs draw similarly. Reference path/observable output can then have arbitrarily tight certified interval with a.s. finite decision per finite trajectory. Floating pilot root tolerance is only diagnostic; don't call it exact numerical reversibility. A large observed gain would justify implementation and separately price actual active continuum. 
+
+## Fresh seed603 outcome (negative for already controlled A)
+
+Reference acceptance indeed high .99389/.99264, exact-root residual solver used 1e−12. However finite-start active sign-pair corrections have significant variance: one negative-sign pair meets at step517 after averaging starts k=300, so rare lag correction inflates A estimator noise. Active-plus OU+orbit A SE [1.210e−7,4.761e−7,1.190e−7,4.776e−8]; sign-even+reference OU+orbit SE [5.656e−7,1.864e−6,7.768e−7,3.612e−7]. Variance gain <1 for every A relative to plus-only (0.0458,0.0652,0.0235,0.0175). B gains 2.95× and controlled mean1.19976e−5±3.608e−7. Raw reference subtraction improves some noisier raw estimators; do not stack it on existing OU A estimator as a general improvement. Ideal continuous antithetic weak-drive theorem assumes common stationary pullback, unlike this independent finite-start lag implementation; no contradiction. Preserve this negative and do not repeat unit reference subtraction with arbitrarily new seeds. No physical KL certificate.

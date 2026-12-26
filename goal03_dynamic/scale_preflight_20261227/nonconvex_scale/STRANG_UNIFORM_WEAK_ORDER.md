@@ -47,3 +47,7 @@ For exact continuous invariant μ, physical radial quartic dissipation gives pol
 ## 5. New independent R5 symmetric split fixed-step result
 
 Seed600 n16, r=-1, h=.004, physical lag .016, all met before base. S0=.17850186,S1=.06699140, ratio2.66455 ±.27063 empirical delta SE, ξ/L=.20533757 (nominal propagated SE≈.0167). This falls between h=.001 explicit refinement .18573 and first-order stable split .22339. No selective reporting. None proves a physical continuum interval. A fresh paired same physical lag .016 h=.004/.002 symmetric method seed601 n20 under original field zero is running. No external field branch until user approves.
+
+## 6. Paired R5 result (completed)
+
+Seed601 n20, paired h=.004/.002 identical lag .016; all pairs met before average. Connected S0=.16527693→.16529345, S1=.06938499→.06933959, ratio2.38202727→2.38382493. ξ/L=.18710200→.18722365, paired difference +.00012165 ±.00009596 empirical jackknife SE. This is much smaller than gap to original fixed actual lower .24676185 and consistent with independent h=.001 finite-burn refinement .185725. Confirms numerical resolution in the tested mass at h0, not a rigorous continuum interval or no-go for all r. User asked to decide separate source branch; no source change until authorized.
