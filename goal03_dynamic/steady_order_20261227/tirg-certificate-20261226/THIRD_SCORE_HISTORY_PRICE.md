@@ -1,0 +1,27 @@
+# Third Hodge score ball also tightens the original finite-time history price
+2026-12-27 00:43 Shanghai. Frozen deterministic alternative price before the one planned terminal look of the 6,291,456-row formal tail study. No new physical acquisitions and no changes to the primary, secondary caps, corrected B_- definition, covariance estimates, physical camera, observation or original B lower target.
+
+Use the second Hodge notation v=U+T, A=T+P and exact third gradient S with e=s-R0/2, s=-(T+P+S). The independently verified formal score ball satisfies ||e||_(2,mu)<=||R0||_(2,mu)/2, R0<=.008325572125495410659. The same old physical reverse drift in a covariance, modulo deterministic functions of the current visible Y, thus obeys
+\[
+ D^-_{vis}= A_- -2OT = B_- + 2O(P_4+S_{\ge2})+OR_0+2Oe,
+ \qquad B_-= A_-+2O(P_2+P_3).
+\]
+This is an exact algebraic rearrangement, not a new approximate reverse process. O annihilates the constant zero-mode pieces; degree-one equivariant kernels on each visible mode are deterministic in Y and disappear from conditional covariance. We retain all R0 ranks. Original primary tail moment and static replica loss remain exactly those for A+ and B_-; no new moment fit or double-counted shift.
+
+Compute fixed camera projected polynomial 2O(P4+S_{>=2}) via exact white momentum-partition sums. The exact signed gradient kernel per unordered word is p of third Hodge, plus old P coefficient for rank 4 only, multiplied by 2. For each oriented full word W and each distinct marked output z in the six camera wavevectors, order multiplicity d!/m_H for H=W-minus-z and covariance denominators prod q_H. This yields exact Gaussian energy 0.000035167165906429224 (up) with ranks 2,3,4 given in third_camera_gradient.json. Momentum subset masses on a 10^38 grid rounded outward, no cubic-orbit approximation on the fixed camera. Because O retains conjugate modes the boxes satisfy B(p)=B(-p). Four-vertex moment and transfer from original density_hodge_second/four.py apply with all exact momentum boxes (orbit size 1). Under original true density radius, this gives L4 <= .037483448776131382371. Independent marked orbit-stabilizer audit reconstructs each momentum bin from representative W, transforms only the marked output and subset total and divides by stabilizer; independently checks rank energies.
+
+For R0 use the full previously independently verified unweighted combined residual momentum boxes, including all ranks 0..7, bins normalized by scale² times subset binomial and orbit size (same as original score certificate and polynomial reference pricing). Apply full four-vertex and two transfer bounds with original density radius to yield ||R0||_(4,mu)<=.090017006694736353710. These algebraic bounds apply to real vectors and same physical stationary law. For any cubic-equivariant field and invariant mu, the camera observes 2 real modes from each shell of multiplicity 6,12,24. Averaging the projection over the 48 cubic operations gives average squared projected norm <=1/3 of global squared norm pointwise. Also |OX|^4<=|OX|^2|X|^2. Taking the invariant expectation gives ||OX||_4<=3^(-1/4)||X||_4 and ||OX||_2<=3^(-1/2)||X||_2. The new history expenses (all upward roots) are therefore
+\[
+ \delta_{new}=.037483448776131382371+3^{-1/4}(.090017006694736353710)
+ \le .105881582778330376281992,
+ \quad
+ d_{new}=2||Oe||_2\le 3^{-1/2}(.008325572125495410659)
+ \le .004806771307812420081513.
+\]
+The nonpolynomial remainder is nearly halved (old .00919 upper). Delta increases somewhat, paid in full, because we include the new polynomial correction.
+
+No reuse of the old shared residual covariance discount. Instead take original separate static current upper 0.000189530982018762940, the original current-only bound in density_static_lift/checked.json. With precisely the original conditional covariance squared upper a(r), b(r) at r=1/3 from the frozen scalar dualcap moment and replica loss, the old conditional innovation/Past-future projection and Jensen bound applies with new x=sqrt(sqrt(a)/125)*(b^(1/4)+delta_new), and d_new as the entire nonpolynomial piece after conditional projection (contraction cannot increase it). The history fee x²/2+4xd_new/3+d_new², plus static current-only bound, is passed to original posterior cutoff table; select min over the same certified simultaneous cutoff values. Algebraic substitution of the exact reverse drift is valid for every history, so the original conditional inequality applies without requiring covariance between the newly separated pieces to vanish.
+
+The new rational price is implemented third_hodge_history_price.py. Illustrative, NONFORMAL tail S moments (.0303,.0848) give A<=47.114227 micro-nat versus previous 50.356195; (.05,.15) give 49.409112; even (.06,.2) give 50.618390, below original B lower50.730700. Formal actual S are not yet known. New estimate and old price share same confidence events; deterministic min is valid if both upper bounds verified. No Gate D or critical exponent. Original strict old A 64.49652687 micro-nat remains until final formal moment verification (separate deterministic old-moment repricing may also be possible, but not claimed here).
+
+Artifacts: third_camera_gradient.py/.json/_bins.json, audit_third_camera_gradient.py/.log, third_residual_moment_split.py/.log, third_hodge_history_price.py. The existing independently audited score ball and signed residual histograms are necessary inputs as archived.

@@ -1,0 +1,10 @@
+# Third Hodge repricing of the nonlinear directional-posterior tail
+2026-12-27 Shanghai. Deterministic alternative pricing only, independently of the frozen new terminal samples; original posterior cuts and physical stationary law preserved.
+
+In the notation of FORMAL_SCORE_BALL_CERTIFICATE.md, v=U+T and s=-(T+P+S)=R0/2+e, with ||e||_(2,mu)<=||R0||_(2,mu)/2. Thus v=U-(P+S)-R0/2-e exactly. In the original density_steady_tail/PROOF.md polynomial-cover argument choose x=sqrt(m+W), y=|P+S|, u=|R0|/2, d=|e|. The same triangle inequality, universal cover B_s(W), polynomial Q and density-radius fee hold for any nonnegative y,u,d, so no cover reoptimization or changed physical law is involved.
+
+The full P+S fourth moment is verified by degree-resolved Wick subset boxes in third_full_gradient_tail_moment.py and the independent marked-word audit (all 192 bins). Using only the direct density radius (not the smaller centered bound) gives mu y^4 <= .000344668521833286191881429. By Cauchy, mu u^3 <= ||R0||_2 ||R0||_4^2/8 with certified upper norms .008325572125495410659, .090017006694736353710. Also mu d^2 <= ||R0||_2^2/4. These use the original true mu, not the Gaussian comparison law.
+
+Retain each original k,j,l from density_steady_tail/cover.py's fixed proposals and the original outward fee U. Its fee dictionary is explicitly U=cond, P=kY, A=lD, X=jX; hence replace only P, A and X by the new moment prices. The exact outward arithmetic is in third_tail_reprice.py and independent checks in audit_third_tail_price.py. For the original .40 cut the rate decreases from .00040745435763279464126 to .000265083976242435789228 (outward); the new bound is valid simultaneously with all earlier bounds, without any new confidence events. At the original moment/replica receipts this is a deterministic reduction, not yet the ordering.
+
+This is neither a Gate D nor a critical-scaling result. The frozen primary terminal comparison remains independently priced by the already-audited original posterior tail table.
