@@ -1,0 +1,4 @@
+PASS independent F/DF Gaussian mass identity
+PASS (0, 0, 0) 26731 output coefficients, marked visits 103262
+PASS (1, 0, 0) 25200 output coefficients, marked visits 96904
+PASS total 51931
