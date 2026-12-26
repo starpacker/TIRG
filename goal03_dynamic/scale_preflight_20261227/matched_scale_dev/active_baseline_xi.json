@@ -1,0 +1,32 @@
+{
+  "scope": "actual original active stationary connected second-moment xi/L interval using original \u03bd3 exact conditional partition bounds and Talagrand; not matched-scale or dynamic calibration",
+  "Z": [
+    "0.999999999999999975372",
+    "1.028258800444136230505"
+  ],
+  "centered_zero_mean": [
+    "-0.016954442709472775353",
+    "0.029029581928434200035"
+  ],
+  "nu3_S0": [
+    "0.319692960021082792078",
+    "0.360652318760619095782"
+  ],
+  "actual_S0": [
+    "0.302208107325458921471",
+    "0.379730472953822407943"
+  ],
+  "actual_S1": [
+    "0.048522123599707486343",
+    "0.119559159363672437499"
+  ],
+  "actual_ratio": [
+    "2.527686786473706348192",
+    "7.825924439879865392201"
+  ],
+  "xi_over_L": [
+    "0.196714916465602101707",
+    "0.415815687445107532518"
+  ],
+  "conditional_radial_fee": "0.000000000000089636444189116994"
+}
