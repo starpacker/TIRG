@@ -16,26 +16,34 @@ class Chain:
         self.it=0;self.maxres=0.
     def D(self,Y):return self.model.drift_defect(Y[None])[0]
     def solve(self,base,tol=None):
+        # Freeze each row at its own first accepted residual. No other row,
+        # coupling partner, or vector batch size may change its iteration count.
         if tol is None:tol=self.h**3
-        Y=base.copy()
-        for it in range(1,40):
-            Z=base+self.beta*self.D(Y);err=np.max(np.linalg.norm(Z-Y,axis=-1));Y=Z
-            if err<tol:break
-        else:
-            # guaranteed monotone projected residual fallback: F=A y−B(y)−rhs.
-            rhs=base/self.beta;R=float(np.max(np.linalg.norm(rhs,axis=-1))/self.alpha)+1.
+        base=np.asarray(base);Y=base.copy();pending=np.arange(len(Y));stepcounts=np.zeros(len(Y),int)
+        for it in range(40):
+            if not len(pending):break
+            Z=base[pending]+self.beta*self.D(Y[pending])
+            err=np.linalg.norm(Z-Y[pending],axis=-1)
+            done=err<tol
+            stepcounts[pending[done]]=it+1
+            Y[pending[~done]]=Z[~done]
+            pending=pending[~done]
+        # Deterministic per-preimage fallback with its own radius and steps.
+        for i in pending:
+            rhs=base[i]/self.beta;R=float(np.linalg.norm(rhs)/self.alpha)+1.
             K=self.model.K;u=self.model.u;g=self.model.g
             L=(self.A.max()+abs(self.r)+K.max()+2*g*np.sqrt(K.max()*K.sum())*R+u*self.N*R*R/2)*1.01
             step=self.alpha/(L*L)
-            def proj(Y):return Y*np.minimum(1.,R/np.maximum(np.linalg.norm(Y,axis=-1),1e-300))[:,None]
-            Y=proj(Y)
+            def proj(y):return y*min(1.,R/max(np.linalg.norm(y),1e-300))
+            y=proj(Y[i]);it=40
             while True:
-                res=Y-base-self.beta*self.D(Y);err=np.max(np.linalg.norm(res,axis=-1))
-                if err<tol:break
-                Y=proj(Y-step*res/self.beta);it+=1
+                res=y-base[i]-self.beta*self.D(y[None])[0]
+                if np.linalg.norm(res)<tol:break
+                y=proj(y-step*res/self.beta);it+=1
+            Y[i]=y;stepcounts[i]=it+1
         res=float(np.max(np.linalg.norm(Y-base-self.beta*self.D(Y),axis=-1)))
         assert res<tol
-        self.it=max(self.it,it);self.maxres=max(self.maxres,res)
+        self.it=max(self.it,int(stepcounts.max()));self.maxres=max(self.maxres,res)
         return Y
     def initial(self,rng,n,mixture=False):
         X=realnoise(rng,n,self.N)/np.sqrt(self.q)

@@ -1,0 +1,18 @@
+[
+  {
+    "h": 0.008,
+    "n": 32,
+    "single_batch_equal": true,
+    "permutation_equal": true,
+    "duplication_equal": true,
+    "max_residual": 4.4881328458604675e-07
+  },
+  {
+    "h": 0.004,
+    "n": 32,
+    "single_batch_equal": true,
+    "permutation_equal": true,
+    "duplication_equal": true,
+    "max_residual": 5.691560320398174e-08
+  }
+]
