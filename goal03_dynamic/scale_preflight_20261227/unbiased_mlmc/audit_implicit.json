@@ -1,0 +1,8 @@
+{
+  "scope": "independent finite-difference and contraction identity numerical audit on original drift",
+  "tangent_max_error": 1.354072409753826e-11,
+  "OU_composition_max_error": 5.204170427930421e-18,
+  "observed_contraction_ratio": 0.8285914554193029,
+  "proven_upper": 0.9960159362549801,
+  "weight_min": 0.8414365440765753
+}

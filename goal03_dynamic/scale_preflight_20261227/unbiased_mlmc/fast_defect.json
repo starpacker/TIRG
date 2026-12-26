@@ -1,0 +1,9 @@
+{
+  "scope": "same original Fourier drift and tangent, independent dealiased real FFT implementation",
+  "max_error": 8.881784197001252e-16,
+  "per_call_seconds": [
+    0.02036820650100708,
+    0.014832895994186402
+  ],
+  "speedup": 1.3731780030676535
+}

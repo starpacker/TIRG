@@ -1,0 +1,9 @@
+{
+  "fallback_iterations": 956,
+  "state_error_vs_picard": 7.544206370724282e-10,
+  "tangent_error_vs_picard": 7.662917661521718e-10,
+  "residuals": [
+    9.908941516406608e-10,
+    9.8747090415919e-10
+  ]
+}
