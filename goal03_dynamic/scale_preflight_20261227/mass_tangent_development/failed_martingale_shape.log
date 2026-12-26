@@ -1,0 +1,10 @@
+burn 202612270408 250 22.599426746368408
+burn 202612270408 500 45.1833860874176
+Traceback (most recent call last):
+  File "/tmp/tirg-scale-preflight-20261227/mass_tangent_development/martingale_tangent.py", line 57, in <module>
+    out.append(run2(s,32,6.,db,dt));(here/'martingale_tangent.json').write_text(json.dumps(out,indent=2)+'\n')
+               ^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tirg-scale-preflight-20261227/mass_tangent_development/martingale_tangent.py", line 40, in run2
+    drift+=(g0*f-f0*g).real/4;dd+=(dg0*f+g0*df-df0*g-f0*dg).real/4
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: operands could not be broadcast together with shapes (3,32,7) (7,3,32) (3,32,7) 

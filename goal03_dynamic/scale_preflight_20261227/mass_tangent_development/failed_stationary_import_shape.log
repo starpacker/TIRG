@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/tirg-scale-preflight-20261227/mass_tangent_development/stationary_control.py", line 45, in <module>
+    out.append(replay(s,dt));(here/'stationary_control.json').write_text(json.dumps(out,indent=2)+'\n')
+               ^^^^^^^^^^^^
+  File "/tmp/tirg-scale-preflight-20261227/mass_tangent_development/stationary_control.py", line 28, in replay
+    F0+=(gg0*f-rr0*g).real/4;d0+=(ggd*f+gg0*df-rrd*g-rr0*dg).real/4
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: operands could not be broadcast together with shapes (3,32,7) (7,3,32) (3,32,7) 

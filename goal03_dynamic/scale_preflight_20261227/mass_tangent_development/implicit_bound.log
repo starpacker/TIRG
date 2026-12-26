@@ -1,0 +1,142 @@
+{
+  "scope": "strict continuous finite-burn bias upper for original fixed-box stationary witness mass derivative; no timestep or sampling error price; polynomial witnesses only, not KL",
+  "K_count": 123,
+  "active_moments": {
+    "2": 2.1147897761416377,
+    "3": 2.132936610502428,
+    "4": 2.1691376255598476,
+    "6": 2.2645889594958457,
+    "9": 2.42933293276893,
+    "12": 2.5964448808622134
+  },
+  "passive_moments": {
+    "2": 3.6226190642149625,
+    "3": 3.1377342422374106,
+    "4": 2.9939076430675913,
+    "6": 3.0144798666495114,
+    "9": 3.257695546088916,
+    "12": 3.5414908221745613
+  },
+  "C_active": 28.736930942604154,
+  "passive_density_cap": 8.769806949224805,
+  "B_weight_coefficient_upper": 1.70065618775696,
+  "rows": [
+    {
+      "S": 6,
+      "A_resonance": 97621.20783708467,
+      "A_pair_noise_correct": 97628.1030468591,
+      "B_weighted": 7578.082298359975,
+      "active_mass_tangent_L4_error": 196.06029905359406,
+      "outward_A_resonance": "24405301959271168128788953526381623/250000000000000000000000000000"
+    },
+    {
+      "S": 12,
+      "A_resonance": 478.0040324463315,
+      "A_pair_noise_correct": 478.0380796777165,
+      "B_weighted": 37.22119549392366,
+      "active_mass_tangent_L4_error": 0.971956458431712,
+      "outward_A_resonance": "47800403244633148278769164000789/100000000000000000000000000000"
+    },
+    {
+      "S": 18,
+      "A_resonance": 1.777188324255182,
+      "A_pair_noise_correct": 1.7773149129122958,
+      "B_weighted": 0.13838644607679101,
+      "active_mass_tangent_L4_error": 0.003613842262482746,
+      "outward_A_resonance": "222148540531897745095524093543/125000000000000000000000000000"
+    },
+    {
+      "S": 24,
+      "A_resonance": 0.005873549961474541,
+      "A_pair_noise_correct": 0.005873968333906114,
+      "B_weighted": 0.00045736168514600106,
+      "active_mass_tangent_L4_error": 1.1943731869722707e-05,
+      "outward_A_resonance": "5873549961474540763093732207/1000000000000000000000000000000"
+    },
+    {
+      "S": 30,
+      "A_resonance": 1.8198727871942543e-05,
+      "A_pair_noise_correct": 1.8200024167521298e-05,
+      "B_weighted": 1.4170968816544576e-06,
+      "active_mass_tangent_L4_error": 3.700688846706297e-08,
+      "outward_A_resonance": "9099363935971271018364703/500000000000000000000000000000"
+    },
+    {
+      "S": 32,
+      "A_resonance": 2.6271211531852357e-06,
+      "A_pair_noise_correct": 2.627308283119205e-06,
+      "B_weighted": 2.0456835954336239e-07,
+      "active_mass_tangent_L4_error": 5.342225083200884e-09,
+      "outward_A_resonance": "105084846127409430973813/40000000000000000000000000000"
+    },
+    {
+      "S": 34,
+      "A_resonance": 3.7776304278971337e-07,
+      "A_pair_noise_correct": 3.777899508732314e-07,
+      "B_weighted": 2.9415599005372655e-08,
+      "active_mass_tangent_L4_error": 7.681782839390699e-10,
+      "outward_A_resonance": "377763042789713386003939/1000000000000000000000000000000"
+    },
+    {
+      "S": 36,
+      "A_resonance": 5.413193442584754e-08,
+      "A_pair_noise_correct": 5.4135790247760216e-08,
+      "B_weighted": 4.215136644476627e-09,
+      "active_mass_tangent_L4_error": 1.1007698577997292e-10,
+      "outward_A_resonance": "54131934425847541333329/1000000000000000000000000000000"
+    },
+    {
+      "S": 38,
+      "A_resonance": 7.73294987808986e-09,
+      "A_pair_noise_correct": 7.73350069685028e-09,
+      "B_weighted": 6.021479342443277e-10,
+      "active_mass_tangent_L4_error": 1.5724924045934927e-11,
+      "outward_A_resonance": "773294987808985923851/100000000000000000000000000000"
+    },
+    {
+      "S": 40,
+      "A_resonance": 1.1016209607191805e-09,
+      "A_pair_noise_correct": 1.1016994293033156e-09,
+      "B_weighted": 8.57808018156901e-11,
+      "active_mass_tangent_L4_error": 2.240143777755339e-12,
+      "outward_A_resonance": "44064838428767217443/40000000000000000000000000000"
+    },
+    {
+      "S": 45,
+      "A_resonance": 8.350478926508238e-12,
+      "A_pair_noise_correct": 8.351073732336933e-12,
+      "B_weighted": 6.502331320228372e-13,
+      "active_mass_tangent_L4_error": 1.6980708538956444e-14,
+      "outward_A_resonance": "1043809865813529693/125000000000000000000000000000"
+    }
+  ]
+}
+{
+  "scope": "stationary-start implicit backward Euler sufficient strong Lp state and mass-tangent order-one bounds, coarse polynomial constants; NOT a useful timestep or simulated run",
+  "state": {
+    "2": 280555.09927426017,
+    "3": 403192.96907575644,
+    "4": 562235.8809605654,
+    "6": 988272.9214880354,
+    "9": 1910914.5146479427,
+    "12": 3200333.0916705863
+  },
+  "tangent": {
+    "2": {
+      "K": 1653748226.4026322,
+      "h_max_from_state": 1.0118662347788577e-06,
+      "state_force_constant": 826332767.054942
+    },
+    "3": {
+      "K": 3617539195.774638,
+      "h_max_from_state": 5.233096469436964e-07,
+      "state_force_constant": 1807953568.0251813
+    },
+    "4": {
+      "K": 6815879054.680872,
+      "h_max_from_state": 3.124674749021191e-07,
+      "state_force_constant": 3406763913.987646
+    }
+  },
+  "warning": "bound assumes exact implicit resolvent and same stationary X,Z at initial time; finite-burn and solver residual fees still needed"
+}

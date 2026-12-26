@@ -1,0 +1,29 @@
+{
+  "scope": "stationary-start implicit backward Euler sufficient strong Lp state and mass-tangent order-one bounds, coarse polynomial constants; NOT a useful timestep or simulated run",
+  "state": {
+    "2": 280555.09927426017,
+    "3": 403192.96907575644,
+    "4": 562235.8809605654,
+    "6": 988272.9214880354,
+    "9": 1910914.5146479427,
+    "12": 3200333.0916705863
+  },
+  "tangent": {
+    "2": {
+      "K": 1653748226.4026322,
+      "h_max_from_state": 1.0118662347788577e-06,
+      "state_force_constant": 826332767.054942
+    },
+    "3": {
+      "K": 3617539195.774638,
+      "h_max_from_state": 5.233096469436964e-07,
+      "state_force_constant": 1807953568.0251813
+    },
+    "4": {
+      "K": 6815879054.680872,
+      "h_max_from_state": 3.124674749021191e-07,
+      "state_force_constant": 3406763913.987646
+    }
+  },
+  "warning": "bound assumes exact implicit resolvent and same stationary X,Z at initial time; finite-burn and solver residual fees still needed"
+}
