@@ -1,0 +1,121 @@
+{
+  "scope": "Synthetic interacting hidden six-state Markov chain, exact rational residual, tail and convergent series KL enclosure; ordinary display decimals (calibration only)",
+  "rows": [
+    {
+      "g": 0.2,
+      "exact_KL_diagnostic": 6.331482169792437e-05,
+      "KL_rational_series_interval": [
+        6.331482169792437e-05,
+        6.331482169792437e-05
+      ],
+      "exact_J": 3.1656449611902196e-05,
+      "lower_J": 3.165577439836247e-05,
+      "projected_residual_exact": 6.75213539721199e-10,
+      "fees": {
+        "plain": {
+          "residual": 0.012885145374740496,
+          "KL_interval": [
+            6.331154879672495e-05,
+            0.025833604220852666
+          ],
+          "ratio": 408.03936583192564
+        },
+        "sign_lift": {
+          "residual": 1.8566626039188598e-08,
+          "KL_interval": [
+            6.331154879672495e-05,
+            6.335060462375155e-05
+          ],
+          "ratio": 1.0006168831401043
+        }
+      }
+    },
+    {
+      "g": 0.1,
+      "exact_KL_diagnostic": 3.954413274950278e-06,
+      "KL_rational_series_interval": [
+        3.954413274950278e-06,
+        3.954413274950278e-06
+      ],
+      "exact_J": 1.977202896159092e-06,
+      "lower_J": 1.9772002585439156e-06,
+      "projected_residual_exact": 2.637615176605553e-12,
+      "fees": {
+        "plain": {
+          "residual": 0.0031837528131961274,
+          "KL_interval": [
+            3.954400517087831e-06,
+            0.0063714600343919995
+          ],
+          "ratio": 1611.2328548561343
+        },
+        "sign_lift": {
+          "residual": 7.226215738808245e-11,
+          "KL_interval": [
+            3.954400517087831e-06,
+            3.954552524059123e-06
+          ],
+          "ratio": 1.0000384399533218
+        }
+      }
+    },
+    {
+      "g": 0.05,
+      "exact_KL_diagnostic": 2.471096528777212e-07,
+      "KL_rational_series_interval": [
+        2.471096528777212e-07,
+        2.471096528777212e-07
+      ],
+      "exact_J": 1.2355481183722068e-07,
+      "lower_J": 1.2355480153386537e-07,
+      "projected_residual_exact": 1.0303355290102872e-14,
+      "fees": {
+        "plain": {
+          "residual": 0.0007938022625131172,
+          "KL_interval": [
+            2.4710960306773075e-07,
+            0.0015878516346585054
+          ],
+          "ratio": 6425.697807556625
+        },
+        "sign_lift": {
+          "residual": 2.820800917508556e-13,
+          "KL_interval": [
+            2.4710960306773075e-07,
+            2.471101964312001e-07
+          ],
+          "ratio": 1.0000024012157438
+        }
+      }
+    },
+    {
+      "g": 0.02,
+      "exact_KL_diagnostic": 6.325715610127037e-09,
+      "KL_rational_series_interval": [
+        6.325715610127037e-09,
+        6.325715610127037e-09
+      ],
+      "exact_J": 3.162857795496535e-09,
+      "lower_J": 3.1628577887440915e-09,
+      "projected_residual_exact": 6.75244347684685e-18,
+      "fees": {
+        "plain": {
+          "residual": 0.00012691496796122273,
+          "KL_interval": [
+            6.325715577488183e-09,
+            0.0002538362616380421
+          ],
+          "ratio": 40127.675442978965
+        },
+        "sign_lift": {
+          "residual": 1.848314915170021e-16,
+          "KL_interval": [
+            6.325715577488183e-09,
+            6.325715966285133e-09
+          ],
+          "ratio": 1.0000000614629199
+        }
+      }
+    }
+  ]
+}

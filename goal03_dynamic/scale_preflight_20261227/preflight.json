@@ -1,0 +1,57 @@
+{
+  "scope": "single same-protocol continuous stationary development box; resolution design, not a 3D exponent prediction",
+  "KL_A": [
+    "2.77215343658960138466313E-9",
+    "0.000050166841455940633973"
+  ],
+  "KL_B": [
+    "0.00005073070034119878600000000000",
+    "0.00014640240284414250564"
+  ],
+  "R": [
+    "-2.045338317441732190073736573038129920716948480800964218",
+    "9.877802324149832811976116309432042863766499705680534934"
+  ],
+  "R_width": "11.92314064159156500204985288247017278448344818648149915",
+  "A_log_width": "9.803485126567636672641722336102817286858170315600124403",
+  "B_twice_log_width": "2.119655515023928329408130546367355497625277870881374750",
+  "A_multiplicative_gap": "18096.70445863112461800676842192463705646302822618395205",
+  "B_multiplicative_gap": "2.885873876360583285400258320297972175190421885825520518",
+  "preflight": [
+    {
+      "scale": "2",
+      "candidate_signal": 0.11552453009332422,
+      "camera_upper_lower_ratio": 1.0194406437021448,
+      "symmetric_relative_halfwidth": 0.009626746774049877,
+      "current_R_width_over_signal": 103.20873525267483
+    },
+    {
+      "scale": "3",
+      "candidate_signal": 0.1831020481113516,
+      "camera_upper_lower_ratio": 1.0309874249529207,
+      "symmetric_relative_halfwidth": 0.015257319948024308,
+      "current_R_width_over_signal": 65.11746189939191
+    },
+    {
+      "scale": "5",
+      "candidate_signal": 0.26823965207235007,
+      "camera_upper_lower_ratio": 1.0457210094286429,
+      "symmetric_relative_halfwidth": 0.022349581989878697,
+      "current_R_width_over_signal": 44.44958286173006
+    },
+    {
+      "scale": "10",
+      "candidate_signal": 0.38376418216567426,
+      "camera_upper_lower_ratio": 1.0660504989847923,
+      "symmetric_relative_halfwidth": 0.031969450416264256,
+      "current_R_width_over_signal": 31.068925125597687
+    },
+    {
+      "scale": "100",
+      "candidate_signal": 0.7675283643313485,
+      "camera_upper_lower_ratio": 1.1364636663857248,
+      "symmetric_relative_halfwidth": 0.06387361907098639,
+      "current_R_width_over_signal": 15.534462562798844
+    }
+  ]
+}
