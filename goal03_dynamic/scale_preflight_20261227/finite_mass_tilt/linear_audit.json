@@ -1,0 +1,45 @@
+{
+  "scope": "two-dimensional interacting linear OU independent mathematical calibration, not TIRG physical result",
+  "rows": [
+    {
+      "delta": "0.001",
+      "actual_endpoint_sq": 2.4283793510302846e-10,
+      "cert_endpoint_sq": 2.519622998412697e-09,
+      "actual_stationary_H": 4.551810864206299e-05,
+      "cert_stationary_H": 0.0003055588539039497,
+      "forward_reverse_fee_residual": 2.0467719475573834e-75
+    },
+    {
+      "delta": "0.01",
+      "actual_endpoint_sq": 2.3917503076325358e-08,
+      "cert_endpoint_sq": 2.5019438051452296e-07,
+      "actual_stationary_H": 0.0004505930692148901,
+      "cert_stationary_H": 0.0030312532239022963,
+      "forward_reverse_fee_residual": 5.2784262208737246e-74
+    },
+    {
+      "delta": "0.05",
+      "actual_endpoint_sq": 5.594710083799731e-07,
+      "cert_endpoint_sq": 6.066496404486448e-06,
+      "actual_stationary_H": 0.002155329000483428,
+      "cert_stationary_H": 0.014639237342742107,
+      "forward_reverse_fee_residual": 8.843436600416711e-75
+    },
+    {
+      "delta": "0.1",
+      "actual_endpoint_sq": 2.0641478018158815e-06,
+      "cert_endpoint_sq": 2.3392135890993552e-05,
+      "actual_stationary_H": 0.00408485585124695,
+      "cert_stationary_H": 0.028085536591750757,
+      "forward_reverse_fee_residual": 4.59858703221669e-73
+    },
+    {
+      "delta": "0.5",
+      "actual_endpoint_sq": 2.9127035173931592e-05,
+      "cert_endpoint_sq": 0.0004571636363636364,
+      "actual_stationary_H": 0.013973707499244672,
+      "cert_stationary_H": 0.10632474234309923,
+      "forward_reverse_fee_residual": 2.8298997121333476e-72
+    }
+  ]
+}
