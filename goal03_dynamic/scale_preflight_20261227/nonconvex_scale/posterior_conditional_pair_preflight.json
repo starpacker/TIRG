@@ -1,0 +1,37 @@
+{
+  "scope": "unweighted diagnostic U-statistic of trial weighted numerator, not actual score or statistical confidence",
+  "rows": {
+    "posterior_quadratic_null_202612270649.npz": {
+      "ncam": 8,
+      "nrep": 24,
+      "mean_unscaled_weighted": [
+        -9210.069243858192,
+        201.30488165427542,
+        344.9249910012372,
+        197.32216348818525
+      ],
+      "SE_across_cameras": [
+        2833.864894468069,
+        377.2550623160157,
+        323.9855316391668,
+        163.50793080960176
+      ]
+    },
+    "posterior_hodge_quadratic_replay_202612270649.npz": {
+      "ncam": 4,
+      "nrep": 24,
+      "mean_unscaled_weighted": [
+        -7707.397370988169,
+        -205.11992167344346,
+        105.04043875502143,
+        245.7873078988831
+      ],
+      "SE_across_cameras": [
+        1728.007547671601,
+        158.90472696503173,
+        158.05540742888428,
+        249.8689357025719
+      ]
+    }
+  }
+}

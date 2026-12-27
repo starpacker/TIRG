@@ -1,0 +1,11 @@
+{
+  "scope": "scalar-only replay of frozen improved Hodge potentials, no new fit",
+  "seed": 202612270650,
+  "n": 16,
+  "max_abs": [
+    0.0,
+    1.7763568394002505e-15
+  ],
+  "fast_seconds": 0.3883039951324463,
+  "full_seconds": 1.133237600326538
+}

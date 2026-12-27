@@ -1,0 +1,21 @@
+/tmp/tirg-scale-preflight-20261227/nonconvex_scale/passive_hodge_trial.py:24: ComplexWarning: Casting complex values to real discards the imaginary part
+  out[:,:,N-1-i]=np.sum(V[:,:,j]*(X[:,None,k]*f),axis=-1)
+batch 1 train size 192
+batch 2 train size 192
+batch 3 train size 192
+batch 4 train size 192
+batch 5 train size 192
+batch 6 train size 192
+batch 1 train size 192
+batch 2 train size 192
+batch 3 train size 192
+batch 4 train size 192
+batch 5 train size 192
+batch 6 train size 192
+gradient 0.0001 125 {'mean': 0.05722993308832517, 'L2': 0.07738835733554286, 'L4': 0.1375887727706819}
+gradient 1e-06 184 {'mean': 0.0583459398941494, 'L2': 0.07804513706166173, 'L4': 0.13425992258346459}
+gradient 1e-08 188 {'mean': 0.058588775426795615, 'L2': 0.07832944409251005, 'L4': 0.13461897909829212}
+gradient_skew 0.0001 141 {'mean': 0.053267232039499096, 'L2': 0.06456761133856813, 'L4': 0.09593260507870428}
+gradient_skew 1e-06 209 {'mean': 0.05020535786887332, 'L2': 0.06213697292038085, 'L4': 0.09496805012375333}
+gradient_skew 1e-08 219 {'mean': 0.04994726716188933, 'L2': 0.062289314125593846, 'L4': 0.09543688851057189}
+{'scope': 'third compact exact gradient/skew representation, actual independent Gibbs numerical held residual only', 'seed': 202612270651, 'n_train': 192, 'n_held': 192, 'proposals': [896, 1024], 'base_R1': {'mean': 0.09547323393777714, 'L2': 0.11363733767224866, 'L4': 0.1785940987752334}, 'gradient_features': 252, 'skew_features': 59, 'rows': [{'name': 'gradient', 'cut': 0.0001, 'rank': 125, 'train': {'mean': 0.058464035070616684, 'L2': 0.08592182429205061, 'L4': 0.17251656032655677}, 'held': {'mean': 0.05722993308832517, 'L2': 0.07738835733554286, 'L4': 0.1375887727706819}}, {'name': 'gradient', 'cut': 1e-06, 'rank': 184, 'train': {'mean': 0.05693045061087106, 'L2': 0.08188462742457797, 'L4': 0.15943681410863908}, 'held': {'mean': 0.0583459398941494, 'L2': 0.07804513706166173, 'L4': 0.13425992258346459}}, {'name': 'gradient', 'cut': 1e-08, 'rank': 188, 'train': {'mean': 0.056918371818522884, 'L2': 0.0817431461767301, 'L4': 0.15886229748633765}, 'held': {'mean': 0.058588775426795615, 'L2': 0.07832944409251005, 'L4': 0.13461897909829212}}, {'name': 'gradient_skew', 'cut': 0.0001, 'rank': 141, 'train': {'mean': 0.05027199914863856, 'L2': 0.05915459972213491, 'L4': 0.08283127239189465}, 'held': {'mean': 0.053267232039499096, 'L2': 0.06456761133856813, 'L4': 0.09593260507870428}}, {'name': 'gradient_skew', 'cut': 1e-06, 'rank': 209, 'train': {'mean': 0.04658633965720845, 'L2': 0.055247748192345715, 'L4': 0.07647211289222189}, 'held': {'mean': 0.05020535786887332, 'L2': 0.06213697292038085, 'L4': 0.09496805012375333}}, {'name': 'gradient_skew', 'cut': 1e-08, 'rank': 219, 'train': {'mean': 0.045773670590219535, 'L2': 0.05467746491043042, 'L4': 0.07627863521761945}, 'held': {'mean': 0.04994726716188933, 'L2': 0.062289314125593846, 'L4': 0.09543688851057189}}], 'elapsed': 55.22570562362671}
