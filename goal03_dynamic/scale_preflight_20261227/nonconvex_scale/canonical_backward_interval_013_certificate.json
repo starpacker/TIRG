@@ -1,0 +1,10 @@
+{
+  "scope": "strict comparison Gaussian polynomial norm at single point, not quadrature/physical remainder",
+  "t": "13/1000",
+  "real_square_lower_display": "2.1386463289353604E-11",
+  "real_square_upper": "2.138646334E-11",
+  "real_RMS_upper": "0.000004624550070",
+  "reference_numeric_real_square": 2.138646331075538e-11,
+  "blocks": 2,
+  "decimal_outward_pad": true
+}

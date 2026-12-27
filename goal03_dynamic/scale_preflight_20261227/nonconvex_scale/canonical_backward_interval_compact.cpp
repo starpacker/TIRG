@@ -1,0 +1,46 @@
+// Compact signed Wick contraction for fixed canonical passive backward residual.
+// Outward coefficient arithmetic, time-cell inputs from rational exporter.
+#include <bits/stdc++.h>
+using namespace std; using U=uint64_t; using W=vector<int>; // IEEE754 nearest + one representable step outward, no fast-math.
+static_assert(numeric_limits<double>::is_iec559 && sizeof(double)==8);
+inline double down(double x){if(isnan(x))abort();if(x==0.)return -numeric_limits<double>::denorm_min();if(x==-INFINITY)return x;uint64_t a;memcpy(&a,&x,8);a+=(x<0?1:~0ull);memcpy(&x,&a,8);return x;}
+inline double up(double x){if(isnan(x))abort();if(x==0.)return numeric_limits<double>::denorm_min();if(x==INFINITY)return x;uint64_t a;memcpy(&a,&x,8);a+=(x>0?1:~0ull);memcpy(&x,&a,8);return x;}
+struct I{double l,h;I():l(0),h(0){} I(int a):l(a),h(a){} I(double a,double b):l(a),h(b){} explicit operator bool()const{return l!=0||h!=0;}};
+inline I operator+(I a,I b){if(!a)return b;if(!b)return a;return {down(a.l+b.l),up(a.h+b.h)};}
+inline I operator*(I a,I b){if(!a||!b)return I();double p=a.l*b.l,q=a.l*b.h,r=a.h*b.l,s=a.h*b.h;return {down(min(min(p,q),min(r,s))),up(max(max(p,q),max(r,s)))};}
+inline I operator/(I a,int b){assert(b>0);if(!a)return a;return {down(a.l/b),up(a.h/b)};}
+inline I& operator+=(I&a,I b){return a=a+b;}
+inline I& operator*=(I&a,I b){return a=a*b;}
+I readI(istream&in){long long l,h;in>>l>>h;assert(in && l<=h);if(l==0&&h==0)return I();return {down(ldexp((double)l,-62)),up(ldexp((double)h,-62))};}
+using LD=I;
+const int N=123; vector<array<int,3>> kv; map<array<int,3>,int> ix;
+int neg[N]; LD v[N],dv[N],cl,bridge[4][N],cov[4][4][N];double tl,th; vector<pair<W,int>> opts[N][4];
+using Map=unordered_map<U,LD>; unordered_map<U,Map> A; unsigned long long adds=0; U blocks=1,block=0;
+U enc(W w,int bits=7){sort(w.begin(),w.end());U x=1;for(int i:w)x=(x<<bits)|i;return x;}
+W dec(U x,int bits=7){W w;while(x>1){w.push_back(x&((1ull<<bits)-1));x>>=bits;}reverse(w.begin(),w.end());return w;}
+U reflect(U x){U r=1;while(x>1){r=(r<<7)|neg[x&127];x>>=7;}return r;}
+int fact(int n){int f=1;while(n>1)f*=n--;return f;}
+int mult(const W&w){int m=fact(w.size());for(int i=0,j;i<(int)w.size();i=j){for(j=i+1;j<(int)w.size()&&w[j]==w[i];j++);m/=fact(j-i);}return m;}
+int idx(array<int,3>k){auto i=ix.find(k);return i==ix.end()?-1:i->second;}
+void conv(W w,W u,LD c,Map&P){if(w.empty()){P[enc(u)]+=c;return;}int i=w[0];w.erase(w.begin());W z=u;z.push_back(i);conv(w,z,c,P);for(int j=0;j<(int)w.size();j++)if(w[j]==neg[i]){W r=w;r.erase(r.begin()+j);conv(r,u,c*dv[i],P);}}
+void applyC(W w,LD a,Map&Q){for(int j=0;j<(int)w.size();j++){int i=w[j];W r=w;r.erase(r.begin()+j);for(int rank:{1,3})for(int mask=0;mask<(1<<(int)r.size());mask++){int z=__builtin_popcount((unsigned)mask);if(z>rank)continue;auto tar=kv[i];W ext;LD c=a*(rank==1?cl:I(-1)/6)*fact(rank)/fact(rank-z);for(int l=0;l<(int)r.size();l++){if(mask>>l&1){for(int h=0;h<3;h++)tar[h]+=kv[r[l]][h];c*=v[r[l]];}else ext.push_back(r[l]);}int n=rank-z;if(n==0){if(tar==array<int,3>{0,0,0})Q[enc(ext)]+=c;continue;}int k=idx(tar);
+ // Output sum can exceed physical cutoff for rank>=2; dynamically enumerate arbitrary momentum.
+ if(n==1){if(k>=0){ext.push_back(k);Q[enc(ext)]+=c;}continue;}
+ if(k>=0){for(auto&[u,m]:opts[k][n]){W e=ext;e.insert(e.end(),u.begin(),u.end());Q[enc(e)]+=c*m;}continue;}
+ for(int p=0;p<N;p++){if(n==2){int j=idx({tar[0]-kv[p][0],tar[1]-kv[p][1],tar[2]-kv[p][2]});if(j>=p){W e=ext;e.push_back(p);e.push_back(j);Q[enc(e)]+=c*(p==j?1:2);}}else for(int j=p;j<N;j++){int l=idx({tar[0]-kv[p][0]-kv[j][0],tar[1]-kv[p][1]-kv[j][1],tar[2]-kv[p][2]-kv[j][2]});if(l>=j){W e=ext,u={p,j,l};e.insert(e.end(),u.begin(),u.end());Q[enc(e)]+=c*mult(u);}}}
+ }}}
+LD rc(int a,int b,bool herm){int s=a/N,i=a%N,u=b/N,j=b%N;if(herm?i!=j:neg[i]!=j)return 0;return cov[s][u][i];}
+void pastmul(const W&past,int j,W w,W u,LD c){if(!c)return;if(j==(int)past.size()){U a=enc(w); U h=min(a,reflect(a));h^=h>>33;h*=0xff51afd7ed558ccdULL;h^=h>>33;if(h%blocks==block){A[enc(u,9)][a]+=c;adds++;}return;}int a=past[j],s=a/N,i=a%N;LD f=c*bridge[s][i];W z=w;z.push_back(i);pastmul(past,j+1,z,u,f);for(int j0=0;j0<(int)w.size();j0++)if(w[j0]==neg[i]){z=w;z.erase(z.begin()+j0);pastmul(past,j+1,z,u,f*v[i]);}z=u;z.push_back(a);pastmul(past,j+1,w,z,c);for(int j0=0;j0<(int)u.size();j0++){LD p=rc(a,u[j0],false);if(p){z=u;z.erase(z.begin()+j0);pastmul(past,j+1,w,z,c*p);}}}
+LD gram(W u,W w,bool herm=true){if(u.size()!=w.size())return 0;if(u.empty())return 1;int i=u[0];u.erase(u.begin());LD z=0;for(int j=0;j<(int)w.size();j++){LD c=rc(i,w[j],herm);if(c){W r=w;r.erase(r.begin()+j);z+=c*gram(u,r,herm);}}return z;}
+LD wt(U a){W w=dec(a);LD x=fact(w.size())/mult(w);for(int i:w)x*=v[i];return x;}
+int main(int argc,char**argv){if(argc!=2 && argc!=4)return 1;if(argc==4){blocks=stoull(argv[2]);block=stoull(argv[3]);if(!blocks||block>=blocks)return 1;}for(int x=-3;x<=3;x++)for(int y=-3;y<=3;y++)for(int z=-3;z<=3;z++)if(x*x+y*y+z*z<=9){int i=kv.size();kv.push_back({x,y,z});ix[kv.back()]=i;}
+for(int k=0;k<N;k++){auto a=kv[k];neg[k]=idx({-a[0],-a[1],-a[2]});for(int i=0;i<N;i++){int j=idx({a[0]-kv[i][0],a[1]-kv[i][1],a[2]-kv[i][2]});if(j>=i){W w={i,j};opts[k][2].push_back({w,mult(w)});}for(j=i;j<N;j++){int l=idx({a[0]-kv[i][0]-kv[j][0],a[1]-kv[i][1]-kv[j][1],a[2]-kv[i][2]-kv[j][2]});if(l>=j){W w={i,j,l};opts[k][3].push_back({w,mult(w)});}}}}
+ifstream in(argv[1]);int groups;in>>groups>>tl>>th;cl=readI(in);for(int i=0;i<N;i++){v[i]=readI(in);dv[i]=readI(in);}for(int s=0;s<4;s++)for(int i=0;i<N;i++)bridge[s][i]=readI(in);for(int s=0;s<4;s++)for(int u=0;u<4;u++)for(int i=0;i<N;i++){cov[s][u][i]=readI(in);cov[s][u][i].l=max(0.,cov[s][u][i].l);}for(int g=0;g<groups;g++){int np,nw;in>>np>>nw;W p;for(int j=0;j<np;j++){int s,i;in>>s>>i;p.push_back(s*N+i);}Map P,Q;for(int j=0;j<nw;j++){int n;in>>n;LD c=readI(in);W w(n);for(int &i:w)in>>i;conv(w,{},c,P);}for(auto [w,c]:P)if(c)applyC(dec(w),c,Q);cerr<<"group "<<g+1<<"/"<<groups<<" P="<<P.size()<<" Q="<<Q.size()<<endl;for(auto [w,c]:Q)if(c)pastmul(p,0,dec(w),{},c);unsigned long long n=0;for(auto&[u,a]:A)n+=a.size();cerr<<"A "<<A.size()<<" "<<n<<" adds "<<adds<<endl;}
+LD total=0,pseudo=0;for(auto&[u,M]:A)for(auto&[w,J]:A){
+ LD g=gram(dec(u,9),dec(w,9)),p=gram(dec(u,9),dec(w,9),false);if(!g&&!p)continue;
+ const Map *X=&M,*Y=&J;if(X->size()>Y->size())swap(X,Y);
+ for(auto [a,c]:*X){LD weight=wt(a);if(g){auto b=Y->find(a);if(b!=Y->end()){LD z=c*b->second*g*weight;total+=z;}}
+ if(p){auto b=Y->find(reflect(a));if(b!=Y->end()){LD z=c*b->second*p*weight;pseudo+=z;}}}
+}
+LD real=(total+pseudo)/2;cout<<setprecision(17)<<"{\"scope\":\"outward IEEE754 interval Wick covariance on entire input time cell\",\"tlo\":"<<tl<<",\"thi\":"<<th<<",\"complex_square_lo\":"<<total.l<<",\"complex_square_hi\":"<<total.h<<",\"pseudo_square_lo\":"<<pseudo.l<<",\"pseudo_square_hi\":"<<pseudo.h<<",\"real_square_lo\":"<<real.l<<",\"real_square_hi\":"<<real.h<<",\"real_RMS_upper\":"<<up(sqrt(max(0.,real.h)))<<",\"blocks\":"<<blocks<<",\"block\":"<<block<<",\"adds\":"<<adds<<"}"<<endl;
+}
