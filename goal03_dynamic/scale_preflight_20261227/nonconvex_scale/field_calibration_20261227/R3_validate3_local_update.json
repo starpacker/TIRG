@@ -1,0 +1,37 @@
+{
+  "scope": "static-only latest-center Newton with frozen original slope grids and original trust radius, independent new validation",
+  "R": 3,
+  "validation_tag": "validate3",
+  "center": [
+    1.811452334697206,
+    -2.2774671027068747
+  ],
+  "static_error": [
+    0.00675814057946674,
+    -0.015040272923163844
+  ],
+  "jacobian": [
+    [
+      -0.013849946937914387,
+      0.5255676678300178
+    ],
+    [
+      -0.04199288106854078,
+      0.0017472471731419712
+    ]
+  ],
+  "unclipped_delta": [
+    -0.3590912071296883,
+    -0.02232164469424483
+  ],
+  "new": [
+    1.4523611275675177,
+    -2.2997887474011196
+  ],
+  "physical_new": [
+    1.4523611275675177,
+    -2.2997887474011196
+  ],
+  "seed": 202612270763,
+  "n": 24
+}
