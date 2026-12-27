@@ -65,3 +65,6 @@ R3/R4 的真实有限活动 B 名义分离 6/6，各自；R5 4/6。合计 16/18�
 对实际 gauge trial j_t=δ_h S_d+q_d，锚点 exact divergence-free J_h=δ_h S_d，目标 H 的梯度投影误差可取较小
     min( ||q_d−Δ S_d e0||_H, ||q_d||_H+|Δ| ||(J_h)_0||_H/√η ).
 该版本不宣称任意近似 j_t 都 conditional centered；只有构造的真 anchor δ_h S_d 才是。保留原零场 discrete MH startup signed covariance 账本，与本支不混；协作 companion 的现有归档仍为 19:22 UTC，原 A upper1757.3457、B upper4779.0301 μnat，B lower30.49960 μnat。不能用本支连续主动结果代替原 MH acceptance/rejection 余项。
+
+### 追加：R5 加密复核与条件 tilt 价格
+R5 的旧细步幅无序静态数据按 stride4 复核（每根 152 记录，并非新实验）。B 第三 pair 两根 nominal 分离，点 .30304,.34035，误差 .19035,.27548；前两 pair 的稀疏名义分离未稳定复制。故 R5 dense 2/6，不能报告 4/6 为稳健物理结论。R5 reference residual .28149,.31642。R5 已知被动分布附近 ΔH∈{−1,−.5,0,.5,1} 的检查中 conditional gap 项确实低于 global gap 价格，但实际直接 Hodge flux bound 更紧；采用 min，不强行选择 conditional bound。两根积分误差仅 nominal，保留负结果。
