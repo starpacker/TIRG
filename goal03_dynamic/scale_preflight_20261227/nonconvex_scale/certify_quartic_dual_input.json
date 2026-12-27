@@ -1,0 +1,14 @@
+{
+  "scope": "outward rational reference M0 orbit coefficient comparison; model/physical discrepancy not bounded",
+  "n": 245,
+  "n_columns": 427,
+  "count": 22022,
+  "missing_count": 0,
+  "missing_absolute_upper": 0.0,
+  "max_interval_width": 7.16e-33,
+  "max_absolute_float_difference": 3.6051969031674714e-15,
+  "max_coeff_abs": 5.463609226985604,
+  "float_error_frobenius_diagnostic": 1.5762589347167178e-14,
+  "exp_cache": 821,
+  "elapsed": 5.734413146972656
+}

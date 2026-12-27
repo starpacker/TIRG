@@ -1,0 +1,18 @@
+{
+  "scope": "strict interval sparse auxiliary normalized coefficient audit, physical M-M0 unpriced",
+  "matrix": "T",
+  "shape": [
+    390168,
+    245
+  ],
+  "nnz": 1026128,
+  "entries_compared": 1026128,
+  "omitted_orbit_count": 0,
+  "max_omitted_abs": 0.0,
+  "unmatched_float_count": 0,
+  "max_interval_width": 1.48e-34,
+  "max_abs_error_upper": "1902441903439575127/1000000000000000000000000000000000000",
+  "Frobenius_error_upper": "2830406126889193513/1000000000000000000000000000000000000",
+  "Frobenius_error_upper_display": 2.8304061268891935e-18,
+  "elapsed": 80.32052326202393
+}

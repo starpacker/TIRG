@@ -1,0 +1,64 @@
+{
+  "scope": "auxiliary reference pointwise conditional assembly audit, finite algebra numerical",
+  "rows": [
+    {
+      "index": 0,
+      "cases": 10,
+      "late_earliest": 2,
+      "max_abs_error": 1.770391311601503e-19,
+      "value_norm": 2.3955381357778158e-05
+    },
+    {
+      "index": 37,
+      "cases": 6,
+      "late_earliest": 1,
+      "max_abs_error": 6.646267648236398e-19,
+      "value_norm": 0.00023980660106580156
+    },
+    {
+      "index": 68,
+      "cases": 6,
+      "late_earliest": 2,
+      "max_abs_error": 9.220761914655982e-19,
+      "value_norm": 0.0003511013208874687
+    },
+    {
+      "index": 69,
+      "cases": 6,
+      "late_earliest": 2,
+      "max_abs_error": 2.412542549871025e-18,
+      "value_norm": 0.0009349900334282184
+    },
+    {
+      "index": 112,
+      "cases": 6,
+      "late_earliest": 1,
+      "max_abs_error": 1.0360428362435701e-18,
+      "value_norm": 0.00017838193213700365
+    },
+    {
+      "index": 235,
+      "cases": 6,
+      "late_earliest": 2,
+      "max_abs_error": 3.253422125572236e-18,
+      "value_norm": 0.0006911408513524395
+    },
+    {
+      "index": 369,
+      "cases": 6,
+      "late_earliest": 2,
+      "max_abs_error": 2.6495381225999938e-17,
+      "value_norm": 0.0017249264738366703
+    },
+    {
+      "index": 426,
+      "cases": 10,
+      "late_earliest": 4,
+      "max_abs_error": 1.5526237097412176e-17,
+      "value_norm": 0.00021051479837424017
+    }
+  ],
+  "max_abs_error": 2.6495381225999938e-17,
+  "late_earliest": 16,
+  "elapsed": 27.0821316242218
+}

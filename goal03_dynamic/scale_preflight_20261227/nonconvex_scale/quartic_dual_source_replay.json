@@ -1,0 +1,23 @@
+{
+  "scope": "empirical combined stationary source correction from preserved passive Gibbs seed, not strict population mean",
+  "seed": 202612270655,
+  "n": 64,
+  "proposals": 512,
+  "raw_words": 406,
+  "old": {
+    "mean_norm": 0.0010562079315565595,
+    "metric_SE": 0.001583560000943196,
+    "RMS": 0.01261341740448153
+  },
+  "new": {
+    "mean_norm": 0.0021269579606013485,
+    "metric_SE": 0.00040043453388625294,
+    "RMS": 0.0038243774094188963
+  },
+  "combined": {
+    "mean_norm": 0.0025792456120416946,
+    "metric_SE": 0.0014824594363167262,
+    "RMS": 0.012046025265110488
+  },
+  "elapsed": 3.4595017433166504
+}

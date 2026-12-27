@@ -1,0 +1,12 @@
+{'scope': 'Gaussian-reference actual-camera sensitivity operator, spatial orbit projection; float metric, no true population cert', 'n': 427, 'orbit_words': 245, 'raw_term_counts': 57988, 'gaussian_operator_norm': 4.514495360308355, 'gaussian_HS_norm': 6.01150184216947, 'epsilon_fee_reference': 2.293363643036644, 'elapsed': 1.1879208087921143}
+T 1 245 entries 2641 maxerr 4.8309001732686e-23 elapsed 2.0223515033721924
+T 26 245 entries 107329 maxerr 1.2473942367835528e-19 elapsed 9.172269344329834
+T 51 245 entries 223051 maxerr 3.8488488968517455e-19 elapsed 18.791348457336426
+T 76 245 entries 347096 maxerr 3.8488488968517455e-19 elapsed 28.040956258773804
+T 101 245 entries 461418 maxerr 1.902441903439575e-18 elapsed 36.31963753700256
+T 126 245 entries 572072 maxerr 1.902441903439575e-18 elapsed 44.087641954422
+T 151 245 entries 652446 maxerr 1.902441903439575e-18 elapsed 50.36585259437561
+T 176 245 entries 725906 maxerr 1.902441903439575e-18 elapsed 55.101502895355225
+T 201 245 entries 818251 maxerr 1.902441903439575e-18 elapsed 62.96484398841858
+T 226 245 entries 946937 maxerr 1.902441903439575e-18 elapsed 73.40950465202332
+{'scope': 'strict interval sparse auxiliary normalized coefficient audit, physical M-M0 unpriced', 'matrix': 'T', 'shape': (390168, 245), 'nnz': 1026128, 'entries_compared': 1026128, 'omitted_orbit_count': 0, 'max_omitted_abs': 0.0, 'unmatched_float_count': 0, 'max_interval_width': 1.48e-34, 'max_abs_error_upper': '1902441903439575127/1000000000000000000000000000000000000', 'Frobenius_error_upper': '2830406126889193513/1000000000000000000000000000000000000', 'Frobenius_error_upper_display': 2.8304061268891935e-18, 'elapsed': 80.32052326202393}

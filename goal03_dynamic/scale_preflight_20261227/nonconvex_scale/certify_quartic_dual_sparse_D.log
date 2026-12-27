@@ -1,0 +1,17 @@
+{'scope': 'Gaussian-reference actual-camera sensitivity operator, spatial orbit projection; float metric, no true population cert', 'n': 427, 'orbit_words': 245, 'raw_term_counts': 57988, 'gaussian_operator_norm': 4.514495360308355, 'gaussian_HS_norm': 6.01150184216947, 'epsilon_fee_reference': 2.293363643036644, 'elapsed': 1.6428508758544922}
+D 1 355 entries 55 maxerr 3.9427126210076397e-17 elapsed 3.6558618545532227
+D 26 355 entries 34083 maxerr 6.345540231851478e-14 elapsed 4.749072551727295
+D 51 355 entries 57186 maxerr 9.41490269095588e-14 elapsed 5.712004661560059
+D 76 355 entries 85486 maxerr 9.41490269095588e-14 elapsed 7.443215847015381
+D 101 355 entries 134448 maxerr 9.41490269095588e-14 elapsed 9.372491598129272
+D 126 355 entries 202414 maxerr 9.41490269095588e-14 elapsed 11.606150150299072
+D 151 355 entries 276142 maxerr 9.41490269095588e-14 elapsed 14.032388925552368
+D 176 355 entries 346570 maxerr 9.41490269095588e-14 elapsed 16.440494060516357
+D 201 355 entries 418731 maxerr 9.41490269095588e-14 elapsed 18.7684383392334
+D 226 355 entries 499962 maxerr 9.41490269095588e-14 elapsed 21.262574195861816
+D 251 355 entries 585358 maxerr 9.487331814808619e-14 elapsed 23.854020357131958
+D 276 355 entries 684307 maxerr 9.487331814808619e-14 elapsed 26.392886877059937
+D 301 355 entries 775366 maxerr 9.487331814808619e-14 elapsed 28.893232345581055
+D 326 355 entries 872293 maxerr 9.487331814808619e-14 elapsed 31.471076726913452
+D 351 355 entries 977807 maxerr 9.487331814808619e-14 elapsed 34.24904704093933
+{'scope': 'strict interval sparse auxiliary normalized coefficient audit, physical M-M0 unpriced', 'matrix': 'D', 'shape': (799295, 355), 'nnz': 990305, 'entries_compared': 990305, 'omitted_orbit_count': 0, 'max_omitted_abs': 0.0, 'unmatched_float_count': 0, 'max_interval_width': 1.7645261e-29, 'max_abs_error_upper': '94873318148086194795521/1000000000000000000000000000000000000', 'Frobenius_error_upper': '3201053830635400306567/8000000000000000000000000000000000', 'Frobenius_error_upper_display': 4.0013172882942504e-13, 'elapsed': 34.61854076385498}

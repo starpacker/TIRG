@@ -1,0 +1,10 @@
+{
+  "scope": "outward rational nominal metric entry intervals; conservative IEEE product/inverse norm allowance, actual camera coefficient unpriced",
+  "max_row_delta": "11819560747595947203312400527413822505896806039380694980792842887983787934627261/25000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "max_row_delta_display": 0.4727824299038379,
+  "inverse_frobenius_upper": 0.01325344098375417,
+  "inverse_residual_upper": 4.206812795612238e-09,
+  "strict_factor_candidate": 1.0000830460821277,
+  "factor_rounded_up": 1.000084,
+  "elapsed": 6.3719482421875
+}

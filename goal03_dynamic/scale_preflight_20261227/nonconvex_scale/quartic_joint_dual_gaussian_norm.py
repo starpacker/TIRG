@@ -42,4 +42,8 @@ def run3(mass=1.75):
     eigen=np.linalg.eigvalsh((C+C.T)/2);hs=float(np.sqrt(np.trace(C)));op=float(np.sqrt(max(eigen[-1],0)))
     out=dict(scope='Gaussian comparison covariance exact Wick algebra, floating arithmetic not certified',mass=mass,input_words=n,output_orbits=len(index),nnz=T.nnz,gaussian_operator_norm=op,gaussian_HS_norm=hs,comparison_factor=3.116814 if mass==1.75 else None,conditional_mu_fee=.508*np.sqrt(3.116814)*op if mass==1.75 else None,elapsed=time.time()-t)
     (here/'quartic_joint_dual_gaussian_norm.json').write_text(json.dumps(out,indent=2)+'\n');np.savez_compressed(here/'quartic_joint_dual_covariance.npz',B=B,A=A,whitening=L,C=C);print(out,flush=True)
+    from scipy.sparse import save_npz
+    save_npz(here/'quartic_joint_dual_orbit_sparse.npz',T)
+    np.savez_compressed(here/'quartic_joint_dual_orbit_index.npz',codes=np.array(list(index),dtype=np.int64))
+    return T,index,A,L
 if __name__=='__main__':run3()

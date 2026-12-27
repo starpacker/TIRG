@@ -1,0 +1,16 @@
+{
+  "scope": "physical passive population epsilon times AUXILIARY joint dual residual only; source expectation and true M-M0 unpriced",
+  "A_frobenius_error_upper": "29241/25000000000000000",
+  "W_error_upper": "1104241/15625000000",
+  "matrix_assembly_error_upper": "42320475020618757022220957/625000000000000000000000000000",
+  "residual_HS_upper": "110754306811895618757022220957/625000000000000000000000000000",
+  "residual_HS_upper_display": 0.177206890899033,
+  "metric_factor": "1.001",
+  "prior_R1_and_epsilon_L2_upper": "0.508",
+  "density_ratio_upper": "3.116814",
+  "population_residual_fee_upper": "3105609445738313201081197059099115449216549/19531250000000000000000000000000000000000000",
+  "population_residual_fee_upper_display": 0.15900720362180162,
+  "rounded_upper": "0.160",
+  "source_unpriced": true,
+  "true_dynamic_M_minus_M0_unpriced": true
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "second stationary joint Galerkin dual, Gaussian algebra floating screen only",
+  "mass": 1.75,
+  "selected": 355,
+  "selected_rank": {
+    "1": 1,
+    "3": 54,
+    "5": 160,
+    "7": 140
+  },
+  "output_orbits": 799295,
+  "added_orbits": 409127,
+  "nnz": 990305,
+  "rank": 355,
+  "condition": 5.603745916715057,
+  "residual_op": 0.1329553153542819,
+  "residual_HS": 0.17713803408217563,
+  "conditional_mu_fee": 0.11924079412881525,
+  "min_residual_eigen": -2.1326958848116464e-18,
+  "source_grad_gaussian_HS": 0.10405748223499064,
+  "elapsed": 24.03801679611206
+}
