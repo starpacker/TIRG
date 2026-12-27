@@ -1,0 +1,18 @@
+{
+  "scope": "passive Gibbs independent rejection draws; ideal-law analytic envelope, floating implementation; no arrows",
+  "R": 4,
+  "r": -0.170406427386246,
+  "m": 1.2,
+  "seed": 202612270823,
+  "n_requested": 32768,
+  "n": 32768,
+  "complete": true,
+  "proposals": 429888,
+  "log_envelope": 2.1127654982492263,
+  "elapsed": 301.0103671550751,
+  "mean": 0.004275699236216395,
+  "S0": 0.3622909428265131,
+  "S1": 0.08539669307479354,
+  "xi_over_L": 0.2865870575129853,
+  "delta_SE": 0.0015642369034476935
+}

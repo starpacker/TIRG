@@ -1,0 +1,24 @@
+{
+  "scope": "independent passive static response paired finite-step block",
+  "cfg": {
+    "r": 1.3109702761792865,
+    "h": 0.004,
+    "n": 8,
+    "burn": 6.0,
+    "total": 12.0,
+    "initial_seed": 202612270825,
+    "seed": 202612270835
+  },
+  "initial_proposals": 32,
+  "shape": [
+    376,
+    2,
+    2,
+    8
+  ],
+  "solver_residual": [
+    1.0001460740392284e-11,
+    9.997785011827189e-12
+  ],
+  "elapsed": 350.7651388645172
+}
