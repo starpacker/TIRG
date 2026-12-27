@@ -1,0 +1,12 @@
+manifest verified TIRG_Phase03_flow
+manifest verified input
+check pathbound/verify.py
+check pathbound/reveal.py
+check pathbound/cross.py
+check src/diagonal.py
+check cancelcov/verify.py
+check src/occupation.py
+check src/projection.py
+check src/slack.py
+check src/merge.py
+receipts OK core
