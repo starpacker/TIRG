@@ -1,0 +1,63 @@
+{
+  "scope": "fixed first retained fine snapshots in each independent chain; deterministic quadrature diagnostic not physics certificate",
+  "R": 3,
+  "raw_sha256": [
+    "a4e2b7d086bbd4aed8ac493e49009e73f7b3defc57c7a83c294b3176b8782bea",
+    "a8fe051b44a4b8766bc6dd4acaa65a8cc78b9275d6064ea99b01076e6da0d617"
+  ],
+  "configs": [
+    [
+      6,
+      6.0
+    ],
+    [
+      12,
+      6.0
+    ],
+    [
+      12,
+      12.0
+    ],
+    [
+      24,
+      12.0
+    ]
+  ],
+  "columns": [
+    "reference_high_source_norm2",
+    "reference_inverse_defect_norm2",
+    "true_second_commutator_norm2",
+    "actual_residual_norm2",
+    "eta2_norm2"
+  ],
+  "rows": [
+    [
+      0.3137558985877031,
+      0.00906297105014308,
+      0.0035427505709011682,
+      0.005898973416137639,
+      5.3217961186395005e-05
+    ],
+    [
+      0.3137558985877031,
+      4.458039376919855e-07,
+      0.004645435932176729,
+      0.004626297109478242,
+      5.454600040521783e-05
+    ],
+    [
+      0.3137558985877031,
+      0.000308050274881684,
+      0.004501747089987836,
+      0.00381016868711488,
+      5.4188028538849584e-05
+    ],
+    [
+      0.3137558985877031,
+      4.4204872755715135e-12,
+      0.004648281776556634,
+      0.004648291813514268,
+      5.455743389460005e-05
+    ]
+  ]
+}
