@@ -1,0 +1,18 @@
+{
+  "scope": "unchanged Hodge trial strict population upper: independent multiset count, signed top6, conditional Jensen normalization, repriced frozen scalar reference fees",
+  "raw_words": 761214952,
+  "orbits": 15958033,
+  "old_bound": 0.508,
+  "new_bound_rational": "430135340669/1000000000000",
+  "new_bound": 0.430135340669,
+  "rounded_bound": "431/1000",
+  "gamma_sum_upper": "628479824707052760077613/10000000000000000000000000",
+  "density_sup_upper": 2.943871927447751,
+  "density_sqrt_upper": "857885762711/500000000000",
+  "M0_fee_upper": 8.579512194165937e-07,
+  "M1_fee_upper": 1.47555038735669e-06,
+  "source_fee_upper": 5.194336200416642e-06,
+  "known_scalar_subtotal_upper": "23524493147468519471623860725482453242860262251698184366717230241/3125000000000000000000000000000000000000000000000000000000000000000000",
+  "subtotal_display": 7.527837807189927e-06,
+  "old_subtotal": 9.1296702e-06
+}
