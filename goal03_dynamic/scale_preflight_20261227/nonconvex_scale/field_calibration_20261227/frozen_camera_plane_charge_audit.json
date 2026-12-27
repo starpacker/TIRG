@@ -1,0 +1,129 @@
+{
+  "source": "goal03_dynamic/scale_preflight_20261227/nonconvex_scale/field_calibration_20261227/R6_static_camera_202612270890.json",
+  "source_ref": "d088d466ac4fe469b171e4f8d71f344eca55d144",
+  "source_blob": "056d16382f4b047a24abaad23858eadea5f03328",
+  "cameras": [
+    {
+      "name": "A",
+      "actual_frozen_vectors": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          -1,
+          -2,
+          0
+        ]
+      ],
+      "all_kz_zero": true,
+      "two_generator_det": -1,
+      "rank": 2,
+      "full_plane_lattice": true
+    },
+    {
+      "name": "B",
+      "actual_frozen_vectors": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          -2,
+          -1,
+          0
+        ]
+      ],
+      "all_kz_zero": true,
+      "two_generator_det": -1,
+      "rank": 2,
+      "full_plane_lattice": true
+    }
+  ],
+  "integer_ball_counts": [
+    {
+      "R": 3,
+      "all": 123,
+      "plane": 29,
+      "exactly_nonplanar": 94,
+      "fraction_excluded": 0.7642276422764228
+    },
+    {
+      "R": 4,
+      "all": 257,
+      "plane": 49,
+      "exactly_nonplanar": 208,
+      "fraction_excluded": 0.8093385214007782
+    },
+    {
+      "R": 5,
+      "all": 515,
+      "plane": 81,
+      "exactly_nonplanar": 434,
+      "fraction_excluded": 0.8427184466019417
+    },
+    {
+      "R": 6,
+      "all": 925,
+      "plane": 113,
+      "exactly_nonplanar": 812,
+      "fraction_excluded": 0.8778378378378379
+    },
+    {
+      "R": 12,
+      "all": 7153,
+      "plane": 441,
+      "exactly_nonplanar": 6712,
+      "fraction_excluded": 0.9383475464839928
+    },
+    {
+      "R": 24,
+      "all": 57777,
+      "plane": 1793,
+      "exactly_nonplanar": 55984,
+      "fraction_excluded": 0.968966889938903
+    }
+  ]
+}
