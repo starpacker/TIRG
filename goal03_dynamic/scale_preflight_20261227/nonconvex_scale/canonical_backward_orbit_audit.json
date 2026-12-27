@@ -1,0 +1,26 @@
+{
+  "scope": "three independent explicit rotation/conditional Wick numerical replay checks of outward orbit method",
+  "rows": [
+    {
+      "name": "nontrivial",
+      "independent_full_rotation_numeric": 0.0007509239821319159,
+      "compact_interval_upper": 0.0007509239821319534,
+      "difference": 3.7513395167998453e-17,
+      "orbit_mass_words": 402
+    },
+    {
+      "name": "past_nontrivial",
+      "independent_full_rotation_numeric": 8.253161105866444e-05,
+      "compact_interval_upper": 8.253161105867106e-05,
+      "difference": 6.613633252161577e-18,
+      "orbit_mass_words": 544
+    },
+    {
+      "name": "uniform_past",
+      "independent_full_rotation_numeric": 0.28580658649690693,
+      "compact_interval_upper": 0.2858065864969152,
+      "difference": 8.271161533457416e-15,
+      "orbit_mass_words": 65
+    }
+  ]
+}
