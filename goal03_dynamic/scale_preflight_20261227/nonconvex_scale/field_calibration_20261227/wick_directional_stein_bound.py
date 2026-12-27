@@ -17,7 +17,7 @@ def setup(M,pr,index=2):
  key=np.union1d(i*M.N+j,I*M.N+J);map2=np.searchsorted(key,i*M.N+j);map3=np.searchsorted(key,I*M.N+J)
  HH=np.zeros(len(key));HH[map2]=2*W
  return dict(i=i,j=j,I=I,J=J,K=K,W=W,T=T,starts=starts,unique=unique,keyi=key//M.N,keyj=key%M.N,H0=HH,map3=map3,ip=ip,C=C,ctr=ctr,lin=pr['linear'][index])
-def gaussian_square(M,Z,V,beta,Vdot,p,dirnorm=False):
+def gaussian_square(M,Z,V,beta,Vdot,p,dirnorm=False,components=False):
  """E |eta(Z+xi)|² and simultaneous directional derivative in (Z,V).
  Complex Fourier coordinates use real-field symmetry and diagonal conjugate covariance.
  """
@@ -41,8 +41,9 @@ def gaussian_square(M,Z,V,beta,Vdot,p,dirnorm=False):
   # Exact Gaussian square of directional derivative, beta held deterministic.
   # With Vdot=0 it is degree<=2; third derivative identically zero.
   assert np.max(abs(Vdot))==0
-  gn=abs(dm)**2+np.sum(abs(dg)**2*V[None],axis=1)+.5*np.sum(abs(DH)**2*W2[None],axis=1)
-  return f,df,gn
+  gparts=np.column_stack([abs(dm)**2,np.sum(abs(dg)**2*V[None],axis=1),.5*np.sum(abs(DH)**2*W2[None],axis=1)])
+  gn=gparts.sum(1)
+  return (f,df,gn,gparts) if components else (f,df,gn)
  return f,df
 def quad(M,p,order=6):
  # Separate small diffusion times from slow neutral contraction.
