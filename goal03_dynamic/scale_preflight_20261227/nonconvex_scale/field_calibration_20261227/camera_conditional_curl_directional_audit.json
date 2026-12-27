@@ -1,0 +1,8 @@
+{
+  "N": 64,
+  "nTheta": 256,
+  "rank_one_skew_norm": 1,
+  "mean_square_expected_diagonal": 0.015625,
+  "mean_square_diagonal_error": 0,
+  "mean_square_off_diagonal_max": 4.355927204829778e-17
+}
