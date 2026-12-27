@@ -1,0 +1,30 @@
+{
+  "scope": "synthetic complex arrays, exact symmetry operations in floating arithmetic, no physical movies/no KL estimate",
+  "seed": 202612270837,
+  "rows": [
+    {
+      "camera": "A",
+      "errors": {
+        "reconstruction": 4.39625888431457e-15,
+        "translation_invariant_Z": 1.4217791915866692e-15,
+        "translation_invariant_closure": 1.5463617361248926e-15,
+        "scramble_preserves_quotient": 2.0380985511143445e-15,
+        "sign_invariant_quotient": 1.5100665727558131e-15,
+        "sign_character": 1.7255398268433757e-15,
+        "commutes_reversal": 0.0
+      }
+    },
+    {
+      "camera": "B",
+      "errors": {
+        "reconstruction": 2.275957200481571e-15,
+        "translation_invariant_Z": 1.6011864169946886e-15,
+        "translation_invariant_closure": 1.2560739669470201e-15,
+        "scramble_preserves_quotient": 2.0380985511143445e-15,
+        "sign_invariant_quotient": 1.5100665727558131e-15,
+        "sign_character": 8.125323285481903e-16,
+        "commutes_reversal": 0.0
+      }
+    }
+  ]
+}
