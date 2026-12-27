@@ -1,0 +1,17 @@
+verified . 229
+verified input 182
+verified input/input 135
+verified input/input/input 93
+src/envelope.py OK
+src/current.py OK
+src/five.py OK
+src/hold.py OK
+pair_dec/strong.py OK
+pair_dec/both.py OK
+pair_dec/sharp.py OK
+shell_dec/price.py OK
+shell_dec/tails.py OK
+shell_dec/transfer.py OK
+price_dec/verify.py OK
+src/combine.py OK
+src/orbit.py OK
