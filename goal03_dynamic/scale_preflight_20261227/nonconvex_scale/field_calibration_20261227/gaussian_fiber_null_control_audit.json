@@ -1,0 +1,38 @@
+{
+  "scope": "artificial nonlinear scalar latent and linear multivariate Gaussian; no actual trajectory or fit",
+  "seed": 202612270991,
+  "nonlinear_conditional_null_moment_z": [
+    1.3994407723195372,
+    0.6141519609446954
+  ],
+  "linear_exact": [
+    {
+      "detector_variance": 1.0,
+      "max_error": [
+        1.1102230246251565e-15,
+        2.4424906541753444e-15
+      ]
+    },
+    {
+      "detector_variance": 0.01,
+      "max_error": [
+        1.0158540675320182e-14,
+        2.788880237858393e-13
+      ]
+    },
+    {
+      "detector_variance": 0.0001,
+      "max_error": [
+        1.2331802246023926e-13,
+        4.3345549372020287e-11
+      ]
+    },
+    {
+      "detector_variance": 1e-06,
+      "max_error": [
+        1.176614361497741e-12,
+        2.5654363633442756e-09
+      ]
+    }
+  ]
+}
