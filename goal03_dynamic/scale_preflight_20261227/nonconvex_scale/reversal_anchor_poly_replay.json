@@ -1,0 +1,13 @@
+{
+  "scope": "retrospective polynomial upper using conservative Cauchy bound on e\u00b7v; finite numerical diagnostic not actual continuum KL",
+  "prior_mean": 15.306356335152635,
+  "polynomial_mean": 14.388836095535165,
+  "combined_mean": 14.388528249521038,
+  "quantiles": [
+    0.10294268366158993,
+    0.2004034744571644,
+    1.5566828343361503,
+    80.7995932199091,
+    208.9401297363967
+  ]
+}
