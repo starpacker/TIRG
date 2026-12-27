@@ -1,0 +1,2 @@
+170 0.32 precision 0.21360707441642848 resid_white_L2sq 1.069154367375699e-06 readout_KL_proxy_upper_if_moments_exact 2.0621330717426932e-06 prior_KL_quadrature 8.715350022399032e-07 mean residual [5.24946580e-06 2.41032532e-07]
+240 0.36 precision 0.21360707441642848 resid_white_L2sq 1.0673898064946325e-06 readout_KL_proxy_upper_if_moments_exact 2.0587296723263096e-06 prior_KL_quadrature 8.71323974410354e-07 mean residual [ 7.25574627e-07 -2.63337497e-07]

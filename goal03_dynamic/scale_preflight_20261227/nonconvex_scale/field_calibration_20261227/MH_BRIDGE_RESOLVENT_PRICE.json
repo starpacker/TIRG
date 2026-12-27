@@ -1,0 +1,145 @@
+{
+  "scope": "all known flag schedules, fixed physical third endpoints and other fields, OU Gaussian reference only; actual MH score residual required",
+  "nu_exact": "8251551286086683/36893488147419103232",
+  "nu_anchor_blob": "6d6430c0107e87bd05c025bae4459ce19a748ded",
+  "patterns": 65536,
+  "count_classes": 625,
+  "precision_rows": [
+    {
+      "s": "0",
+      "obs_cov_operator_upper": 70.977473373,
+      "obs_cov_worst_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_leverage_frob_sq_upper": 14469.7193822386,
+      "source_worst_counts": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "s": "1/20",
+      "obs_cov_operator_upper": 16.6934548951,
+      "obs_cov_worst_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_leverage_frob_sq_upper": 1164.104327649,
+      "source_worst_counts": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "s": "1/10",
+      "obs_cov_operator_upper": 9.2816098161,
+      "obs_cov_worst_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_leverage_frob_sq_upper": 432.6803032526,
+      "source_worst_counts": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "s": "1/4",
+      "obs_cov_operator_upper": 3.9233413644,
+      "obs_cov_worst_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_leverage_frob_sq_upper": 96.5035402142,
+      "source_worst_counts": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "s": "1/2",
+      "obs_cov_operator_upper": 1.9870373882,
+      "obs_cov_worst_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_leverage_frob_sq_upper": 27.7958326534,
+      "source_worst_counts": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "s": "1",
+      "obs_cov_operator_upper": 0.997789985,
+      "obs_cov_worst_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_leverage_frob_sq_upper": 7.5265158715,
+      "source_worst_counts": [
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "integrated_resolvent_trace_upper_white": 282.5400317185,
+  "integrated_trace_worst_counts": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "integrated_resolvent_trace_upper_physical": 0.0631925492,
+  "all_accepted": {
+    "0": {
+      "obs_cov_row_upper": 70.977473373,
+      "source_leverage_frob_sq": 14469.7193822386
+    },
+    "1/20": {
+      "obs_cov_row_upper": 16.6934548951,
+      "source_leverage_frob_sq": 1164.104327649
+    },
+    "1/10": {
+      "obs_cov_row_upper": 9.2816098161,
+      "source_leverage_frob_sq": 432.6803032526
+    },
+    "1/4": {
+      "obs_cov_row_upper": 3.9233413644,
+      "source_leverage_frob_sq": 96.5035402142
+    },
+    "1/2": {
+      "obs_cov_row_upper": 1.9870373882,
+      "source_leverage_frob_sq": 27.7958326534
+    },
+    "1": {
+      "obs_cov_row_upper": 0.997789985,
+      "source_leverage_frob_sq": 7.5265158715
+    }
+  }
+}
