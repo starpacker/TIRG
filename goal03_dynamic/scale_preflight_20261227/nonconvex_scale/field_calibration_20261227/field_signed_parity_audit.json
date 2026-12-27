@@ -1,0 +1,68 @@
+{
+  "scope": "deterministic signed parity replay of artificial states/innovations only; no stationary arrow measurement",
+  "seed": 202612270794,
+  "A_modes": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      -1,
+      -1,
+      0
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      -1,
+      -2,
+      0
+    ]
+  ],
+  "rows": [
+    {
+      "R": 3,
+      "g": 0.02,
+      "H": -2.2997887474,
+      "r": 1.4523611275675177,
+      "max_drift_equivariance_error": 3.552713678800501e-15,
+      "max_step_error": 2.862293735361732e-17,
+      "max_A_readout_error": 2.7755575615628914e-17,
+      "paired_artificial_steps": 5
+    },
+    {
+      "R": 4,
+      "g": 0.017320508075688773,
+      "H": -4.11981581884,
+      "r": -0.07839196865,
+      "max_drift_equivariance_error": 3.66205343881779e-15,
+      "max_step_error": 5.721958498152797e-17,
+      "max_A_readout_error": 5.551115123125783e-17,
+      "paired_artificial_steps": 5
+    },
+    {
+      "R": 5,
+      "g": 0.01549193338482967,
+      "H": -7.7710223513,
+      "r": -1.5849875521,
+      "max_drift_equivariance_error": 7.160723346098895e-15,
+      "max_step_error": 2.220446049250313e-16,
+      "max_A_readout_error": 5.553824967135427e-17,
+      "paired_artificial_steps": 5
+    }
+  ]
+}
