@@ -1,0 +1,32 @@
+{
+  "scope": "independent numerical replay of archived diagnostic rows, no physical weak coefficient",
+  "paired": [
+    {
+      "RMS_gain": 7.3691373401801625,
+      "variance_gain": 54.30418513843756,
+      "witness_SE_gain": 8.681881384876629
+    },
+    {
+      "RMS_gain": 7.464449341402574,
+      "variance_gain": 55.71800397036532,
+      "witness_SE_gain": 8.44063328844649
+    }
+  ],
+  "nonlinear": [
+    {
+      "name": "constant",
+      "RMS_gain": 7.384912084611791,
+      "variance_gain": 54.53692649744527
+    },
+    {
+      "name": "time_shaped",
+      "RMS_gain": 7.1481062311982075,
+      "variance_gain": 51.095422692494644
+    },
+    {
+      "name": "nonlinear",
+      "RMS_gain": 9.9823680694169,
+      "variance_gain": 99.64767227331409
+    }
+  ]
+}
