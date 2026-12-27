@@ -1,0 +1,27 @@
+{
+  "scope": "short artificial parameter tangent audit against centered finite difference, not stationary derivative or certification",
+  "seed": 202612270793,
+  "rows": [
+    {
+      "R": 3,
+      "steps": 5,
+      "max_primal_replay_error": 0.0,
+      "max_tangent_FD_error": 1.3846444824050508e-11,
+      "max_implicit_tangent_residual": 8.396049987793238e-12
+    },
+    {
+      "R": 4,
+      "steps": 5,
+      "max_primal_replay_error": 0.0,
+      "max_tangent_FD_error": 1.835966101371156e-11,
+      "max_implicit_tangent_residual": 4.234974208000439e-12
+    },
+    {
+      "R": 5,
+      "steps": 5,
+      "max_primal_replay_error": 0.0,
+      "max_tangent_FD_error": 2.1116230292106408e-11,
+      "max_implicit_tangent_residual": 8.910299794877329e-12
+    }
+  ]
+}
