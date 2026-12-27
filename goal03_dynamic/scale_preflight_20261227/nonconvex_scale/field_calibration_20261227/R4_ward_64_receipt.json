@@ -1,0 +1,105 @@
+{
+  "scope": "independent fixed-grid Ward 64-chain check, no rigorous continuum or old-root pooling",
+  "nominal_t63": 1.998340542520741,
+  "CI": {
+    "mean_z": [
+      0.005355658824743939,
+      0.06790839319884519
+    ],
+    "mean_norm": [
+      0.008907375660551997,
+      0.1152580826518592
+    ],
+    "xi_over_L": [
+      0.271723543677418,
+      0.2902579996570175
+    ],
+    "S0": [
+      0.33169782397104464,
+      0.3646244265161308
+    ],
+    "S1": [
+      0.08378072008769484,
+      0.08535061206494816
+    ],
+    "centered_skew": [
+      -0.06876222869777175,
+      0.03278169641611406
+    ],
+    "Ward_H_eff": [
+      -4.195765525901414,
+      -4.020847277123154
+    ],
+    "Ward_H_phys": [
+      -2.0439222377364006,
+      -1.9587126862834536
+    ],
+    "self_energy0_centered": [
+      2.8147588421597916,
+      3.0864918232932825
+    ],
+    "self_energy1": [
+      2.7937767514715097,
+      3.0132673066974154
+    ],
+    "Ward_Lz": [
+      -0.09896854171303852,
+      0.07594970706522063
+    ],
+    "Ward_Lz2_half": [
+      -0.027528834332954,
+      0.07087429591482079
+    ],
+    "Ward_Lshell2_half": [
+      -0.007939487056085002,
+      0.010761468280872552
+    ]
+  },
+  "library_receipts": [
+    {
+      "file": "R4_ward_replication_manifest_result.npz",
+      "sha256": "d50da79fb288eea1e4f86e5df3f61ab1d26ba88eb7c9d5706c14d9a8fc7a4eb3",
+      "library": "libfile_fde3_f-ba2d7c7273bc8191876dce445b7e648f_47b7e4df25f48191bc71c39899f313f8"
+    },
+    {
+      "file": "R4_ward_lag_202612270800.npz",
+      "sha256": "e6c354fb3e078b82369bdb7eed9497d109731bfdacdbbf8bf700c06483e425be",
+      "library": "libfile_fde3_f-3600a9b0a4588191be1387b5632450c4_47b7e4df25f48191bc71c39899f313f8"
+    },
+    {
+      "file": "R4_ward_lag_202612270801.npz",
+      "sha256": "ff956fabfa21703f52a14f6588b071f4bfa467bbcdfb8dcdeb15a1f36183669e",
+      "library": "libfile_fde3_f-04f9f4362a0c81918c08e16454d43752_47b7e4df25f48191bc71c39899f313f8"
+    },
+    {
+      "file": "R4_ward_lag_202612270802.npz",
+      "sha256": "e245270d5adc763b10fc88d3fdf4efef0930dd2f416c223ddcdecb545f9c42f5",
+      "library": "libfile_fde3_f-97784c9246e48191acdcaedbeb54f8ed_47b7e4df25f48191bc71c39899f313f8"
+    },
+    {
+      "file": "R4_ward_lag_202612270803.npz",
+      "sha256": "1f9941270b97382e910a0dd53da6d05609f6100eef308b2fd7debfe8c5804416",
+      "library": "libfile_fde3_f-7f859a12398c8191aceada227f351475_47b7e4df25f48191bc71c39899f313f8"
+    },
+    {
+      "file": "R4_ward_lag_202612270804.npz",
+      "sha256": "ec2825efcde5de6c9234043f39eb87a844132af0bf6548da9362d17e4e329fb6",
+      "library": "libfile_fde3_f-b6a8bd3b93608191938fbe20e3e683c3_47b7e4df25f48191bc71c39899f313f8"
+    },
+    {
+      "file": "R4_ward_lag_202612270805.npz",
+      "sha256": "9fe61939892e445fe4a1d20ccc7a03d9908b10ea9e8e9adbccfac8d03aeb259f",
+      "library": "libfile_fde3_f-c9eb178732c481918e3fd149b3b87e1d_47b7e4df25f48191bc71c39899f313f8"
+    },
+    {
+      "file": "R4_ward_lag_202612270806.npz",
+      "sha256": "0fe0fc8388a41ccb79c147aae8cf12f0563c7c64fb1924599e0ae225f8d7e76b",
+      "library": "libfile_fde3_f-7933163b61fc819183e8cdee32c92238_47b7e4df25f48191bc71c39899f313f8"
+    },
+    {
+      "file": "R4_ward_lag_202612270807.npz",
+      "sha256": "0db59565e7f60a9219d41659631aa3c46cfc1d29e126cef160a416e84079b8e7",
+      "library": "libfile_fde3_f-a545b20352988191a05c2fb3400c90bf_47b7e4df25f48191bc71c39899f313f8"
+    }
+  ]
+}
