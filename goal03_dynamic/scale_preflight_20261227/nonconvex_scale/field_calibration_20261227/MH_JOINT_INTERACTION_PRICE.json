@@ -1,0 +1,15 @@
+{
+  "scope": "new conditional threshold only; old endpoints unchanged until sign marginal lower bound certified",
+  "source_sha256": "f9a46a4c0e69cbb96d2444979af1bd48eb7701808c477178f12a655434500d64",
+  "cutoff": 4.3,
+  "interaction_coefficient": 4.44,
+  "mix_tail_coefficient": 1,
+  "fixed_sign_tail_upper": 0.000176256621599,
+  "constant_upper": 0.0020776539800361,
+  "old_fixed_B_upper": 0.005035904106687,
+  "conditional_JS_threshold_lower": 0.0006662725510474,
+  "old_drive_information_upper": 0.000683096980563183,
+  "sign_marginal_JS_needed_upper": 1.68244295158e-05,
+  "if_only_old_drive_information_upper": 0.0051106045737366,
+  "no_new_risk": true
+}
