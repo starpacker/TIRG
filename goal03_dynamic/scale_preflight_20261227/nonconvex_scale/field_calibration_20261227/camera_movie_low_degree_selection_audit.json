@@ -1,0 +1,111 @@
+{
+  "scope": "exact Fourier translation selection counts, arbitrary frame assignment; no physical samples",
+  "rows": [
+    {
+      "camera": "A",
+      "degrees": [
+        {
+          "degree": 1,
+          "closed": 0,
+          "neutral": 0,
+          "closure": 0
+        },
+        {
+          "degree": 2,
+          "closed": 6,
+          "neutral": 6,
+          "closure": 0
+        },
+        {
+          "degree": 3,
+          "closed": 0,
+          "neutral": 0,
+          "closure": 0
+        },
+        {
+          "degree": 4,
+          "closed": 114,
+          "neutral": 90,
+          "closure": 24
+        },
+        {
+          "degree": 5,
+          "closed": 0,
+          "neutral": 0,
+          "closure": 0
+        },
+        {
+          "degree": 6,
+          "closed": 2820,
+          "neutral": 1860,
+          "closure": 960
+        },
+        {
+          "degree": 7,
+          "closed": 0,
+          "neutral": 0,
+          "closure": 0
+        },
+        {
+          "degree": 8,
+          "closed": 77490,
+          "neutral": 44730,
+          "closure": 32760
+        }
+      ]
+    },
+    {
+      "camera": "B",
+      "degrees": [
+        {
+          "degree": 1,
+          "closed": 0,
+          "neutral": 0,
+          "closure": 0
+        },
+        {
+          "degree": 2,
+          "closed": 6,
+          "neutral": 6,
+          "closure": 0
+        },
+        {
+          "degree": 3,
+          "closed": 12,
+          "neutral": 0,
+          "closure": 12
+        },
+        {
+          "degree": 4,
+          "closed": 90,
+          "neutral": 90,
+          "closure": 0
+        },
+        {
+          "degree": 5,
+          "closed": 360,
+          "neutral": 0,
+          "closure": 360
+        },
+        {
+          "degree": 6,
+          "closed": 2040,
+          "neutral": 1860,
+          "closure": 180
+        },
+        {
+          "degree": 7,
+          "closed": 10080,
+          "neutral": 0,
+          "closure": 10080
+        },
+        {
+          "degree": 8,
+          "closed": 54810,
+          "neutral": 44730,
+          "closure": 10080
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "artificial skew matrices; no actual physical spectral estimate",
+  "seed": 202612271040,
+  "max_relative_memory_over_bound": 0.9719527918629466,
+  "max_low_resolvent_over_bound": 0.8508470474633442,
+  "example": [
+    {
+      "sign": 1,
+      "omega": 0.01730909134369452,
+      "lambda_H": 3.0311646489833057,
+      "relative_memory": 0.004000622345962585,
+      "relative_low_resolvent": 0.003708517649243604
+    },
+    {
+      "sign": -1,
+      "omega": 0.01730909134369452,
+      "lambda_H": 3.0311646489833057,
+      "relative_memory": 0.00400062234596258,
+      "relative_low_resolvent": 0.0037085163281992384
+    }
+  ]
+}
