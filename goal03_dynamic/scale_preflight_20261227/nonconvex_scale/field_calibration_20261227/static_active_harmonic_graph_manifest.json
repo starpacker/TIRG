@@ -1,0 +1,8 @@
+{
+  "scope": "same prior approved unordered static snapshot roots; no new dynamics",
+  "original_json_sha256": {
+    "R3_static_active_harmonic_graph.json": "b74a85c7181d65f3f5fc293820b71ad0a936f6a6244812731fc068c831e9631a",
+    "R4_static_active_harmonic_graph.json": "4ead5d0cd74567ca67e9c951e093d6badd9768789c8e9658bed8239f7d456b8e",
+    "R5_static_active_harmonic_graph.json": "ac4e19ea8f2a4667d57216623cb5edb62106767571f313ca9102bd3b9f0f8de7"
+  }
+}
