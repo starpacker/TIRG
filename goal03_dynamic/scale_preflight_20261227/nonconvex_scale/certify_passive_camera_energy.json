@@ -1,0 +1,52 @@
+{
+  "scope": "exact rational uniform lower bound actual passive noisy camera density/reference OU over energy shells, conditional Gaussian Jensen, no observed response or KL yet",
+  "mass": "1487/500",
+  "cells": 820,
+  "Z_upper": 18.48702704751136,
+  "Vlo": 2.965067574309694,
+  "Vhi": 3.269141539776449,
+  "rows": [
+    {
+      "energy": 15,
+      "lower_exponent_before_Z": "915966885639029/1000000000000000",
+      "ratio_lower": "135186177262067/1000000000000000",
+      "ratio_lower_decimal": 0.135186177262067,
+      "reference_tail_upper": 0.46565370894401
+    },
+    {
+      "energy": 20,
+      "lower_exponent_before_Z": "362035074795247/1000000000000000",
+      "ratio_lower": "15537915464033/200000000000000",
+      "ratio_lower_decimal": 0.077689577320165,
+      "reference_tail_upper": 0.104864281107985
+    },
+    {
+      "energy": 30,
+      "lower_exponent_before_Z": "-610558222307411/500000000000000",
+      "ratio_lower": "3987941678809/250000000000000",
+      "ratio_lower_decimal": 0.015951766715236,
+      "reference_tail_upper": 0.000920682396149
+    },
+    {
+      "energy": 40,
+      "lower_exponent_before_Z": "-43104065621923/12500000000000",
+      "ratio_lower": "1720062769067/1000000000000000",
+      "ratio_lower_decimal": 0.001720062769067,
+      "reference_tail_upper": 1.975623244e-06
+    },
+    {
+      "energy": 50,
+      "lower_exponent_before_Z": "-6332191431812609/1000000000000000",
+      "ratio_lower": "96182735867/1000000000000000",
+      "ratio_lower_decimal": 9.6182735867e-05,
+      "reference_tail_upper": 1.856803e-09
+    },
+    {
+      "energy": 60,
+      "lower_exponent_before_Z": "-2471328727520343/250000000000000",
+      "ratio_lower": "2754198301/1000000000000000",
+      "ratio_lower_decimal": 2.754198301e-06,
+      "reference_tail_upper": 1.021e-12
+    }
+  ]
+}

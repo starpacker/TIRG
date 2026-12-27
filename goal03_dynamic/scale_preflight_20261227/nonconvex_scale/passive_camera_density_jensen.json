@@ -1,0 +1,67 @@
+{
+  "scope": "Jensen exact conditional Gaussian log-density expectation formula; diagnostic floating quadrature/reference draws, no global observed density certificate",
+  "seed": 202612270643,
+  "n": 256,
+  "rows": [
+    {
+      "mass": 1.75,
+      "normalizer_log_upper": 0.815387744707909,
+      "normalizer_tangent": 3.71,
+      "log_density_lower_quantiles": [
+        -2.1262528637294467,
+        -1.7413515782851885,
+        -1.3960051543307332,
+        -1.126304600541732,
+        -0.9984536915028475,
+        -0.966430082498686
+      ],
+      "observed_energy_quantiles": [
+        5.98892528263531,
+        9.800946302435241,
+        14.531014255329325,
+        22.380720436503616,
+        30.285587460503336
+      ],
+      "fraction_lower_above_1e_3": 1.0
+    },
+    {
+      "mass": 2.974,
+      "normalizer_log_upper": 2.917069245424972,
+      "normalizer_tangent": 3.71,
+      "log_density_lower_quantiles": [
+        -1.1069736888087816,
+        -1.1007533192821366,
+        -1.090931308179562,
+        -1.0429219296622074,
+        -0.9751066206119704,
+        -0.9439978343268357
+      ],
+      "observed_energy_quantiles": [
+        7.447975301454685,
+        9.832118773803794,
+        15.23416886518758,
+        22.419108048065304,
+        28.066342057722736
+      ],
+      "fraction_lower_above_1e_3": 1.0
+    }
+  ],
+  "conditional_MC_audit": {
+    "analytic": [
+      -0.3442154371150059,
+      -2.3175581428330614,
+      9.552938353562682
+    ],
+    "MC": [
+      -0.33322450858408714,
+      -2.0752961426676677,
+      9.303112528867054
+    ],
+    "SE": [
+      0.00812891698417654,
+      0.25433414738534743,
+      0.15860857276084636
+    ]
+  },
+  "elapsed": 69.2894778251648
+}
