@@ -1,0 +1,42 @@
+{
+  "scope": "posthoc development, deterministic replay of existing paired root base, no additional physical samples; u(Y) trained separately, true nonlinear J replay, no strict step/stat",
+  "n": 8,
+  "movies_per_chain": 20,
+  "metrics": [
+    "raw_noise_score_squared",
+    "fiber_control_squared",
+    "corrected_score_squared",
+    "fixed_odd_witness_times_null"
+  ],
+  "level_mean": [
+    [
+      4477.85549309618,
+      976.7250817137186,
+      5629.267471087425,
+      0.19689745187978624
+    ],
+    [
+      4206.166184531482,
+      976.472446542785,
+      5350.862209356237,
+      0.19695686784632127
+    ]
+  ],
+  "SE": [
+    [
+      472.539941429276,
+      187.76527362152817,
+      379.6761542429698,
+      0.1847062452948826
+    ],
+    [
+      442.6283820234056,
+      187.69107348835283,
+      342.9499044300283,
+      0.1849840587720092
+    ]
+  ],
+  "fine_reduction": 0.7860726028745051,
+  "train_prediction_MSE": 0.02734034929773962,
+  "ridge": 0.10664247901390475
+}
