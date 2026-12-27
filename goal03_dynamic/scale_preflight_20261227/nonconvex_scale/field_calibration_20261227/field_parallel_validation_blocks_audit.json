@@ -1,0 +1,17 @@
+{
+  "scope": "artificial two independent parallel blocks vs serial same-root replay, no physical calibration",
+  "checks": [
+    true,
+    true
+  ],
+  "combined_shape": [
+    2,
+    3,
+    4,
+    7
+  ],
+  "solver_residual": [
+    2.352410677458043e-10,
+    1.56721254674261e-11
+  ]
+}
