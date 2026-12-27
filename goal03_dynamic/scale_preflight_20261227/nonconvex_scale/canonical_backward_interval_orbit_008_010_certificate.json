@@ -1,0 +1,150 @@
+{
+  "scope": "strict Gaussian score-product and physical R0 J conditional error contribution over this one time cell; R1 separate",
+  "l": "1/125",
+  "h": "1/100",
+  "t13_factor": "79640672180924179772793/12500000000000000000000",
+  "R0_hist_RMS_upper": "6498887767881083607022531/1000000000000000000000000000000",
+  "gaussian_product_RMS_upper": "414839881216643179194566203/1000000000000000000000000000000",
+  "gaussian_product_RMS_display": 0.0004148398812166432,
+  "generic_RMS_upper_display": 0.001688860770413421,
+  "physical_product_contribution_upper": "33038126987548205621435715812188519918228736714979/6250000000000000000000000000000000000000000000000000000",
+  "physical_product_contribution_display": 5.286100318007713e-06,
+  "rows": [
+    {
+      "n": 0,
+      "k": 1,
+      "contraction_fractions_display": [
+        1.0
+      ]
+    },
+    {
+      "n": 0,
+      "k": 3,
+      "contraction_fractions_display": [
+        1.0
+      ]
+    },
+    {
+      "n": 0,
+      "k": 5,
+      "contraction_fractions_display": [
+        1.0
+      ]
+    },
+    {
+      "n": 2,
+      "k": 1,
+      "contraction_fractions_display": [
+        1.0,
+        0.42018965015100673
+      ]
+    },
+    {
+      "n": 2,
+      "k": 3,
+      "contraction_fractions_display": [
+        1.0,
+        0.10945430995882235,
+        0.22957779791390484
+      ]
+    },
+    {
+      "n": 2,
+      "k": 5,
+      "contraction_fractions_display": [
+        1.0,
+        0.17016979770230037,
+        0.18729460185728886
+      ]
+    },
+    {
+      "n": 4,
+      "k": 1,
+      "contraction_fractions_display": [
+        1.0,
+        0.23106115582622141
+      ]
+    },
+    {
+      "n": 4,
+      "k": 3,
+      "contraction_fractions_display": [
+        1.0,
+        0.06730754026057749,
+        0.04957784736404941,
+        0.23106115582622141
+      ]
+    },
+    {
+      "n": 4,
+      "k": 5,
+      "contraction_fractions_display": [
+        1.0,
+        0.10241254407637325,
+        0.0487644656046723,
+        0.0628823401592134,
+        0.3639746027457862
+      ]
+    },
+    {
+      "n": 6,
+      "k": 1,
+      "contraction_fractions_display": [
+        1.0,
+        0.1813736579441013
+      ]
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "contraction_fractions_display": [
+        1.0,
+        0.05500682826252721,
+        0.031559898561078846,
+        0.07063762155294374
+      ]
+    },
+    {
+      "n": 6,
+      "k": 5,
+      "contraction_fractions_display": [
+        1.0,
+        0.08275231912899103,
+        0.032566760224400144,
+        0.029536417904997957,
+        0.04545047039218814,
+        0.1813736579441013
+      ]
+    },
+    {
+      "n": 8,
+      "k": 1,
+      "contraction_fractions_display": [
+        1.0,
+        0.19355858196527523
+      ]
+    },
+    {
+      "n": 8,
+      "k": 3,
+      "contraction_fractions_display": [
+        1.0,
+        0.05678043217843409,
+        0.027475717191805922,
+        0.04621085613044788
+      ]
+    },
+    {
+      "n": 8,
+      "k": 5,
+      "contraction_fractions_display": [
+        1.0,
+        0.08570640657689492,
+        0.02843769562719018,
+        0.022086509099730547,
+        0.026770277089930475,
+        0.04621085613044788
+      ]
+    }
+  ]
+}

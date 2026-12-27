@@ -34,6 +34,7 @@ def run(l,h,n,prefix):
           Z[o]+=c*x*y
  norm=up(sum(x*x for x in Z));db=json.loads((here/'certify_passive_local_transfer_grid.json').read_text());fac=F(min((x for x in db['rows']if int(x['degree'])==9 and F(x['T'])>=h),key=lambda x:F(x['T']))['L2_transfer_upper'])
  fee=(h-l)*norm*fac
- out=dict(scope='strict physical unaveraged R1 mixed residual contribution using generic vector chaos product; one time cell',l=str(l),h=str(h),gradient_rank_upper={str(k):str(v)for k,v in H.items()},C_rank_square_upper={str(k):str(v)for k,v in C.items()},C_retained_ordered_triples=count,gradient_RMS_upper=float(up(sum(H.values()))),R1_gaussian_RMS_upper=str(norm),R1_gaussian_RMS_display=float(norm),t9_factor=str(fac),physical_R1_contribution_upper=str(fee),physical_R1_contribution_display=float(fee))
+ scope='strict full-orbit invariant scalar R1 mixed residual contribution using vector chaos product; one time cell' if all('orbit averaged' in x['scope'] for x in rows) else 'strict physical unaveraged R1 mixed residual contribution using generic vector chaos product; one time cell'
+ out=dict(scope=scope,l=str(l),h=str(h),gradient_rank_upper={str(k):str(v)for k,v in H.items()},C_rank_square_upper={str(k):str(v)for k,v in C.items()},C_retained_ordered_triples=count,gradient_RMS_upper=float(up(sum(H.values()))),R1_gaussian_RMS_upper=str(norm),R1_gaussian_RMS_display=float(norm),t9_factor=str(fac),physical_R1_contribution_upper=str(fee),physical_R1_contribution_display=float(fee))
  (here/f'{prefix}_certificate.json').write_text(json.dumps(out,indent=2)+'\n');print({k:v for k,v in out.items()if k not in ['gradient_rank_upper','C_rank_square_upper']},flush=True)
 if __name__=='__main__':run(F(sys.argv[1]),F(sys.argv[2]),int(sys.argv[3]),sys.argv[4])

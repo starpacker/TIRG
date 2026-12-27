@@ -1,0 +1,29 @@
+{
+  "scope": "diagnostic bounded-coefficient gradient-space projection; no changed Hodge trial, scalar triangle only",
+  "rows": [
+    {
+      "rank": 2,
+      "raw": 1178,
+      "orbits": 54,
+      "old_mass": "0.013696678857779388",
+      "residual_mass": "0.00260730171905961425",
+      "residual_upper": "0.00261013395377910142",
+      "h2_mass": "0.00140175822969013892",
+      "h2_upper": "0.00140210302781636708"
+    },
+    {
+      "rank": 4,
+      "raw": 467909,
+      "orbits": 10745,
+      "old_mass": "0.0239944920436871756",
+      "residual_mass": "0.0143984568246469979",
+      "residual_upper": "0.014405358517411364",
+      "h2_mass": "0.000354155439851891872",
+      "h2_upper": "0.00035422724444539484"
+    }
+  ],
+  "residual_gradient_candidate": 0.352342611725,
+  "explicit_h2_scalar_bound_candidate": 0.071905572731,
+  "triangle_scalar_candidate": 0.424248184456,
+  "prior_strict": 0.431
+}

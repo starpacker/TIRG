@@ -1,0 +1,23 @@
+{
+  "scope": "immutable local scratch data relocation; exact content verified, paths preserved via symlinks",
+  "rows": [
+    {
+      "name": "M1_groups",
+      "files": 89,
+      "bytes": 247612507,
+      "sha256_manifest": "2c86f3f0a711cd30402318e7b37ec23118967d940e61bfeecd707d79bbecb8a5"
+    },
+    {
+      "name": "M1_Bpsi",
+      "files": 22,
+      "bytes": 269262841,
+      "sha256_manifest": "65f336a1f010c220fdc7159765b552e3794d8e8da34c63af288eab6e535f0254"
+    },
+    {
+      "name": "M1_metric_chunks",
+      "files": 98,
+      "bytes": 246635366,
+      "sha256_manifest": "d1d2ba238c09e54f8df59cc0df5b9f1d77530ccd4acd5099011de242288d19f3"
+    }
+  ]
+}
