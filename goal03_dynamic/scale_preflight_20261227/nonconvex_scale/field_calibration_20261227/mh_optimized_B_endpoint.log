@@ -1,0 +1,7 @@
+closed subdomains Counter({'variance': 4525, 'quad': 1630, 'mean': 200, 'simple': 166, 'depth': 13})
+U 1600, D 2904, kappa 4296, Jint 100, tail 600 (per thousand). B cells 17193 depth 9
+test and clock 0.0006194578180764 0.0000087518601901
+mixed residual, fixed residual 0.0000167449827060 0.0000268830006207
+row 0 offset, J multiplier, B 0.0047126565636670 0.1000000000000000 0.0047790300661748
+row 1 offset, J multiplier, B 0.0045285253476746 0.1000000000000000 0.0045906127418028
+exact subtraction safe B upper 0.0047790300661749
