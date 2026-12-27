@@ -1,8 +1,12 @@
 {
   "scope": "partial strict contributions",
-  "complete": 2,
+  "complete": 3,
   "planned": 8,
   "certified_cells": [
+    [
+      "0",
+      "1/500"
+    ],
     [
       "3/250",
       "7/500"
@@ -12,9 +16,38 @@
       "2/125"
     ]
   ],
-  "sum_upper": "14374588131017846973792039846656566871821981/50000000000000000000000000000000000000000000000000",
-  "sum_display": 2.8749176262035695e-07,
+  "sum_upper": "39995260428028652956648177451852890950136701/50000000000000000000000000000000000000000000000000",
+  "sum_display": 7.999052085605731e-07,
   "rows": [
+    {
+      "scope": "strict physical passive conditional residual contribution over this entire cell",
+      "l": "0",
+      "h": "1/500",
+      "blocks": 4,
+      "gaussian_square_upper": "9236132693893650236135193893641/625000000000000000000000000000000000000",
+      "gaussian_RMS_upper": "60782012779748089669/500000000000000000000000",
+      "prefix_transfer_upper": "2634483369883908457343/1250000000000000000000",
+      "physical_integral_contribution_upper": "160129201856317537392850860032477025489467/312500000000000000000000000000000000000000000000",
+      "physical_integral_display": 5.124134459402161e-07,
+      "receipts": [
+        {
+          "block": 0,
+          "display_square_upper": "20967989442156717/5000000000000000000000000"
+        },
+        {
+          "block": 1,
+          "display_square_upper": "29414356397554587/10000000000000000000000000"
+        },
+        {
+          "block": 2,
+          "display_square_upper": "26706816078255751/5000000000000000000000000"
+        },
+        {
+          "block": 3,
+          "display_square_upper": "23014155663918733/10000000000000000000000000"
+        }
+      ]
+    },
     {
       "scope": "strict physical passive conditional residual contribution over this entire cell",
       "l": "3/250",

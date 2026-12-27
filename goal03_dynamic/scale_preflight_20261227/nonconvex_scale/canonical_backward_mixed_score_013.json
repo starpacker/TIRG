@@ -1,0 +1,31 @@
+{
+  "scope": "auxiliary Gaussian path numerical score/remainder screen; no population or quadrature bound",
+  "seed": 202612270797,
+  "n": 128,
+  "t": 0.013,
+  "h": [
+    0.0005,
+    0.00025
+  ],
+  "R0_RMS": 2.243680651553689e-06,
+  "R1_RMS": 1.116870128251321e-06,
+  "J_RMS": [
+    7.824808170299859,
+    7.937382175687971
+  ],
+  "R0J_RMS": [
+    2.067837584473896e-05,
+    1.9813896050685018e-05
+  ],
+  "signed_sum_RMS": [
+    2.0886729533520067e-05,
+    2.0108235012745634e-05
+  ],
+  "R0J_R1_correlation": [
+    0.15659347654148265,
+    0.2333584984697408
+  ],
+  "J_grid_RMS_difference": 0.7493235886771167,
+  "product_grid_RMS_difference": 2.6780639176242405e-06,
+  "elapsed": 8.00520396232605
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "diagnostic rank product norm upper based on numerical R0 rank norms, exact formula but not outward combined certificate",
+  "t": 0.013,
+  "R0_RMS": 4.624550065763736e-06,
+  "R0_rank_rms": [
+    9.466077213451046e-08,
+    0.0,
+    7.380742742110205e-07,
+    0.0,
+    2.2748028434618126e-06,
+    0.0,
+    3.4136450031748463e-06,
+    0.0,
+    2.00126180955906e-06,
+    0.0
+  ],
+  "score_rank_upper": [
+    0.0,
+    2.11119471994862,
+    0.0,
+    8.644730036866497,
+    0.0,
+    0.3245991456531063
+  ],
+  "tensor_product_RMS_upper": 0.0019376827282882592,
+  "hypercontract_RMS_upper": 0.0038119054347177626,
+  "hyper_p": 1.331273089998292,
+  "empirical_signed_product_RMS": 2.0108235012745634e-05
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "independent FFT physical polynomial replay against exact integer raw coefficient assembly",
+  "seed": 202612270796,
+  "expected": [
+    158.97808973058898,
+    -37.59770993905284,
+    41.13792623200728,
+    124.94063992209607
+  ],
+  "replay": [
+    158.97808973058906,
+    -37.59770993905287,
+    41.1379262320073,
+    124.94063992209605
+  ],
+  "max_abs_diff": 8.526512829121202e-14,
+  "max_imag": 1.3306824073894014e-16
+}
