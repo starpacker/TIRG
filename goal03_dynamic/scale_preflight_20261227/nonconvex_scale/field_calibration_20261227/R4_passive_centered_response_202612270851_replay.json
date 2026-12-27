@@ -1,0 +1,39 @@
+{
+  "scope": "same planned root851 replay after original pre-observation software failure, completed root850 not repeated; no loosened solver tolerance",
+  "cfg": {
+    "h": 0.004,
+    "n": 8,
+    "burn": 24.0,
+    "total": 30.0,
+    "initial_seed": 202612270841,
+    "seed": 202612270851
+  },
+  "initial_proposals": 96,
+  "shape": [
+    376,
+    2,
+    2,
+    8
+  ],
+  "elapsed": 1981.6611025333405,
+  "root_recovery": [
+    [],
+    [
+      {
+        "coarse_index": 5387,
+        "h": 0.002,
+        "root_residual": 8.559730107757378e-13,
+        "tolerance": 1e-12,
+        "iterations": 7
+      }
+    ]
+  ],
+  "root_residual": [
+    9.99984086431183e-13,
+    9.999421855132e-13
+  ],
+  "tangent_residual": [
+    9.99995268172287e-12,
+    9.998613097076844e-12
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "scope": "two predeclared independent root results with root851 strict-tolerance same-seed software recovery; numerical/nominal step/statistical diagnostics, analytic horizon tail only",
+  "R": 4,
+  "n": 16,
+  "r": -0.170406427386246,
+  "center": 250.7931519592101,
+  "roots": [
+    202612270850,
+    202612270851
+  ],
+  "root851_replay": {
+    "scope": "same planned root851 replay after original pre-observation software failure, completed root850 not repeated; no loosened solver tolerance",
+    "cfg": {
+      "h": 0.004,
+      "n": 8,
+      "burn": 24.0,
+      "total": 30.0,
+      "initial_seed": 202612270841,
+      "seed": 202612270851
+    },
+    "initial_proposals": 96,
+    "shape": [
+      376,
+      2,
+      2,
+      8
+    ],
+    "elapsed": 1981.6611025333405,
+    "root_recovery": [
+      [],
+      [
+        {
+          "coarse_index": 5387,
+          "h": 0.002,
+          "root_residual": 8.559730107757378e-13,
+          "tolerance": 1e-12,
+          "iterations": 7
+        }
+      ]
+    ],
+    "root_residual": [
+      9.99984086431183e-13,
+      9.999421855132e-13
+    ],
+    "tangent_residual": [
+      9.99995268172287e-12,
+      9.998613097076844e-12
+    ]
+  },
+  "rows": [
+    [
+      -2.7987905526774375,
+      0.36330407003397003
+    ],
+    [
+      -2.749535062119863,
+      0.3633067984792217
+    ]
+  ],
+  "SE": [
+    [
+      0.08416909648360642,
+      0.0022534822580102198
+    ],
+    [
+      0.09063485773831531,
+      0.0022793818857811377
+    ]
+  ],
+  "paired_delta": [
+    0.04925549055757496,
+    2.7284452517040148e-06
+  ],
+  "paired_SE": [
+    0.019810590598603073,
+    7.041655505806888e-05
+  ],
+  "horizon_tail": {
+    "window": [
+      24,
+      30
+    ],
+    "g_tail_upper": "279251893187331/1000000000000000000000000000",
+    "H_tail_upper": "972119832473/2000000000000000000000000000",
+    "g_tail_display": 2.7925189318733097e-13,
+    "H_tail_display": 4.860599162364702e-16
+  },
+  "expanded_nominal": [
+    [
+      -3.0341994533445877,
+      0.3582955932150857
+    ],
+    [
+      -2.464870670895138,
+      0.3683180037433577
+    ]
+  ],
+  "Hprime_eff_using_tangent": -243.22507155545978,
+  "Hprime_eff_using_iid_Var": -243.20385082827758,
+  "Hprime_phys_using_iid_Var": -102.60162456817963
+}
