@@ -1,0 +1,53 @@
+{
+  "scope": "independent Gaussian quadrature on linear/nonlinear observation F, polynomial contrast response j=x; conditional identity calibration only",
+  "rows": [
+    {
+      "sigma": 0.3,
+      "nonlinear": false,
+      "conditional_test_max_residual": 2.3170354523927017e-13,
+      "raw_second": 185.1851851851797,
+      "latent_second": 6.499999999999941,
+      "gain": 28.490028490027903
+    },
+    {
+      "sigma": 0.3,
+      "nonlinear": true,
+      "conditional_test_max_residual": 1.8123280653981055e-12,
+      "raw_second": 185.1851851851797,
+      "latent_second": 0.23395302818707706,
+      "gain": 791.5485711819858
+    },
+    {
+      "sigma": 0.1,
+      "nonlinear": false,
+      "conditional_test_max_residual": 1.9841905896100798e-12,
+      "raw_second": 14999.999999999553,
+      "latent_second": 6.499999999999941,
+      "gain": 2307.69230769226
+    },
+    {
+      "sigma": 0.1,
+      "nonlinear": true,
+      "conditional_test_max_residual": 1.6232237776137026e-11,
+      "raw_second": 14999.999999999553,
+      "latent_second": 0.23395302818707706,
+      "gain": 64115.43426574084
+    },
+    {
+      "sigma": 0.02,
+      "nonlinear": false,
+      "conditional_test_max_residual": 4.9321879913577504e-11,
+      "raw_second": 9374999.999999719,
+      "latent_second": 6.499999999999941,
+      "gain": 1442307.692307662
+    },
+    {
+      "sigma": 0.02,
+      "nonlinear": true,
+      "conditional_test_max_residual": 4.0545966584204507e-10,
+      "raw_second": 9374999.999999719,
+      "latent_second": 0.23395302818707706,
+      "gain": 40072146.416088015
+    }
+  ]
+}
