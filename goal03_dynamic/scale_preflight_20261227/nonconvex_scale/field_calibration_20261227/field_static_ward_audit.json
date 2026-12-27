@@ -1,0 +1,21 @@
+{
+  "scope": "static exact algebra check, not stationary data or arrow acquisition",
+  "seed": 202612270799,
+  "rows": [
+    {
+      "R": 3,
+      "max_generator_difference": 1.4210854715202004e-14,
+      "parseval_difference": 3.552713678800501e-15
+    },
+    {
+      "R": 4,
+      "max_generator_difference": 3.552713678800501e-15,
+      "parseval_difference": 2.6645352591003757e-15
+    },
+    {
+      "R": 5,
+      "max_generator_difference": 1.0658141036401503e-14,
+      "parseval_difference": 1.7763568394002505e-15
+    }
+  ]
+}

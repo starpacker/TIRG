@@ -1,0 +1,178 @@
+{
+  "scope": "unvalidated development candidate comparison, no R6 evaluation/no extrapolator selection/no arrow data",
+  "target": 0.28,
+  "rows": [
+    {
+      "R": 3,
+      "tag": "validate2",
+      "baseline": [
+        1.2658905879248192,
+        -2.2690235787775563
+      ],
+      "candidate": [
+        1.811452334697206,
+        -2.2774671027068747
+      ],
+      "heuristic_SE": [
+        0.18265079719370073,
+        0.05860640561702182
+      ],
+      "residual": [
+        0.5455617467723868,
+        -0.008443523929318353
+      ]
+    },
+    {
+      "R": 4,
+      "tag": "validate1",
+      "baseline": [
+        -0.03804016756304174,
+        -2.058935216020258
+      ],
+      "candidate": [
+        -0.09785766435015009,
+        -1.9910536499200626
+      ],
+      "heuristic_SE": [
+        0.1211465149223732,
+        0.0328209507165857
+      ],
+      "residual": [
+        -0.05981749678710835,
+        0.06788156610019547
+      ]
+    },
+    {
+      "R": 5,
+      "tag": "validate1",
+      "baseline": [
+        -0.7140077573351136,
+        -2.1510699696169326
+      ],
+      "candidate": [
+        -0.5705955187500893,
+        -2.1669868907678302
+      ],
+      "heuristic_SE": [
+        0.10708549738811086,
+        0.028092731254486275
+      ],
+      "residual": [
+        0.14341223858502428,
+        -0.0159169211508976
+      ]
+    }
+  ],
+  "results": [
+    {
+      "quantity": "r_phys",
+      "residual_basis": [
+        "constant"
+      ],
+      "leave_one_scale_out": [
+        {
+          "R": 3,
+          "prediction_residual": 0.054270693494521634,
+          "observed_residual": 0.5455617467723868,
+          "normalized_diff": -2.462657371727119
+        },
+        {
+          "R": 4,
+          "prediction_residual": 0.24628336922170602,
+          "observed_residual": -0.05981749678710835,
+          "normalized_diff": 2.009199970104046
+        },
+        {
+          "R": 5,
+          "prediction_residual": 0.1251376159521035,
+          "observed_residual": 0.14341223858502428,
+          "normalized_diff": -0.12417119694008291
+        }
+      ],
+      "rms_normalized": 1.8363899673487614
+    },
+    {
+      "quantity": "r_phys",
+      "residual_basis": [
+        "constant",
+        "1/kappa"
+      ],
+      "leave_one_scale_out": [
+        {
+          "R": 3,
+          "prediction_residual": -0.3985337224073291,
+          "observed_residual": 0.5455617467723868,
+          "normalized_diff": -2.292594865517301
+        },
+        {
+          "R": 4,
+          "prediction_residual": 0.2942183041552851,
+          "observed_residual": -0.05981749678710835,
+          "normalized_diff": 2.2925948655172896
+        },
+        {
+          "R": 5,
+          "prediction_residual": -0.42304504292280515,
+          "observed_residual": 0.14341223858502428,
+          "normalized_diff": -2.2925948655173003
+        }
+      ],
+      "rms_normalized": 2.292594865517297
+    },
+    {
+      "quantity": "H_phys",
+      "residual_basis": [
+        "constant"
+      ],
+      "leave_one_scale_out": [
+        {
+          "R": 3,
+          "prediction_residual": 0.019516703176089608,
+          "observed_residual": -0.008443523929318353,
+          "normalized_diff": 0.44828532142475347
+        },
+        {
+          "R": 4,
+          "prediction_residual": -0.014520581405390231,
+          "observed_residual": 0.06788156610019547,
+          "normalized_diff": -1.9874926721531863
+        },
+        {
+          "R": 5,
+          "prediction_residual": 0.049659076502264796,
+          "observed_residual": -0.0159169211508976,
+          "normalized_diff": 1.6346900867315721
+        }
+      ],
+      "rms_normalized": 1.5081222906787082
+    },
+    {
+      "quantity": "H_phys",
+      "residual_basis": [
+        "constant",
+        "1/kappa"
+      ],
+      "leave_one_scale_out": [
+        {
+          "R": 3,
+          "prediction_residual": 0.20754571151868378,
+          "observed_residual": -0.008443523929318353,
+          "normalized_diff": 1.8737709039002128
+        },
+        {
+          "R": 4,
+          "prediction_residual": -0.013114397192805386,
+          "observed_residual": 0.06788156610019547,
+          "normalized_diff": -1.873770903900218
+        },
+        {
+          "R": 5,
+          "prediction_residual": 0.11367662011790361,
+          "observed_residual": -0.0159169211508976,
+          "normalized_diff": 1.8737709039002217
+        }
+      ],
+      "rms_normalized": 1.8737709039002175
+    }
+  ]
+}
