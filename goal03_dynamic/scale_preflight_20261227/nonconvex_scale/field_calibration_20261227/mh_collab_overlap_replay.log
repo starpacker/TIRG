@@ -1,0 +1,11 @@
+verified TIRG_Phase03_overlap 182
+verified input 135
+verified input 93
+src/physical.py OK
+src/resolvent.py OK
+src/stein.py OK
+src/transport.py OK
+matched/verify.py OK
+sign/joint.py OK
+src/check.py OK
+matched all selected receipts

@@ -1,0 +1,4 @@
+wave (1, 2, 0) expected Hessian 0.07019999999999998 fit [ 7.02000000e-02 -9.90558068e-14  7.02000000e-02] max residual 8.604228440844963e-15
+wave (2, 1, 0) expected Hessian 0.07019999999999998 fit [7.02000000e-02 6.18831125e-14 7.02000000e-02] max residual 5.523359547510154e-15
+wave (1, 2, 0) 12 exact checks; max |interior|, |extra|, |boundary| [6.30752299e-06 2.54102704e-05 2.69727006e-05]
+wave (2, 1, 0) 12 exact checks; max |interior|, |extra|, |boundary| [2.35838327e-05 2.94325461e-05 6.13717637e-06]
