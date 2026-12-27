@@ -1,0 +1,41 @@
+{
+  "scope": "first auxiliary physical-passive C and translated active B mixed conditional insertion, not actual response",
+  "sequence": [
+    24,
+    98,
+    24,
+    98
+  ],
+  "n_patterns": 3,
+  "word_counts": [
+    3,
+    3351,
+    119,
+    187110
+  ],
+  "rank_counts": [
+    {
+      "4": 1,
+      "2": 1,
+      "0": 1
+    },
+    {
+      "4": 1644,
+      "2": 62,
+      "0": 1,
+      "6": 1644
+    },
+    {
+      "5": 59,
+      "3": 59,
+      "1": 1
+    },
+    {
+      "5": 81699,
+      "3": 1178,
+      "1": 1,
+      "7": 104232
+    }
+  ],
+  "elapsed": 15.05051326751709
+}

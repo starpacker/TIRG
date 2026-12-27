@@ -1,0 +1,70 @@
+{
+  "scope": "strict pointwise scalar drift-density bound times numerical Gaussian inverse-gradient norm; negative transfer screen, not population error certificate",
+  "rows": [
+    {
+      "mass": 1.75,
+      "smax": [
+        8.392826772808347,
+        8.392826772808347
+      ],
+      "density_ratio_upper": 3.1168138417097135,
+      "weighted_C2_upper": 406.9378913121329,
+      "weighted_C_upper": 20.172701636422744,
+      "sum_factor_upper": 21.93815167584887,
+      "gradient_Gaussian_numeric": 0.04514371161571811,
+      "fee_candidate": 0.9903695926364044
+    },
+    {
+      "mass": 2.0,
+      "smax": [
+        9.481220557902924,
+        9.481220557902924
+      ],
+      "density_ratio_upper": 3.659152958306528,
+      "weighted_C2_upper": 756.9222801092664,
+      "weighted_C_upper": 27.51222055940353,
+      "sum_factor_upper": 29.42511181567152,
+      "gradient_Gaussian_numeric": 0.04082653261744833,
+      "fee_candidate": 1.2013252873145774
+    },
+    {
+      "mass": 2.25,
+      "smax": [
+        10.631578626849816,
+        10.631578626849816
+      ],
+      "density_ratio_upper": 5.349788354860862,
+      "weighted_C2_upper": 1672.0279796914417,
+      "weighted_C_upper": 40.890438731951036,
+      "sum_factor_upper": 43.20339968165617,
+      "gradient_Gaussian_numeric": 0.03821074971815852,
+      "fee_candidate": 1.6508342922093335
+    },
+    {
+      "mass": 2.5,
+      "smax": [
+        11.83419850969059,
+        11.83419850969059
+      ],
+      "density_ratio_upper": 9.664730040898153,
+      "weighted_C2_upper": 4383.4125027922555,
+      "weighted_C_upper": 66.20734477980713,
+      "sum_factor_upper": 69.3161596731223,
+      "gradient_Gaussian_numeric": 0.036484658089676145,
+      "fee_candidate": 2.528976385763265
+    },
+    {
+      "mass": 2.974,
+      "smax": [
+        14.227929041036715,
+        14.227929041036715
+      ],
+      "density_ratio_upper": 52.158236161639394,
+      "weighted_C2_upper": 43788.93945367982,
+      "weighted_C_upper": 209.25806902884253,
+      "sum_factor_upper": 216.48013494945272,
+      "gradient_Gaussian_numeric": 0.03446131999500061,
+      "fee_candidate": 7.460191203054005
+    }
+  ]
+}

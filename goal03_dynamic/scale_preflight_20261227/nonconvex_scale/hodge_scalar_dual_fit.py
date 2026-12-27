@@ -74,6 +74,8 @@ def run13(extra=300):
  wcoef={w:H.get(w,0.)*(1-coef[-1])for w in rank5}
  for j,w in enumerate(sel):
     if len(w)==5:wcoef[w]-=coef[j]/np.sqrt(wgt(w))
+ with open(here/f'hodge_scalar_lower_residual_{extra}.dat','w')as f:
+    for i,w in enumerate(low):f.write('%d %d %.17g %s\n'%(len(w),multip[w],d0[i]/wt[i],' '.join(map(str,w))))
  with open(here/f'hodge_scalar_top_{extra}.dat','w')as f:
     for w,z in wcoef.items():f.write('5 %d %.17g %s\n'%(multip[w],z,' '.join(map(str,w))))
 if __name__=='__main__':run13(int(os.environ.get('TIRG_EXTRA',300)))

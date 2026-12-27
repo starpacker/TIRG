@@ -1,0 +1,17 @@
+suffix 0 raw 0 orbits 0 mass 0 elapsed 0.00
+suffix 10 raw 12 orbits 0 mass 0 elapsed 0.01
+suffix 20 raw 587 orbits 0 mass 0 elapsed 0.01
+suffix 30 raw 105317 orbits 424 mass 4.05839908402e-06 elapsed 0.02
+suffix 40 raw 818407 orbits 11139 mass 0.000239752679636 elapsed 0.17
+suffix 50 raw 2652848 orbits 8873 mass 0.000107063865188 elapsed 0.74
+suffix 60 raw 4512969 orbits 68386 mass 0.00563988169772 elapsed 2.45
+suffix 70 raw 2426582 orbits 55254 mass 0.000505504913828 elapsed 5.17
+suffix 80 raw 777227 orbits 24594 mass 0.00010974830514 elapsed 7.23
+suffix 90 raw 165912 orbits 24845 mass 0.000181846249245 elapsed 8.35
+suffix 100 raw 6903 orbits 1188 mass 9.41375861448e-07 elapsed 8.45
+suffix 110 raw 94 orbits 27 mass 5.57988681059e-08 elapsed 8.45
+suffix 120 raw 0 orbits 0 mass 0 elapsed 8.45
+transfer mass 2 top_grad2 0.00129654141283873261 low_grad2 0.000370264352724839531 total_grad 0.0408265326174483269
+transfer mass 2.25 top_grad2 0.00100919722269473787 low_grad2 0.00045086417132901364 total_grad 0.0382107497181585213
+transfer mass 2.5 top_grad2 0.000816697452872181715 low_grad2 0.00051443282304838929 total_grad 0.0364846580896761455
+transfer mass 2.974 top_grad2 0.000587816139140098922 low_grad2 0.000599766436657729519 total_grad 0.0344613199950006042

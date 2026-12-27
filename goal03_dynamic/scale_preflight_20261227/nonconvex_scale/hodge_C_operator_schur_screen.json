@@ -1,0 +1,191 @@
+{
+  "scope": "momentum-convolution Schur Cauchy upper algebra, floating screen only",
+  "norms": {
+    "1": 0.0005455033780817432,
+    "3": 0.0007886235912156582,
+    "5": 0.0018825905277968947,
+    "7": 0.0038441313947141214
+  },
+  "rows": [
+    {
+      "n": 1,
+      "r": 1,
+      "contractions": 0,
+      "output_rank": 1,
+      "momentum_hist_factor": 1.0,
+      "operator_upper": 1.0717380980972084,
+      "contribution": 0.0005846367529309299
+    },
+    {
+      "n": 1,
+      "r": 3,
+      "contractions": 0,
+      "output_rank": 3,
+      "momentum_hist_factor": 11.15938758335843,
+      "operator_upper": 1.3637807487128342,
+      "contribution": 0.0007439470053857
+    },
+    {
+      "n": 3,
+      "r": 1,
+      "contractions": 0,
+      "output_rank": 3,
+      "momentum_hist_factor": 1.0,
+      "operator_upper": 3.2152142942916253,
+      "contribution": 0.0025355938432921796
+    },
+    {
+      "n": 3,
+      "r": 1,
+      "contractions": 1,
+      "output_rank": 1,
+      "momentum_hist_factor": 123.0,
+      "operator_upper": 29.115003736455368,
+      "contribution": 0.022960778804900737
+    },
+    {
+      "n": 3,
+      "r": 3,
+      "contractions": 0,
+      "output_rank": 5,
+      "momentum_hist_factor": 11.15938758335843,
+      "operator_upper": 7.4697347956130375,
+      "contribution": 0.005890809079944914
+    },
+    {
+      "n": 3,
+      "r": 3,
+      "contractions": 1,
+      "output_rank": 3,
+      "momentum_hist_factor": 55.15249163427301,
+      "operator_upper": 22.279417063928246,
+      "contribution": 0.017570073895146508
+    },
+    {
+      "n": 3,
+      "r": 3,
+      "contractions": 2,
+      "output_rank": 1,
+      "momentum_hist_factor": 232.8454118183899,
+      "operator_upper": 18.68871632102068,
+      "contribution": 0.014738362580294012
+    },
+    {
+      "n": 5,
+      "r": 1,
+      "contractions": 0,
+      "output_rank": 5,
+      "momentum_hist_factor": 1.0,
+      "operator_upper": 5.358690490486042,
+      "contribution": 0.010088219958784318
+    },
+    {
+      "n": 5,
+      "r": 1,
+      "contractions": 1,
+      "output_rank": 3,
+      "momentum_hist_factor": 123.0,
+      "operator_upper": 53.156481027679334,
+      "contribution": 0.10007188767372445
+    },
+    {
+      "n": 5,
+      "r": 3,
+      "contractions": 0,
+      "output_rank": 7,
+      "momentum_hist_factor": 11.15938758335843,
+      "operator_upper": 18.04112351955815,
+      "contribution": 0.03396404824873395
+    },
+    {
+      "n": 5,
+      "r": 3,
+      "contractions": 1,
+      "output_rank": 5,
+      "momentum_hist_factor": 55.15249163427301,
+      "operator_upper": 74.26472354642749,
+      "contribution": 0.1398100650979594
+    },
+    {
+      "n": 5,
+      "r": 3,
+      "contractions": 2,
+      "output_rank": 3,
+      "momentum_hist_factor": 232.8454118183899,
+      "operator_upper": 102.36231499837987,
+      "contribution": 0.19270632461931195
+    },
+    {
+      "n": 5,
+      "r": 3,
+      "contractions": 3,
+      "output_rank": 1,
+      "momentum_hist_factor": 1208.2811035892137,
+      "operator_upper": 63.46340424709907,
+      "contribution": 0.11947560369733393
+    },
+    {
+      "n": 7,
+      "r": 1,
+      "contractions": 0,
+      "output_rank": 7,
+      "momentum_hist_factor": 1.0,
+      "operator_upper": 7.502166686680459,
+      "contribution": 0.028839314488646774
+    },
+    {
+      "n": 7,
+      "r": 1,
+      "contractions": 1,
+      "output_rank": 5,
+      "momentum_hist_factor": 123.0,
+      "operator_upper": 77.03105930737722,
+      "contribution": 0.29611751345157417
+    },
+    {
+      "n": 7,
+      "r": 3,
+      "contractions": 0,
+      "output_rank": 9,
+      "momentum_hist_factor": 11.15938758335843,
+      "operator_upper": 33.06992566016933,
+      "contribution": 0.12712513945111906
+    },
+    {
+      "n": 7,
+      "r": 3,
+      "contractions": 1,
+      "output_rank": 7,
+      "momentum_hist_factor": 55.15249163427301,
+      "operator_upper": 155.95591944749768,
+      "contribution": 0.5995150461396325
+    },
+    {
+      "n": 7,
+      "r": 3,
+      "contractions": 2,
+      "output_rank": 5,
+      "momentum_hist_factor": 232.8454118183899,
+      "operator_upper": 247.2284785422733,
+      "contribution": 0.9503787560317594
+    },
+    {
+      "n": 7,
+      "r": 3,
+      "contractions": 3,
+      "output_rank": 3,
+      "momentum_hist_factor": 1208.2811035892137,
+      "operator_upper": 167.90838499138442,
+      "contribution": 0.6454618941811262
+    }
+  ],
+  "output_rank_upper": {
+    "1": 0.15775938183545962,
+    "3": 0.959089721217987,
+    "5": 1.402285363620022,
+    "7": 0.6623184088770132,
+    "9": 0.12712513945111906
+  },
+  "gaussian_Cgrad_upper_candidate": 1.8346585057562852,
+  "physical_comparison_candidate": 3.2389980135686716
+}
