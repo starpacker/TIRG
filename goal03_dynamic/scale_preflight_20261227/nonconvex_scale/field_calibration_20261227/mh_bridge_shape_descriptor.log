@@ -1,0 +1,6 @@
+wave (1, 2, 0) expected Hessian 0.07019999999999998 fit [ 7.02000000e-02 -9.90558068e-14  7.02000000e-02] max residual 8.604228440844963e-15
+wave (2, 1, 0) expected Hessian 0.07019999999999998 fit [7.02000000e-02 6.18831125e-14 7.02000000e-02] max residual 5.523359547510154e-15
+accepted symmetric edge exact Fourier Gram reconstruction: PASS 81 points, terms 87 87
+hidden uniform-mode change 0.001 shape osc upper 4.4430075242104185e-06 grid 2.440548091177299e-06 sign certainty (0, 0) gate radii 0.026804222130287797 0.026804463333501494 truncated KL upper 2.467539482523799e-12
+hidden uniform-mode change 0.01 shape osc upper 4.5789115936152116e-05 grid 2.510037910701283e-05 sign certainty (0, 0) gate radii 0.026804222130287797 0.026806687509644322 truncated KL upper 2.6208039227679744e-10
+hidden uniform-mode change 0.05 shape osc upper 0.00025914533914583296 grid 0.0001409428189794778 sign certainty (0, 0) gate radii 0.026804222130287797 0.02681773478679793 truncated KL upper 8.394538350126098e-09

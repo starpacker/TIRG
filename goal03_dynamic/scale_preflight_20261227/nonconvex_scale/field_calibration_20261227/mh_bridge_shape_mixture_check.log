@@ -1,0 +1,8 @@
+wave (1, 2, 0) expected Hessian 0.07019999999999998 fit [ 7.02000000e-02 -9.90558068e-14  7.02000000e-02] max residual 8.604228440844963e-15
+wave (2, 1, 0) expected Hessian 0.07019999999999998 fit [7.02000000e-02 6.18831125e-14 7.02000000e-02] max residual 5.523359547510154e-15
+common_zero 0.01 shape_KL_bound 1.825757211916017e-10 single_pair_KL 6.439175104922046e-13 mix_KL 2.3179325439283475e-13 mixture_transport_upper 1.0954543271496101e-10 hidden_diff_degree 4 support 27
+common_zero 0.05 shape_KL_bound 5.886853528845766e-09 single_pair_KL 2.058605326860937e-11 mix_KL 7.411002557314877e-12 mixture_transport_upper 3.5321121173074597e-09 hidden_diff_degree 4 support 27
+common_zero 0.1 shape_KL_bound 3.19267745084059e-08 single_pair_KL 1.0898517459296196e-10 mix_KL 3.9234723019720033e-11 mixture_transport_upper 1.915606470504354e-08 hidden_diff_degree 4 support 27
+low_leg_shift 0.01 shape_KL_bound 2.633337271537031e-11 single_pair_KL 5.6938919462389014e-12 mix_KL 2.0497569478381366e-12 mixture_transport_upper 1.5800023629222185e-11 hidden_diff_degree 4 support 27
+low_leg_shift 0.05 shape_KL_bound 1.190621664404674e-09 single_pair_KL 6.687393278932802e-11 mix_KL 2.4074613074272542e-11 mixture_transport_upper 7.143729986428044e-10 hidden_diff_degree 4 support 27
+low_leg_shift 0.1 shape_KL_bound 3.542851996910869e-08 single_pair_KL 2.072671864719014e-09 mix_KL 7.461610244926994e-10 mixture_transport_upper 2.125711198146521e-08 hidden_diff_degree 4 support 27
