@@ -1,0 +1,69 @@
+{
+  "scope": "three original interior frame pairs, norm and TV inherited; latent conditional affine-removal error, NOT full forward/reverse KL",
+  "H_cap_residual_second_moment_upper": 1.1008918078077848e-06,
+  "rows": [
+    {
+      "clip_nat": 0.005,
+      "true_nonaffine_tail_upper": 0.13210702335849717,
+      "affine_reference_nonaffine_tail_upper": 0.13613028118686657,
+      "joint_KL_to_affine_reference_upper": 1.6679341748555465e-06,
+      "selected_p": 2
+    },
+    {
+      "clip_nat": 0.01,
+      "true_nonaffine_tail_upper": 0.010987493281532233,
+      "affine_reference_nonaffine_tail_upper": 0.011666921921252526,
+      "joint_KL_to_affine_reference_upper": 1.6846979290180462e-06,
+      "selected_p": 4
+    },
+    {
+      "clip_nat": 0.015,
+      "true_nonaffine_tail_upper": 0.0015242783392403275,
+      "affine_reference_nonaffine_tail_upper": 0.001667826160005653,
+      "joint_KL_to_affine_reference_upper": 1.7016306654026622e-06,
+      "selected_p": 6
+    },
+    {
+      "clip_nat": 0.02,
+      "true_nonaffine_tail_upper": 0.0002712940748800829,
+      "affine_reference_nonaffine_tail_upper": 0.0003058832152794329,
+      "joint_KL_to_affine_reference_upper": 1.718734092358892e-06,
+      "selected_p": 6
+    },
+    {
+      "clip_nat": 0.025,
+      "true_nonaffine_tail_upper": 5.061035481359263e-05,
+      "affine_reference_nonaffine_tail_upper": 5.880084325906011e-05,
+      "joint_KL_to_affine_reference_upper": 1.7360099355565615e-06,
+      "selected_p": 8
+    },
+    {
+      "clip_nat": 0.03,
+      "true_nonaffine_tail_upper": 1.1775279103064363e-05,
+      "affine_reference_nonaffine_tail_upper": 1.4097568597794071e-05,
+      "joint_KL_to_affine_reference_upper": 1.753459938161921e-06,
+      "selected_p": 8
+    },
+    {
+      "clip_nat": 0.04,
+      "true_nonaffine_tail_upper": 7.201254065314201e-07,
+      "affine_reference_nonaffine_tail_upper": 9.15458811177924e-07,
+      "joint_KL_to_affine_reference_upper": 1.7888894828119839e-06,
+      "selected_p": 10
+    },
+    {
+      "clip_nat": 0.05,
+      "true_nonaffine_tail_upper": 6.198757696248376e-08,
+      "affine_reference_nonaffine_tail_upper": 8.367447672310404e-08,
+      "joint_KL_to_affine_reference_upper": 1.825037028372869e-06,
+      "selected_p": 12
+    },
+    {
+      "clip_nat": 0.1,
+      "true_nonaffine_tail_upper": 6.422988785523115e-09,
+      "affine_reference_nonaffine_tail_upper": 1.170344862079907e-08,
+      "joint_KL_to_affine_reference_upper": 2.0170660854599442e-06,
+      "selected_p": 18
+    }
+  ]
+}

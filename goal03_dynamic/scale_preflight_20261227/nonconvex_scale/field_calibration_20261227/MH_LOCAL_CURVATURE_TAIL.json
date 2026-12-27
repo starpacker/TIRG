@@ -1,0 +1,53 @@
+{
+  "scope": "three interior accepted frame blocks, original fixed drive path tail conditional on old TV event; no full covariance or KL endpoint claim",
+  "rows": [
+    {
+      "threshold_white_hessian": 5e-05,
+      "tail_all_three_original_upper": 0.2446126754100926,
+      "selected_p": 6,
+      "cap_Lp_upper": 3.292529081559638e-05
+    },
+    {
+      "threshold_white_hessian": 7.5e-05,
+      "tail_all_three_original_upper": 0.006985470592286275,
+      "selected_p": 12,
+      "cap_Lp_upper": 4.525335313428718e-05
+    },
+    {
+      "threshold_white_hessian": 0.0001,
+      "tail_all_three_original_upper": 5.3143147584015215e-05,
+      "selected_p": 22,
+      "cap_Lp_upper": 6.08152411970438e-05
+    },
+    {
+      "threshold_white_hessian": 0.000125,
+      "tail_all_three_original_upper": 1.2496931150149128e-07,
+      "selected_p": 34,
+      "cap_Lp_upper": 7.571257460931795e-05
+    },
+    {
+      "threshold_white_hessian": 0.00015,
+      "tail_all_three_original_upper": 6.502529719791911e-09,
+      "selected_p": 48,
+      "cap_Lp_upper": 9.034572748277482e-05
+    },
+    {
+      "threshold_white_hessian": 0.0002,
+      "tail_all_three_original_upper": 6.421563003442518e-09,
+      "selected_p": 64,
+      "cap_Lp_upper": 0.00010488506845683175
+    },
+    {
+      "threshold_white_hessian": 0.00025,
+      "tail_all_three_original_upper": 6.421563000000003e-09,
+      "selected_p": 64,
+      "cap_Lp_upper": 0.00010488506845683175
+    },
+    {
+      "threshold_white_hessian": 0.0005,
+      "tail_all_three_original_upper": 6.421563000000001e-09,
+      "selected_p": 30,
+      "cap_Lp_upper": 7.105539187960386e-05
+    }
+  ]
+}
