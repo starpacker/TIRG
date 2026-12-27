@@ -1,0 +1,1 @@
+{"scope":"field numerical kernel single/batch determinism and true uniform drift source audit","R":3,"r":1.8,"H":-1.85,"h":0.004,"seed":202612270720,"single_batch_equal":true,"max_solver_residual":2.431534142844773e-10,"monotonicity_lower":500.00563691105066,"zero_state_uniform_D":-1.85}
