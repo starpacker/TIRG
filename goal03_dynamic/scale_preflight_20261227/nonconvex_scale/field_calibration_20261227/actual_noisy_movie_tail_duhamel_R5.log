@@ -1,0 +1,35 @@
+5 0 B [{'point': np.float64(-8.08131377437409e-05), 'SE': np.float64(1.7860707191288184e-05), 'current_error': np.float64(0.00015562907091445867), 'tail_propagation': 0.00017045583180962478, 'plain_duhamel': 0.00030204723279660453, 'prior': np.float64(0.0005765806181940261), 'nominal': np.False_, 'minus2SE': np.False_, 'prices': [(4.38497513319931e-05, 0.0001379627925815161, 5.723450535489306e-05), (4.3588106166265195e-05, 7.664658271683019e-05, 2.5783468956473406e-05)]}, {'point': np.float64(-6.666067170340644e-05), 'SE': np.float64(5.444042696010248e-06), 'current_error': np.float64(0.000120549294838736), 'tail_propagation': 0.0001575037223713998, 'plain_duhamel': 0.00028467155006780105, 'prior': np.float64(0.0005479816407518167), 'nominal': np.False_, 'minus2SE': np.False_, 'prices': [(3.6272918795320893e-05, 0.00011411390014633492, 4.73317484047415e-05), (4.0003638141997255e-05, 9.428109298414798e-05, 3.389541702934016e-05)]}, {'point': np.float64(0.0001421539067155579), 'SE': np.float64(9.07965351893448e-06), 'current_error': np.float64(0.00014211552758278684), 'tail_propagation': 0.00020060441298581146, 'plain_duhamel': 0.0003639003385506041, 'prior': np.float64(0.0007174501868637), 'nominal': np.False_, 'minus2SE': np.False_, 'prices': [(4.520538243176858e-05, 0.0001421752548501761, 5.893588261865184e-05), (4.846466213566458e-05, 0.00012805503913299485, 4.799848579972646e-05)]}]
+5 1 B [{'point': np.float64(-3.753488605900245e-05), 'SE': np.float64(5.6697244289381146e-05), 'current_error': np.float64(0.00034952100307247233), 'tail_propagation': 0.0001827900816163363, 'plain_duhamel': 0.0003301948391751195, 'prior': np.float64(0.0006303425209067044), 'nominal': np.False_, 'minus2SE': np.False_, 'prices': [(4.3684039079714735e-05, 0.00014742508302584696, 6.329761389097325e-05), (4.688787716930013e-05, 9.21978399002577e-05, 2.8920551476348177e-05)]}, {'point': np.float64(-8.556877726052111e-05), 'SE': np.float64(6.149074738077981e-06), 'current_error': np.float64(0.00016754274523996603), 'tail_propagation': 0.00020585811574708548, 'plain_duhamel': 0.00037097618749813526, 'prior': np.float64(0.0007142082264457873), 'nominal': np.False_, 'minus2SE': np.False_, 'prices': [(4.771081055307487e-05, 0.00016099968029734083, 6.911553599280437e-05), (4.8855207214262424e-05, 0.00011341048943345714, 4.01765619869438e-05)]}, {'point': np.float64(0.00014570100343278507), 'SE': np.float64(2.4626620428437353e-05), 'current_error': np.float64(0.00036007189329267535), 'tail_propagation': 0.00020858005091002385, 'plain_duhamel': 0.00039170101274340697, 'prior': np.float64(0.0007736102801654016), 'nominal': np.False_, 'minus2SE': np.False_, 'prices': [(4.423901801910896e-05, 0.0001492437422021872, 6.404059407223185e-05), (4.4180411940733804e-05, 0.00015403784058137698, 5.612002687794921e-05)]}]
+Traceback (most recent call last):
+  File "/workspace/scratch/4872c398e3bc/tirg_static_drift_draft/nonconvex_scale/field_calibration_20261227/actual_noisy_movie_tail_duhamel.py", line 63, in <module>
+    if __name__=='__main__':main(int(sys.argv[1]))
+                            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4872c398e3bc/tirg_static_drift_draft/nonconvex_scale/field_calibration_20261227/actual_noisy_movie_tail_duhamel.py", line 62, in main
+    (HERE/f'R{R}_actual_noisy_movie_tail_duhamel.json').write_text(json.dumps(dict(R=R,H=H0,t=T,scope='actual noisy bounded witness exact forward error tail split; static plug-in nominal only',roots=out),indent=2)+'\n')
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable
