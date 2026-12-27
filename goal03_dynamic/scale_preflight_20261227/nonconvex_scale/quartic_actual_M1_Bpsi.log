@@ -1,0 +1,4 @@
+{'scope': 'auxiliary first passive conditional and stationary resolvent, not physical M', 'n_groups': 89, 'even_orbits': 5559, 'even_nnz': 562373, 'constant_max': 1.8634724839594607e-20, 'constant_norm': 4.39994363958599e-20, 'elapsed': 2.13055419921875}
+Bpsi 0 5559 rows 8199 elapsed 3.215024471282959
+Bpsi 2560 5559 rows 37287 elapsed 18.125848293304443
+Bpsi 5120 5559 rows 35230 elapsed 34.00414443016052

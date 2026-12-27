@@ -1,0 +1,9 @@
+{
+  "scope": "auxiliary first passive conditional and stationary resolvent, not physical M",
+  "n_groups": 89,
+  "even_orbits": 5559,
+  "even_nnz": 562373,
+  "constant_max": 1.8634724839594607e-20,
+  "constant_norm": 4.39994363958599e-20,
+  "elapsed": 2.13055419921875
+}

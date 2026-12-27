@@ -1,0 +1,87 @@
+{
+  "scope": "independent finite grid covariance and two-dimensional polynomial numerical check, strict constants separately audited",
+  "rows": [
+    {
+      "m": 1.5,
+      "T": 0.004,
+      "degree": 6,
+      "relative_max": 1.0048775848171394,
+      "relative_cov_HS": 0.028022927167841057,
+      "certified_rho": 1.0071451184762734,
+      "certified_HS": 0.02829341011059049,
+      "fine_grid_cov_max_difference": 2.5336788223029316e-10
+    },
+    {
+      "m": 1.5,
+      "T": 0.004,
+      "degree": 8,
+      "relative_max": 1.0047235508737264,
+      "relative_cov_HS": 0.0279122058386414,
+      "certified_rho": 1.007145697709858,
+      "certified_HS": 0.028183206160618108,
+      "fine_grid_cov_max_difference": 2.515725405771718e-10
+    },
+    {
+      "m": 1.5,
+      "T": 0.004,
+      "degree": 12,
+      "relative_max": 1.0045833600516965,
+      "relative_cov_HS": 0.027773701590985675,
+      "certified_rho": 1.0071226769467134,
+      "certified_HS": 0.02804357004334131,
+      "fine_grid_cov_max_difference": 2.4790625108295217e-10
+    },
+    {
+      "m": 1.75,
+      "T": 0.004,
+      "degree": 8,
+      "relative_max": 1.004748619531813,
+      "relative_cov_HS": 0.03631935813763402,
+      "certified_rho": 1.006501896088695,
+      "certified_HS": 0.03656357223528031,
+      "fine_grid_cov_max_difference": 1.8052692674075388e-10
+    },
+    {
+      "m": 1.5,
+      "T": 0.016,
+      "degree": 6,
+      "relative_max": 1.0555099826063716,
+      "relative_cov_HS": 0.15805728562981367,
+      "certified_rho": 1.0621454148461127,
+      "certified_HS": 0.16667536209962355,
+      "fine_grid_cov_max_difference": 1.4546266191572954e-08
+    },
+    {
+      "m": 1.5,
+      "T": 0.016,
+      "degree": 8,
+      "relative_max": 1.0489674343396882,
+      "relative_cov_HS": 0.1540162459314376,
+      "certified_rho": 1.0577908006258114,
+      "certified_HS": 0.162163019450644,
+      "fine_grid_cov_max_difference": 1.392895254692661e-08
+    },
+    {
+      "m": 1.5,
+      "T": 0.016,
+      "degree": 12,
+      "relative_max": 1.0430088569161906,
+      "relative_cov_HS": 0.1493474153448549,
+      "certified_rho": 1.0542138814674273,
+      "certified_HS": 0.15704697243300605,
+      "fine_grid_cov_max_difference": 1.2999933018953413e-08
+    },
+    {
+      "m": 1.75,
+      "T": 0.016,
+      "degree": 8,
+      "relative_max": 1.0517870329790593,
+      "relative_cov_HS": 0.1789357342568047,
+      "certified_rho": 1.057014563972937,
+      "certified_HS": 0.1874326898051993,
+      "fine_grid_cov_max_difference": 1.004182426100897e-08
+    }
+  ],
+  "polynomial_max_ratio": 1.1123752447708168,
+  "polynomial_bound": 1.7897708330078095
+}

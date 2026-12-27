@@ -1,0 +1,15 @@
+{'scope': 'Gaussian-reference actual-camera sensitivity operator, spatial orbit projection; float metric, no true population cert', 'n': 427, 'orbit_words': 245, 'raw_term_counts': 57988, 'gaussian_operator_norm': 4.514495360308334, 'gaussian_HS_norm': 6.011501842168824, 'epsilon_fee_reference': 2.293363643036634, 'elapsed': 1.438131332397461}
+metric rank 1 rows 1 1 elapsed 9.272953510284424
+metric rank 3 rows 54 54 elapsed 9.32459282875061
+metric rank 5 rows 4096 10502 elapsed 10.357546329498291
+metric rank 7 rows 4096 379611 elapsed 12.300752639770508
+metric rank 7 rows 45056 379611 elapsed 15.727506637573242
+metric rank 7 rows 86016 379611 elapsed 19.129307746887207
+metric rank 7 rows 126976 379611 elapsed 22.57013964653015
+metric rank 7 rows 167936 379611 elapsed 26.459823608398438
+metric rank 7 rows 208896 379611 elapsed 30.22239851951599
+metric rank 7 rows 249856 379611 elapsed 34.07057166099548
+metric rank 7 rows 290816 379611 elapsed 37.50585174560547
+metric rank 7 rows 331776 379611 elapsed 40.95675301551819
+metric rank 7 rows 372736 379611 elapsed 45.14009237289429
+{'scope': 'auxiliary exact-in-algebra first-passive active mixed conditional and stationary resolvent; neither physical operator nor remainder', 'groups': 89, 'Bpsi_chunks': 22, 'ranks': [{'rank': 1, 'orbits': 1, 'M0': {'HS': 0.0, 'op': 0.0}, 'M1': {'HS': 0.05104923873714209, 'op': 0.05104923873714208}, 'combined': {'HS': 0.05104923873714209, 'op': 0.05104923873714208}}, {'rank': 3, 'orbits': 54, 'M0': {'HS': 2.5292244377970756, 'op': 1.9402775485288088}, 'M1': {'HS': 0.14612691061743696, 'op': 0.1237911609560809}, 'combined': {'HS': 2.5005776155518356, 'op': 1.927297069094671}}, {'rank': 5, 'orbits': 10502, 'M0': {'HS': 5.453547298928399, 'op': 4.147979114183573}, 'M1': {'HS': 0.228406884639213, 'op': 0.18896437895146306}, 'combined': {'HS': 5.387907320787656, 'op': 4.101481230495233}}, {'rank': 7, 'orbits': 379611, 'M0': {'HS': 0.0, 'op': 0.0}, 'M1': {'HS': 0.12290002449791022, 'op': 0.09168178371210939}, 'combined': {'HS': 0.12290002449791022, 'op': 0.09168178371210939}}], 'M0': {'HS': 6.011501842168824, 'op': 4.514495360308334}, 'M1': {'HS': 0.30204837320273026, 'op': 0.24141701969354495}, 'M0_plus_M1': {'HS': 5.941392441978005, 'op': 4.4642508525962}, 'cross_HS_inner': -0.46462173428011216, 'elapsed': 45.86580848693848}
