@@ -1,0 +1,205 @@
+{
+  "scope": "existing time-symmetric raw static lags; no continuum derivative or arrow test claimed",
+  "rows": [
+    {
+      "R": 3,
+      "rows": [
+        {
+          "shell": 9,
+          "curvature_discrete_over_var": [
+            0.0022256491335647345,
+            0.0002068514353932728
+          ],
+          "curvature_eff_second_difference": [
+            139.10307084779592,
+            12.928214712079551
+          ],
+          "skew_lower_discrete_proxy": [
+            1.4176273352368987e-05,
+            0.00018596978125606182
+          ]
+        },
+        {
+          "shell": 18,
+          "curvature_discrete_over_var": [
+            0.006357805481491452,
+            0.00014357033202006447
+          ],
+          "curvature_eff_second_difference": [
+            397.36284259321576,
+            8.97314575125403
+          ],
+          "skew_lower_discrete_proxy": [
+            0.00023438353115737422,
+            0.00014040099818818822
+          ]
+        },
+        {
+          "shell": 45,
+          "curvature_discrete_over_var": [
+            0.03093357716016999,
+            0.0004086603885182035
+          ],
+          "curvature_eff_second_difference": [
+            1933.3485725106245,
+            25.541274282387725
+          ],
+          "skew_lower_discrete_proxy": [
+            -0.00014950235610604968,
+            0.00031647748172091377
+          ]
+        }
+      ]
+    },
+    {
+      "R": 4,
+      "rows": [
+        {
+          "shell": 9,
+          "curvature_discrete_over_var": [
+            0.002317559711030971,
+            0.00012390154198994673
+          ],
+          "curvature_eff_second_difference": [
+            144.8474819394357,
+            7.743846374371671
+          ],
+          "skew_lower_discrete_proxy": [
+            -2.493070686289433e-05,
+            0.00011575889777832863
+          ]
+        },
+        {
+          "shell": 18,
+          "curvature_discrete_over_var": [
+            0.00679825834574565,
+            0.00020313763557130526
+          ],
+          "curvature_eff_second_difference": [
+            424.8911466091031,
+            12.696102223206578
+          ],
+          "skew_lower_discrete_proxy": [
+            -0.0004284067270434498,
+            0.000175630080159943
+          ]
+        },
+        {
+          "shell": 45,
+          "curvature_discrete_over_var": [
+            0.030266283319182005,
+            0.0002895900249447047
+          ],
+          "curvature_eff_second_difference": [
+            1891.6427074488756,
+            18.09937655904405
+          ],
+          "skew_lower_discrete_proxy": [
+            0.00017625744086091145,
+            0.0002706824432132946
+          ]
+        }
+      ]
+    },
+    {
+      "R": 5,
+      "rows": [
+        {
+          "shell": 9,
+          "curvature_discrete_over_var": [
+            0.0022342580360010357,
+            0.00015507952493317117
+          ],
+          "curvature_eff_second_difference": [
+            139.64112725006476,
+            9.6924703083232
+          ],
+          "skew_lower_discrete_proxy": [
+            -9.791581041540171e-05,
+            0.00015838668769288153
+          ]
+        },
+        {
+          "shell": 18,
+          "curvature_discrete_over_var": [
+            0.006539531491034062,
+            0.00015277874735978978
+          ],
+          "curvature_eff_second_difference": [
+            408.7207181896289,
+            9.548671709986863
+          ],
+          "skew_lower_discrete_proxy": [
+            7.304620766563857e-05,
+            0.00012823717724608205
+          ]
+        },
+        {
+          "shell": 45,
+          "curvature_discrete_over_var": [
+            0.030337889247420726,
+            0.00035639251568643835
+          ],
+          "curvature_eff_second_difference": [
+            1896.1180779637955,
+            22.274532230402407
+          ],
+          "skew_lower_discrete_proxy": [
+            0.00011686146746661853,
+            0.0002835291865078644
+          ]
+        }
+      ]
+    },
+    {
+      "R": 6,
+      "rows": [
+        {
+          "shell": 9,
+          "curvature_discrete_over_var": [
+            0.001990837084555171,
+            0.00016580637668873937
+          ],
+          "curvature_eff_second_difference": [
+            124.4273177846982,
+            10.36289854304621
+          ],
+          "skew_lower_discrete_proxy": [
+            0.00020706411840737973,
+            0.0001506359120252507
+          ]
+        },
+        {
+          "shell": 18,
+          "curvature_discrete_over_var": [
+            0.006184638337916321,
+            0.00019583503946208578
+          ],
+          "curvature_eff_second_difference": [
+            386.53989611977,
+            12.239689966380363
+          ],
+          "skew_lower_discrete_proxy": [
+            0.0003686164495962337,
+            0.00020926241154667943
+          ]
+        },
+        {
+          "shell": 45,
+          "curvature_discrete_over_var": [
+            0.03105402106072031,
+            0.00032503111487944085
+          ],
+          "curvature_eff_second_difference": [
+            1940.8763162950193,
+            20.31444467996505
+          ],
+          "skew_lower_discrete_proxy": [
+            -0.00034639597493782014,
+            0.0002082655430494704
+          ]
+        }
+      ]
+    }
+  ]
+}
