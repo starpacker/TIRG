@@ -1,0 +1,35 @@
+{
+  "scope": "synthetic exact Gaussian quadrature/algebra fixture only",
+  "score_defect_identity_error": 2.7755575615628914e-17,
+  "current_identity_error": 0.0,
+  "true": 0.36190000000000017,
+  "trial": 0.37800000000000017,
+  "bound": 0.9372517886710064,
+  "conditional_tilt": [
+    {
+      "delta": -2.0,
+      "exact_correction": 4.0,
+      "conditional_upper": 4.000000000000002
+    },
+    {
+      "delta": -0.5,
+      "exact_correction": 0.25,
+      "conditional_upper": 0.2500000000000001
+    },
+    {
+      "delta": 0.0,
+      "exact_correction": 0.0,
+      "conditional_upper": 0.0
+    },
+    {
+      "delta": 0.5,
+      "exact_correction": 0.24999999999999822,
+      "conditional_upper": 0.2500000000000001
+    },
+    {
+      "delta": 2.0,
+      "exact_correction": 4.0,
+      "conditional_upper": 4.000000000000001
+    }
+  ]
+}
