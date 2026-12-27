@@ -1,0 +1,50 @@
+{
+  "scope": "old protected MH tail table, alternative upper conditional on new JS gain certificate, not actual endpoint improvement",
+  "source_sha256": "f9a46a4c0e69cbb96d2444979af1bd48eb7701808c477178f12a655434500d64",
+  "B_mixed_KL_upper": 0.00190139735843703,
+  "old_B_fixed_upper": 0.005035904106687,
+  "rows": [
+    {
+      "c": 2.05,
+      "tail_upper": 0.0032967211713434,
+      "curvature_upper": 9.896636009894577,
+      "conditional_JS_threshold_to_improve": -1.6390864828336552e-05
+    },
+    {
+      "c": 2.5,
+      "tail_upper": 0.0011253945714933,
+      "curvature_upper": 14.264578959327372,
+      "conditional_JS_threshold_to_improve": 0.00014084623054667482
+    },
+    {
+      "c": 3.0,
+      "tail_upper": 0.0004828817009461,
+      "curvature_upper": 22.13532399155553,
+      "conditional_JS_threshold_to_improve": 0.00011979156249601073
+    },
+    {
+      "c": 3.5,
+      "tail_upper": 0.0002894913429733,
+      "curvature_upper": 35.14564934211463,
+      "conditional_JS_threshold_to_improve": 8.094929126455264e-05
+    },
+    {
+      "c": 4.0,
+      "tail_upper": 0.0002070991725587,
+      "curvature_upper": 56.61646567203297,
+      "conditional_JS_threshold_to_improve": 5.170593997599768e-05
+    },
+    {
+      "c": 4.5,
+      "tail_upper": 0.0001594212728588,
+      "curvature_upper": 92.02824029706005,
+      "conditional_JS_threshold_to_improve": 3.2327962218856124e-05
+    },
+    {
+      "c": 5.2,
+      "tail_upper": 0.0001142368179404,
+      "curvature_upper": 183.27775843957195,
+      "conditional_JS_threshold_to_improve": 1.647919505358516e-05
+    }
+  ]
+}
