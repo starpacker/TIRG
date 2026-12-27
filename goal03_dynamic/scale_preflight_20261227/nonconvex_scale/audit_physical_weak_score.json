@@ -1,0 +1,54 @@
+{
+  "scope": "floating finite-difference physical R3 derivative audit and new common held rejection sample; no certificate",
+  "seed": 202612270609,
+  "held": 1024,
+  "proposals": 5504,
+  "common_held": [
+    {
+      "source": "physical_weak_score_galerkin.json",
+      "d": {
+        "mean": -0.3457292824310372,
+        "L2": 589.6220374989471,
+        "L4": 804.5278894878709
+      },
+      "r1": {
+        "mean": -5.68000018486769,
+        "L2": 131.61490155178623,
+        "L4": 185.57352581606293
+      },
+      "r2_trial": {
+        "mean": -248.86460408410704,
+        "L2": 848.5353257925007,
+        "L4": 3447.830214881664
+      }
+    },
+    {
+      "source": "physical_weak_score_galerkin_v2.json",
+      "d": {
+        "mean": -0.3457292824310372,
+        "L2": 589.6220374989471,
+        "L4": 804.5278894878709
+      },
+      "r1": {
+        "mean": -0.26702736150944584,
+        "L2": 9.985369356503789,
+        "L4": 17.57303316135858
+      },
+      "r2_trial": {
+        "mean": 9.580027884522838,
+        "L2": 199.6754271796565,
+        "L4": 302.6067872263815
+      }
+    }
+  ],
+  "derivatives": [
+    {
+      "max_relative_directional_error": 1.959572090972226e-06,
+      "max_relative_laplacian_error": 0.003106833901256323
+    },
+    {
+      "max_relative_directional_error": 3.30159562443635e-06,
+      "max_relative_laplacian_error": 0.0028958311304450035
+    }
+  ]
+}
