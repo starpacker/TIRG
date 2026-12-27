@@ -1,0 +1,17 @@
+{
+  "scope": "two independent small exact-in-algebra unit tests, numerical comparison",
+  "rows": [
+    {
+      "name": "no_past",
+      "analytic": 0.12924495910447384,
+      "compact": 0.12924495910447412,
+      "absolute_error": 2.7755575615628914e-16
+    },
+    {
+      "name": "one_past",
+      "analytic": 0.2858065864969069,
+      "compact": 0.285806586496907,
+      "absolute_error": 1.1102230246251565e-16
+    }
+  ]
+}
