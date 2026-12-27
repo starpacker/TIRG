@@ -1,0 +1,142 @@
+[
+  {
+    "camera": "A",
+    "representatives": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "primitive_relation": [
+      -1,
+      -2,
+      -1
+    ],
+    "min_nonneutral_degree": 4,
+    "first_two_det": -1,
+    "sign_shift_mod_2pi": "zero",
+    "degree_1_to_8": [
+      {
+        "degree": 1,
+        "n_distinct_net_charges": 0,
+        "nonneutral": 0
+      },
+      {
+        "degree": 2,
+        "n_distinct_net_charges": 1,
+        "nonneutral": 0
+      },
+      {
+        "degree": 3,
+        "n_distinct_net_charges": 0,
+        "nonneutral": 0
+      },
+      {
+        "degree": 4,
+        "n_distinct_net_charges": 3,
+        "nonneutral": 2
+      },
+      {
+        "degree": 5,
+        "n_distinct_net_charges": 0,
+        "nonneutral": 0
+      },
+      {
+        "degree": 6,
+        "n_distinct_net_charges": 3,
+        "nonneutral": 2
+      },
+      {
+        "degree": 7,
+        "n_distinct_net_charges": 0,
+        "nonneutral": 0
+      },
+      {
+        "degree": 8,
+        "n_distinct_net_charges": 5,
+        "nonneutral": 4
+      }
+    ]
+  },
+  {
+    "camera": "B",
+    "representatives": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "primitive_relation": [
+      1,
+      -1,
+      -1
+    ],
+    "min_nonneutral_degree": 3,
+    "first_two_det": -1,
+    "sign_shift_mod_2pi": "pi",
+    "degree_1_to_8": [
+      {
+        "degree": 1,
+        "n_distinct_net_charges": 0,
+        "nonneutral": 0
+      },
+      {
+        "degree": 2,
+        "n_distinct_net_charges": 1,
+        "nonneutral": 0
+      },
+      {
+        "degree": 3,
+        "n_distinct_net_charges": 2,
+        "nonneutral": 2
+      },
+      {
+        "degree": 4,
+        "n_distinct_net_charges": 1,
+        "nonneutral": 0
+      },
+      {
+        "degree": 5,
+        "n_distinct_net_charges": 2,
+        "nonneutral": 2
+      },
+      {
+        "degree": 6,
+        "n_distinct_net_charges": 3,
+        "nonneutral": 2
+      },
+      {
+        "degree": 7,
+        "n_distinct_net_charges": 2,
+        "nonneutral": 2
+      },
+      {
+        "degree": 8,
+        "n_distinct_net_charges": 3,
+        "nonneutral": 2
+      }
+    ]
+  }
+]
