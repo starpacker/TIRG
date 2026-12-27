@@ -1,0 +1,3 @@
+# Actual active score-product: six of eight strict cells
+Both orbit histograms for [.004,.006] are complete; strict score-product contribution <=8.900698983e-6. Six-score-cell sum <=4.912988603e-5. The complete R1 contribution <=4.108975092e-5 is separate. Combined current partial upper subtotal ×.431 is about3.8885e-5; it is NOT a complete active fee or a proof of the sign. Two score cells remain, as do weighted stationary and continuum/statistical errors. No new physical acquisition, no changed witness or gate.
+Raw score histograms block0 Library libfile_fde3_f-19292db25cb4819187d6f48e427d6dbb_47b7e4df25f48191bc71c39899f313f8 and block1 libfile_fde3_f-e38164c566e08191a2dd419a3fbd2040_47b7e4df25f48191bc71c39899f313f8; SHA256 in manifest.
