@@ -1,0 +1,195 @@
+{
+  "scope": "conditional continuous weak density differentiability; rigorous analytical passive-start horizon bounds for any bounded five-frame witness, not step/statistic error, no acquisition",
+  "r": "2621940552358573/2000000000000000",
+  "n_modes": 123,
+  "n_ordered_pairs": 7009,
+  "gaussian_b_mean": 117.9005915896563,
+  "gaussian_b_variance_trace": 4775.804859809553,
+  "gibbs_density_ratio_upper": 6.628080258779866,
+  "rows": [
+    {
+      "c": "0",
+      "gaussian_norm2": 18676.354357000484,
+      "v2_upper": 351.83572248936326,
+      "v4_upper": 657.8308659930942,
+      "h2_upper": 307.28652030608475,
+      "h4_upper": 1189.4515468322206,
+      "k2_upper": 683383.6436738169,
+      "rows": [
+        {
+          "T": 6.0,
+          "first_upper": 0.11788554842133418,
+          "second_upper": 4930.130181880173,
+          "first_rounded_upper_rational": "14735693552666772491671/125000000000000000000000",
+          "second_rounded_upper_rational": "986026036376034579536232339/200000000000000000000000"
+        },
+        {
+          "T": 12.0,
+          "first_upper": 4.522490121843312e-05,
+          "second_upper": 3.4352253100367514,
+          "first_rounded_upper_rational": "11306225304608278941/250000000000000000000000",
+          "second_rounded_upper_rational": "687045062007350262263437/200000000000000000000000"
+        },
+        {
+          "T": 18.0,
+          "first_upper": 1.734980850160671e-08,
+          "second_upper": 0.0018946506090228444,
+          "first_rounded_upper_rational": "1734980850160671/100000000000000000000000",
+          "second_rounded_upper_rational": "947325304511422167661/500000000000000000000000"
+        },
+        {
+          "T": 24.0,
+          "first_upper": 6.655975954232357e-12,
+          "second_upper": 9.45048132821302e-07,
+          "first_rounded_upper_rational": "6655975954233/1000000000000000000000000",
+          "second_rounded_upper_rational": "189009626564260397/200000000000000000000000"
+        },
+        {
+          "T": 30.0,
+          "first_upper": 2.553458494900199e-15,
+          "second_upper": 4.4550547780611903e-10,
+          "first_rounded_upper_rational": "510691699/200000000000000000000000",
+          "second_rounded_upper_rational": "11137636945153/25000000000000000000000"
+        }
+      ]
+    },
+    {
+      "c": "-560939469278629/5000000000000",
+      "gaussian_norm2": 4808.439775208807,
+      "v2_upper": 178.52373721607273,
+      "v4_upper": 333.787666079652,
+      "h2_upper": 155.9191818642672,
+      "h4_upper": 603.53546216259,
+      "k2_upper": 175944.88898400046,
+      "rows": [
+        {
+          "T": 6.0,
+          "first_upper": 0.05981589509740338,
+          "second_upper": 1269.3180698097117,
+          "first_rounded_upper_rational": "59815895097403378233453/1000000000000000000000000",
+          "second_rounded_upper_rational": "634659034904855841905153061/500000000000000000000000"
+        },
+        {
+          "T": 12.0,
+          "first_upper": 2.294740944329917e-05,
+          "second_upper": 0.8844378138174075,
+          "first_rounded_upper_rational": "5736852360824792401/250000000000000000000000",
+          "second_rounded_upper_rational": "44221890690870373288481/50000000000000000000000"
+        },
+        {
+          "T": 18.0,
+          "first_upper": 8.803405838881696e-09,
+          "second_upper": 0.00048779934104935225,
+          "first_rounded_upper_rational": "275106432465053/31250000000000000000000",
+          "second_rounded_upper_rational": "121949835262338061777/250000000000000000000000"
+        },
+        {
+          "T": 24.0,
+          "first_upper": 3.3772855517983948e-12,
+          "second_upper": 2.433133867821186e-07,
+          "first_rounded_upper_rational": "3377285551799/1000000000000000000000000",
+          "second_rounded_upper_rational": "30414173347764821/125000000000000000000000"
+        },
+        {
+          "T": 30.0,
+          "first_upper": 1.2956414718505255e-15,
+          "second_upper": 1.1470045055947381e-10,
+          "first_rounded_upper_rational": "10122199/7812500000000000000000",
+          "second_rounded_upper_rational": "57350225279737/500000000000000000000000"
+        }
+      ]
+    },
+    {
+      "c": "-120",
+      "gaussian_norm2": 4780.2123754829745,
+      "v2_upper": 177.99896426303698,
+      "v4_upper": 332.80649269650957,
+      "h2_upper": 155.4608553090551,
+      "h4_upper": 601.761361464947,
+      "k2_upper": 174912.02449089097,
+      "rows": [
+        {
+          "T": 6.0,
+          "first_upper": 0.059640065460413706,
+          "second_upper": 1261.8666822056764,
+          "first_rounded_upper_rational": "11928013092082741121251/200000000000000000000000",
+          "second_rounded_upper_rational": "630933341102838192497265139/500000000000000000000000"
+        },
+        {
+          "T": 12.0,
+          "first_upper": 2.2879955221211573e-05,
+          "second_upper": 0.8792458220549274,
+          "first_rounded_upper_rational": "71499860066286163/3125000000000000000000",
+          "second_rounded_upper_rational": "4396229110274637041789/5000000000000000000000"
+        },
+        {
+          "T": 18.0,
+          "first_upper": 8.777528107713371e-09,
+          "second_upper": 0.0004849357704049222,
+          "first_rounded_upper_rational": "8777528107713371/1000000000000000000000000",
+          "second_rounded_upper_rational": "242467885202461087861/500000000000000000000000"
+        },
+        {
+          "T": 24.0,
+          "first_upper": 3.367357974996005e-12,
+          "second_upper": 2.418850431720446e-07,
+          "first_rounded_upper_rational": "3367357974997/1000000000000000000000000",
+          "second_rounded_upper_rational": "241885043172044601/1000000000000000000000000"
+        },
+        {
+          "T": 30.0,
+          "first_upper": 1.2918329161264447e-15,
+          "second_upper": 1.1402711458813271e-10,
+          "first_rounded_upper_rational": "1291832917/1000000000000000000000000",
+          "second_rounded_upper_rational": "114027114588133/1000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "c": "-105",
+      "gaussian_norm2": 4942.230123172663,
+      "v2_upper": 180.99032547003145,
+      "v4_upper": 338.3994714860775,
+      "h2_upper": 158.073452375016,
+      "h4_upper": 611.8742607169581,
+      "k2_upper": 180840.39127166494,
+      "rows": [
+        {
+          "T": 6.0,
+          "first_upper": 0.06064234645086518,
+          "second_upper": 1304.6356601666123,
+          "first_rounded_upper_rational": "60642346450865179213939/1000000000000000000000000",
+          "second_rounded_upper_rational": "65231783008330610821353849/50000000000000000000000"
+        },
+        {
+          "T": 12.0,
+          "first_upper": 2.326446425894599e-05,
+          "second_upper": 0.9090464703452694,
+          "first_rounded_upper_rational": "5816116064736497231/250000000000000000000000",
+          "second_rounded_upper_rational": "45452323517263469479541/50000000000000000000000"
+        },
+        {
+          "T": 18.0,
+          "first_upper": 8.925038837247261e-09,
+          "second_upper": 0.000501371902342937,
+          "first_rounded_upper_rational": "4462519418623631/500000000000000000000000",
+          "second_rounded_upper_rational": "15667871948216782111/31250000000000000000000"
+        },
+        {
+          "T": 24.0,
+          "first_upper": 3.423948102124954e-12,
+          "second_upper": 2.500833546310827e-07,
+          "first_rounded_upper_rational": "27391584817/8000000000000000000000",
+          "second_rounded_upper_rational": "125041677315541351/500000000000000000000000"
+        },
+        {
+          "T": 30.0,
+          "first_upper": 1.313542811390266e-15,
+          "second_upper": 1.178918835209684e-10,
+          "first_rounded_upper_rational": "328385703/250000000000000000000000",
+          "second_rounded_upper_rational": "117891883520969/1000000000000000000000000"
+        }
+      ]
+    }
+  ]
+}
