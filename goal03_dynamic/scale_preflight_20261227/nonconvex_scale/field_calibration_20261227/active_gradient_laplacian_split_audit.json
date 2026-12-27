@@ -1,0 +1,27 @@
+{
+  "scope": "artificial Fourier arrays, exact active Laplacian split and gradient FD; no stationary or physical data",
+  "seed": 202612271020,
+  "rows": [
+    {
+      "R": 3,
+      "N": 123,
+      "algebra_max": 6.280369834735101e-16,
+      "gradient_FD_max": 1.2566592211271654e-09,
+      "curl_commutator_FD_max": 6.524869533564015e-11
+    },
+    {
+      "R": 4,
+      "N": 257,
+      "algebra_max": 1.2560739669470201e-15,
+      "gradient_FD_max": 3.200868903263654e-09,
+      "curl_commutator_FD_max": 1.0733280930708133e-10
+    },
+    {
+      "R": 5,
+      "N": 515,
+      "algebra_max": 3.580361673049448e-15,
+      "gradient_FD_max": 1.4316565710714713e-08,
+      "curl_commutator_FD_max": 8.178258070756783e-10
+    }
+  ]
+}
