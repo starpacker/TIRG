@@ -1,0 +1,18 @@
+{
+  "scope": "actual passive Gibbs field full-coordinate finite-difference trace audit, not physical KL",
+  "seed": 202612270625,
+  "proposals": 128,
+  "rows": [
+    {
+      "trace_potential": -356.76171186762224,
+      "formula": -356.76171186761917,
+      "absolute_error": 3.069544618483633e-12
+    },
+    {
+      "trace_potential": 10.952090700822794,
+      "formula": 10.952090700808533,
+      "absolute_error": 1.426059270670521e-11
+    }
+  ],
+  "maximum_error": 1.426059270670521e-11
+}
