@@ -1,0 +1,14 @@
+{
+  "scope": "original discrete MH only, inherited simultaneous condition and tail protection; not Gate D",
+  "source_sha256": "f9a46a4c0e69cbb96d2444979af1bd48eb7701808c477178f12a655434500d64",
+  "B_fixed_upper": 0.0050061354786679,
+  "old_B_fixed_upper": 0.005035904106687,
+  "reduction_nat": 2.97686280191e-05,
+  "A_unchanged_upper": 0.0018668906411,
+  "log_contrast_width_upper": 21.63465594437965,
+  "fixed_sign_tail_upper": 0.0001142368179404,
+  "constant_upper": 0.0019731848849674,
+  "kappa_coefficient": 4.44,
+  "sign_marginal_credit_coefficient": 1.94,
+  "no_new_risk": true
+}
