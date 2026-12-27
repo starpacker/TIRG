@@ -1,0 +1,6 @@
+# First nonzero-width actual passive residual integral enclosure
+On the closed time cell [51/4000,53/4000]=[.01275,.01325] within one observation gap, use the rational coefficient and OU bridge interval export and two outward Wick covariance blocks. All earlier observation dependence and conjugate-pair covariance are retained. The two block real covariance upper endpoints sum to 3.0418753745617799e-11; pad upward to 3.041875376e-11. Hence the Gaussian real polynomial L2 norm is <=5.515319915e-6 **uniformly over this time cell**.
+
+Extend the stationary passive path to .014 (the exact previously certified comparison horizon for degree eight) and apply the strict transfer <=9.049. Minkowski/Jensen then bounds this cell contribution to ||u−u0−u_C||_mu by width .0005 times the norm bound times the transfer, <=2.49540649554175e-8. This is an actual physical passive conditional remainder contribution, not a midpoint extrapolation. It prices only the stated cell and not the rest of the movie. Wider nonoverlapping cells are evaluated next; if one covers this cell, do not count the small interval twice.
+
+The further active derivative remainder and stationary Poisson correction are separate; no new I_A/I_B or Gate D statement is made.

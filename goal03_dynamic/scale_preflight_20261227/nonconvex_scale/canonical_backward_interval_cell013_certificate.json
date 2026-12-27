@@ -1,0 +1,9 @@
+{
+  "scope": "strict complete nonzero-width time cell true path residual contribution; not full integral",
+  "l": "51/4000",
+  "h": "53/4000",
+  "gaussian_square_upper": "3.041875376E-11",
+  "gaussian_RMS_upper": "0.000005515319915",
+  "prefix_transfer_upper": "9.049",
+  "physical_integral_contribution_upper": "2.49540649554175E-8"
+}
