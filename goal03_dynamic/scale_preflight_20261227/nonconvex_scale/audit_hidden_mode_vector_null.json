@@ -1,0 +1,10 @@
+{
+  "scope": "actual original passive Gibbs field finite-difference audit, no movie or KL",
+  "seed": 202612270614,
+  "n": 12,
+  "proposals": 128,
+  "adjoint_identity_absolute": 4.178573931312712e-09,
+  "complete_laplacian_absolute": 2.7136593469563676e-07,
+  "full_generator_directional_error_diagnostic": 0.08913359541058047,
+  "full_generator_corrected_abs": 2.2737367544323206e-12
+}
