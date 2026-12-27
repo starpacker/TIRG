@@ -1,0 +1,95 @@
+{
+  "scope": "original physical path likelihood and approximate old potentials; exact conditional Gaussian invariants, finite-grid diagnostics only",
+  "seed": 202612270647,
+  "ncam": 8,
+  "nrep": 24,
+  "dt": 0.001,
+  "results": [
+    {
+      "method": "raw",
+      "eval_count": 1,
+      "pooled_conditional_SD": 71.83171223644428,
+      "variance_gain": 1.0,
+      "cost_normalized_gain": 1.0,
+      "conditional_estimates": [
+        -6.324566174520029,
+        24.692831298520435,
+        15.669184558190013,
+        4.577244780104951,
+        -4.574415951021529,
+        15.418356105327083,
+        14.744682751665833,
+        -21.368858607154262
+      ]
+    },
+    {
+      "method": "joint",
+      "eval_count": 4,
+      "pooled_conditional_SD": 11.068892814999922,
+      "variance_gain": 42.11376539636889,
+      "cost_normalized_gain": 10.528441349092223,
+      "conditional_estimates": [
+        -0.0232403372220075,
+        3.552065844336482,
+        2.4261580554598705,
+        -0.20432744642610773,
+        -0.1714866518951211,
+        3.6787042876960006,
+        -3.1339987603507,
+        0.16397472074227032
+      ]
+    },
+    {
+      "method": "joint_hidden_reverse",
+      "eval_count": 8,
+      "pooled_conditional_SD": 11.059988942630962,
+      "variance_gain": 42.18160027966592,
+      "cost_normalized_gain": 5.27270003495824,
+      "conditional_estimates": [
+        0.14952686553145805,
+        3.4718305373145317,
+        2.5176112713561274,
+        -0.39319292108656556,
+        -0.16087880048451947,
+        3.8885584594000497,
+        -2.96820234060149,
+        -0.015158018533494973
+      ]
+    },
+    {
+      "method": "joint_zero_sign",
+      "eval_count": 8,
+      "pooled_conditional_SD": 9.374587988487235,
+      "variance_gain": 58.712159993885116,
+      "cost_normalized_gain": 7.3390199992356395,
+      "conditional_estimates": [
+        0.7521682296217855,
+        2.722581731862731,
+        2.069620165003832,
+        -1.6495123222365058,
+        -0.6672189500909576,
+        3.2970080661146595,
+        -3.447972530446834,
+        -0.251567493774509
+      ]
+    },
+    {
+      "method": "joint_both",
+      "eval_count": 16,
+      "pooled_conditional_SD": 9.352677174209951,
+      "variance_gain": 58.9875759183604,
+      "cost_normalized_gain": 3.686723494897525,
+      "conditional_estimates": [
+        0.9556263482678709,
+        2.690847946592617,
+        2.161046020614749,
+        -1.853554155665177,
+        -0.5862465643936521,
+        3.521789956871836,
+        -3.282664353608793,
+        -0.3196087410127559
+      ]
+    }
+  ],
+  "elapsed": 56.57324004173279
+}

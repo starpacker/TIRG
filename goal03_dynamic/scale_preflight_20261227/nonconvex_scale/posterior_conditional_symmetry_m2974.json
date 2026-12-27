@@ -1,0 +1,84 @@
+{
+  "scope": "exact conditional symmetry identities; Gaussian reference bridge and true passive path weight evaluated by numerical trapezoid, approximate old h/ell; NOT a certificate or active trajectory",
+  "seed": 202612270648,
+  "ncam": 8,
+  "nrep": 32,
+  "ref_mass": 2.974,
+  "steps": [
+    0.002,
+    0.001
+  ],
+  "audit": [
+    1.1368683772161603e-12,
+    7.389644451905042e-13,
+    8.881784197001252e-16,
+    1.7763568394002505e-15
+  ],
+  "results": [
+    {
+      "method": "raw",
+      "pooled_conditional_SD": 512.2811692728428,
+      "variance_gain": 1.0,
+      "conditional_estimates": [
+        6.922352221479968,
+        -12.653112181774503,
+        0.6122329299156103,
+        12.2780029396398,
+        24.014680722732486,
+        20.626657117732204,
+        17.35725564557009,
+        0.7887091602083525
+      ],
+      "paired_grid_delta_RMS": 151.69948170981252
+    },
+    {
+      "method": "time_reversal",
+      "pooled_conditional_SD": 138.67898081070763,
+      "variance_gain": 13.645690028428337,
+      "conditional_estimates": [
+        0.4335359507708146,
+        -4.87007458730624,
+        0.3281161340974249,
+        4.9415472695407265,
+        0.2754778463519316,
+        3.786397911235597,
+        6.003916266598539,
+        0.9573506459867994
+      ],
+      "paired_grid_delta_RMS": 22.9542850481915
+    },
+    {
+      "method": "latent_inversion",
+      "pooled_conditional_SD": 474.8088325622816,
+      "variance_gain": 1.1640702917179255,
+      "conditional_estimates": [
+        11.423304412220839,
+        -12.35463782102313,
+        -5.247038713600505,
+        24.276243798792777,
+        21.87656180772077,
+        15.571391093834622,
+        8.380811804438853,
+        5.61055724975827
+      ],
+      "paired_grid_delta_RMS": 136.10719775117425
+    },
+    {
+      "method": "joint",
+      "pooled_conditional_SD": 84.5469009520434,
+      "variance_gain": 36.71312878354187,
+      "conditional_estimates": [
+        0.015001281550967612,
+        -1.653675723219495,
+        -0.6090446471536606,
+        -0.535098230422731,
+        -3.3812754026631304,
+        4.974685020798569,
+        1.8512218197893169,
+        -0.06238864501548009
+      ],
+      "paired_grid_delta_RMS": 11.446056277289715
+    }
+  ],
+  "elapsed": 32.05837273597717
+}
