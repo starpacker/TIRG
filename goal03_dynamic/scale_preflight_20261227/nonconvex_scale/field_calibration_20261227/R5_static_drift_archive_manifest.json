@@ -1,0 +1,31 @@
+{
+  "scope": "R5 complete, all fixed six roots completed, terminal rc=0; static development only",
+  "completed_roots_R5": 2,
+  "completed_roots_total": 6,
+  "chain_updates_R5": 72000,
+  "chain_updates_total": 216000,
+  "all_six_raw_checkpoint_saved": true,
+  "raw": [
+    {
+      "filename": "R5_static_drift_202612271151_snapshots.npz",
+      "bytes": 5620527,
+      "sha256": "a32bd0fbc72c65573442618740c7a672156bab8da9a5396942156d05c3a5699c",
+      "private_checkpoint_saved": true
+    },
+    {
+      "filename": "R5_static_drift_202612271152_snapshots.npz",
+      "bytes": 5619872,
+      "sha256": "4137b83b7345a2ccd86f2ffe90710a469b899dad9ad7e8e46dd782244e2f11d5",
+      "private_checkpoint_saved": true
+    }
+  ],
+  "original_json_sha256": {
+    "R5_static_drift_analysis.json": "688379fd81700f239de278b626171cec25af13c3d2cf08f9cda6486ece890f54",
+    "R5_static_drift_higher_moments.json": "65a352421ff2752ab9b7f9dd6e783778439d4ea315f3043e3d50ce868709badf",
+    "R5_static_drift_202612271151_receipt.json": "7ae0c305451490ac51a120e7c0d6016e41d4742bfd11487999e186adddc9ed85",
+    "R5_static_drift_202612271152_receipt.json": "26963733ef73c9a5bf8220d9287dbd2d2874bbb72ea8333a2fbeec126a906781",
+    "R3_static_orbit_rank_reanalysis.json": "0d929f3d8d624b5c39dd13f73306623af39a36674cc01f09d9a45938fc2b938d",
+    "R4_static_orbit_rank_reanalysis.json": "67e6f56265d1092bc5a76c459c9bc6259b20e79ba04f019961fd52caa639a586",
+    "R5_static_orbit_rank_reanalysis.json": "0282c50385a8d518d5b31d75cab9f257bcfedbad2fa3c4afde700b2b348207a7"
+  }
+}
