@@ -1,0 +1,91 @@
+{
+  "scope": "synthetic three-state nonreversible hidden Markov finite path enumeration, no TIRG data",
+  "max_posterior_increment_factor": 1.1851851851851851,
+  "dense_check_max": 1.1851851829629998,
+  "rows": [
+    {
+      "n": 1,
+      "posterior_L2": 0.0,
+      "increment": 0.0,
+      "balanced_conditional_contrast_L2": 0.0,
+      "max_ratio": 0.0,
+      "Hellinger": 0.0,
+      "affinity_loss": 0.0,
+      "Bayes_error": 0.5,
+      "lower_bound": 0.5,
+      "max_identity_error": 0.0
+    },
+    {
+      "n": 2,
+      "posterior_L2": 0.027975148632508454,
+      "increment": 0.02797514863250845,
+      "balanced_conditional_contrast_L2": 0.02797514863250845,
+      "max_ratio": 1.0,
+      "Hellinger": 0.01414036463217394,
+      "affinity_loss": 0.014140364632173903,
+      "Bayes_error": 0.43235,
+      "lower_bound": 0.41637113442042206,
+      "max_identity_error": 5.2394305946168275e-17
+    },
+    {
+      "n": 3,
+      "posterior_L2": 0.0528508441124293,
+      "increment": 0.02487569547992087,
+      "balanced_conditional_contrast_L2": 0.025997355181172736,
+      "max_ratio": 1.0,
+      "Hellinger": 0.027111136445420736,
+      "affinity_loss": 0.012970771813246731,
+      "Bayes_error": 0.4073195,
+      "lower_bound": 0.38505344273051356,
+      "max_identity_error": 5.998614325959775e-17
+    },
+    {
+      "n": 4,
+      "posterior_L2": 0.07653304268361275,
+      "increment": 0.02368219857118341,
+      "balanced_conditional_contrast_L2": 0.026360562723449596,
+      "max_ratio": 1.0,
+      "Hellinger": 0.0400466418651243,
+      "affinity_loss": 0.012935505419703872,
+      "Bayes_error": 0.388698803675,
+      "lower_bound": 0.36167696984629355,
+      "max_identity_error": 1.360516642429208e-16
+    },
+    {
+      "n": 5,
+      "posterior_L2": 0.09917750186664505,
+      "increment": 0.022644459183032265,
+      "balanced_conditional_contrast_L2": 0.02632345089344581,
+      "max_ratio": 1.0000369067272739,
+      "Hellinger": 0.05279789625368814,
+      "affinity_loss": 0.012751254388563367,
+      "Bayes_error": 0.37203747304725004,
+      "lower_bound": 0.3425377014436114,
+      "max_identity_error": 1.5284356313452442e-16
+    },
+    {
+      "n": 6,
+      "posterior_L2": 0.12088778875652852,
+      "increment": 0.021710286889883548,
+      "balanced_conditional_contrast_L2": 0.026328762869386634,
+      "max_ratio": 1.000092680244153,
+      "Hellinger": 0.06538117666872234,
+      "affinity_loss": 0.012583280415033387,
+      "Bayes_error": 0.35622735938858363,
+      "lower_bound": 0.32615539355754486,
+      "max_identity_error": 2.1679767031681484e-16
+    },
+    {
+      "n": 7,
+      "posterior_L2": 0.14173286414964695,
+      "increment": 0.020845075393118324,
+      "balanced_conditional_contrast_L2": 0.026328169490536443,
+      "max_ratio": 1.0001787673106406,
+      "Hellinger": 0.07779716125625336,
+      "affinity_loss": 0.012415984587532326,
+      "Bayes_error": 0.3432965685578628,
+      "lower_bound": 0.31176287285072657,
+      "max_identity_error": 1.8128780250921938e-16
+    }
+  ]
+}

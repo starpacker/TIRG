@@ -1,0 +1,12 @@
+{
+  "scope": "160 synthetic complex-frequency signed Schur identities, no actual spectral estimate",
+  "seed": 202612271000,
+  "max_errors": [
+    2.0725024757708397e-11,
+    2.6834919599770838e-14,
+    1.3075955183463193e-12,
+    9.102282193249265e-13,
+    1.5895974606912446e-15
+  ],
+  "max_bound_ratio": 0.4258625105255085
+}

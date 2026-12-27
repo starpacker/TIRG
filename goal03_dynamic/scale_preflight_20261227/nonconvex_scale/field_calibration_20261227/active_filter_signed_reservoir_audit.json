@@ -1,0 +1,87 @@
+{
+  "scope": "synthetic HMM only; exact signed density recurrence and observation variance decomposition",
+  "max_errors": [
+    1.6653345369377348e-16,
+    4.163336342344337e-17,
+    1.0948798963398853e-16
+  ],
+  "rows": [
+    {
+      "step": 1,
+      "hidden_before": 0.0,
+      "predicted_hidden": 2.6816648545647874e-34,
+      "observation_increment": 1.0369104104317175e-34,
+      "hidden_after": 1.6447544441330696e-34,
+      "source_energy": 2.6816648545647874e-34,
+      "propagated_energy": 0.0,
+      "signed_cross": 0.0,
+      "net_feedback": 0.0
+    },
+    {
+      "step": 2,
+      "hidden_before": 1.6447544441330696e-34,
+      "predicted_hidden": 0.08715327993639709,
+      "observation_increment": 0.027975148632508443,
+      "hidden_after": 0.059178131303888645,
+      "source_energy": 0.08715327993639709,
+      "propagated_energy": 4.001350263543082e-37,
+      "signed_cross": -4.3613949226280476e-20,
+      "net_feedback": -4.361394922628064e-20
+    },
+    {
+      "step": 3,
+      "hidden_before": 0.05917813130388866,
+      "predicted_hidden": 0.07887906534387071,
+      "observation_increment": 0.024875695479920863,
+      "hidden_after": 0.054003369863949845,
+      "source_energy": 0.08452262182442208,
+      "propagated_energy": 0.0003582079186260723,
+      "signed_cross": -0.006001764399177442,
+      "net_feedback": -0.06482168778444003
+    },
+    {
+      "step": 4,
+      "hidden_before": 0.05400336986394984,
+      "predicted_hidden": 0.07533714861410915,
+      "observation_increment": 0.02368219857118342,
+      "hidden_after": 0.05165495004292574,
+      "source_energy": 0.0803043824528009,
+      "propagated_energy": 0.0003744466504027202,
+      "signed_cross": -0.005341680489094485,
+      "net_feedback": -0.05897060370264161
+    },
+    {
+      "step": 5,
+      "hidden_before": 0.05165495004292571,
+      "predicted_hidden": 0.07208053578790354,
+      "observation_increment": 0.022644459183032272,
+      "hidden_after": 0.0494360766048713,
+      "source_energy": 0.0764514433614504,
+      "propagated_energy": 0.0004766127894349203,
+      "signed_cross": -0.00484752036298178,
+      "net_feedback": -0.056025857616472566
+    },
+    {
+      "step": 6,
+      "hidden_before": 0.049436076604871274,
+      "predicted_hidden": 0.06915425035588627,
+      "observation_increment": 0.021710286889883548,
+      "hidden_after": 0.047443963466002714,
+      "source_energy": 0.0731527450175549,
+      "propagated_energy": 0.0005300604083574603,
+      "signed_cross": -0.00452855507002611,
+      "net_feedback": -0.05343457126653993
+    },
+    {
+      "step": 7,
+      "hidden_before": 0.04744396346600271,
+      "predicted_hidden": 0.0664463597588042,
+      "observation_increment": 0.020845075393118327,
+      "hidden_after": 0.045601284365685876,
+      "source_energy": 0.07013562737471875,
+      "propagated_energy": 0.0005660468328466977,
+      "signed_cross": -0.004255314448761203,
+      "net_feedback": -0.05113323108191722
+    }
+  ]
+}
