@@ -1,0 +1,8 @@
+wave (1, 2, 0) expected Hessian 0.07019999999999998 fit [ 7.02000000e-02 -9.90558068e-14  7.02000000e-02] max residual 8.604228440844963e-15
+wave (2, 1, 0) expected Hessian 0.07019999999999998 fit [7.02000000e-02 6.18831125e-14 7.02000000e-02] max residual 5.523359547510154e-15
+fixture 4.0 odd block dimension 52 max shift 0.0005753631487883273 max L frob 0.967615968648313 max force cap residual 3.41945011564534e-17 log J+/J- -2.2645437525170564e-08 accepted log ratio 0.08291150918299989
+fixture 16.0 odd block dimension 52 max shift 0.009203219565769404 max L frob 3.870463874593252 max force cap residual 5.038923814605641e-16 log J+/J- -3.652185114333406e-07 accepted log ratio 0.3299113404300018
+fixture 24.0 odd block dimension 52 max shift 0.02070336214172422 max L frob 5.805695811889878 max force cap residual 1.2204171100455241e-15 log J+/J- -8.2610904428293e-07 accepted log ratio -2.614856073568509
+fixture 28.0 odd block dimension 52 max shift 0.028176936183931963 max L frob 6.77331178053819 max force cap residual 1.935126024924756e-15 log J+/J- -1.1274107407643896e-06 accepted log ratio -6.6337906248411045
+volume-balance fixture 16.0 log scale -2.3411443040598755e-10 Jacobian ratio exactly1
+volume-balance fixture 28.0 log scale -7.226991927976856e-10 Jacobian ratio exactly1
