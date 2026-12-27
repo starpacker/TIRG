@@ -1,0 +1,34 @@
+{
+  "scope": "synthetic sign/reversal involution on four observations, no physical data",
+  "p": [
+    0.42,
+    0.08,
+    0.17,
+    0.33
+  ],
+  "q": [
+    0.08,
+    0.42,
+    0.33,
+    0.17
+  ],
+  "pm": [
+    0.295,
+    0.20500000000000002,
+    0.295,
+    0.20500000000000002
+  ],
+  "qm": [
+    0.20500000000000002,
+    0.295,
+    0.20500000000000002,
+    0.295
+  ],
+  "known_sign_KL": 0.6699246208308434,
+  "sign_mixture_KL": 0.065513767896254,
+  "posterior_sign_KL": 0.6044108529345892,
+  "chain_identity_error": 2.220446049250313e-16,
+  "conditional_MI": 0.1365058680937014,
+  "covariance_lower": 0.12499999999999999,
+  "covariance_upper": 0.2583712277800744
+}
