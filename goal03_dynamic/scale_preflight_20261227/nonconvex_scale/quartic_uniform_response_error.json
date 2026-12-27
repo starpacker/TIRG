@@ -1,0 +1,25 @@
+{
+  "scope": "rigorous dimension-independent sufficient constants conditional on certified physical tangent moments; no actual tangent bound assumed",
+  "derivative_constants": {
+    "2": [
+      102.87856919689348,
+      102.87856919689347,
+      84.0,
+      4.898979485566356
+    ],
+    "4": [
+      116.54229727026667,
+      76.29484270072032,
+      40.781308823415166,
+      4.898979485566356
+    ],
+    "8": [
+      206.09627563160416,
+      92.16905644436005,
+      33.6553808790286,
+      4.898979485566356
+    ]
+  },
+  "h_error_coefficient_for_unit_va8": 118.40697402659094,
+  "unit_second_tangent_error_fee": 412.1925512632083
+}

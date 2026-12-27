@@ -1,0 +1,20 @@
+group 1 102 words 5467 elapsed 10.265650033950806
+group 11 102 words 18158 elapsed 14.217484951019287
+group 21 102 words 18999 elapsed 19.605844974517822
+group 31 102 words 28623 elapsed 25.993157386779785
+group 41 102 words 39471 elapsed 32.736698150634766
+group 51 102 words 39471 elapsed 39.76406645774841
+group 61 102 words 39471 elapsed 46.68851399421692
+group 71 102 words 43929 elapsed 54.8133270740509
+group 81 102 words 56320 elapsed 63.71772027015686
+group 91 102 words 56320 elapsed 72.26042222976685
+group 101 102 words 61369 elapsed 80.06109070777893
+{'scope': 'actual-camera shared Gaussian mixed symmetric-skew cross conditional Poisson polynomial; auxiliary control only', 'nwords': 61369, 'nonzero': 5199543, 'rank_counts': {2: 62, 4: 8899, 6: 52408}, 'constant_norm': 0.009358329620664473, 'elapsed': 86.15321040153503}
+Traceback (most recent call last):
+  File "/tmp/tirg-scale-preflight-20261227/nonconvex_scale/quartic_cross_conditional_full.py", line 51, in <module>
+    if __name__=='__main__':FullCross(True)
+                            ^^^^^^^^^^^^^^^
+  File "/tmp/tirg-scale-preflight-20261227/nonconvex_scale/quartic_cross_conditional_full.py", line 13, in __init__
+    transforms=[(p,s)for p in permutations(range(3))for s in product([-1,1],repeat=3)]
+                              ^^^^^^^^^^^^
+NameError: name 'permutations' is not defined

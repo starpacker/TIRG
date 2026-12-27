@@ -1,0 +1,14 @@
+{
+  "scope": "shared time-pattern mixed conditional polynomial feasibility, auxiliary control only",
+  "sequences": 102,
+  "patterns": 881,
+  "largest_sequence": [
+    93,
+    93,
+    34,
+    24
+  ],
+  "largest_gaps": 34,
+  "largest_words": 4912,
+  "elapsed": 7.794978618621826
+}

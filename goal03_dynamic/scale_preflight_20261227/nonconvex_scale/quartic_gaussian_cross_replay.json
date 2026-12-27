@@ -1,0 +1,30 @@
+{
+  "scope": "same Gaussian future-noise comparison of mixed cross tangent on actual physical initial fields, not conditional mean control yet",
+  "seed": 202612270654,
+  "n": 16,
+  "proposals": 128,
+  "eg_replay": 1.4210854715202004e-14,
+  "rows": [
+    {
+      "level": 0,
+      "physical_cross_SD": 44.69579991777418,
+      "gaussian_cross_SD": 47.71365595616098,
+      "paired_residual_SD": 9.697145929554996,
+      "training_beta": 0.918098430555208,
+      "training_optimal_SD": 8.874883446121451,
+      "physical_mean_norm": 16.05597258203626,
+      "residual_mean_norm": 2.6555060827125194
+    },
+    {
+      "level": 1,
+      "physical_cross_SD": 44.56422464238054,
+      "gaussian_cross_SD": 47.47344546074514,
+      "paired_residual_SD": 9.689822548887324,
+      "training_beta": 0.9197661467734276,
+      "training_optimal_SD": 8.909789659372905,
+      "physical_mean_norm": 16.060427102414014,
+      "residual_mean_norm": 2.6539615443433813
+    }
+  ],
+  "elapsed": 19.382728338241577
+}

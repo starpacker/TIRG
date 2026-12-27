@@ -1,0 +1,2 @@
+audit [7.105457165608787e-14, 4.263258115298686e-14, 2.2026828372943306e-13]
+{'scope': 'Gaussian comparison mixed cross polynomial generator, independent quadrature replay', 'counts': [3515, 3514, 100877], 'ell_words': 25525, 'audit': [7.105457165608787e-14, 4.263258115298686e-14, 2.2026828372943306e-13], 'elapsed': 3.4428813457489014}

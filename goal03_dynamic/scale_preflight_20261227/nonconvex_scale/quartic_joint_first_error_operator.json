@@ -1,0 +1,10 @@
+{
+  "scope": "Gaussian-reference actual-camera sensitivity operator, spatial orbit projection; float metric, no true population cert",
+  "n": 427,
+  "orbit_words": 245,
+  "raw_term_counts": 57988,
+  "gaussian_operator_norm": 4.514495360308355,
+  "gaussian_HS_norm": 6.01150184216947,
+  "epsilon_fee_reference": 2.293363643036644,
+  "elapsed": 1.244828462600708
+}
