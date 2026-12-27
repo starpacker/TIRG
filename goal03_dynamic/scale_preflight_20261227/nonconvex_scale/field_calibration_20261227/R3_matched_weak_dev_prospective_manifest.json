@@ -1,0 +1,45 @@
+{
+  "scope": "prospective R3 development-only matched passive weak derivative, no finite driving or opened holdout; execution requires user approval",
+  "R": 3,
+  "r": 1.3109702761792865,
+  "g": 0.0,
+  "H": 0.0,
+  "m": 2.0,
+  "n": 16,
+  "seed": 202612270910,
+  "h": 0.004,
+  "burn": 6.0,
+  "sample": 6.0,
+  "movie_stride": 0.02,
+  "Hprime_eff": -112.1878938557258,
+  "Hprime_development_bracket": [
+    -120.0,
+    -105.0
+  ],
+  "Hprime_bracket_scope": "diagnostic sensitivity bracket, not rigorous continuum confidence interval",
+  "static_and_witness_frozen": true,
+  "blocks": [
+    {
+      "r": 1.3109702761792865,
+      "n": 8,
+      "h": 0.004,
+      "burn": 6.0,
+      "sample": 6.0,
+      "movie_stride": 0.02,
+      "initial_seed": 202612270910,
+      "seed": 202612270914,
+      "noise_seed": 202612270918
+    },
+    {
+      "r": 1.3109702761792865,
+      "n": 8,
+      "h": 0.004,
+      "burn": 6.0,
+      "sample": 6.0,
+      "movie_stride": 0.02,
+      "initial_seed": 202612270911,
+      "seed": 202612270915,
+      "noise_seed": 202612270919
+    }
+  ]
+}
