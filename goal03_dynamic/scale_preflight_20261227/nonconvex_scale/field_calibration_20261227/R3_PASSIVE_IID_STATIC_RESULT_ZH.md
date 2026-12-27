@@ -1,0 +1,4 @@
+# R3 独立被动 Gibbs：条件非渐近静态等效
+按冻结 root821 不调整 r、m 或样本量，65536/65536 独立 accepted draws、172800 提议，低于预注册200000上限，60.36秒。r0=1.3109702761792865, g=H=0。点估计 S0=.3452913833、S1=.08387565253、ξ/L=.2809752295（nominal SE .00108894）。
+理想独立抽样法则下，Jensen 密度包络、截尾尾部上界和 simultaneous Bernstein 在 95% confidence 给出 S0∈[.3270515553,.3639166568]、S1∈[.08173718305,.08601681380]，所以 ξ/L∈[.2664208919,.2957147641]，完整位于原静态容差 [.255,.305]。使用预冻结规则，精确有理数处理已记录浮点样本，舍入向外。**理想抽样法则条件下 PASS**。实际浮点 Gaussian/FFT/accept arithmetic 没有独立严格认证，不声称无条件数学证明；R3 paired-grid root797 仍在独立运行。
+完整原始 NPZ SHA256 976f63e48720fe23dd420ea2b3ce5a09d0973504d1e8794ddc0902688c5f5866, 71791461 bytes; Library libfile_fde3_f-f66da9cbf86c8191be6c91d6e82fbbb4_47b7e4df25f48191bc71c39899f313f8。独立重算脚本 passive_iid_static_certificate.py。冻结方案先于数据已推送 60ae2c449a928f99500dcace363bdcbff3526e83。未调用时间箭头、未改变主动静态协议，不开放 R6，不宣称 Gate D。
