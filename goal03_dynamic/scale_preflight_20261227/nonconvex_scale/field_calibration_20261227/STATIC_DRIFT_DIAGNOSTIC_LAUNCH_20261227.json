@@ -1,0 +1,101 @@
+{
+  "scope": "Owner explicitly authorized frozen independent R3–R5 stationary full-state static drift diagnostic on 2026-12-27 21:02 Shanghai; no R6, no arrow, no tuning, no repeat.",
+  "prereg_commit": "5e67ebc349a3e094c348c61817d25cfddb7cbd4a",
+  "execution_start_utc": "2026-12-27T13:04Z",
+  "source_blobs": [
+    {
+      "path": "nonconvex_scale/active_calibration.py",
+      "remote": "6698df7feb91348a0c550ffc3343552f8d762286",
+      "local": "6698df7feb91348a0c550ffc3343552f8d762286",
+      "exact": true
+    },
+    {
+      "path": "nonconvex_scale/strang_passive_kernel.py",
+      "remote": "a9ac7923cbd187f2cc2153197b1dca08b607ca21",
+      "local": "a9ac7923cbd187f2cc2153197b1dca08b607ca21",
+      "exact": true
+    },
+    {
+      "path": "nonconvex_scale/nonconvex_coupling.py",
+      "remote": "f6082f1213aa84ba06bf05b217f6a90ba39ad452",
+      "local": "f6082f1213aa84ba06bf05b217f6a90ba39ad452",
+      "exact": true
+    },
+    {
+      "path": "nonconvex_scale/split_passive_kernel.py",
+      "remote": "8de80770b0e4627c3e999feb91ee884494d694f1",
+      "local": "8de80770b0e4627c3e999feb91ee884494d694f1",
+      "exact": true
+    },
+    {
+      "path": "nonconvex_scale/field_calibration_20261227/field_static_preflight.py",
+      "remote": "853de2aaf1341a2f8766c00b4709876cde0f52e9",
+      "local": "853de2aaf1341a2f8766c00b4709876cde0f52e9",
+      "exact": true
+    },
+    {
+      "path": "nonconvex_scale/field_calibration_20261227/field_strang_validation.py",
+      "remote": "ce6d092624b3f683ea3cfbd643506ea75e21ca0c",
+      "local": "ce6d092624b3f683ea3cfbd643506ea75e21ca0c",
+      "exact": true
+    },
+    {
+      "path": "nonconvex_scale/field_calibration_20261227/static_drift_moment_diagnostic.py",
+      "remote": "fc019bbeb9ab4cf69c6f08dde1d34965a86f6632",
+      "local": "fc019bbeb9ab4cf69c6f08dde1d34965a86f6632",
+      "exact": true
+    },
+    {
+      "path": "matched_scale_dev/passive_scale.py",
+      "remote": "4aa48154b5d7b2261c599a3d5f061d0a6869e931",
+      "local": "4aa48154b5d7b2261c599a3d5f061d0a6869e931",
+      "exact": true
+    }
+  ],
+  "deterministic_check": {
+    "cases": 126,
+    "max_jac_fd_abs": 4.362624013729344e-10,
+    "max_trace_error": 8.881784197001252e-16
+  },
+  "started": {
+    "R3_static_drift_202612271131_started.json": {
+      "R": 3,
+      "seed": 202612271131,
+      "fixed_budget_chain_steps": 36000,
+      "status": "started; no automatic repeat"
+    },
+    "R3_static_drift_202612271132_started.json": {
+      "R": 3,
+      "seed": 202612271132,
+      "fixed_budget_chain_steps": 36000,
+      "status": "started; no automatic repeat"
+    },
+    "R4_static_drift_202612271141_started.json": {
+      "R": 4,
+      "seed": 202612271141,
+      "fixed_budget_chain_steps": 36000,
+      "status": "started; no automatic repeat"
+    },
+    "R4_static_drift_202612271142_started.json": {
+      "R": 4,
+      "seed": 202612271142,
+      "fixed_budget_chain_steps": 36000,
+      "status": "started; no automatic repeat"
+    },
+    "R5_static_drift_202612271151_started.json": {
+      "R": 5,
+      "seed": 202612271151,
+      "fixed_budget_chain_steps": 36000,
+      "status": "started; no automatic repeat"
+    },
+    "R5_static_drift_202612271152_started.json": {
+      "R": 5,
+      "seed": 202612271152,
+      "fixed_budget_chain_steps": 36000,
+      "status": "started; no automatic repeat"
+    }
+  },
+  "fixed_total_chain_steps": 216000,
+  "completed_roots_at_record": 0,
+  "status": "all six started, no scientific result yet"
+}
