@@ -1,0 +1,16 @@
+file digests pass
+checking anchor/rank_risk.py
+checking anchor/chi_tail.py
+checking tail/verify.py
+checking prior/reprice.py
+checking solve/fourth.py
+checking solve/rule.py
+antisymmetry and decision symmetry verified
+checking solve/endpoint.py
+edge divergence = 0, squared norm = cross, limiting pairing = 4/5
+100 rate pairs, including equal rates, exact
+checking solve/large.py
+single-box contrast diagnostic -2.01257334709812679393937483457606079337640 9.83612712824433450449656762106392108698413 11.8487004753424612984359424556399818803605
+checking solve/bridge.py
+checking solve/strong.py
+All compact checks passed on the inherited certificate inputs.
