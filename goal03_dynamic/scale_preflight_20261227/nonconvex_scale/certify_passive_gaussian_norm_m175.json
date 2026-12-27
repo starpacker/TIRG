@@ -1,0 +1,13 @@
+{
+  "scope": "independent momentum counts and rational final Gaussian comparison enclosure; conditional on C coefficient/rounding allowances described in proof",
+  "counts": [
+    3514,
+    2302179,
+    9098616
+  ],
+  "gamma_mass_upper": "82778570765672408184421/1000000000000000000000000",
+  "density_sup_upper": 3.1168138417097135,
+  "gaussian_RMS_upper": "143856327/500000000",
+  "mu_R1_RMS_upper": "101588463/200000000",
+  "mu_R1_L4_upper": 8.991478731523697
+}

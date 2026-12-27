@@ -1,0 +1,43 @@
+{
+  "scope": "actual original passive Gibbs independent fields; exact cubic-orbit average of fixed camera expectation with previous static Stein identities, floating diagnostics only",
+  "seed": 202612270636,
+  "n": 384,
+  "proposals": 2048,
+  "orbit_size": 48,
+  "equivariance_max_error": 1.1519648082658485e-19,
+  "poly_sizes": {
+    "psi": 205373,
+    "psi1": 205373,
+    "chi": 8574,
+    "xi": 522110
+  },
+  "terms": [
+    {
+      "name": "k",
+      "mean": 2.1395963735082643e-06,
+      "SE": 5.048908816678076e-06,
+      "RMS": 9.883225588960403e-05
+    },
+    {
+      "name": "h",
+      "mean": 5.7399606180352486e-05,
+      "SE": 4.805742045247286e-06,
+      "RMS": 0.0001101823931921512
+    },
+    {
+      "name": "second",
+      "mean": -1.8569277527946294e-05,
+      "SE": 2.038309413593294e-06,
+      "RMS": 4.4000797545190865e-05
+    },
+    {
+      "name": "combined",
+      "mean": 8.19398500518289e-05,
+      "SE": 1.685827640264549e-05,
+      "RMS": 0.00033994603559706033
+    }
+  ],
+  "prior_independent_static_SE": 7.681566723208854e-05,
+  "same_n_SE_ratio": 4.5565552134401015,
+  "elapsed": 79.18411374092102
+}

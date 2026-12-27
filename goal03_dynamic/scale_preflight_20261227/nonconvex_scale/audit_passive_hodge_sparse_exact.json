@@ -1,0 +1,25 @@
+{
+  "scope": "exact Fraction coefficient check on sparse rational original physical states, no moment claim",
+  "rows": [
+    {
+      "field": {
+        "61": "2/3",
+        "88": "1/7",
+        "34": "1/7"
+      },
+      "norm": 0.01989632641339172,
+      "max_abs_error": 1.0408598821776092e-17
+    },
+    {
+      "field": {
+        "61": "-1/2",
+        "93": "1/5",
+        "29": "1/5",
+        "88": "-1/9",
+        "34": "-1/9"
+      },
+      "norm": 0.026466460693084302,
+      "max_abs_error": 1.3877787990447105e-17
+    }
+  ]
+}
