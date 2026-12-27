@@ -1,0 +1,33 @@
+{
+  "scope": "static-only development update after failed/marginal validation, new independent root required",
+  "R": 3,
+  "validation_tag": "validate1",
+  "old": [
+    2.0959191381297813,
+    -1.9888062576794652
+  ],
+  "validation_static_error": [
+    0.1736740027956378,
+    -0.018535994202798223
+  ],
+  "validation_SE": [
+    0.07379589483526679,
+    0.015
+  ],
+  "unclipped": [
+    1.94578290361993,
+    -2.129869563052171
+  ],
+  "new": [
+    1.94578290361993,
+    -2.129869563052171
+  ],
+  "physical_new": [
+    1.94578290361993,
+    -2.129869563052171
+  ],
+  "heuristic_SE": [
+    0.21248441439768556,
+    0.0913090153406321
+  ]
+}

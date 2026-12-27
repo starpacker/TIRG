@@ -14,7 +14,8 @@ class FieldStrang(StrangChain):
     def initial(self,rng,n,mix=True):
         z=realnoise(rng,n,self.N)/np.sqrt(self.q);z[:,self.model.i0]+=np.where(np.arange(n)%2,1.,-1.) if mix else 0.
         return z
-    def step_noise(self,X,z):return self.half(self.solve(self.mean(X)+self.c*z,tol=max(self.h**4,1e-12)))
+    def solve(self,base,tol=None):return super().solve(base,tol=max(self.h**4,1e-12) if tol is None else tol)
+    def step_noise(self,X,z):return self.half(self.solve(self.mean(X)+self.c*z))
 def paired(R,r,H,seed,n=12,h=.004,burn=6.,sample=12.,tag='validate'):
     t=time.time();rng=np.random.default_rng(seed);C=FieldStrang(R,r,H,h);F=FieldStrang(R,r,H,h/2);X=C.initial(rng,n);Y=X.copy();out=[[],[]];idx=np.r_[C.model.i0,np.flatnonzero(C.model.K==9)]
     B=round(burn/h);total=B+round(sample/h);stride=max(1,round(.016/h))
