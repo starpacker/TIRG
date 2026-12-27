@@ -1,0 +1,16 @@
+{
+  "scope": "original passive mathematical gap repricing only; source gradient cap unchanged; seven of eight score cells and all R1, no actual sign",
+  "gap_lower": "1383359/800000",
+  "even_gap_lower": "2183359/800000",
+  "gradient_hodge_cap": "431/1000",
+  "scalar_hodge_cap": "41/125",
+  "unweighted_poisson_gradient_upper": "809/500000000",
+  "unweighted_poisson_scalar_upper": "49/50000000",
+  "M0_fee": "70351999999/107750000000000000",
+  "M1_fee": "15124391477/13468750000000000",
+  "source_fee": "5194336201/1000000000000000",
+  "known_subtotal": "3004147429891/431000000000000000",
+  "known_subtotal_display": 6.970179651719258e-06,
+  "partial_active_scalar_fee": "25964013164011250962644572374373012267787781084683337/781250000000000000000000000000000000000000000000000000000",
+  "partial_active_display": 3.32339368499344e-05
+}
