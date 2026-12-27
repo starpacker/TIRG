@@ -1,0 +1,31 @@
+{
+  "scope": "auxiliary OU conditional first/second stationary-frame response polynomial, fixed observed witness, no physical KL",
+  "seed": 202612270633,
+  "n": 64,
+  "proposals": 384,
+  "wick_counts": [
+    8,
+    779,
+    49860
+  ],
+  "raw_counts": [
+    8,
+    779,
+    49860
+  ],
+  "checks": [
+    1.0842021724855044e-19,
+    2.168404344971009e-19
+  ],
+  "means": [
+    -1.5712949928643007e-06,
+    -2.2450077958209946e-05,
+    0.000244589981451588
+  ],
+  "RMS": [
+    1.4320106586589452e-05,
+    0.00011262196426229507,
+    0.0026059883514651825
+  ],
+  "elapsed": 7.200832366943359
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "exact centered active first OU response coefficient and targeted error multiplier, actual physical passive Gibbs fields; physical passive u1g difference unpriced",
+  "seed": 202612270632,
+  "n": 192,
+  "proposals": 1152,
+  "wick_coeff": 571,
+  "raw_coeff": 779,
+  "active_first_RMS": 9.325442854943151e-05,
+  "bc_grad_RMS": 1.3188599343853318e-05,
+  "target_combined_RMS": 9.318129237938481e-05,
+  "correlation": -0.07659144213483764,
+  "independent_max_error": 4.2351647362715017e-20
+}

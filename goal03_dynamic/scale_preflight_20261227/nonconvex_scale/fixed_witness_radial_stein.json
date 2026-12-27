@@ -1,0 +1,15 @@
+{
+  "scope": "second exact static Stein control of conservative radial term on prior actual passive Gibbs sample; exploratory reused data, no certificate",
+  "seed": 202612270634,
+  "n": 384,
+  "raw_radial_RMS": 0.0002569149750870543,
+  "radial_replacement_RMS": 2.1539434912491354e-05,
+  "gamma_constant": 1.6798397836307528e-06,
+  "old_total_mean": 3.3762369550801533e-06,
+  "old_total_SE": 7.681566723208854e-05,
+  "new_total_mean": -8.297794127281965e-06,
+  "new_total_SE": 8.015327771886891e-05,
+  "raw_total_SE": 0.0004157741573517024,
+  "control_mean": -1.1674031082362131e-05,
+  "control_SE": 2.6810702872147965e-05
+}

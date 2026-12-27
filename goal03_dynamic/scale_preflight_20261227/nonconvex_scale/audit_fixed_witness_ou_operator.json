@@ -1,0 +1,12 @@
+{
+  "scope": "all actual OU second-semigroup time kernels, independent positive series numerical replay; not interval rounding certificate",
+  "n": 5009,
+  "max_absolute_error": 6.776263578034403e-20,
+  "max_relative_error": 1.7650934979976965e-15,
+  "max_rate_time": 4.703168000000001,
+  "coeff_counts": [
+    8,
+    779,
+    49860
+  ]
+}

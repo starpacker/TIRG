@@ -1,0 +1,97 @@
+{
+  "scope": "original zero-external-source conditional shifted-coordinate deformation, fixed observed Wick witness; approximate stationary response h/ell, paired numerical paths and finite-difference derivatives; no true coefficient/finite-g inference",
+  "seed": 202612270631,
+  "n": 128,
+  "proposals": 768,
+  "c": 41.2,
+  "h": [
+    0.001,
+    0.0005
+  ],
+  "g_test": [
+    0.002,
+    0.001
+  ],
+  "results": [
+    {
+      "level": 0,
+      "terms": [
+        {
+          "name": "k_u",
+          "mean": -0.00023162869955253813,
+          "SE": 0.0001652300380714268,
+          "RMS": 0.0018763993366429797
+        },
+        {
+          "name": "h_first",
+          "mean": -3.7377625879634067e-06,
+          "SE": 0.0001311799673449358,
+          "RMS": 0.0014783278789266287
+        },
+        {
+          "name": "second",
+          "mean": 0.00010141000526688347,
+          "SE": 0.0003780554067099938,
+          "RMS": 0.004261674798490131
+        },
+        {
+          "name": "combined_signed",
+          "mean": -0.000267912913747236,
+          "SE": 0.0008574422826920036,
+          "RMS": 0.00966659714605703
+        },
+        {
+          "name": "combined_raw",
+          "mean": -0.0006573120790987382,
+          "SE": 0.008351916773445323,
+          "RMS": 0.09412361717746567
+        }
+      ],
+      "richardson_d1_RMS": 1.7174242022222412e-08,
+      "richardson_d2_RMS": 2.3236399132003236e-07
+    },
+    {
+      "level": 1,
+      "terms": [
+        {
+          "name": "k_u",
+          "mean": -0.00023160140382992185,
+          "SE": 0.00016524035367327048,
+          "RMS": 0.0018765113294298451
+        },
+        {
+          "name": "h_first",
+          "mean": -5.089860967436591e-06,
+          "SE": 0.00013132666496273052,
+          "RMS": 0.0014799851042575714
+        },
+        {
+          "name": "second",
+          "mean": 0.00010168358795086601,
+          "SE": 0.0003787088012820479,
+          "RMS": 0.004269042607594382
+        },
+        {
+          "name": "combined_signed",
+          "mean": -0.0002700153536929847,
+          "SE": 0.0008579837343015145,
+          "RMS": 0.009672755114683115
+        },
+        {
+          "name": "combined_raw",
+          "mean": -0.0006626757759947432,
+          "SE": 0.008349682985346892,
+          "RMS": 0.09409848189832605
+        }
+      ],
+      "richardson_d1_RMS": 1.712276627655401e-08,
+      "richardson_d2_RMS": 2.3300595799817967e-07
+    }
+  ],
+  "paired_signed_delta": {
+    "mean": -2.1024399457487656e-06,
+    "SE": 7.2726850028340524e-06,
+    "RMS": 8.198595941886816e-05
+  },
+  "elapsed": 73.204017162323
+}

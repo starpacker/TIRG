@@ -1,0 +1,61 @@
+{
+  "scope": "static actual physical passive Gibbs expectation, exact integration-by-parts identities, floating approximate h/ell and empirical errors; no true weak coefficient",
+  "seed": 202612270634,
+  "n": 384,
+  "proposals": 1920,
+  "independent_center_offset": -1426.2455011782656,
+  "OU_second_mean": -1.6573788013959185e-06,
+  "terms": [
+    {
+      "name": "raw_k",
+      "mean": -0.0002284280342338691,
+      "SE": 0.00017541620918519753,
+      "RMS": 0.0034405542511668896
+    },
+    {
+      "name": "raw_h",
+      "mean": 0.00013134045846402008,
+      "SE": 8.583211774321144e-05,
+      "RMS": 0.001684894566175138
+    },
+    {
+      "name": "raw_second",
+      "mean": -8.413197589060648e-05,
+      "SE": 0.0001262739491300658,
+      "RMS": 0.0024726616038263085
+    },
+    {
+      "name": "stein_k",
+      "mean": -2.2729369502156867e-05,
+      "SE": 2.882928436096336e-05,
+      "RMS": 0.0005646578690845194
+    },
+    {
+      "name": "stein_h",
+      "mean": 4.838225567957569e-05,
+      "SE": 1.645923984448289e-05,
+      "RMS": 0.00032572697366282
+    },
+    {
+      "name": "stein_second",
+      "mean": -2.3964767699878738e-05,
+      "SE": 4.534222768857209e-06,
+      "RMS": 9.19155837927324e-05
+    },
+    {
+      "name": "raw_total",
+      "mean": -0.0003624391033209109,
+      "SE": 0.0004157741573517024,
+      "RMS": 0.00814492869972215
+    },
+    {
+      "name": "stein_total",
+      "mean": 3.3762369550801533e-06,
+      "SE": 7.681566723208854e-05,
+      "RMS": 0.0015033160337903253
+    }
+  ],
+  "paired_delta": 0.0003658153402759912,
+  "paired_delta_SE": 0.0004063927046560657,
+  "elapsed": 37.16875171661377
+}

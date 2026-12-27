@@ -1,0 +1,14 @@
+{
+  "scope": "actual passive Gibbs static targeted linear fee, exact OU Wick inverse and physical Hodge R1; full true conditional response unpriced",
+  "seed": 202612270635,
+  "n": 192,
+  "proposals": 1024,
+  "M0_RMS": 8.54357947458153e-05,
+  "Cgrad_chi_RMS": 3.510764624032917e-06,
+  "M0_plus_psi1_residual_RMS": 6.1956843264184986e-06,
+  "omitted_psi1_RMS": 4.388841784569232e-06,
+  "correction_mean": -1.0602493894166895e-07,
+  "correction_SE": 5.2325535196370436e-08,
+  "correction_RMS": 7.308843682092438e-07,
+  "independent_multiplier_error": 3.2526065174565133e-19
+}
