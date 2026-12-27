@@ -1,0 +1,37 @@
+{
+  "scope": "repartition frozen nominal Gaussian reference Wick tensor only; not actual physical KL, weak response or Gate D",
+  "rows": [
+    {
+      "camera": "A",
+      "order": 4,
+      "component_display": {
+        "shared_prefix": 2.838969248236091e-09,
+        "neutral_high_increment": 3.460907168532722e-09,
+        "closure": 1.0438164010059302e-08
+      },
+      "component_fraction": {
+        "shared_prefix": 0.16961180495691275,
+        "neutral_high_increment": 0.20676895743336243,
+        "closure": 0.6236192376097248
+      },
+      "exact_total_display": 1.6738040426828115e-08,
+      "partition_blocks": 5
+    },
+    {
+      "camera": "B",
+      "order": 2,
+      "component_display": {
+        "shared_prefix": 0.0,
+        "neutral_high_increment": 0.0,
+        "closure": 6.325343527631788e-05
+      },
+      "component_fraction": {
+        "shared_prefix": 0.0,
+        "neutral_high_increment": 0.0,
+        "closure": 1.0
+      },
+      "exact_total_display": 6.325343527631788e-05,
+      "partition_blocks": 2
+    }
+  ]
+}

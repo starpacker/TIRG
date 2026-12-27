@@ -1,0 +1,8 @@
+# Reinterpret frozen original Gaussian-reference Wick blocks in exact closure coordinates
+No simulation, witness selection or gate change. The prior nominal Gaussian-reference directional-score tensor in density_filter_movie has five quartic A blocks and two cubic B blocks; re-partition each existing exact rational quadratic norm by the new reference geometry. Shared-mode-only blocks survive conditioning on common two-mode history; neutral high increments have opposite pairs involving third mode; primitive nonneutral quartet/triple blocks are closure. Under the independent-mode Gaussian reference, distinct Wick momentum blocks are orthogonal, and conditional projection on shared modes kills any Wick word containing a nonshared mode. Therefore components are additive in that reference squared-norm metric and total exactly replays its existing receipt interval.
+
+|Reference geometry|shared prefix|neutral high increment|closure|reference total|
+|---|---:|---:|---:|---:|
+|A quartic|2.838969248e−9|3.460907169e−9|1.043816401e−8|1.673804043e−8|
+|B cubic|0|0|6.325343528e−5|6.325343528e−5|
+A nominal partition fractions 16.961%, 20.677%, 62.362%; B all leading reference contribution is primitive closure. These are **only previously frozen normalized Gaussian-reference scores, not actual physical KL or actual stationary weak response**. Original strict single-box inequalities are separate; no extrapolation or statistical claim based on these fractions. The actual neutral and closure contributions need independent joint physical validation as in the exact KL chain rule. This reference replay illustrates why a phase-neutral control is scientifically meaningful, without acquiring another movie.
