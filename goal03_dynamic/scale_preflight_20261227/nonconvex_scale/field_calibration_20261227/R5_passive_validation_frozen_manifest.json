@@ -1,0 +1,52 @@
+{
+  "scope": "frozen R5 passive independent static qualification; four 8-chain independent roots; no old preflight pooling, no arrows",
+  "R": 5,
+  "r": -1.9555710196119773,
+  "seed": 202612270844,
+  "blocks": [
+    {
+      "R": 5,
+      "r": -1.9555710196119773,
+      "H": 0.0,
+      "seed": 202612270844,
+      "n": 8,
+      "h": 0.004,
+      "burn": 8.0,
+      "sample": 20.0,
+      "tag": "passive_validate_block0"
+    },
+    {
+      "R": 5,
+      "r": -1.9555710196119773,
+      "H": 0.0,
+      "seed": 202612270845,
+      "n": 8,
+      "h": 0.004,
+      "burn": 8.0,
+      "sample": 20.0,
+      "tag": "passive_validate_block1"
+    },
+    {
+      "R": 5,
+      "r": -1.9555710196119773,
+      "H": 0.0,
+      "seed": 202612270846,
+      "n": 8,
+      "h": 0.004,
+      "burn": 8.0,
+      "sample": 20.0,
+      "tag": "passive_validate_block2"
+    },
+    {
+      "R": 5,
+      "r": -1.9555710196119773,
+      "H": 0.0,
+      "seed": 202612270847,
+      "n": 8,
+      "h": 0.004,
+      "burn": 8.0,
+      "sample": 20.0,
+      "tag": "passive_validate_block3"
+    }
+  ]
+}
