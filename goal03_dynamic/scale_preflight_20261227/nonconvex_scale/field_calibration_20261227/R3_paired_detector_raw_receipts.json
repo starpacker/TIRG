@@ -1,0 +1,22 @@
+[
+  {
+    "file": "R3_paired_detector_receipt_202612270964.npz",
+    "sha256": "c7880b1d503c99b35e3630b2ce143437a41709e7b37c7ab1e33ca06159d63b91",
+    "library": "libfile_fde3_f-b6e4251fb39881919dc9dba1ec43f8a1_47b7e4df25f48191bc71c39899f313f8"
+  },
+  {
+    "file": "R3_paired_detector_receipt_202612270965.npz",
+    "sha256": "07f301aed7d9c36d034fefcbdbb82366b276848b943c40ce2facd38c1e0928f3",
+    "library": "libfile_fde3_f-28ba4a5554cc8191be48f7886e8a8ca7_47b7e4df25f48191bc71c39899f313f8"
+  },
+  {
+    "file": "R3_paired_detector_receipt_202612270966.npz",
+    "sha256": "ef29ba71a96dab47914c0fe952e6f2a72ad87ac53ffb1dcdce7e2b648ab9a206",
+    "library": "libfile_fde3_f-ec112a4414f08191ba6415ebcd664d30_47b7e4df25f48191bc71c39899f313f8"
+  },
+  {
+    "file": "R3_paired_detector_receipt_202612270967.npz",
+    "sha256": "8183d912096191b182f1fe62169d7aaf20ff7c7324ebd15072045111d3b61599",
+    "library": "libfile_fde3_f-6ba601ef62dc8191a657835b4385fde5_47b7e4df25f48191bc71c39899f313f8"
+  }
+]
