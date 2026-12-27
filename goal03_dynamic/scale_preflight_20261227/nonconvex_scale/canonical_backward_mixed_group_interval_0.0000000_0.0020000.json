@@ -1,0 +1,9 @@
+{
+  "scope": "outward signed pre-final grouped mixed C/B input coefficient intervals for fixed time cell; C derivative norm not yet bounded",
+  "l": "0",
+  "h": "1/500",
+  "groups": 8,
+  "words": 1862443,
+  "maxwidth": 0.00308789760033048,
+  "elapsed": 489.7094986438751
+}
