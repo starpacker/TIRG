@@ -1,0 +1,25 @@
+{
+  "scope": "fixed independent importance-proposal diagnostic; nominal group jackknife, not rigorous nonasymptotic or equivalence PASS",
+  "R": 5,
+  "r": -1.9555710196119773,
+  "m": 0.5,
+  "seed": 202612270843,
+  "n": 131072,
+  "groups": 32,
+  "estimate": [
+    0.002312773500786099,
+    0.36330708653373195,
+    0.08489574277327715,
+    0.288217693697933
+  ],
+  "jackknife_SE": [
+    0.0024255672270242145,
+    0.001278941788707697,
+    0.00018345183463021393,
+    0.0007047731030594611
+  ],
+  "proposal_acceptance_equiv": 0.0025409080644587696,
+  "ESS": 50047.29300906538,
+  "max_weight": 0.026455492988035893,
+  "elapsed": 144.02069759368896
+}

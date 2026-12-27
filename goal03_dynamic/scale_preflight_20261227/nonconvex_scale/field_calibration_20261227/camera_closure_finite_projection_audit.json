@@ -1,0 +1,66 @@
+{
+  "scope": "synthetic invariant monomials degree<=8 only, no physical samples",
+  "seed": 202612270875,
+  "rows": [
+    {
+      "camera": "A",
+      "harmonic": -2,
+      "odd_projection_error": 1.7000186064719594e-16,
+      "neutral_projection_error": 3.294509544807663e-16
+    },
+    {
+      "camera": "A",
+      "harmonic": -1,
+      "odd_projection_error": 3.392556715712862e-17,
+      "neutral_projection_error": 1.011464991180985e-16
+    },
+    {
+      "camera": "A",
+      "harmonic": 0,
+      "odd_projection_error": 0.0,
+      "neutral_projection_error": 0.0
+    },
+    {
+      "camera": "A",
+      "harmonic": 1,
+      "odd_projection_error": 3.392556715712862e-17,
+      "neutral_projection_error": 1.011464991180985e-16
+    },
+    {
+      "camera": "A",
+      "harmonic": 2,
+      "odd_projection_error": 1.7000186064719594e-16,
+      "neutral_projection_error": 3.294509544807663e-16
+    },
+    {
+      "camera": "B",
+      "harmonic": -2,
+      "odd_projection_error": 1.0338176745795135e-16,
+      "neutral_projection_error": 3.0444283596523936e-16
+    },
+    {
+      "camera": "B",
+      "harmonic": -1,
+      "odd_projection_error": 3.611455614911266e-17,
+      "neutral_projection_error": 1.2038185383037554e-16
+    },
+    {
+      "camera": "B",
+      "harmonic": 0,
+      "odd_projection_error": 0.0,
+      "neutral_projection_error": 0.0
+    },
+    {
+      "camera": "B",
+      "harmonic": 1,
+      "odd_projection_error": 3.611455614911266e-17,
+      "neutral_projection_error": 1.2038185383037554e-16
+    },
+    {
+      "camera": "B",
+      "harmonic": 2,
+      "odd_projection_error": 1.0338176745795135e-16,
+      "neutral_projection_error": 3.0444283596523936e-16
+    }
+  ]
+}
