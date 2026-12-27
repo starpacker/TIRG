@@ -1,0 +1,9 @@
+{
+  "scope": "outward mixed C/B input coefficient intervals for fixed time cell; C derivative norm not yet bounded",
+  "l": "3/250",
+  "h": "7/500",
+  "groups": 6,
+  "words": 235816,
+  "maxwidth": 0.0002065872472578392,
+  "elapsed": 23.189324855804443
+}

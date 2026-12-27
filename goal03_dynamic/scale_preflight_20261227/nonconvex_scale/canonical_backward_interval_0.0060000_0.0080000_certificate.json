@@ -1,0 +1,29 @@
+{
+  "scope": "strict physical passive conditional residual contribution over this entire cell",
+  "l": "3/500",
+  "h": "1/125",
+  "blocks": 4,
+  "gaussian_square_upper": "208314585993894907314985993894699/100000000000000000000000000000000000000000",
+  "gaussian_RMS_upper": "5705186593052507627/125000000000000000000000",
+  "prefix_transfer_upper": "97442460914033769595803/25000000000000000000000",
+  "physical_integral_contribution_upper": "555927421600788460238862468908519364689481/1562500000000000000000000000000000000000000000000",
+  "physical_integral_display": 3.557935498245046e-07,
+  "receipts": [
+    {
+      "block": 0,
+      "display_square_upper": "27262747078813683/50000000000000000000000000"
+    },
+    {
+      "block": 1,
+      "display_square_upper": "716829938013669/2000000000000000000000000"
+    },
+    {
+      "block": 2,
+      "display_square_upper": "90338694219596873/100000000000000000000000000"
+    },
+    {
+      "block": 3,
+      "display_square_upper": "2760890071598701/10000000000000000000000000"
+    }
+  ]
+}

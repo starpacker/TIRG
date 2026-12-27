@@ -1,0 +1,7 @@
+{
+  "scope": "independent numerical mixed reference coefficient replay, not physical response",
+  "groups": 6,
+  "terms": 235816,
+  "maximum_difference": 1.6263032587282567e-19,
+  "L1_difference": 1.2781117910193485e-14
+}
