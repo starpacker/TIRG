@@ -1,0 +1,16 @@
+{
+  "scope": "strict scalar canonical fixed witness M1 dual residual fee, physical higher insertion remainder/source unpriced",
+  "C_constant_interval": [
+    "-14",
+    "18"
+  ],
+  "C_orbits": 4819,
+  "M1_orbits": 357342,
+  "missing_orbits": 0,
+  "coefficient_error_upper": "29259230027/100000000000000000000000000000000",
+  "reference_residual_numeric": 1.9953388845526003e-06,
+  "reference_residual_upper": "623544337781239728868535170283/312500000000000000000000000000000000",
+  "physical_scalar_fee_upper": "279620352201605800294619306156197671/156250000000000000000000000000000000000000",
+  "physical_scalar_fee_upper_display": 1.789570254090277e-06,
+  "elapsed": 276.1923270225525
+}
