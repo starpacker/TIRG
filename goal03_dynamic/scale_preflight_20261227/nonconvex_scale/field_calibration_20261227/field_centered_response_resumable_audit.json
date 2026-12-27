@@ -1,0 +1,5 @@
+{
+  "scope": "5-step artificial R5 centered static FD implementation audit; no physical validation",
+  "seed": 202612270879,
+  "max_error": 4.5436543416599307e-10
+}
