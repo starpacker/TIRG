@@ -1,0 +1,48 @@
+{
+  "R": 5,
+  "H": -7.704731877169397,
+  "scope": "formal actual score relative to zero-H passive reference, exact weighted Hodge norm upper; moments old static plug-in not certified; not A movie KL upper",
+  "passive_gap": 0.756762654202,
+  "roots": [
+    {
+      "held": 0,
+      "sha": "a32bd0fbc72c65573442618740c7a672156bab8da9a5396942156d05c3a5699c",
+      "beta": [
+        0.5122649460887664,
+        0.03492343708666373,
+        0.0,
+        0.0021671624401993425
+      ],
+      "raw_V_norm": 4.526619486019383,
+      "score_defect_upper_nominal": 2.7954265011261277,
+      "TV_reflection_upper_nominal": 1.0,
+      "four_gap_path_time_upper_nominal": 0.12503054917117223,
+      "chain_norm": [
+        2.799646270106139,
+        2.7789173488218744,
+        2.7919485612226462,
+        2.8110958103518002
+      ]
+    },
+    {
+      "held": 1,
+      "sha": "4137b83b7345a2ccd86f2ffe90710a469b899dad9ad7e8e46dd782244e2f11d5",
+      "beta": [
+        0.5168734228417476,
+        0.035237617959662036,
+        0.0,
+        0.002235877565794081
+      ],
+      "raw_V_norm": 4.492845959675069,
+      "score_defect_upper_nominal": 2.7876619737726904,
+      "TV_reflection_upper_nominal": 1.0,
+      "four_gap_path_time_upper_nominal": 0.12433694848029203,
+      "chain_norm": [
+        2.8003346300173217,
+        2.775750035423383,
+        2.7856008581099125,
+        2.7889070762833184
+      ]
+    }
+  ]
+}

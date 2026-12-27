@@ -1,0 +1,168 @@
+{
+  "R": 4,
+  "scope": "theorem constants for true stationary unbounded active diffusion; no empirical physical sampling. Tail upper assumes Gaussian detector as frozen and translation invariant steady state; not compact-core or A/B comparison.",
+  "parameters": {
+    "N": 257,
+    "Kmax": 144,
+    "h_upper": "205990791/50000000",
+    "minus_r_upper": "7839197/100000000",
+    "u": "4/3",
+    "g2_upper": "3000000000001/10000000000000000",
+    "kappa_lower": "9756999999999919/22500000000000000",
+    "theta": "9756999999999919/360000000000000000"
+  },
+  "moments": {
+    "ER_upper": 39.84686897132009,
+    "ER2_upper": 1587.772966817552,
+    "log_E_exp_theta_R2_upper": 82.50462709939174,
+    "log_E_exp_exact_rational": "7603626433479942710239/92160000000000000000",
+    "x0": 7.25,
+    "interval_count": 145
+  },
+  "tail": [
+    {
+      "L": 60,
+      "s": 16,
+      "whitened_movie_radius": 1653.8822734137823,
+      "latent_single_tail_upper": 2.8654423906793606e-07,
+      "gaussian_tail_upper": 5.255432123426559e-24,
+      "KL_tail_upper_nat": 4769.692581066856
+    },
+    {
+      "L": 60,
+      "s": 20,
+      "whitened_movie_radius": 1657.8822734137823,
+      "latent_single_tail_upper": 2.8654423906793606e-07,
+      "gaussian_tail_upper": 1.219009479308343e-39,
+      "KL_tail_upper_nat": 4769.692581066856
+    },
+    {
+      "L": 60,
+      "s": 24,
+      "whitened_movie_radius": 1661.8822734137823,
+      "latent_single_tail_upper": 2.8654423906793606e-07,
+      "gaussian_tail_upper": 9.48527396169387e-59,
+      "KL_tail_upper_nat": 4769.692581066856
+    },
+    {
+      "L": 80,
+      "s": 16,
+      "whitened_movie_radius": 1907.263542912727,
+      "latent_single_tail_upper": 3.158992164291155e-40,
+      "gaussian_tail_upper": 5.255432123426559e-24,
+      "KL_tail_upper_nat": 1.5834017447272286e-13
+    },
+    {
+      "L": 80,
+      "s": 20,
+      "whitened_movie_radius": 1911.263542912727,
+      "latent_single_tail_upper": 3.158992164291155e-40,
+      "gaussian_tail_upper": 1.219009479308343e-39,
+      "KL_tail_upper_nat": 1.583261296016278e-13
+    },
+    {
+      "L": 80,
+      "s": 24,
+      "whitened_movie_radius": 1915.263542912727,
+      "latent_single_tail_upper": 3.158992164291155e-40,
+      "gaussian_tail_upper": 9.48527396169387e-59,
+      "KL_tail_upper_nat": 1.583261296016278e-13
+    },
+    {
+      "L": 100,
+      "s": 16,
+      "whitened_movie_radius": 2130.4969226599737,
+      "latent_single_tail_upper": 1.334860707060491e-82,
+      "gaussian_tail_upper": 5.255432123426559e-24,
+      "KL_tail_upper_nat": 1.4044871095070775e-17
+    },
+    {
+      "L": 100,
+      "s": 20,
+      "whitened_movie_radius": 2134.4969226599737,
+      "latent_single_tail_upper": 1.334860707060491e-82,
+      "gaussian_tail_upper": 1.219009479308343e-39,
+      "KL_tail_upper_nat": 3.3606590901308605e-33
+    },
+    {
+      "L": 100,
+      "s": 24,
+      "whitened_movie_radius": 2138.4969226599737,
+      "latent_single_tail_upper": 1.334860707060491e-82,
+      "gaussian_tail_upper": 9.48527396169387e-59,
+      "KL_tail_upper_nat": 1.0291917484637067e-34
+    },
+    {
+      "L": 120,
+      "s": 16,
+      "whitened_movie_radius": 2332.3153246322486,
+      "latent_single_tail_upper": 2.1619910090824374e-134,
+      "gaussian_tail_upper": 5.255432123426559e-24,
+      "KL_tail_upper_nat": 1.4044871095070775e-17
+    },
+    {
+      "L": 120,
+      "s": 20,
+      "whitened_movie_radius": 2336.3153246322486,
+      "latent_single_tail_upper": 2.1619910090824374e-134,
+      "gaussian_tail_upper": 1.219009479308343e-39,
+      "KL_tail_upper_nat": 3.25773991528449e-33
+    },
+    {
+      "L": 120,
+      "s": 24,
+      "whitened_movie_radius": 2340.3153246322486,
+      "latent_single_tail_upper": 2.1619910090824374e-134,
+      "gaussian_tail_upper": 9.48527396169387e-59,
+      "KL_tail_upper_nat": 2.5348905219028713e-52
+    },
+    {
+      "L": 160,
+      "s": 16,
+      "whitened_movie_radius": 2690.6505524089685,
+      "latent_single_tail_upper": 3.193606123949389e-266,
+      "gaussian_tail_upper": 5.255432123426559e-24,
+      "KL_tail_upper_nat": 1.4044871095070775e-17
+    },
+    {
+      "L": 160,
+      "s": 20,
+      "whitened_movie_radius": 2694.6505524089685,
+      "latent_single_tail_upper": 3.193606123949389e-266,
+      "gaussian_tail_upper": 1.219009479308343e-39,
+      "KL_tail_upper_nat": 3.25773991528449e-33
+    },
+    {
+      "L": 160,
+      "s": 24,
+      "whitened_movie_radius": 2698.6505524089685,
+      "latent_single_tail_upper": 3.193606123949389e-266,
+      "gaussian_tail_upper": 9.48527396169387e-59,
+      "KL_tail_upper_nat": 2.5348905088048628e-52
+    },
+    {
+      "L": 200,
+      "s": 16,
+      "whitened_movie_radius": 3006.3502256219085,
+      "latent_single_tail_upper": 5e-324,
+      "gaussian_tail_upper": 5.255432123426559e-24,
+      "KL_tail_upper_nat": 1.4044871095070775e-17
+    },
+    {
+      "L": 200,
+      "s": 20,
+      "whitened_movie_radius": 3010.3502256219085,
+      "latent_single_tail_upper": 5e-324,
+      "gaussian_tail_upper": 1.219009479308343e-39,
+      "KL_tail_upper_nat": 3.25773991528449e-33
+    },
+    {
+      "L": 200,
+      "s": 24,
+      "whitened_movie_radius": 3014.3502256219085,
+      "latent_single_tail_upper": 5e-324,
+      "gaussian_tail_upper": 9.48527396169387e-59,
+      "KL_tail_upper_nat": 2.5348905088048628e-52
+    }
+  ]
+}
