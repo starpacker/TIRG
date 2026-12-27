@@ -1,0 +1,22 @@
+{
+  "scope": "independent analytic coefficient replay, exact grid intervals vs prior floating formulas",
+  "M0": {
+    "n": 571,
+    "max_midpoint_difference": 1.3877787807814457e-17,
+    "max_float_outside_interval": 4.336808689942018e-19
+  },
+  "psi1": {
+    "n": 14241,
+    "max_midpoint_difference": 1.3234889800848443e-20,
+    "max_float_outside_interval": 0.0
+  },
+  "chi": {
+    "n": 571,
+    "max_midpoint_difference": 1.3552527156068805e-19,
+    "max_float_outside_interval": 0.0
+  },
+  "constant_interval": [
+    -64,
+    54
+  ]
+}

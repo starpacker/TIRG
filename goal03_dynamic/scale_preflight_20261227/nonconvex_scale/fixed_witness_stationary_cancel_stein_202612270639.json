@@ -1,0 +1,45 @@
+{
+  "scope": "original physical passive Gibbs static diagnostic, exact cancellation+orbit control, previous dynamic correction unchanged; no strict weak coefficient",
+  "seed": 202612270639,
+  "n": 192,
+  "proposals": 1152,
+  "terms": [
+    {
+      "name": "radial",
+      "mean": 6.781356037716956e-06,
+      "SE": 7.589184456707344e-06,
+      "RMS": 0.00010510361291047322
+    },
+    {
+      "name": "h_M",
+      "mean": 3.451056487766444e-05,
+      "SE": 6.227784107116843e-06,
+      "RMS": 9.273063361793232e-05
+    },
+    {
+      "name": "u2",
+      "mean": -1.9780024803560837e-05,
+      "SE": 3.205563904708292e-06,
+      "RMS": 4.851697240284783e-05
+    },
+    {
+      "name": "k_residual",
+      "mean": 6.684611466720637e-07,
+      "SE": 8.171906141417965e-07,
+      "RMS": 1.131356423830821e-05
+    },
+    {
+      "name": "new_total",
+      "mean": 4.436071451698525e-05,
+      "SE": 2.2223888407009587e-05,
+      "RMS": 0.0003103272550623866
+    },
+    {
+      "name": "new_radial_stein",
+      "mean": 4.2298407199922456e-05,
+      "SE": 1.3453880800968645e-05,
+      "RMS": 0.0001906868500854869
+    }
+  ],
+  "elapsed": 60.09682106971741
+}
