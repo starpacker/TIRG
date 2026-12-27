@@ -1,0 +1,32 @@
+{
+  "scope": "rotating OU with stationary covariance I and independent detector noise; synthetic negative control",
+  "sig": 0.2,
+  "h": 1,
+  "om": 0.7,
+  "rows": [
+    {
+      "D": 0.1,
+      "kl_exact": 5.170429284748958,
+      "noise_scale": 0.31622776601683794,
+      "signed_chord": 1.1658245375464993
+    },
+    {
+      "D": 0.01,
+      "kl_exact": 16.04707022801508,
+      "noise_scale": 0.1,
+      "signed_chord": 1.2756152282958992
+    },
+    {
+      "D": 0.001,
+      "kl_exact": 19.818044382394053,
+      "noise_scale": 0.03162277660168379,
+      "signed_chord": 1.2871475831039083
+    },
+    {
+      "D": 0.00001,
+      "kl_exact": 20.338550812116214,
+      "noise_scale": 0.0031622776601683794,
+      "signed_chord": 1.2884224901860588
+    }
+  ]
+}
