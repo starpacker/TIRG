@@ -1,0 +1,215 @@
+{
+  "scope": "exact camera lattice and unequal-shell direct curl harmonics; no actual conditional expectation data",
+  "rows": [
+    {
+      "camera": "A",
+      "representatives": [
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "primitive_charge": [
+        1,
+        2,
+        1
+      ],
+      "half_translation": [
+        [
+          1,
+          0
+        ]
+      ],
+      "distinct_curl_harmonics": [
+        {
+          "k": [
+            0,
+            -1
+          ],
+          "k2": 1,
+          "observed": false,
+          "coefficients": [
+            1,
+            3
+          ],
+          "pairs": 4,
+          "inside_R3": true,
+          "translation_even_if_A": true
+        },
+        {
+          "k": [
+            0,
+            -2
+          ],
+          "k2": 4,
+          "observed": false,
+          "coefficients": [
+            4
+          ],
+          "pairs": 2,
+          "inside_R3": true,
+          "translation_even_if_A": true
+        },
+        {
+          "k": [
+            -2,
+            -1
+          ],
+          "k2": 5,
+          "observed": false,
+          "coefficients": [
+            1
+          ],
+          "pairs": 2,
+          "inside_R3": true,
+          "translation_even_if_A": true
+        },
+        {
+          "k": [
+            -2,
+            -2
+          ],
+          "k2": 8,
+          "observed": false,
+          "coefficients": [
+            4
+          ],
+          "pairs": 2,
+          "inside_R3": true,
+          "translation_even_if_A": true
+        },
+        {
+          "k": [
+            -2,
+            -3
+          ],
+          "k2": 13,
+          "observed": false,
+          "coefficients": [
+            3
+          ],
+          "pairs": 2,
+          "inside_R3": false,
+          "translation_even_if_A": true
+        }
+      ]
+    },
+    {
+      "camera": "B",
+      "representatives": [
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "primitive_charge": [
+        -1,
+        1,
+        1
+      ],
+      "half_translation": [],
+      "distinct_curl_harmonics": [
+        {
+          "k": [
+            -1,
+            0
+          ],
+          "k2": 1,
+          "observed": true,
+          "coefficients": [
+            3
+          ],
+          "pairs": 2,
+          "inside_R3": true,
+          "translation_even_if_A": false
+        },
+        {
+          "k": [
+            0,
+            -1
+          ],
+          "k2": 1,
+          "observed": false,
+          "coefficients": [
+            1
+          ],
+          "pairs": 2,
+          "inside_R3": true,
+          "translation_even_if_A": false
+        },
+        {
+          "k": [
+            -1,
+            -1
+          ],
+          "k2": 2,
+          "observed": true,
+          "coefficients": [
+            4
+          ],
+          "pairs": 2,
+          "inside_R3": true,
+          "translation_even_if_A": false
+        },
+        {
+          "k": [
+            -2,
+            -1
+          ],
+          "k2": 5,
+          "observed": true,
+          "coefficients": [
+            1
+          ],
+          "pairs": 2,
+          "inside_R3": true,
+          "translation_even_if_A": false
+        },
+        {
+          "k": [
+            -3,
+            -1
+          ],
+          "k2": 10,
+          "observed": false,
+          "coefficients": [
+            4
+          ],
+          "pairs": 2,
+          "inside_R3": false,
+          "translation_even_if_A": false
+        },
+        {
+          "k": [
+            -3,
+            -2
+          ],
+          "k2": 13,
+          "observed": false,
+          "coefficients": [
+            3
+          ],
+          "pairs": 2,
+          "inside_R3": false,
+          "translation_even_if_A": false
+        }
+      ]
+    }
+  ]
+}
