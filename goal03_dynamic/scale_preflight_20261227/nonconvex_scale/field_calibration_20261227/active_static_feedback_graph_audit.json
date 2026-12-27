@@ -1,0 +1,12 @@
+{
+  "scope": "synthetic static skew graph compression, no actual spectral certificate",
+  "seed": 202612271050,
+  "max_errors": [
+    7.993605777301127e-15,
+    5.995204332975845e-15,
+    8.80491426297203e-15,
+    2.6645352591003757e-15,
+    9.339916261712882e-16
+  ],
+  "max_alignment_bound_ratio": 0.9999999999999398
+}
