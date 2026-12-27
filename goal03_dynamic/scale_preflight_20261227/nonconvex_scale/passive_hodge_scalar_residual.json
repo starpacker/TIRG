@@ -1,0 +1,24 @@
+{
+  "scope": "original passive Gibbs fields; exact scalar residual identities evaluated floating, no numerical certificate",
+  "seed": 202612270620,
+  "n": 256,
+  "proposals": 1408,
+  "mass": 3.5,
+  "r0": {
+    "mean": 0.6229256678192916,
+    "L2": 14.37485169223141,
+    "L4": 20.262407078930245
+  },
+  "r1": {
+    "mean": 0.021193519777364334,
+    "L2": 0.49462148367143444,
+    "L4": 0.9923951237485388
+  },
+  "R1": {
+    "mean": 0.09435889040343022,
+    "L2": 0.10946912475771542,
+    "L4": 0.16609408101635004
+  },
+  "independent_divergence_error": 6.217248937900877e-15,
+  "elapsed": 24.555912256240845
+}

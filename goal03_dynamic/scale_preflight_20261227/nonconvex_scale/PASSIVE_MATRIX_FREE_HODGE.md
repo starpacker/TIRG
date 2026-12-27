@@ -56,3 +56,22 @@ First term differentiates F0, second differentiates cubic C_t (linear part trace
 For h1 gradient multiply by E_t and add −q A−DA^* qY. Scalar/gradient integrands split into z^p P_p(u) with p=1,3,5; p1 is uniform linear term and integrated analytically, p3/p5 same polynomial-exact Jacobi as above. Script passive_mehler_potential.py implements this and verifies complete real-coordinate trace of one t integrand independently against 123-direction finite differences (error1.87e−10), scalar gradient directional error1.28e−8, floating. On independent seed619 192 physical Gibbs fields h1 RMS1.2935 vs h0 66.49; full gradient RMS121.61, centered hidden gauge h+41.2 B00 RMS8.472. This yields an explicit improved hbar suitable for actual camera score. Its true gradient error is bounded by the true RMS of R1; no arbitrary scalar residual extrapolation.
 
 Next: price polynomial residual moments outward (or apply another exact Hodge correction), then build the second Poisson potential using centered first gradient. Current raw score variance and finite-g Taylor error still far from scale gate. Do not claim that .1203 RMS is a rigorous gradient bound, nor a physical KL. No new field or confirmation.
+
+## 6. Exact scalar Poisson residual without divergence differentiation
+
+There is a further identity. Since C is a gradient, for every skew F,
+    div_μ(F C)=−(δ_μ F)·C
+(the Hessian-of-C potential contraction vanishes). Then r=d−L(h0+h1)=div_μ R1=(δ_μ F1)·C. Because δ_μ F1=R0−∇h1+F1 C, and both R0=−F0 C and F1 C are pointwise perpendicular to C,
+    r = −∇h1·C.
+For order zero, r0=(b−∇h0)·C. At every subsequent exact Gaussian Hodge step R_{j-1}=−F_{j-1} C and the new residual similarly r_j=−∇h_j·C. This gives both scalar and vector moment prices at the same quadrature cost, no differentiation of a high-dimensional residual tensor. The scalar identity supplies the L4 residual needed in the earlier reverse-Poincare estimate, while the vector identity supplies the sharper L2 gradient error.
+
+Actual physical passive Gibbs held seed620, 256 new fields: r0 RMS14.37485, L4 20.2624; r1 RMS.4946215, L4 .9923951 (29.06× RMS, 20.42× L4 reduction). R1 RMS.109469 (consistent with earlier .1203). Independent full 123-coordinate sixth-order stencil of div_μ R1 on one field, absolute agreement6.22e−15 (degree≤6 polynomial; floating). These remain empirical moment diagnostics, not outward bounds. 
+
+## 7. Second-score gradient precursor
+
+For centered gauge h_c=h+c B00, a=b−∇h (unchanged). Let improved hbar=h0+h1, hbar_c=hbar+c B00, abar=b−∇hbar, F*=F0+F1. Since abar=δ_μ F*+R1, product identity yields
+    hbar_c abar = δ_μ(hbar_c F*) + R_ell,
+    R_ell = −F* ∇hbar_c + hbar_c R1.
+Thus we can fit the second Poisson potential against the much smaller vector R_ell rather than the large hbar_c abar. The physical target L ell_c=div_μ(h_c a) is unaltered. Exact gradient projection error for fitted ellbar is bounded by ||R_ell−∇ellbar−δ_μ F_corr||₂ plus the separately priced product error
+    ||h_c a−hbar_c abar||₂ ≤ ||h−hbar||₄||abar||₄ + (||hbar_c||₄+||h−hbar||₄)||∇(h−hbar)||₄.
+Use newly cheap r1 and actual residual norm to price first error when outward moments become available. This specifies the next computation, not an accepted second potential or coefficient.
