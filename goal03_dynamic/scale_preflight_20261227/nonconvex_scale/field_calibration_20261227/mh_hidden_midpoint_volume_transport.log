@@ -1,0 +1,8 @@
+wave (1, 2, 0) expected Hessian 0.07019999999999998 fit [ 7.02000000e-02 -9.90558068e-14  7.02000000e-02] max residual 8.604228440844963e-15
+wave (2, 1, 0) expected Hessian 0.07019999999999998 fit [7.02000000e-02 6.18831125e-14 7.02000000e-02] max residual 5.523359547510154e-15
+A 4.0 max shift 0.0008392083812144653 max force 0.12240970754493166 max local force residual in proposal 3.226638968154462e-08 both volume determinants exactly1
+A 16.0 max shift 0.013436239553386922 max force 1.9585553207189066 max local force residual in proposal 2.067231607556245e-06 both volume determinants exactly1
+A 28.0 max shift 0.04117583491957358 max force 6.008164636973607 max local force residual in proposal 1.1090789632609652e-05 both volume determinants exactly1
+B 4.0 max shift 0.0008408596224649919 max force 0.12261310198387144 max local force residual in proposal 3.2264073462343336e-08 both volume determinants exactly1
+B 16.0 max shift 0.013462704512117517 max force 1.9618096317419431 max local force residual in proposal 2.067072391328153e-06 both volume determinants exactly1
+B 28.0 max shift 0.04125702129427685 max force 6.017873731518578 max local force residual in proposal 1.1089877253253611e-05 both volume determinants exactly1
