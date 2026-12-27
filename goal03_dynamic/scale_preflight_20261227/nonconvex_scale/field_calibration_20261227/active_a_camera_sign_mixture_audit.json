@@ -1,0 +1,7 @@
+{
+  "scope": "deterministic scalar identities and inequalities only; no physical data",
+  "cases": 210,
+  "max_contrast_identity_abs_error": 8.299446199733218e-13,
+  "max_excess_covariance_bound": 2.220446049250313e-16,
+  "max_excess_logcosh_bound": 0
+}
