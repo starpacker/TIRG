@@ -1,0 +1,18 @@
+{
+  "scope": "development/diagnostic split from previously acquired R4 passive Gibbs root823, no independent validation or strict residual norm",
+  "R": 4,
+  "r": -0.170406427386246,
+  "center": 250.7931519592101,
+  "n_train": 1024,
+  "n_diagnostic": 1024,
+  "basis_size": 140,
+  "dual_point": -2.92194180321453,
+  "nominal_SE": 0.2479097182097296,
+  "first": -2.908759328841053,
+  "correction": -0.01318247437347684,
+  "primal_residual_RMS": 0.015559961446748856,
+  "dual_residual_RMS": 431.9194500476225,
+  "empirical_residual_product_over_gap": 4.910254769969487,
+  "Hprime_eff_diagnostic": -242.72797158120176,
+  "elapsed": 15.708497762680054
+}
