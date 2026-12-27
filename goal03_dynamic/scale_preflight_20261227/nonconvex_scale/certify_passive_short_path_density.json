@@ -1,0 +1,761 @@
+{
+  "scope": "rational short stationary physical passive path density ratio, not camera response/conditional law certificate",
+  "rows": [
+    {
+      "m": "3/2",
+      "p": 2,
+      "sH": "1947/500",
+      "sW": "487/125",
+      "path_L2_upper": "323720849899/62500000000",
+      "path_L2_upper_display": 5.179533598384,
+      "path_chi2_upper": 25.82756829678871,
+      "rows": [
+        {
+          "K": 0,
+          "n": 1,
+          "x_path_lower": 0.9992472255828146,
+          "denominator_lower": 0.8775746930097582,
+          "one_coordinate_M_bound": 1.067475594445115,
+          "series_tail": 2.0164511661593223e-218
+        },
+        {
+          "K": 9,
+          "n": 6,
+          "x_path_lower": 0.9991084485405558,
+          "denominator_lower": 0.9790827689474321,
+          "one_coordinate_M_bound": 1.0106256028114298,
+          "series_tail": 3.4076419377017535e-205
+        },
+        {
+          "K": 18,
+          "n": 12,
+          "x_path_lower": 0.998976082598154,
+          "denominator_lower": 0.9868912665693826,
+          "one_coordinate_M_bound": 1.0066195184049591,
+          "series_tail": 4.551253359056482e-195
+        },
+        {
+          "K": 27,
+          "n": 8,
+          "x_path_lower": 0.9988497795218769,
+          "denominator_lower": 0.9897682002062675,
+          "one_coordinate_M_bound": 1.005155496308067,
+          "series_tail": 7.307608021240583e-187
+        },
+        {
+          "K": 36,
+          "n": 6,
+          "x_path_lower": 0.9987291747664556,
+          "denominator_lower": 0.9912642907561506,
+          "one_coordinate_M_bound": 1.0043966817844454,
+          "series_tail": 5.791362449180612e-180
+        },
+        {
+          "K": 45,
+          "n": 24,
+          "x_path_lower": 0.9986139215051326,
+          "denominator_lower": 0.992181314151831,
+          "one_coordinate_M_bound": 1.0039324177621876,
+          "series_tail": 5.184322149400253e-174
+        },
+        {
+          "K": 54,
+          "n": 24,
+          "x_path_lower": 0.9985036896712685,
+          "denominator_lower": 0.9928009756445583,
+          "one_coordinate_M_bound": 1.0036190642414111,
+          "series_tail": 8.880601594087214e-169
+        },
+        {
+          "K": 72,
+          "n": 12,
+          "x_path_lower": 0.9982970467170766,
+          "denominator_lower": 0.9935851441941648,
+          "one_coordinate_M_bound": 1.0032229422510497,
+          "series_tail": 6.846415886945706e-160
+        },
+        {
+          "K": 81,
+          "n": 30,
+          "x_path_lower": 0.9982000488009093,
+          "denominator_lower": 0.9938489540939835,
+          "one_coordinate_M_bound": 1.003089784335979,
+          "series_tail": 4.772490817785883e-156
+        }
+      ],
+      "T": "0.004"
+    },
+    {
+      "m": "7/4",
+      "p": 2,
+      "sH": "4053/1000",
+      "sW": "81/20",
+      "path_L2_upper": "4874756045491/1000000000000",
+      "path_L2_upper_display": 4.874756045491,
+      "path_chi2_upper": 22.763246503051054,
+      "rows": [
+        {
+          "K": 0,
+          "n": 1,
+          "x_path_lower": 0.9974817585325836,
+          "denominator_lower": 0.6386627156026847,
+          "one_coordinate_M_bound": 1.2513079919451653,
+          "series_tail": 7.138559633521303e-218
+        },
+        {
+          "K": 9,
+          "n": 6,
+          "x_path_lower": 0.9973356863706133,
+          "denominator_lower": 0.9361627170474229,
+          "one_coordinate_M_bound": 1.0335329559129058,
+          "series_tail": 1.1305514342397277e-203
+        },
+        {
+          "K": 18,
+          "n": 12,
+          "x_path_lower": 0.9971963487261284,
+          "denominator_lower": 0.9625236771656625,
+          "one_coordinate_M_bound": 1.019281845962677,
+          "series_tail": 5.453824264202625e-193
+        },
+        {
+          "K": 27,
+          "n": 8,
+          "x_path_lower": 0.9970633788961814,
+          "denominator_lower": 0.9723805138526119,
+          "one_coordinate_M_bound": 1.0141025538616817,
+          "series_tail": 2.014682717861199e-184
+        },
+        {
+          "K": 36,
+          "n": 6,
+          "x_path_lower": 0.99693639525751,
+          "denominator_lower": 0.9775374951786739,
+          "one_coordinate_M_bound": 1.0114240768111031,
+          "series_tail": 2.8640836329875964e-177
+        },
+        {
+          "K": 45,
+          "n": 24,
+          "x_path_lower": 0.9968150347614745,
+          "denominator_lower": 0.9807089718239204,
+          "one_coordinate_M_bound": 1.0097873499877366,
+          "series_tail": 3.951166465865003e-171
+        },
+        {
+          "K": 54,
+          "n": 24,
+          "x_path_lower": 0.9966989519109409,
+          "denominator_lower": 0.982856530115038,
+          "one_coordinate_M_bound": 1.0086835454039829,
+          "series_tail": 9.4430486852776e-166
+        },
+        {
+          "K": 72,
+          "n": 12,
+          "x_path_lower": 0.9964813174960292,
+          "denominator_lower": 0.9855793151232392,
+          "one_coordinate_M_bound": 1.007289275122959,
+          "series_tail": 1.1756873705802992e-156
+        },
+        {
+          "K": 81,
+          "n": 30,
+          "x_path_lower": 0.9963791517658286,
+          "denominator_lower": 0.9864965556618998,
+          "one_coordinate_M_bound": 1.0068208794566484,
+          "series_tail": 9.79415666763907e-153
+        }
+      ],
+      "T": "0.004"
+    },
+    {
+      "m": "1487/500",
+      "p": 2,
+      "sH": "5631/1000",
+      "sW": "703/125",
+      "path_L2_upper": "1675373271017/250000000000",
+      "path_L2_upper_display": 6.701493084068,
+      "path_chi2_upper": 43.910009555811236,
+      "rows": [
+        {
+          "K": 0,
+          "n": 1,
+          "x_path_lower": 0.9898432258025126,
+          "denominator_lower": 0.14056880618495998,
+          "one_coordinate_M_bound": 2.667199627017064,
+          "series_tail": 3.994438117526989e-215
+        },
+        {
+          "K": 9,
+          "n": 6,
+          "x_path_lower": 0.9896246271510746,
+          "denominator_lower": 0.7747514552470058,
+          "one_coordinate_M_bound": 1.1361058593285074,
+          "series_tail": 8.272521060364338e-197
+        },
+        {
+          "K": 18,
+          "n": 12,
+          "x_path_lower": 0.9894159796356438,
+          "denominator_lower": 0.8646755426403044,
+          "one_coordinate_M_bound": 1.0754083703238964,
+          "series_tail": 5.768809699946858e-184
+        },
+        {
+          "K": 27,
+          "n": 8,
+          "x_path_lower": 0.9892167332706829,
+          "denominator_lower": 0.900598647823789,
+          "one_coordinate_M_bound": 1.0537421558430702,
+          "series_tail": 4.578703062406426e-174
+        },
+        {
+          "K": 36,
+          "n": 6,
+          "x_path_lower": 0.9890263366734512,
+          "denominator_lower": 0.9199309947678722,
+          "one_coordinate_M_bound": 1.0426111719022595,
+          "series_tail": 5.219465683528689e-166
+        },
+        {
+          "K": 45,
+          "n": 24,
+          "x_path_lower": 0.9888442655619812,
+          "denominator_lower": 0.9320099338682268,
+          "one_coordinate_M_bound": 1.0358329678019091,
+          "series_tail": 3.245848431812907e-159
+        },
+        {
+          "K": 54,
+          "n": 24,
+          "x_path_lower": 0.9886700210762496,
+          "denominator_lower": 0.9402728508044248,
+          "one_coordinate_M_bound": 1.0312715851601246,
+          "series_tail": 2.425495095344589e-153
+        },
+        {
+          "K": 72,
+          "n": 12,
+          "x_path_lower": 0.988343133087823,
+          "denominator_lower": 0.9508475758940923,
+          "one_coordinate_M_bound": 1.0255209767841635,
+          "series_tail": 1.5134094119128e-143
+        },
+        {
+          "K": 81,
+          "n": 30,
+          "x_path_lower": 0.9881896034163171,
+          "denominator_lower": 0.9544350082623605,
+          "one_coordinate_M_bound": 1.0235918508213055,
+          "series_tail": 2.276199256831632e-139
+        }
+      ],
+      "T": "0.004"
+    },
+    {
+      "m": "3/2",
+      "p": 2,
+      "sH": "3711/1000",
+      "sW": "1867/500",
+      "path_L2_upper": "3666769084841/1000000000000",
+      "path_L2_upper_display": 3.666769084841,
+      "path_chi2_upper": 12.445195521545704,
+      "rows": [
+        {
+          "K": 0,
+          "n": 1,
+          "x_path_lower": 0.9999999704701489,
+          "denominator_lower": 1.0776037083395582,
+          "one_coordinate_M_bound": 0.9633197435338335,
+          "series_tail": 1.4798502958983487e-278
+        },
+        {
+          "K": 9,
+          "n": 6,
+          "x_path_lower": 0.9999999677521312,
+          "denominator_lower": 1.0102289608603716,
+          "one_coordinate_M_bound": 0.9949244249408533,
+          "series_tail": 2.3921202519859588e-265
+        },
+        {
+          "K": 18,
+          "n": 12,
+          "x_path_lower": 0.9999999650341128,
+          "denominator_lower": 1.0050462917537646,
+          "one_coordinate_M_bound": 0.997486363539767,
+          "series_tail": 3.1121561820136244e-255
+        },
+        {
+          "K": 27,
+          "n": 8,
+          "x_path_lower": 0.9999999623160939,
+          "denominator_lower": 1.0031368898946103,
+          "one_coordinate_M_bound": 0.9984352354624125,
+          "series_tail": 4.910541611690128e-247
+        },
+        {
+          "K": 36,
+          "n": 6,
+          "x_path_lower": 0.9999999595980742,
+          "denominator_lower": 1.0021440028382922,
+          "one_coordinate_M_bound": 0.9989297192873592,
+          "series_tail": 3.8432384404845555e-240
+        },
+        {
+          "K": 45,
+          "n": 24,
+          "x_path_lower": 0.9999999568800537,
+          "denominator_lower": 1.0015354606782698,
+          "one_coordinate_M_bound": 0.9992331526459237,
+          "series_tail": 3.407910003974894e-234
+        },
+        {
+          "K": 54,
+          "n": 24,
+          "x_path_lower": 0.9999999541620322,
+          "denominator_lower": 1.0011242847989863,
+          "one_coordinate_M_bound": 0.999438331162961,
+          "series_tail": 5.79410853807345e-229
+        },
+        {
+          "K": 72,
+          "n": 12,
+          "x_path_lower": 0.9999999487259861,
+          "denominator_lower": 1.0006040242349619,
+          "one_coordinate_M_bound": 0.9996981246306668,
+          "series_tail": 4.417178255869771e-220
+        },
+        {
+          "K": 81,
+          "n": 30,
+          "x_path_lower": 0.9999999460079613,
+          "denominator_lower": 1.0004290287216167,
+          "one_coordinate_M_bound": 0.9997855546391394,
+          "series_tail": 3.065758751755926e-216
+        }
+      ],
+      "T": "0.001"
+    },
+    {
+      "m": "7/4",
+      "p": 2,
+      "sH": "383/100",
+      "sW": "383/100",
+      "path_L2_upper": "170301953523/50000000000",
+      "path_L2_upper_display": 3.40603907046,
+      "path_chi2_upper": 10.60110214950002,
+      "rows": [
+        {
+          "K": 0,
+          "n": 1,
+          "x_path_lower": 0.9996559160585412,
+          "denominator_lower": 0.803106718299498,
+          "one_coordinate_M_bound": 1.1158694057586684,
+          "series_tail": 5.564879850263723e-278
+        },
+        {
+          "K": 9,
+          "n": 6,
+          "x_path_lower": 0.9996451931133369,
+          "denominator_lower": 0.9666921386409296,
+          "one_coordinate_M_bound": 1.0170818553042265,
+          "series_tail": 8.266474222912971e-264
+        },
+        {
+          "K": 18,
+          "n": 12,
+          "x_path_lower": 0.9996345930443409,
+          "denominator_lower": 0.9811870532872865,
+          "one_coordinate_M_bound": 1.0095413115627878,
+          "series_tail": 3.8450250392002854e-253
+        },
+        {
+          "K": 27,
+          "n": 8,
+          "x_path_lower": 0.9996241142339067,
+          "denominator_lower": 0.9866068936365686,
+          "one_coordinate_M_bound": 1.0067645785714836,
+          "series_tail": 1.3871492927217898e-244
+        },
+        {
+          "K": 36,
+          "n": 6,
+          "x_path_lower": 0.999613754947147,
+          "denominator_lower": 0.9894424412771742,
+          "one_coordinate_M_bound": 1.0053209487981745,
+          "series_tail": 1.9392945402315773e-237
+        },
+        {
+          "K": 45,
+          "n": 24,
+          "x_path_lower": 0.9996035134716376,
+          "denominator_lower": 0.991186228874143,
+          "one_coordinate_M_bound": 1.004436232148101,
+          "series_tail": 2.6421211927712475e-231
+        },
+        {
+          "K": 54,
+          "n": 24,
+          "x_path_lower": 0.9995933881173158,
+          "denominator_lower": 0.9923670011835216,
+          "one_coordinate_M_bound": 1.00383848781911,
+          "series_tail": 6.253140360716405e-226
+        },
+        {
+          "K": 72,
+          "n": 12,
+          "x_path_lower": 0.9995734791215862,
+          "denominator_lower": 0.993863983288925,
+          "one_coordinate_M_bound": 1.0030821999536288,
+          "series_tail": 7.673868526231163e-217
+        },
+        {
+          "K": 81,
+          "n": 30,
+          "x_path_lower": 0.9995636922085693,
+          "denominator_lower": 0.9943682549974162,
+          "one_coordinate_M_bound": 1.002827822303274,
+          "series_tail": 6.357469888134991e-213
+        }
+      ],
+      "T": "0.001"
+    },
+    {
+      "m": "1487/500",
+      "p": 2,
+      "sH": "4991/1000",
+      "sW": "499/100",
+      "path_L2_upper": "4102649003951/1000000000000",
+      "path_L2_upper_display": 4.102649003951,
+      "path_chi2_upper": 15.831728849620132,
+      "rows": [
+        {
+          "K": 0,
+          "n": 1,
+          "x_path_lower": 0.9975973346305311,
+          "denominator_lower": 0.19069136517411697,
+          "one_coordinate_M_bound": 2.2899947466326003,
+          "series_tail": 5.0895637295535395e-275
+        },
+        {
+          "K": 9,
+          "n": 6,
+          "x_path_lower": 0.9975831750934192,
+          "denominator_lower": 0.796028311535244,
+          "one_coordinate_M_bound": 1.1208196670931414,
+          "series_tail": 8.227367280957179e-257
+        },
+        {
+          "K": 18,
+          "n": 12,
+          "x_path_lower": 0.9975691774864999,
+          "denominator_lower": 0.8818618299368713,
+          "one_coordinate_M_bound": 1.064877687687046,
+          "series_tail": 5.080024304280559e-244
+        },
+        {
+          "K": 27,
+          "n": 8,
+          "x_path_lower": 0.9975553396226661,
+          "denominator_lower": 0.9161505696433834,
+          "one_coordinate_M_bound": 1.0447600849079923,
+          "series_tail": 3.7497315565703515e-234
+        },
+        {
+          "K": 36,
+          "n": 6,
+          "x_path_lower": 0.9975416592239311,
+          "denominator_lower": 0.9346031831651475,
+          "one_coordinate_M_bound": 1.0343949034507334,
+          "series_tail": 4.07254134056091e-226
+        },
+        {
+          "K": 45,
+          "n": 24,
+          "x_path_lower": 0.9975281340419839,
+          "denominator_lower": 0.9461323191282006,
+          "one_coordinate_M_bound": 1.0280732545062332,
+          "series_tail": 2.4462146571986807e-219
+        },
+        {
+          "K": 54,
+          "n": 24,
+          "x_path_lower": 0.9975147618578708,
+          "denominator_lower": 0.9540190161169583,
+          "one_coordinate_M_bound": 1.0238149909032348,
+          "series_tail": 1.7806743100980117e-213
+        },
+        {
+          "K": 72,
+          "n": 12,
+          "x_path_lower": 0.9974884677512333,
+          "denominator_lower": 0.9641120241375832,
+          "one_coordinate_M_bound": 1.0184418810281706,
+          "series_tail": 1.0704830709281403e-203
+        },
+        {
+          "K": 81,
+          "n": 30,
+          "x_path_lower": 0.9974755415332808,
+          "denominator_lower": 0.9675359375677761,
+          "one_coordinate_M_bound": 1.016638254327494,
+          "series_tail": 1.5879779082069856e-199
+        }
+      ],
+      "T": "0.001"
+    },
+    {
+      "m": "3/2",
+      "p": 2,
+      "sH": "921/250",
+      "sW": "461/125",
+      "path_L2_upper": "866832274447/250000000000",
+      "path_L2_upper_display": 3.467329097788,
+      "path_chi2_upper": 11.022371072367346,
+      "rows": [
+        {
+          "K": 0,
+          "n": 1,
+          "x_path_lower": 0.9999999926147529,
+          "denominator_lower": 1.1117851829782512,
+          "one_coordinate_M_bound": 0.9483956625926855,
+          "series_tail": 1.222806068634217e-308
+        },
+        {
+          "K": 9,
+          "n": 6,
+          "x_path_lower": 0.9999999919401924,
+          "denominator_lower": 1.0155406969368406,
+          "one_coordinate_M_bound": 0.9923190618324841,
+          "series_tail": 1.9523526566290049e-295
+        },
+        {
+          "K": 18,
+          "n": 12,
+          "x_path_lower": 0.9999999912656318,
+          "denominator_lower": 1.0081372754266547,
+          "one_coordinate_M_bound": 0.9959560258174287,
+          "series_tail": 2.5216262005012996e-285
+        },
+        {
+          "K": 27,
+          "n": 8,
+          "x_path_lower": 0.9999999905910711,
+          "denominator_lower": 1.0054096994158217,
+          "one_coordinate_M_bound": 0.9973060753699142,
+          "series_tail": 3.959695079377971e-277
+        },
+        {
+          "K": 36,
+          "n": 6,
+          "x_path_lower": 0.9999999899165105,
+          "denominator_lower": 1.0039913601430794,
+          "one_coordinate_M_bound": 0.998010274235349,
+          "series_tail": 3.0884531685231395e-270
+        },
+        {
+          "K": 45,
+          "n": 24,
+          "x_path_lower": 0.9999999892419498,
+          "denominator_lower": 1.0031220556300884,
+          "one_coordinate_M_bound": 0.998442617912809,
+          "series_tail": 2.731566335032114e-264
+        },
+        {
+          "K": 54,
+          "n": 24,
+          "x_path_lower": 0.9999999885673889,
+          "denominator_lower": 1.002534687884467,
+          "one_coordinate_M_bound": 0.9987350602211341,
+          "series_tail": 4.6348249831539007e-259
+        },
+        {
+          "K": 72,
+          "n": 12,
+          "x_path_lower": 0.9999999872182672,
+          "denominator_lower": 1.001791488258203,
+          "one_coordinate_M_bound": 0.99910545761326,
+          "series_tail": 3.52287620315351e-250
+        },
+        {
+          "K": 81,
+          "n": 30,
+          "x_path_lower": 0.9999999865437061,
+          "denominator_lower": 1.0015415030964079,
+          "one_coordinate_M_bound": 0.9992301383955837,
+          "series_tail": 2.442279058881526e-246
+        }
+      ],
+      "T": "0.0005"
+    },
+    {
+      "m": "7/4",
+      "p": 2,
+      "sH": "3797/1000",
+      "sW": "763/200",
+      "path_L2_upper": "1607398460043/500000000000",
+      "path_L2_upper_display": 3.214796920086,
+      "path_chi2_upper": 9.334919237394432,
+      "rows": [
+        {
+          "K": 0,
+          "n": 1,
+          "x_path_lower": 0.9998526273579946,
+          "denominator_lower": 0.8314485374125993,
+          "one_coordinate_M_bound": 1.096686034690341,
+          "series_tail": 4.45592865140301e-308
+        },
+        {
+          "K": 9,
+          "n": 6,
+          "x_path_lower": 0.9998498756832676,
+          "denominator_lower": 0.9719335616767767,
+          "one_coordinate_M_bound": 1.0143356990397343,
+          "series_tail": 6.590318908293407e-294
+        },
+        {
+          "K": 18,
+          "n": 12,
+          "x_path_lower": 0.9998471397648063,
+          "denominator_lower": 0.9843816023192395,
+          "one_coordinate_M_bound": 1.007901881305203,
+          "series_tail": 3.057677619190608e-283
+        },
+        {
+          "K": 27,
+          "n": 8,
+          "x_path_lower": 0.9998444194993249,
+          "denominator_lower": 0.9890360874344878,
+          "one_coordinate_M_bound": 1.0055274498975368,
+          "series_tail": 1.1012709721270298e-274
+        },
+        {
+          "K": 36,
+          "n": 6,
+          "x_path_lower": 0.9998417147754803,
+          "denominator_lower": 0.991471215675922,
+          "one_coordinate_M_bound": 1.0042918650511536,
+          "series_tail": 1.5377861665837752e-267
+        },
+        {
+          "K": 45,
+          "n": 24,
+          "x_path_lower": 0.9998390254826566,
+          "denominator_lower": 0.9929687546483457,
+          "one_coordinate_M_bound": 1.0035342713818558,
+          "series_tail": 2.093190255737741e-261
+        },
+        {
+          "K": 54,
+          "n": 24,
+          "x_path_lower": 0.9998363515109671,
+          "denominator_lower": 0.993982783458402,
+          "one_coordinate_M_bound": 1.0030222542995288,
+          "series_tail": 4.9503708097298247e-256
+        },
+        {
+          "K": 72,
+          "n": 12,
+          "x_path_lower": 0.9998310490950554,
+          "denominator_lower": 0.9952683661475669,
+          "one_coordinate_M_bound": 1.0023742458026768,
+          "series_tail": 6.068341682066137e-247
+        },
+        {
+          "K": 81,
+          "n": 30,
+          "x_path_lower": 0.9998284204346536,
+          "denominator_lower": 0.9957014251459944,
+          "one_coordinate_M_bound": 1.0021562414966318,
+          "series_tail": 5.02512428909869e-243
+        }
+      ],
+      "T": "0.0005"
+    },
+    {
+      "m": "1487/500",
+      "p": 2,
+      "sH": "2449/500",
+      "sW": "2447/500",
+      "path_L2_upper": "11879338319/3125000000",
+      "path_L2_upper_display": 3.80138826208,
+      "path_chi2_upper": 13.450552719079603,
+      "rows": [
+        {
+          "K": 0,
+          "n": 1,
+          "x_path_lower": 0.9988126979988521,
+          "denominator_lower": 0.20083560694933963,
+          "one_coordinate_M_bound": 2.2314113791493293,
+          "series_tail": 4.4540206271573295e-305
+        },
+        {
+          "K": 9,
+          "n": 6,
+          "x_path_lower": 0.9988091263333151,
+          "denominator_lower": 0.8000278753756983,
+          "one_coordinate_M_bound": 1.1180145107479904,
+          "series_tail": 6.946639945440244e-287
+        },
+        {
+          "K": 18,
+          "n": 12,
+          "x_path_lower": 0.998805575100491,
+          "denominator_lower": 0.8849901059225046,
+          "one_coordinate_M_bound": 1.062993948924622,
+          "series_tail": 4.2142305998714936e-274
+        },
+        {
+          "K": 27,
+          "n": 8,
+          "x_path_lower": 0.9988020441628621,
+          "denominator_lower": 0.9189307800280542,
+          "one_coordinate_M_bound": 1.0431784352202824,
+          "series_tail": 3.078036134633925e-264
+        },
+        {
+          "K": 36,
+          "n": 6,
+          "x_path_lower": 0.9987985333762819,
+          "denominator_lower": 0.9371960778072524,
+          "one_coordinate_M_bound": 1.0329630074312883,
+          "series_tail": 3.319561267809539e-256
+        },
+        {
+          "K": 45,
+          "n": 24,
+          "x_path_lower": 0.9987950425975499,
+          "denominator_lower": 0.9486081771209557,
+          "one_coordinate_M_bound": 1.026730747420585,
+          "series_tail": 1.9838684386652572e-249
+        },
+        {
+          "K": 54,
+          "n": 24,
+          "x_path_lower": 0.9987915716844104,
+          "denominator_lower": 0.9564148112940912,
+          "one_coordinate_M_bound": 1.0225318713833098,
+          "series_tail": 1.4386034320106717e-243
+        },
+        {
+          "K": 72,
+          "n": 12,
+          "x_path_lower": 0.9987846888905589,
+          "denominator_lower": 0.9664053544874146,
+          "one_coordinate_M_bound": 1.0172327554008067,
+          "series_tail": 8.601439625099356e-234
+        },
+        {
+          "K": 81,
+          "n": 30,
+          "x_path_lower": 0.9987812767299871,
+          "denominator_lower": 0.9697945062318889,
+          "one_coordinate_M_bound": 1.0154537323844415,
+          "series_tail": 1.2733762722131739e-229
+        }
+      ],
+      "T": "0.0005"
+    }
+  ]
+}

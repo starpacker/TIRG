@@ -1,0 +1,15 @@
+{
+  "scope": "second polynomial Picard numerical OU trial; exact continuum envelope structure, numerical quadrature and population not certified",
+  "seed": 202612270641,
+  "n": 256,
+  "proposals": 1408,
+  "h": 0.001,
+  "T": 0.016,
+  "final_error_envelope_RMS": 4.4167932001775336e-05,
+  "explicit_remainder_RMS": 2.405523482610228e-07,
+  "linear_residual_envelope_RMS": 8.99029930183944e-08,
+  "higher_envelope_RMS": 4.300638934616758e-10,
+  "total_RMS": 3.124387248751863e-07,
+  "median": 2.777417392421215e-08,
+  "elapsed": 3.803349018096924
+}

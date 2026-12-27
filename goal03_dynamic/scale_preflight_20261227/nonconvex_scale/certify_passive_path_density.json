@@ -1,0 +1,255 @@
+{
+  "scope": "exact rational comparison for full original stationary passive path law on T=.016; no observed response or KL bound by itself",
+  "rows": [
+    {
+      "m": "3/2",
+      "p": 2,
+      "sH": "137/25",
+      "sW": "1383/250",
+      "path_L2_upper": "543895320467/20000000000",
+      "path_L2_upper_display": 27.19476602335,
+      "path_chi2_upper": 738.5552990647516,
+      "rows": [
+        {
+          "K": 0,
+          "n": 1,
+          "x_path_lower": 0.9829679616572736,
+          "denominator_lower": 0.2920258343612041,
+          "one_coordinate_M_bound": 1.850501166832724,
+          "series_tail": 4.89288485462872e-159
+        },
+        {
+          "K": 9,
+          "n": 6,
+          "x_path_lower": 0.9817274109158864,
+          "denominator_lower": 0.8852688524066358,
+          "one_coordinate_M_bound": 1.062826582167397,
+          "series_tail": 1.3694229026142541e-145
+        },
+        {
+          "K": 18,
+          "n": 12,
+          "x_path_lower": 0.9807248706383125,
+          "denominator_lower": 0.9309074376525036,
+          "one_coordinate_M_bound": 1.0364461673295369,
+          "series_tail": 2.4557349501187333e-135
+        },
+        {
+          "K": 27,
+          "n": 8,
+          "x_path_lower": 0.9798899211499247,
+          "denominator_lower": 0.947723642951799,
+          "one_coordinate_M_bound": 1.027209772412624,
+          "series_tail": 4.78568252372678e-127
+        },
+        {
+          "K": 36,
+          "n": 6,
+          "x_path_lower": 0.9791552166034302,
+          "denominator_lower": 0.9564689751634745,
+          "one_coordinate_M_bound": 1.022502918501266,
+          "series_tail": 4.351285062510586e-120
+        },
+        {
+          "K": 45,
+          "n": 24,
+          "x_path_lower": 0.9784596082169172,
+          "denominator_lower": 0.9618293942858006,
+          "one_coordinate_M_bound": 1.0196496566577482,
+          "series_tail": 4.316925519646536e-114
+        },
+        {
+          "K": 54,
+          "n": 24,
+          "x_path_lower": 0.9777442688076732,
+          "denominator_lower": 0.965451403754265,
+          "one_coordinate_M_bound": 1.0177351889462811,
+          "series_tail": 8.010912582204919e-109
+        },
+        {
+          "K": 72,
+          "n": 12,
+          "x_path_lower": 0.9760057202938016,
+          "denominator_lower": 0.9700341807602025,
+          "one_coordinate_M_bound": 1.01532827627454,
+          "series_tail": 6.943248279196092e-100
+        },
+        {
+          "K": 81,
+          "n": 30,
+          "x_path_lower": 0.9748378943070131,
+          "denominator_lower": 0.9715754704208409,
+          "one_coordinate_M_bound": 1.0145226074649742,
+          "series_tail": 5.059606551781146e-96
+        }
+      ]
+    },
+    {
+      "m": "7/4",
+      "p": 2,
+      "sH": "2987/500",
+      "sW": "3017/500",
+      "path_L2_upper": "14380764288659/500000000000",
+      "path_L2_upper_display": 28.761528577318,
+      "path_chi2_upper": 826.2255261038799,
+      "rows": [
+        {
+          "K": 0,
+          "n": 1,
+          "x_path_lower": 0.9779092666073481,
+          "denominator_lower": 0.2053127718708579,
+          "one_coordinate_M_bound": 2.20694757507473,
+          "series_tail": 1.087204172828691e-158
+        },
+        {
+          "K": 9,
+          "n": 6,
+          "x_path_lower": 0.976322489903036,
+          "denominator_lower": 0.8507705899144408,
+          "one_coordinate_M_bound": 1.0841609630690354,
+          "series_tail": 3.357459369195643e-144
+        },
+        {
+          "K": 18,
+          "n": 12,
+          "x_path_lower": 0.9750282729143082,
+          "denominator_lower": 0.9079702795183343,
+          "one_coordinate_M_bound": 1.0494558758374477,
+          "series_tail": 2.3587615612052e-133
+        },
+        {
+          "K": 27,
+          "n": 8,
+          "x_path_lower": 0.9739446294349363,
+          "denominator_lower": 0.9293614377157995,
+          "one_coordinate_M_bound": 1.0373078772193371,
+          "series_tail": 1.1095604651067984e-124
+        },
+        {
+          "K": 36,
+          "n": 6,
+          "x_path_lower": 0.9729946318502667,
+          "denominator_lower": 0.9405546072892972,
+          "one_coordinate_M_bound": 1.0311171075685563,
+          "series_tail": 1.8675597883906455e-117
+        },
+        {
+          "K": 45,
+          "n": 24,
+          "x_path_lower": 0.9721089122969234,
+          "denominator_lower": 0.9474390245695644,
+          "one_coordinate_M_bound": 1.0273640519083576,
+          "series_tail": 2.919432904018032e-111
+        },
+        {
+          "K": 54,
+          "n": 24,
+          "x_path_lower": 0.9712213152578708,
+          "denominator_lower": 0.952101125483491,
+          "one_coordinate_M_bound": 1.0248456468301506,
+          "series_tail": 7.68414462841342e-106
+        },
+        {
+          "K": 72,
+          "n": 12,
+          "x_path_lower": 0.9691644137464624,
+          "denominator_lower": 0.9580121132617656,
+          "one_coordinate_M_bound": 1.0216790776053017,
+          "series_tail": 1.1003941515249646e-96
+        },
+        {
+          "K": 81,
+          "n": 30,
+          "x_path_lower": 0.9678364837549936,
+          "denominator_lower": 0.9600032642160644,
+          "one_coordinate_M_bound": 1.020618990993994,
+          "series_tail": 9.66226713546331e-93
+        }
+      ]
+    },
+    {
+      "m": "1487/500",
+      "p": 2,
+      "sH": "1117/125",
+      "sW": "9029/1000",
+      "path_L2_upper": "24304258273021/250000000000",
+      "path_L2_upper_display": 97.217033092084,
+      "path_chi2_upper": 9450.151523227356,
+      "rows": [
+        {
+          "K": 0,
+          "n": 1,
+          "x_path_lower": 0.9561627359885966,
+          "denominator_lower": 0.057168242851481824,
+          "one_coordinate_M_bound": 4.182371226823917,
+          "series_tail": 5.172338973570915e-157
+        },
+        {
+          "K": 9,
+          "n": 6,
+          "x_path_lower": 0.9525438057513165,
+          "denominator_lower": 0.7196000348506548,
+          "one_coordinate_M_bound": 1.178838774147149,
+          "series_tail": 5.818553034346275e-138
+        },
+        {
+          "K": 18,
+          "n": 12,
+          "x_path_lower": 0.9495391903481833,
+          "denominator_lower": 0.8135612142403272,
+          "one_coordinate_M_bound": 1.108676602004353,
+          "series_tail": 9.192734296025832e-125
+        },
+        {
+          "K": 27,
+          "n": 8,
+          "x_path_lower": 0.9469980752302098,
+          "denominator_lower": 0.8511139426476263,
+          "one_coordinate_M_bound": 1.0839422572285833,
+          "series_tail": 1.1828526251529825e-114
+        },
+        {
+          "K": 36,
+          "n": 6,
+          "x_path_lower": 0.9447866493798284,
+          "denominator_lower": 0.871333199039648,
+          "one_coordinate_M_bound": 1.0712920183185608,
+          "series_tail": 1.8565366366400666e-106
+        },
+        {
+          "K": 45,
+          "n": 24,
+          "x_path_lower": 0.942786765409446,
+          "denominator_lower": 0.8839724146941466,
+          "one_coordinate_M_bound": 1.063605669617365,
+          "series_tail": 1.4500432003553779e-99
+        },
+        {
+          "K": 54,
+          "n": 24,
+          "x_path_lower": 0.9408887210525719,
+          "denominator_lower": 0.8926225183399678,
+          "one_coordinate_M_bound": 1.058439601656175,
+          "series_tail": 1.2857380701837203e-93
+        },
+        {
+          "K": 72,
+          "n": 12,
+          "x_path_lower": 0.9369588891084314,
+          "denominator_lower": 0.9036989255286322,
+          "one_coordinate_M_bound": 1.0519330909370899,
+          "series_tail": 1.0207666072647968e-83
+        },
+        {
+          "K": 81,
+          "n": 30,
+          "x_path_lower": 0.9346847998387513,
+          "denominator_lower": 0.9074584150829548,
+          "one_coordinate_M_bound": 1.0497518141421376,
+          "series_tail": 1.6772818336411155e-79
+        }
+      ]
+    }
+  ],
+  "elapsed": 10.85320520401001
+}

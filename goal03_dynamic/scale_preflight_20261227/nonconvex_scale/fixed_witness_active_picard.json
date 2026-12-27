@@ -1,0 +1,16 @@
+{
+  "scope": "OU-driven second Picard active tangent of original coordinate representation, numerical deterministic-error envelope feasibility only",
+  "seed": 202612270641,
+  "n": 256,
+  "proposals": 1408,
+  "h": 0.001,
+  "T": 0.016,
+  "physical_state_envelope_RMS": 4.4167932001775336e-05,
+  "tangent_envelope_RMS": 0.002215721732027806,
+  "explicit_OU_difference_RMS": 7.054831507014878e-06,
+  "linear_tangent_error_RMS": 4.027004591060734e-06,
+  "observer_gradient_error_RMS": 7.605437771366541e-07,
+  "total_bound_RMS": 1.1238520949878035e-05,
+  "median": 1.8956783558903128e-06,
+  "elapsed": 7.32025146484375
+}

@@ -1,0 +1,15 @@
+{
+  "scope": "OU-driven numerical first Picard trial, exact deterministic envelope identities evaluated with unpriced quadrature; no continuum or population certificate",
+  "seed": 202612270641,
+  "n": 256,
+  "proposals": 1408,
+  "h": 0.001,
+  "T": 0.016,
+  "final_error_envelope_RMS": 0.000893578056389674,
+  "taylor_remainder_RMS": 6.998025828334649e-08,
+  "linear_residual_envelope_RMS": 1.8504352598319242e-06,
+  "higher_envelope_RMS": 1.636811176675921e-07,
+  "total_RMS": 2.0506061156266394e-06,
+  "median": 4.279285032936659e-07,
+  "elapsed": 2.737759590148926
+}
