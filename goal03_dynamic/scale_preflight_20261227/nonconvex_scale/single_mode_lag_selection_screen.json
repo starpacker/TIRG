@@ -1,0 +1,33 @@
+{
+  "scope": "formal lambda*g\u00b2 comparison single-mode two-time lag scaling, not finite physical g or lambda=1",
+  "rows": [
+    {
+      "lag": 0.004,
+      "mixed": -1.2918745656564923e-09,
+      "gaussian": 5.421010862427522e-19,
+      "mixed_over_t3": -0.020185540088382692,
+      "seconds": 6.324178695678711
+    },
+    {
+      "lag": 0.008,
+      "mixed": -7.543312433022642e-09,
+      "gaussian": 2.168404344971009e-19,
+      "mixed_over_t3": -0.014733032095747346,
+      "seconds": 6.519146919250488
+    },
+    {
+      "lag": 0.012,
+      "mixed": -1.8528760043629022e-08,
+      "gaussian": 1.0842021724855044e-19,
+      "mixed_over_t3": -0.010722662062285313,
+      "seconds": 6.501681327819824
+    },
+    {
+      "lag": 0.016,
+      "mixed": -3.197648121289198e-08,
+      "gaussian": -1.0842021724855044e-19,
+      "mixed_over_t3": -0.007806758108616206,
+      "seconds": 6.195827960968018
+    }
+  ]
+}

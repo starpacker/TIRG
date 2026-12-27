@@ -1,0 +1,147 @@
+{
+  "scope": "all 427 actual four-moment derivative trial, physical passive numerical dynamics analytic discrete tangents and stationary identity, no population/continuum cert",
+  "seed": 202612270653,
+  "n": 64,
+  "proposals": 384,
+  "h": [
+    0.001,
+    0.0005
+  ],
+  "gauge": 41.2,
+  "step_audit": [
+    1.1685302668366926e-07,
+    7.0729263631580526e-09
+  ],
+  "linear_solve_maxres": 9.857048228037717e-13,
+  "rows": [
+    {
+      "level": 0,
+      "method": "raw_identity",
+      "norm_mean": 5931.526658370362,
+      "metric_SD": 50197.5137006907,
+      "metric_SE": 6274.689212586338,
+      "mean_norm2_debiased": -4188716.2155890763,
+      "max_raw_coordinate_SE": 0.14419270029629577
+    },
+    {
+      "level": 0,
+      "method": "controlled_identity",
+      "norm_mean": 347.34225051072303,
+      "metric_SD": 2716.3545195212514,
+      "metric_SE": 339.5443149401564,
+      "mean_norm2_debiased": 5356.297181673741,
+      "max_raw_coordinate_SE": 0.014709706062092435
+    },
+    {
+      "level": 0,
+      "method": "raw_orbit",
+      "norm_mean": 2086.735607071738,
+      "metric_SD": 17434.00431120885,
+      "metric_SE": 2179.250538901106,
+      "mean_norm2_debiased": -394667.41747970786,
+      "max_raw_coordinate_SE": 0.11537338421442962
+    },
+    {
+      "level": 0,
+      "method": "controlled_orbit",
+      "norm_mean": 109.11387513253295,
+      "metric_SD": 1025.777243285548,
+      "metric_SE": 128.2221554106935,
+      "mean_norm2_debiased": -4535.083391726041,
+      "max_raw_coordinate_SE": 0.01329801297166127
+    },
+    {
+      "level": 0,
+      "method": "k_part",
+      "norm_mean": 30.887626829993437,
+      "metric_SD": 230.76738431574157,
+      "metric_SE": 28.845923039467696,
+      "mean_norm2_debiased": 121.9582151900371,
+      "max_raw_coordinate_SE": 0.0016948837460795771
+    },
+    {
+      "level": 0,
+      "method": "h_part",
+      "norm_mean": 48.46705172703654,
+      "metric_SD": 358.37623301496615,
+      "metric_SE": 44.79702912687077,
+      "mean_norm2_debiased": 342.28128451752787,
+      "max_raw_coordinate_SE": 0.004142045564714181
+    },
+    {
+      "level": 0,
+      "method": "second_part",
+      "norm_mean": 93.61693844238292,
+      "metric_SD": 934.9477468711609,
+      "metric_SE": 116.86846835889511,
+      "mean_norm2_debiased": -4894.107733229155,
+      "max_raw_coordinate_SE": 0.01165348047006204
+    },
+    {
+      "level": 1,
+      "method": "raw_identity",
+      "norm_mean": 5929.352760313109,
+      "metric_SD": 50200.6857849193,
+      "metric_SE": 6275.085723114912,
+      "mean_norm2_debiased": -4219476.676207922,
+      "max_raw_coordinate_SE": 0.14421996153916924
+    },
+    {
+      "level": 1,
+      "method": "controlled_identity",
+      "norm_mean": 346.8388602767774,
+      "metric_SD": 2716.2884450325782,
+      "metric_SE": 339.5360556290723,
+      "mean_norm2_debiased": 5012.461925945463,
+      "max_raw_coordinate_SE": 0.014710179700187603
+    },
+    {
+      "level": 1,
+      "method": "raw_orbit",
+      "norm_mean": 2086.1955785574014,
+      "metric_SD": 17434.79099822321,
+      "metric_SE": 2179.348874777901,
+      "mean_norm2_debiased": -397349.5260032518,
+      "max_raw_coordinate_SE": 0.11537690412466992
+    },
+    {
+      "level": 1,
+      "method": "controlled_orbit",
+      "norm_mean": 108.27912201625482,
+      "metric_SD": 1025.3554476035808,
+      "metric_SE": 128.1694309504476,
+      "mean_norm2_debiased": -4703.034765550554,
+      "max_raw_coordinate_SE": 0.013292420694191795
+    },
+    {
+      "level": 1,
+      "method": "k_part",
+      "norm_mean": 31.0346791360931,
+      "metric_SD": 231.197721112447,
+      "metric_SE": 28.899715139055875,
+      "mean_norm2_debiased": 127.95777396167705,
+      "max_raw_coordinate_SE": 0.0017060459953778628
+    },
+    {
+      "level": 1,
+      "method": "h_part",
+      "norm_mean": 47.830378302059,
+      "metric_SD": 356.8930416157121,
+      "metric_SE": 44.61163020196401,
+      "mean_norm2_debiased": 297.5475392412891,
+      "max_raw_coordinate_SE": 0.00409215406574576
+    },
+    {
+      "level": 1,
+      "method": "second_part",
+      "norm_mean": 93.54416379065734,
+      "metric_SD": 935.2833444613892,
+      "metric_SE": 116.91041805767365,
+      "mean_norm2_debiased": -4917.5352711267005,
+      "max_raw_coordinate_SE": 0.011673504023726449
+    }
+  ],
+  "paired_grid_norm": 3.416919402761832,
+  "paired_grid_metric_SE": 3.500035302751402,
+  "elapsed": 30.618218898773193
+}

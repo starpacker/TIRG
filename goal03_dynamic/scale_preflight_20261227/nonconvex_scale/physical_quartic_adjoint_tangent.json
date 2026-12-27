@@ -1,0 +1,111 @@
+{
+  "scope": "actual stationary forward-adjoint identity, old trial reverse drift, exact discrete polynomial Hessian directional evaluations and paired numerical passive paths; no actual coefficient certificate",
+  "seed": 202612270654,
+  "n": 16,
+  "proposals": 128,
+  "h": [
+    0.002,
+    0.001
+  ],
+  "rows": [
+    {
+      "level": 0,
+      "method": "identity_total",
+      "metric_SD": 720.0317250217655,
+      "metric_SE": 180.00793125544138,
+      "mean_norm": 177.13329401094154,
+      "mean_norm2_debiased": -1026.6514676970473
+    },
+    {
+      "level": 0,
+      "method": "identity_h",
+      "metric_SD": 681.4738641081291,
+      "metric_SE": 170.36846602703227,
+      "mean_norm": 170.84329717562557,
+      "mean_norm2_debiased": 162.0179734350677
+    },
+    {
+      "level": 0,
+      "method": "identity_cross",
+      "metric_SD": 116.81624943743356,
+      "metric_SE": 29.20406235935839,
+      "mean_norm": 32.23877791369279,
+      "mean_norm2_debiased": 186.46154307911274
+    },
+    {
+      "level": 0,
+      "method": "orbit_total",
+      "metric_SD": 197.9258038232351,
+      "metric_SE": 49.481450955808775,
+      "mean_norm": 49.11657922432522,
+      "mean_norm2_debiased": -35.975633992693474
+    },
+    {
+      "level": 0,
+      "method": "orbit_h",
+      "metric_SD": 199.51565188729236,
+      "metric_SE": 49.87891297182309,
+      "mean_norm": 51.577429093816,
+      "mean_norm2_debiased": 172.32523267691613
+    },
+    {
+      "level": 0,
+      "method": "orbit_cross",
+      "metric_SD": 44.69579991777418,
+      "metric_SE": 11.173949979443545,
+      "mean_norm": 16.05597258203626,
+      "mean_norm2_debiased": 132.93709741199376
+    },
+    {
+      "level": 1,
+      "method": "identity_total",
+      "metric_SD": 733.387140842199,
+      "metric_SE": 183.34678521054974,
+      "mean_norm": 180.87082211701036,
+      "mean_norm2_debiased": -901.789353760254
+    },
+    {
+      "level": 1,
+      "method": "identity_h",
+      "metric_SD": 694.2594328365564,
+      "metric_SE": 173.5648582091391,
+      "mean_norm": 174.6794146214348,
+      "mean_norm2_debiased": 388.1378873285721
+    },
+    {
+      "level": 1,
+      "method": "identity_cross",
+      "metric_SD": 117.19189631142972,
+      "metric_SE": 29.29797407785743,
+      "mean_norm": 32.200073191992544,
+      "mean_norm2_debiased": 178.4734285028709
+    },
+    {
+      "level": 1,
+      "method": "orbit_total",
+      "metric_SD": 197.85913101844756,
+      "metric_SE": 49.46478275461189,
+      "mean_norm": 49.97861185413858,
+      "mean_norm2_debiased": 51.096909905691064
+    },
+    {
+      "level": 1,
+      "method": "orbit_h",
+      "metric_SD": 199.17868763199434,
+      "metric_SE": 49.794671907998584,
+      "mean_norm": 52.29283701126089,
+      "mean_norm2_debiased": 255.0314522610738
+    },
+    {
+      "level": 1,
+      "method": "orbit_cross",
+      "metric_SD": 44.56422464238054,
+      "metric_SE": 11.141056160595134,
+      "mean_norm": 16.060427102414014,
+      "mean_norm2_debiased": 133.8141863384198
+    }
+  ],
+  "grid_delta_norm": 5.546100046517503,
+  "grid_delta_metric_SE": 5.46275459358506,
+  "elapsed": 33.36797046661377
+}
