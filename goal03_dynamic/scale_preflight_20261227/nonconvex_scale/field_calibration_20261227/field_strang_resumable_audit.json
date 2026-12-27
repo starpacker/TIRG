@@ -1,0 +1,10 @@
+{
+  "scope": "artificial 12-step uninterrupted versus 7+resume+5 bitwise audit; no physical validation",
+  "bitwise_X_Y": true,
+  "bitwise_films": true,
+  "bitwise_RNG_state": true,
+  "solver_residual_equal": [
+    true,
+    true
+  ]
+}
