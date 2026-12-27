@@ -1,0 +1,341 @@
+{
+  "scope": "integer charge enumeration for local monomial 1-form pairs; rotating Gaussian negative control only",
+  "rows": {
+    "A": [
+      {
+        "totalDegree": 2,
+        "neutralUnorderedMonomialPairs": 3,
+        "reflectionOddOnly": 3,
+        "evenPossible": 0,
+        "examples": []
+      },
+      {
+        "totalDegree": 3,
+        "neutralUnorderedMonomialPairs": 0,
+        "reflectionOddOnly": 0,
+        "evenPossible": 0,
+        "examples": []
+      },
+      {
+        "totalDegree": 4,
+        "neutralUnorderedMonomialPairs": 40,
+        "reflectionOddOnly": 9,
+        "evenPossible": 31,
+        "examples": [
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "b": [
+              0,
+              0,
+              0,
+              1,
+              2,
+              0
+            ],
+            "p": [
+              -1,
+              -2
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "b": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            "p": [
+              -1,
+              -2
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "b": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            "p": [
+              -1,
+              -2
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "b": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "p": [
+              -1,
+              -2
+            ]
+          }
+        ]
+      }
+    ],
+    "B": [
+      {
+        "totalDegree": 2,
+        "neutralUnorderedMonomialPairs": 3,
+        "reflectionOddOnly": 3,
+        "evenPossible": 0,
+        "examples": []
+      },
+      {
+        "totalDegree": 3,
+        "neutralUnorderedMonomialPairs": 6,
+        "reflectionOddOnly": 0,
+        "evenPossible": 6,
+        "examples": [
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "b": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "p": [
+              -2,
+              -1
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "b": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "p": [
+              1,
+              1
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "p": [
+              -1,
+              0
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "p": [
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "totalDegree": 4,
+        "neutralUnorderedMonomialPairs": 30,
+        "reflectionOddOnly": 9,
+        "evenPossible": 21,
+        "examples": [
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "b": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            "p": [
+              -2,
+              -1
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "b": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            "p": [
+              -2,
+              -1
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "b": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "p": [
+              -2,
+              -1
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            "p": [
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rotation": {
+    "omega": 0.7,
+    "D": 0.1,
+    "stationaryMeanAreaRate": 1.4,
+    "cadence": [
+      {
+        "h": 0.2,
+        "signedChord": 0.2735599516867461
+      },
+      {
+        "h": 1,
+        "signedChord": 1.1658245375464993
+      },
+      {
+        "h": 4.487989505128276,
+        "signedChord": 1.5636154020146448e-16
+      },
+      {
+        "h": 8.975979010256552,
+        "signedChord": -1.996406741208689e-16
+      }
+    ]
+  }
+}
