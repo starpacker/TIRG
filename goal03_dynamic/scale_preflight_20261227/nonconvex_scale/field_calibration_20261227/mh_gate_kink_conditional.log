@@ -1,0 +1,11 @@
+wave (1, 2, 0) expected Hessian 0.07019999999999998 fit [ 7.02000000e-02 -9.90558068e-14  7.02000000e-02] max residual 8.604228440844963e-15
+wave (2, 1, 0) expected Hessian 0.07019999999999998 fit [7.02000000e-02 6.18831125e-14 7.02000000e-02] max residual 5.523359547510154e-15
+amp 2.0 gate band 0.0001 Gaussian band probability 0.0 signed kink integral 0.0 quad 0.0 root pieces 1 outer tail fee 1.523970604832094e-27
+amp 2.0 gate band 0.001 Gaussian band probability 0.0 signed kink integral 0.0 quad 0.0 root pieces 1 outer tail fee 1.523970604832094e-26
+amp 2.0 gate band 0.01 Gaussian band probability 0.8896781742062938 signed kink integral 0.0060225285045671755 quad 0.006022528504567176 root pieces 3 outer tail fee 1.523970604832094e-25
+amp 6.0 gate band 0.0001 Gaussian band probability 0.013257713245789171 signed kink integral 6.628311601202778e-07 quad 6.628311601203525e-07 root pieces 7 outer tail fee 1.523970604832094e-27
+amp 6.0 gate band 0.001 Gaussian band probability 0.134801993512838 signed kink integral 6.683358721083961e-05 quad 6.683358721083982e-05 root pieces 7 outer tail fee 1.523970604832094e-26
+amp 6.0 gate band 0.01 Gaussian band probability 0.9274279525272509 signed kink integral 0.006611185079248206 quad 0.006611185079248206 root pieces 5 outer tail fee 1.523970604832094e-25
+amp 12.0 gate band 0.0001 Gaussian band probability 0.0005344123916512388 signed kink integral 2.6720357650048648e-08 quad 2.672035765041266e-08 root pieces 7 outer tail fee 1.523970604832094e-27
+amp 12.0 gate band 0.001 Gaussian band probability 0.005354501858645966 signed kink integral 2.6746297903731363e-06 quad 2.6746297903741692e-06 root pieces 7 outer tail fee 1.523970604832094e-26
+amp 12.0 gate band 0.01 Gaussian band probability 0.0644834391175498 signed kink integral 0.0002943314162179789 quad 0.00029433141621798054 root pieces 7 outer tail fee 1.523970604832094e-25
