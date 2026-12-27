@@ -1,0 +1,15 @@
+{
+  "scope": "static-only passive mass candidate by adjacent interpolation; independent test pending, no arrow",
+  "R": 5,
+  "r": -1.9555710196119773,
+  "source_seed": 202612270839,
+  "xi_bracket": [
+    0.31132841781269244,
+    0.2810252981284137,
+    0.2573862217659297
+  ],
+  "importance_seed": 202612270843,
+  "n_proposals": 131072,
+  "proposal_m": 0.5,
+  "paired_independent_seed": 202612270844
+}
