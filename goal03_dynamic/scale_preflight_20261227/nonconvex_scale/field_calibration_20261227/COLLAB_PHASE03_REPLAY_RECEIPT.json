@@ -1,0 +1,25 @@
+{
+  "scope": "independent replay of collaborator exact Library ZIP; upstream conditional evidence only, no new physical paths",
+  "zip_sha256": "e57f2101631bcf5ccd4e2877ae7eb3977e5207c57a7475806914b1cd092f1cc3",
+  "manifest_entries": 79,
+  "replay_cases": 10,
+  "matched": 10,
+  "exit_code": 0,
+  "hidden_md_sha256": "08a2f5bbe6fd53fa78de97111c7ecbc9f79869a8603beec6d5e5f4d2289b4879",
+  "joint_md_sha256": "75b3293f97bc4bdda29db1070f82451de8ac0af730c295f5e792fdadc7c4160c",
+  "replay_py_sha256": "929c4bfd1c4a999f38f3d18018b03d39ff48e2de976752bda9d14ac5a1a7aa44",
+  "replay_log_sha256": "5816d20e98c0814d3648fce38557dcd9ab3114c1f6ebeb7829852a1366ed84d4",
+  "steady_conditional_micro_nat": {
+    "A": [
+      0.00287695616,
+      48.119095
+    ],
+    "B": [
+      51.09157562,
+      134.10304584
+    ],
+    "B_three_mode_unique_lower": 0.97195
+  },
+  "original_MH_contrast_width": 21.6465135815,
+  "Gate_D": "INCONCLUSIVE"
+}

@@ -1,0 +1,14 @@
+SHA256SUMS verified
+steady/new.py matches new.txt
+sign/solve/fourth.py matches inputs/fourth.txt
+sign/stein.cpp matches bins.txt
+mh/posterior.py matches posterior.txt
+mh/price.py matches price.txt
+mh/direct.py matches direct.txt
+sign/price.py matches price.txt
+exposure/check.py matches check.txt
+exposure/gridcheck.py matches gridcheck.txt
+./joint_check.py matches joint_check.txt
+MH R low high width -7.1298127864 14.5167007950 21.6465135815
+stationary R low high width -1.8327288811 9.8219503958 11.6546792770
+Receipt replay only. Conditional single-box results. No new paths or exponents.
