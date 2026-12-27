@@ -1,0 +1,33 @@
+{
+  "scope": "single independent R6 static leaveout; no R6 data read or tuning; frozen after qualified R3/R4/R5 development",
+  "R": 6,
+  "r_eff": -4.202383851257146,
+  "H_eff": -12.734253030522915,
+  "blocks": 4,
+  "blockn": 8,
+  "seed": 202612270860,
+  "seeds": [
+    202612270860,
+    202612270861,
+    202612270862,
+    202612270863
+  ],
+  "h": [
+    0.004,
+    0.002
+  ],
+  "burn": 8.0,
+  "sample": 20.0,
+  "tolerances": [
+    [
+      -0.15,
+      0.15
+    ],
+    [
+      0.255,
+      0.305
+    ]
+  ],
+  "acceptance": "all complete; expanded t interval includes paired observed step sensitivity, same as R3/R4/R5; no pooling old or adaptation",
+  "candidate_source": "R6_static_candidate_frozen.json"
+}
