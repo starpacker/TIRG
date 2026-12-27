@@ -1,0 +1,140 @@
+{
+  "scope": "same actual old-trial adjoint tangent replay with shared Gaussian mixed Poisson control; formal stationary identity exact, trial and finite path grid unpriced",
+  "seed": 202612270654,
+  "n": 16,
+  "proposals": 128,
+  "orbit_words": 13125,
+  "rows": [
+    {
+      "level": 0,
+      "method": "old_h_control",
+      "metric_SD": 23.093365770013595,
+      "metric_SE": 5.773341442503399,
+      "mean_norm": 8.187191561330962,
+      "mean_norm2_debiased": 33.698634250201685
+    },
+    {
+      "level": 0,
+      "method": "old_cross",
+      "metric_SD": 44.69579991777418,
+      "metric_SE": 11.173949979443545,
+      "mean_norm": 16.05597258203626,
+      "mean_norm2_debiased": 132.93709741199376
+    },
+    {
+      "level": 0,
+      "method": "gaussian_cross",
+      "metric_SD": 47.71365595616098,
+      "metric_SE": 11.928413989040244,
+      "mean_norm": 16.36244961728384,
+      "mean_norm2_debiased": 125.44269718422112
+    },
+    {
+      "level": 0,
+      "method": "cross_path_residual",
+      "metric_SD": 9.697145929554992,
+      "metric_SE": 2.424286482388748,
+      "mean_norm": 2.655506082712521,
+      "mean_norm2_debiased": 1.174547606630389
+    },
+    {
+      "level": 0,
+      "method": "cross_static",
+      "metric_SD": 3.828077372447181,
+      "metric_SE": 0.9570193431117953,
+      "mean_norm": 1.731247437675839,
+      "mean_norm2_debiased": 2.0813316673690267
+    },
+    {
+      "level": 0,
+      "method": "new_cross",
+      "metric_SD": 10.359987707290843,
+      "metric_SE": 2.5899969268227108,
+      "mean_norm": 2.7499234404306785,
+      "mean_norm2_debiased": 0.8539948472790124
+    },
+    {
+      "level": 0,
+      "method": "old_total",
+      "metric_SD": 45.25816728065748,
+      "metric_SE": 11.31454182016437,
+      "mean_norm": 11.03837657229592,
+      "mean_norm2_debiased": -6.173099248437026
+    },
+    {
+      "level": 0,
+      "method": "new_total",
+      "metric_SD": 22.51161373944403,
+      "metric_SE": 5.6279034348610075,
+      "mean_norm": 9.188563715924074,
+      "mean_norm2_debiased": 52.7564060894761
+    },
+    {
+      "level": 1,
+      "method": "old_h_control",
+      "metric_SD": 23.137900828986023,
+      "metric_SE": 5.784475207246506,
+      "mean_norm": 8.122976112940648,
+      "mean_norm2_debiased": 32.52258750815485
+    },
+    {
+      "level": 1,
+      "method": "old_cross",
+      "metric_SD": 44.56422464238054,
+      "metric_SE": 11.141056160595134,
+      "mean_norm": 16.060427102414014,
+      "mean_norm2_debiased": 133.8141863384198
+    },
+    {
+      "level": 1,
+      "method": "gaussian_cross",
+      "metric_SD": 47.47344546074514,
+      "metric_SE": 11.868361365186285,
+      "mean_norm": 16.418332860132903,
+      "mean_norm2_debiased": 128.70365241147343
+    },
+    {
+      "level": 1,
+      "method": "cross_path_residual",
+      "metric_SD": 9.689822548887324,
+      "metric_SE": 2.422455637221831,
+      "mean_norm": 2.653961544343382,
+      "mean_norm2_debiased": 1.1752205645456826
+    },
+    {
+      "level": 1,
+      "method": "cross_static",
+      "metric_SD": 3.828077372447181,
+      "metric_SE": 0.9570193431117953,
+      "mean_norm": 1.731247437675839,
+      "mean_norm2_debiased": 2.0813316673690267
+    },
+    {
+      "level": 1,
+      "method": "new_cross",
+      "metric_SD": 10.374561087303588,
+      "metric_SE": 2.593640271825897,
+      "mean_norm": 2.7955073095621583,
+      "mean_norm2_debiased": 1.0878912581783435
+    },
+    {
+      "level": 1,
+      "method": "old_total",
+      "metric_SD": 45.175522923269355,
+      "metric_SE": 11.293880730817339,
+      "mean_norm": 11.054982514737898,
+      "mean_norm2_debiased": -5.339103560766546
+    },
+    {
+      "level": 1,
+      "method": "new_total",
+      "metric_SD": 22.53397373350035,
+      "metric_SE": 5.6334934333750875,
+      "mean_norm": 9.165597803982438,
+      "mean_norm2_debiased": 52.27193484048746
+    }
+  ],
+  "grid_delta_norm": 0.44660398290448905,
+  "grid_delta_metric_SE": 0.3167756081505061,
+  "elapsed": 3.5134236812591553
+}

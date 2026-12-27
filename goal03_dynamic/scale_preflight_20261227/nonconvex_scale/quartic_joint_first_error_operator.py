@@ -56,4 +56,5 @@ def run():
     la=np.linalg.eigvalsh(Z.T@Z)
     out=dict(scope='Gaussian-reference actual-camera sensitivity operator, spatial orbit projection; float metric, no true population cert',n=n,orbit_words=len(reps),raw_term_counts=sum(map(len,P)),gaussian_operator_norm=float(np.sqrt(max(0,la[-1]))),gaussian_HS_norm=float(np.linalg.norm(Z)),epsilon_fee_reference=float(.508*np.sqrt(max(0,la[-1]))),elapsed=time.time()-t)
     (here/'quartic_joint_first_error_operator.json').write_text(json.dumps(out,indent=2)+'\n');print(out,flush=True)
+    return list(reps),A,rot,L
 if __name__=='__main__':run()

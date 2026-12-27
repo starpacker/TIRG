@@ -1,0 +1,12 @@
+group 1 102 words 5467 elapsed 7.207982540130615
+group 11 102 words 18158 elapsed 10.809455156326294
+group 21 102 words 18999 elapsed 15.188402652740479
+group 31 102 words 28623 elapsed 20.7861111164093
+group 41 102 words 39471 elapsed 26.190205574035645
+group 51 102 words 39471 elapsed 31.41243076324463
+group 61 102 words 39471 elapsed 38.09426212310791
+group 71 102 words 43929 elapsed 43.940136194229126
+group 81 102 words 56320 elapsed 51.04510021209717
+group 91 102 words 56320 elapsed 57.87354063987732
+group 101 102 words 61369 elapsed 64.37861657142639
+{'scope': 'actual-camera shared Gaussian mixed symmetric-skew cross conditional Poisson polynomial; auxiliary control only', 'nwords': 61369, 'nonzero': 5199543, 'rank_counts': {2: 62, 4: 8899, 6: 52408}, 'constant_norm': 0.00040094155044006954, 'elapsed': 69.63594341278076}

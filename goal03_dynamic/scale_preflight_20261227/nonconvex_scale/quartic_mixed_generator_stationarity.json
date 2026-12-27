@@ -1,0 +1,10 @@
+{
+  "scope": "auxiliary Gaussian generator stationary identities; repeated Wick contraction audit",
+  "ell_equation_max_error": 3.637978807091713e-12,
+  "ell_equation_nonconstant_max_error": 3.637978807091713e-12,
+  "ell_equation_rhs_max": 17383.19750505678,
+  "rhs_constant": -4.084154946409775e-14,
+  "h_coefficient_max_error": 2.6423307986078726e-14,
+  "h_size": 1179,
+  "BC_singleton_max_error": 7.815970093361102e-14
+}

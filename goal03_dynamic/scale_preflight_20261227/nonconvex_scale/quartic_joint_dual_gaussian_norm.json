@@ -1,0 +1,12 @@
+{
+  "scope": "Gaussian comparison covariance exact Wick algebra, floating arithmetic not certified",
+  "mass": 1.75,
+  "input_words": 245,
+  "output_orbits": 390168,
+  "nnz": 1026128,
+  "gaussian_operator_norm": 0.9837294068334189,
+  "gaussian_HS_norm": 1.0659457432667117,
+  "comparison_factor": 3.116814,
+  "conditional_mu_fee": 0.8822563834030838,
+  "elapsed": 55.8893780708313
+}

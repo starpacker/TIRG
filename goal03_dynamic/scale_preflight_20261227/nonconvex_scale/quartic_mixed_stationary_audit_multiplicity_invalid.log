@@ -1,0 +1,2 @@
+polys built 972 98311 98345 elapsed 1.0461854934692383
+{'scope': 'independent full auxiliary Gaussian stationary weak response; not physical coefficient', 'count': 427, 'adjoint_norm': 0.5978125649718464, 'direct_norm': 0.45741174595123135, 'metric_difference': 0.38526588947367973, 'max_abs_difference': 7.143342081403133e-05, 'h_term_norm': 2.2785453982410075, 'cross_term_norm': 1.9992299877562716, 'elapsed': 3.5537991523742676}

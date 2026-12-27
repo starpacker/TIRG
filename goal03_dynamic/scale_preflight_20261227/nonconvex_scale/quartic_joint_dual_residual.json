@@ -1,0 +1,13 @@
+{
+  "scope": "joint reference M0 dual Poisson physical static residual diagnostic, no population certificate",
+  "seed": 202612270655,
+  "n": 64,
+  "proposals": 512,
+  "raw_words": 303,
+  "Cgradchi_HS": 0.17378638810273805,
+  "Cgradchi_op": 0.13688707384462775,
+  "Cgradchi_508_fee": 0.0695386335130709,
+  "R1gradchi_mean_norm": 0.0010562079315565595,
+  "R1gradchi_metric_SE": 0.001583560000943196,
+  "elapsed": 5.356494426727295
+}

@@ -1,0 +1,12 @@
+{'scope': 'Gaussian-reference actual-camera sensitivity operator, spatial orbit projection; float metric, no true population cert', 'n': 427, 'orbit_words': 245, 'raw_term_counts': 57988, 'gaussian_operator_norm': 4.514495360308355, 'gaussian_HS_norm': 6.01150184216947, 'epsilon_fee_reference': 2.293363643036644, 'elapsed': 1.1859750747680664}
+dual orbit 1 245 output 2641 elapsed 1.3253827095031738
+dual orbit 26 245 output 57940 elapsed 5.132245063781738
+dual orbit 51 245 output 110348 elapsed 9.817486763000488
+dual orbit 76 245 output 162167 elapsed 16.2590491771698
+dual orbit 101 245 output 201881 elapsed 22.293885707855225
+dual orbit 126 245 output 249774 elapsed 27.793466329574585
+dual orbit 151 245 output 287067 elapsed 32.319804191589355
+dual orbit 176 245 output 315428 elapsed 36.14342021942139
+dual orbit 201 245 output 340955 elapsed 42.22191023826599
+dual orbit 226 245 output 376626 elapsed 49.69135236740112
+{'scope': 'Gaussian comparison covariance exact Wick algebra, floating arithmetic not certified', 'mass': 1.75, 'input_words': 245, 'output_orbits': 390168, 'nnz': 1026128, 'gaussian_operator_norm': 0.9837294068334189, 'gaussian_HS_norm': 1.0659457432667117, 'comparison_factor': 3.116814, 'conditional_mu_fee': np.float64(0.8822563834030838), 'elapsed': 55.8893780708313}

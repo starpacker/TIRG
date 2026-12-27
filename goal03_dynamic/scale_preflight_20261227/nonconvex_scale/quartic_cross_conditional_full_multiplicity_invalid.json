@@ -1,0 +1,12 @@
+{
+  "scope": "actual-camera shared Gaussian mixed symmetric-skew cross conditional Poisson polynomial; auxiliary control only",
+  "nwords": 61369,
+  "nonzero": 5199543,
+  "rank_counts": {
+    "2": 62,
+    "4": 8899,
+    "6": 52408
+  },
+  "constant_norm": 0.00040094155044006954,
+  "elapsed": 69.63594341278076
+}

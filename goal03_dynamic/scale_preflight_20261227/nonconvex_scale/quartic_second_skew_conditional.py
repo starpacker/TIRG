@@ -13,7 +13,7 @@ def contracts(d):
             for j in range(len(w)+1):
                 for sel in combinations(range(len(w)),j):
                     a=tuple(sorted(N-1-w[k]for k in sel));b=tuple(w[k]for k in range(len(w))if k not in sel)
-                    z[a][b]+=val*np.prod([1/q[w[k]]for k in sel])
+                    z[a][b]+=val*np.prod([1/q[w[k]]for k in sel])*np.prod([factorial(m) for m in Counter(a).values()])
         allout.append({k:tuple((w,c)for w,c in p.items()if abs(c)>1e-25)for k,p in z.items()})
     return allout
 class Operator:
