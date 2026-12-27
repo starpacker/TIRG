@@ -1,0 +1,14 @@
+{
+  "scope": "12 artificial known-base forward and reconstructed reverse transitions; no physical stationary data, no exact discrete reversibility claim",
+  "seed": 202612270951,
+  "forward_tangent_errors": [
+    0.0,
+    0.0
+  ],
+  "recovered_innovation_error": 2.8981261834815086e-12,
+  "reverse_transition_and_tangent_errors": [
+    2.5268676040468563e-13,
+    2.4263924203182796e-13,
+    1.4883927423881005e-13
+  ]
+}
