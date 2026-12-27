@@ -1,0 +1,35 @@
+{
+  "scope": "auxiliary Gaussian orbit-averaged scalar expectation screen, only legitimate for invariant outer factor; no population or quadrature bound",
+  "raw_R0_RMS": 2.879704424354894e-06,
+  "raw_R1_RMS": 1.5294650751303524e-06,
+  "raw_signed_sum_RMS": 3.971374619886581e-05,
+  "orbit_size": 48,
+  "seed": 202612270795,
+  "n": 48,
+  "t": 0.013,
+  "h": [
+    0.0005,
+    0.00025
+  ],
+  "R0_RMS": 1.1228012972705394e-06,
+  "R1_RMS": 6.748340015323539e-07,
+  "J_RMS": [
+    6.734782230256474,
+    6.77832276165732
+  ],
+  "R0J_RMS": [
+    1.4256455802513199e-05,
+    1.3684636029535346e-05
+  ],
+  "signed_sum_RMS": [
+    1.4845360684650869e-05,
+    1.4271079538164882e-05
+  ],
+  "R0J_R1_correlation": [
+    0.8696517467492,
+    0.8648471729267064
+  ],
+  "J_grid_RMS_difference": 0.8784273997800907,
+  "product_grid_RMS_difference": 8.810281635449051e-07,
+  "elapsed": 49.62263751029968
+}

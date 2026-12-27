@@ -1,11 +1,15 @@
 {
   "scope": "partial strict contributions",
-  "complete": 3,
+  "complete": 4,
   "planned": 8,
   "certified_cells": [
     [
       "0",
       "1/500"
+    ],
+    [
+      "1/500",
+      "1/250"
     ],
     [
       "3/250",
@@ -16,8 +20,8 @@
       "2/125"
     ]
   ],
-  "sum_upper": "39995260428028652956648177451852890950136701/50000000000000000000000000000000000000000000000000",
-  "sum_display": 7.999052085605731e-07,
+  "sum_upper": "67886777672616160133125904724473825291142891/50000000000000000000000000000000000000000000000000",
+  "sum_display": 1.3577355534523233e-06,
   "rows": [
     {
       "scope": "strict physical passive conditional residual contribution over this entire cell",
@@ -45,6 +49,35 @@
         {
           "block": 3,
           "display_square_upper": "23014155663918733/10000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "scope": "strict physical passive conditional residual contribution over this entire cell",
+      "l": "1/500",
+      "h": "1/250",
+      "blocks": 4,
+      "gaussian_square_upper": "24658321797044615658329797044591/2000000000000000000000000000000000000000",
+      "gaussian_RMS_upper": "111036754718977210521/1000000000000000000000000",
+      "prefix_transfer_upper": "25119175461474999654339/10000000000000000000000",
+      "physical_integral_contribution_upper": "2789151724458750717647772727262093434100619/5000000000000000000000000000000000000000000000000",
+      "physical_integral_display": 5.578303448917502e-07,
+      "receipts": [
+        {
+          "block": 0,
+          "display_square_upper": "17318584234479587/5000000000000000000000000"
+        },
+        {
+          "block": 1,
+          "display_square_upper": "2845715884136893/1250000000000000000000000"
+        },
+        {
+          "block": 2,
+          "display_square_upper": "47766411341591431/10000000000000000000000000"
+        },
+        {
+          "block": 3,
+          "display_square_upper": "9061151050788603/5000000000000000000000000"
         }
       ]
     },
