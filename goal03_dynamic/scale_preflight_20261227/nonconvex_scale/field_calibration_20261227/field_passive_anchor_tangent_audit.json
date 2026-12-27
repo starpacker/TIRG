@@ -1,0 +1,29 @@
+{
+  "scope": "artificial short finite-grid derivative audit, not stationary response",
+  "rows": [
+    {
+      "R": 3,
+      "r": 1.45,
+      "steps": 5,
+      "max_primal_error": 0.0,
+      "max_tangent_FD_error": 4.849765034009579e-11,
+      "max_tangent_implicit_residual": 8.815163776955687e-12
+    },
+    {
+      "R": 4,
+      "r": -0.078,
+      "steps": 5,
+      "max_primal_error": 0.0,
+      "max_tangent_FD_error": 6.02726757392702e-11,
+      "max_tangent_implicit_residual": 8.705900018665678e-12
+    },
+    {
+      "R": 5,
+      "r": -1.58,
+      "steps": 5,
+      "max_primal_error": 0.0,
+      "max_tangent_FD_error": 6.17070838870859e-11,
+      "max_tangent_implicit_residual": 8.739099753899867e-12
+    }
+  ]
+}
