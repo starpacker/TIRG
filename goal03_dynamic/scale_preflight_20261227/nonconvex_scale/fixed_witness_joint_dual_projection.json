@@ -1,0 +1,15 @@
+{
+  "scope": "prior fixed scalar witness projected joint response ledger; reference numerical residual, not true sign",
+  "nonzero_weights": 6,
+  "max_weight": 0.22422238000000003,
+  "whitened_direction_norm": 0.00017132025113700855,
+  "M0_residual_Gaussian_RMS": 1.1601629219265854e-06,
+  "M1_residual_Gaussian_RMS": 1.9953388845510574e-06,
+  "M0_fee_numeric": 1.040490541959197e-06,
+  "M1_fee_numeric": 1.7895169705399065e-06,
+  "combined_fee_numeric": 2.8300075124991033e-06,
+  "M0_source_mean": 6.084085134568501e-09,
+  "M0_source_SE": 2.0419996700593443e-08,
+  "M1_dual_coef_norm": 2.00248476154648e-07,
+  "elapsed": 0.21161532402038574
+}

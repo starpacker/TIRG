@@ -1,0 +1,15 @@
+{
+  "scope": "auxiliary M1 exact-in-algebra covariance conversion to m1.75; numerical not certified",
+  "rank7_orbits": 379611,
+  "low_orbits": 10557,
+  "Gaussian_HS": 0.7301268656248354,
+  "Gaussian_op": 0.6499405508604269,
+  "rank7_HS": 0.2621722890194884,
+  "lower_HS": 0.6814329980103901,
+  "mu_HS_fee_candidate": 0.6548132885089976,
+  "mu_op_fee_candidate": 0.5828983009412344,
+  "dual_projection_HS": 0.14422363301353666,
+  "dual_projection_op": 0.09798589967090057,
+  "dual_projection_mu_fee": 0.129346769528181,
+  "elapsed": 31.021000385284424
+}

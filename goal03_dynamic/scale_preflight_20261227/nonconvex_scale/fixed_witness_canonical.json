@@ -1,0 +1,17 @@
+{
+  "scope": "canonical stationary witness equivalence, independent OU conditional check; old shifted estimator not reused",
+  "weights": {
+    "158": "-11211119/50000000",
+    "362": "-1558373/25000000",
+    "65": "-4886651/25000000",
+    "174": "-916789/10000000",
+    "253": "-2673447/50000000",
+    "389": "-577981/25000000"
+  },
+  "conditional_check": 5.759824041329242e-20,
+  "original_dual_check": [
+    2.1345230270808369e-19,
+    6.312391490184742e-15
+  ],
+  "elapsed": 0.284970760345459
+}
