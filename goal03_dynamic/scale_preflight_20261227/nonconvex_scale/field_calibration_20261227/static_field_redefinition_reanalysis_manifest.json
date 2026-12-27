@@ -1,0 +1,14 @@
+{
+  "scope": "same previously approved six static snapshot roots only, exploratory analysis; no new generator calls",
+  "original_json_sha256": {
+    "R3_static_quadratic_field_redefinition.json": "f94c4940748e0006860f6a45718ee3fecd24720e380bcef16e8626a7f4debc9a",
+    "R3_static_finite_g_transformed_curl.json": "c7ea01b5017e8ef7cd27d21f1c3a5ed48fa0eec595feb4a66aeb81cf4aab9537",
+    "R3_static_low_current_witness.json": "8909dec27914c0d902a691c2da6a47cd52f73c3c36c1ce196b8b44751146305c",
+    "R4_static_quadratic_field_redefinition.json": "b4e0ac3024857909780e29fb24fb1db2803ebb98d1beb7a16b95a49adce048f0",
+    "R4_static_finite_g_transformed_curl.json": "23147f58c7545c28d4019bfe05e84403ef2dc2d23ab3ef6788d801b72ca8df29",
+    "R4_static_low_current_witness.json": "e3d64387e7f011fe61ff631808e456cbb11406fdb3f0097e9425f837b534fdba",
+    "R5_static_quadratic_field_redefinition.json": "81792fd2bd2d82aeccedea8bdc68fe8b19bcd26c79127c5fa14eb3f40a1336f9",
+    "R5_static_finite_g_transformed_curl.json": "c72dc7fbeeffaba175dacaa68628368bfa3eae744e93b34aa8e53958932b786b",
+    "R5_static_low_current_witness.json": "4107999518971ee19a25ef4689a545d11255e31bc30e60a0e0c03e9bcd20a00d"
+  }
+}
