@@ -1,0 +1,171 @@
+{
+  "scope": "paired finite-step centered static derivative diagnostic; analytic horizon tail but numerical/statistical nominal",
+  "manifest": {
+    "scope": "R5 independent static centered passive linear response after ideal-law static qualification, no arrows",
+    "R": 5,
+    "r": -1.7469919641889482,
+    "m": 0.5,
+    "center": 511.06621170228266,
+    "n": 16,
+    "seed": 202612270880,
+    "h": 0.004,
+    "burn": 18.0,
+    "total": 24.0,
+    "passive_static_qualified": true,
+    "qualification_scope": "joint 95% ideal importance-law contrast pass; PRNG/FFT/weight eval not independently enclosed",
+    "independent_static_Var": 0.3393341939963734,
+    "independent_static_Var_scope": "numerical ratio from independent frozen static proposal data; not a strict variance enclosure",
+    "horizon_tail": {
+      "g": 0.02229574631785077,
+      "H": 3.5518909130994326e-06
+    },
+    "blocks": [
+      {
+        "R": 5,
+        "r": -1.7469919641889482,
+        "m": 0.5,
+        "center": 511.06621170228266,
+        "h": 0.004,
+        "burn": 18.0,
+        "total": 24.0,
+        "n": 8,
+        "initial_seed": 202612270880,
+        "seed": 202612270884
+      },
+      {
+        "R": 5,
+        "r": -1.7469919641889482,
+        "m": 0.5,
+        "center": 511.06621170228266,
+        "h": 0.004,
+        "burn": 18.0,
+        "total": 24.0,
+        "n": 8,
+        "initial_seed": 202612270881,
+        "seed": 202612270885
+      }
+    ]
+  },
+  "n": 16,
+  "rows": [
+    [
+      -5.7866590596676435,
+      0.3410003157361533
+    ],
+    [
+      -5.549036019402541,
+      0.34084214942013435
+    ]
+  ],
+  "SE": [
+    [
+      0.11166079655726018,
+      0.0022318365270643822
+    ],
+    [
+      0.11356426401213118,
+      0.002257240771703926
+    ]
+  ],
+  "paired_delta": [
+    0.23762304026510273,
+    -0.00015816631601890327
+  ],
+  "paired_SE": [
+    0.024935655295554367,
+    8.137710485992545e-05
+  ],
+  "expanded_nominal": [
+    [
+      -6.104160396053927,
+      0.33569578520296234
+    ],
+    [
+      -4.993911642751155,
+      0.34598851363730637
+    ]
+  ],
+  "Hprime_eff_using_tangent": -494.7858425377208,
+  "Hprime_phys_using_tangent": -106.87374198814767,
+  "static_Var_check": 0.3393341939963734,
+  "Hprime_eff_using_static_Var": -494.7134947713687,
+  "blocks": [
+    {
+      "cfg": {
+        "R": 5,
+        "r": -1.7469919641889482,
+        "m": 0.5,
+        "center": 511.06621170228266,
+        "h": 0.004,
+        "burn": 18.0,
+        "total": 24.0,
+        "n": 8,
+        "initial_seed": 202612270880,
+        "seed": 202612270884
+      },
+      "initial_proposals": 2880,
+      "shape": [
+        376,
+        2,
+        2,
+        8
+      ],
+      "elapsed": 2227.471424102783,
+      "root_recovery": [
+        [],
+        []
+      ],
+      "root_residual": [
+        9.999108693406062e-13,
+        9.999010772357052e-13
+      ],
+      "tangent_residual": [
+        9.999353332648e-12,
+        9.999744748424911e-12
+      ]
+    },
+    {
+      "cfg": {
+        "R": 5,
+        "r": -1.7469919641889482,
+        "m": 0.5,
+        "center": 511.06621170228266,
+        "h": 0.004,
+        "burn": 18.0,
+        "total": 24.0,
+        "n": 8,
+        "initial_seed": 202612270881,
+        "seed": 202612270885
+      },
+      "initial_proposals": 2464,
+      "shape": [
+        376,
+        2,
+        2,
+        8
+      ],
+      "elapsed": 2243.3530626296997,
+      "root_recovery": [
+        [
+          {
+            "coarse_index": 2325,
+            "h": 0.004,
+            "root_residual": 6.750299047763727e-13,
+            "tolerance": 1e-12,
+            "iterations": 10
+          }
+        ],
+        []
+      ],
+      "root_residual": [
+        9.99871249385666e-13,
+        9.999604613935676e-13
+      ],
+      "tangent_residual": [
+        9.999390435023534e-12,
+        9.999905251634358e-12
+      ]
+    }
+  ],
+  "elapsed": 2245.582635164261
+}

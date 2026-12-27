@@ -1,0 +1,45 @@
+{
+  "scope": "three scale passive static independent tangent comparison; numerical values, not critical exponent or exact c",
+  "rows": [
+    {
+      "R": 3,
+      "Hprime_eff": -112.1878938557258,
+      "Hprime_phys": -112.1878938557258
+    },
+    {
+      "R": 4,
+      "Hprime_eff": -243.20385082827758,
+      "Hprime_phys": -102.60162456817963
+    },
+    {
+      "R": 5,
+      "Hprime_eff": -494.7134947713687,
+      "Hprime_phys": -106.85811487061561,
+      "Hprime_tangent_nominal_eff": [
+        -496.63246189292863,
+        -492.8826042066945
+      ],
+      "Hprime_tangent_nominal_phys": [
+        -107.27261176887257,
+        -106.46264250864598
+      ]
+    }
+  ],
+  "raw_receipts": [
+    {
+      "file": "R5_static_centered_202612270880_result.npz",
+      "sha256": "cae42007c6893e99817edb93e6278299ae9d908b5ff723baaa876774b647fa55",
+      "library": "libfile_fde3_f-966671d9a7988191a322370d3ccef056_47b7e4df25f48191bc71c39899f313f8"
+    },
+    {
+      "file": "R5_static_centered_202612270880_blocks/block_202612270884.npz",
+      "sha256": "0f767cf8f73f116240428289e2892ea0fb123ccc070e118433c550c6e1b26606",
+      "library": "libfile_fde3_f-d263e3a9eab88191ba86239efc8a09ab_47b7e4df25f48191bc71c39899f313f8"
+    },
+    {
+      "file": "R5_static_centered_202612270880_blocks/block_202612270885.npz",
+      "sha256": "3dcefe0a80fe86c671484042558d8121131fe055cebec5df090e5a32bf46637c",
+      "library": "libfile_fde3_f-839d5c99e41c819186b725d7aed5b6f6_47b7e4df25f48191bc71c39899f313f8"
+    }
+  ]
+}
