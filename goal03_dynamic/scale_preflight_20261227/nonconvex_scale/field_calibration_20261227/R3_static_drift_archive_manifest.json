@@ -1,0 +1,25 @@
+{
+  "scope": "R3 complete, nominal stationary finite step, no arrows",
+  "completed_roots": 2,
+  "chain_updates": 72000,
+  "raw": [
+    {
+      "filename": "R3_static_drift_202612271131_snapshots.npz",
+      "bytes": 1320623,
+      "sha256": "a4e2b7d086bbd4aed8ac493e49009e73f7b3defc57c7a83c294b3176b8782bea",
+      "private_checkpoint_saved": true
+    },
+    {
+      "filename": "R3_static_drift_202612271132_snapshots.npz",
+      "bytes": 1320817,
+      "sha256": "a8fe051b44a4b8766bc6dd4acaa65a8cc78b9275d6064ea99b01076e6da0d617",
+      "private_checkpoint_saved": true
+    }
+  ],
+  "original_json_sha256": {
+    "R3_static_drift_analysis.json": "d6d5aa0d0724fc6a01803ff02e7e546792c0a9a020c7c8e9c44649edfe4efde2",
+    "R3_static_drift_higher_moments.json": "cc89bd24dffd06ff30f235115400122dd381cf8057119d4e99799cb4f731451a",
+    "R3_static_drift_202612271131_receipt.json": "2b57eb784420615ff9ccf0a4cab4edcf89ec32b3df2c253182644fe9eafff855",
+    "R3_static_drift_202612271132_receipt.json": "bb692711c6ee9fef1fce8a56dd65efc729d656c92b3132a66c7e3b24b7687c70"
+  }
+}
