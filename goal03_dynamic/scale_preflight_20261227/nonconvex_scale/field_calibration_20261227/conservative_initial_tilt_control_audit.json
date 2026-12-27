@@ -1,0 +1,22 @@
+{
+  "scope": "synthetic scalar reversible Gaussian OU and detector arrays; no actual physical data",
+  "seed": 202612270952,
+  "n": 200000,
+  "OU_bare_second_mean_SE": [
+    -0.06559367230401943,
+    0.0003388084257641546
+  ],
+  "OU_tilted_second_mean_SE": [
+    0.00040630557673154754,
+    0.000817597436854574
+  ],
+  "variance_ratio_tilted_over_bare": 5.823319763125798,
+  "synthetic_detector_moments": [
+    2916.8979073666437,
+    339976318.57623833
+  ],
+  "synthetic_detector_z": [
+    -0.36183984068954034,
+    -0.8821057521914636
+  ]
+}
