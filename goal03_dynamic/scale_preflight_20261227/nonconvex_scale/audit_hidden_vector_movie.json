@@ -1,0 +1,35 @@
+{
+  "scope": "independent numerical replay; shell variants fail to improve held scalar null",
+  "rows": [
+    {
+      "name": "constant",
+      "RMS": 83.21381161910091,
+      "squared_gain": 50.81440046413511,
+      "witness_SE": 0.0007991010749483811
+    },
+    {
+      "name": "scalar",
+      "RMS": 58.23410190685776,
+      "squared_gain": 103.75830594195975,
+      "witness_SE": 0.0005081146527235868
+    },
+    {
+      "name": "shell_D",
+      "RMS": 60.24195230045353,
+      "squared_gain": 96.95708742593975,
+      "witness_SE": 0.0005121684971524287
+    },
+    {
+      "name": "shell_D_S",
+      "RMS": 63.46395160029838,
+      "squared_gain": 87.36217070984482,
+      "witness_SE": 0.0005451348604982719
+    },
+    {
+      "name": "shell_D_S_E",
+      "RMS": 68.21538305453865,
+      "squared_gain": 75.61587678289062,
+      "witness_SE": 0.0005938860239382496
+    }
+  ]
+}

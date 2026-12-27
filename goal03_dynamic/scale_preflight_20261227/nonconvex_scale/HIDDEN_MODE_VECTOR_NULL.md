@@ -16,3 +16,9 @@ Two exact Fourier/local identities make evaluation inexpensive. In original real
 First follows differentiate b and move K by self-adjointness, second uses DB0 and Δ_X ΠF³=6N X by completeness sum_i e_i(r)²=N. No dense tensor or finite-difference path derivative. Midpoint/trapezoid approximations to the Stratonovich integral require common refinement, not exact arithmetic by themselves. Test independent finite-difference derivatives on actual physical R3 Gibbs fields, reported separately; this is algebra validation only.
 
 This is not merely a uniform translation of the physical active field; the gauge here is a passive-path integration-by-parts control that leaves the noisy observations unchanged. It is valid even though b depends on nonzero hidden modes, because the full Db term is retained. In an A/B comparison each camera must use its own kernel and unchanged physical process.
+
+## Physical passive movie pilot (negative extension)
+
+Seed 202612270615, 768 true passive Gibbs starts, 256 train/512 held, numerical trapezoid .001 step, unchanged physical T=.016 and .004 frames. The exact continuum vector identities are evaluated by quadrature; no numerical error bound. Train coefficients by squared trial-score minimization only; actual frozen detector witness used only for evaluation.
+
+Held raw RMS 593.183, constant null 83.214, scalar polynomial family 58.234, shell D additions 60.242, adding S(A) derivative 63.464, and additional E asymmetric controls 68.215. Thus this shell-vector expansion currently **worsens** scalar-only held variance; preserve negative. Scalar variance improvement is ~103.75×, but camera witness remains unresolved. Do not spend more raw trajectories scaling this unregularized basis. Better mechanism is reducing true Poisson approximation error via the matrix-free Hodge work. Independent raw row replay included; no new physical coefficient.

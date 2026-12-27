@@ -1,0 +1,20 @@
+{
+  "scope": "actual original passive R3 Gibbs held fields; polynomial-exact Jacobi degree but floating values unpriced; no physical KL",
+  "seed": 202612270618,
+  "n": 192,
+  "proposals": 1024,
+  "mass": 3.5,
+  "R0": {
+    "mean": 3.0238343579086475,
+    "L2": 3.04331491973968,
+    "L4": 3.0958664831298863
+  },
+  "R1": {
+    "mean": 0.0973832881134148,
+    "L2": 0.12031851539478802,
+    "L4": 0.23005043114407842
+  },
+  "extra_nodes_max": 1.1214151033307124e-15,
+  "ordinary_mehler_max": 8.32492811497154e-10,
+  "elapsed": 5.970301628112793
+}
