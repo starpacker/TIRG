@@ -1,0 +1,108 @@
+{
+  "scope": "synthetic Gaussian Hermite exact transfer and matrix storage completion, no actual physical camera evidence",
+  "seed": 202612271010,
+  "hermite": [
+    {
+      "alpha": [
+        1,
+        0,
+        0
+      ],
+      "variance": [
+        0.2,
+        2.0,
+        100.0
+      ],
+      "inverse_form_by_order": [
+        1.0,
+        0.16666666666666666
+      ],
+      "exact_Gaussian_channel_squared": 0.16666666666666669
+    },
+    {
+      "alpha": [
+        0,
+        2,
+        0
+      ],
+      "variance": [
+        0.2,
+        2.0,
+        100.0
+      ],
+      "inverse_form_by_order": [
+        1.0,
+        0.5,
+        0.4444444444444444
+      ],
+      "exact_Gaussian_channel_squared": 0.4444444444444444
+    },
+    {
+      "alpha": [
+        1,
+        1,
+        1
+      ],
+      "variance": [
+        0.2,
+        2.0,
+        100.0
+      ],
+      "inverse_form_by_order": [
+        1.0,
+        0.15360983102918588,
+        0.11031439602868175,
+        0.11001100110011001
+      ],
+      "exact_Gaussian_channel_squared": 0.11001100110011001
+    },
+    {
+      "alpha": [
+        0,
+        0,
+        4
+      ],
+      "variance": [
+        0.2,
+        2.0,
+        100.0
+      ],
+      "inverse_form_by_order": [
+        1.0,
+        0.9615384615384615,
+        0.9609840476648088,
+        0.9609803537176487,
+        0.9609803444828164
+      ],
+      "exact_Gaussian_channel_squared": 0.9609803444828162
+    }
+  ],
+  "max_bound_violation": 0.0,
+  "diagonal_example": [
+    {
+      "eta": 1.0,
+      "source_bound": 10.256410256410252,
+      "min_damping": 0.09750000000000003
+    },
+    {
+      "eta": 0.5,
+      "source_bound": 5.1812935117368335,
+      "min_damping": 0.04829875000000011
+    },
+    {
+      "eta": 0.2,
+      "source_bound": 2.1386729151134256,
+      "min_damping": 0.018778000000000045
+    },
+    {
+      "eta": 0.1,
+      "source_bound": 1.128919470784033,
+      "min_damping": 0.008937750000000008
+    },
+    {
+      "eta": 0.05,
+      "source_bound": 0.6340810802401912,
+      "min_damping": 0.004017625000000004
+    }
+  ]
+}
