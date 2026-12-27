@@ -1,0 +1,39 @@
+{
+  "scope": "actual passive physical Gibbs field targeted error multipliers; empirical moments only",
+  "seed": 202612270630,
+  "n": 192,
+  "proposals": 1024,
+  "psi_grad_RMS": 6.606614777174872e-07,
+  "psi_grad_max": 3.3635493664842735e-06,
+  "ubar_RMS": 6.66172589456304e-06,
+  "bc_dot_grad_RMS": 8.569894956134714e-06,
+  "first_error_multiplier_RMS": 4.115037037906172e-05,
+  "h_grad_psi_RMS": 4.2850246436002814e-06,
+  "abar_dot_grad_RMS": 3.4165605497253804e-06,
+  "term_mean": -2.4342040782030784e-06,
+  "term_SE": 1.9855362762442968e-06,
+  "integrated_identity_mean": -1.938177171861892e-05,
+  "integrated_identity_SE": 1.907466720483868e-05,
+  "paired_identity_residual": 1.6947567640415838e-05,
+  "paired_identity_SE": 1.9159924385070294e-05,
+  "eps_grad_dot_check": 1.376428539288238e-21,
+  "caps": [
+    {
+      "cap": 1e-06,
+      "tail_RMS": 2.530053696120128e-07
+    },
+    {
+      "cap": 2e-06,
+      "tail_RMS": 1.3415160824355694e-07
+    },
+    {
+      "cap": 5e-06,
+      "tail_RMS": 0.0
+    },
+    {
+      "cap": 1e-05,
+      "tail_RMS": 0.0
+    }
+  ],
+  "elapsed": 7.503340244293213
+}

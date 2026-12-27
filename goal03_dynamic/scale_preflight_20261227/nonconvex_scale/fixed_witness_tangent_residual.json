@@ -1,0 +1,80 @@
+{
+  "scope": "true passive numerical paths, OU exact discrete reference and first-order numerical tangent; cross replicas with exact conditional detector, no confidence/continuum certificate",
+  "seed": 202612270629,
+  "n": 192,
+  "rep": 2,
+  "proposals": 1024,
+  "h": [
+    0.001,
+    0.0005
+  ],
+  "rows": [
+    {
+      "level": 0,
+      "trial": "psi0",
+      "cross_mean": 5.650354352542877e-12,
+      "cross_SE": 2.410565377378196e-12,
+      "replica_RMS": 3.2656576064919073e-06,
+      "mean": -7.868227913353618e-08
+    },
+    {
+      "level": 0,
+      "trial": "psi1_analytic",
+      "cross_mean": 3.8833377270874104e-13,
+      "cross_SE": 1.1071996488490185e-12,
+      "replica_RMS": 2.3243276496665253e-06,
+      "mean": -1.4814323890674733e-08
+    },
+    {
+      "level": 0,
+      "trial": "psi1_path_tangent",
+      "cross_mean": 1.2185644454693732e-13,
+      "cross_SE": 9.319293750952451e-14,
+      "replica_RMS": 3.59824715979176e-07,
+      "mean": -1.3244594814228193e-08
+    },
+    {
+      "level": 0,
+      "trial": "tangent_minus_analytic_u1",
+      "cross_mean": 8.057730426647492e-15,
+      "cross_SE": 8.87200417105313e-13,
+      "replica_RMS": 2.266010383361411e-06,
+      "mean": -1.569729076446553e-09
+    },
+    {
+      "level": 1,
+      "trial": "psi0",
+      "cross_mean": 5.579946873904729e-12,
+      "cross_SE": 2.4044568000728882e-12,
+      "replica_RMS": 3.243632437230149e-06,
+      "mean": -7.7468445331735e-08
+    },
+    {
+      "level": 1,
+      "trial": "psi1_analytic",
+      "cross_mean": 4.7872907275517e-13,
+      "cross_SE": 1.167222947605878e-12,
+      "replica_RMS": 2.3280750818438044e-06,
+      "mean": -1.3600490088873554e-08
+    },
+    {
+      "level": 1,
+      "trial": "psi1_path_tangent",
+      "cross_mean": 1.198229911265641e-13,
+      "cross_SE": 9.138158458545245e-14,
+      "replica_RMS": 3.5668092493180173e-07,
+      "mean": -1.3077180842321918e-08
+    },
+    {
+      "level": 1,
+      "trial": "tangent_minus_analytic_u1",
+      "cross_mean": 7.202071957210202e-14,
+      "cross_SE": 9.114220290689436e-13,
+      "replica_RMS": 2.2631467109832733e-06,
+      "mean": -5.23309246551635e-10
+    }
+  ],
+  "paired_tangent_cross_delta": -2.0334534203732185e-15,
+  "paired_tangent_cross_delta_SE": 1.8179623690040825e-15,
+  "elapsed": 76.31516933441162
+}

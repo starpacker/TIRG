@@ -1,0 +1,13 @@
+{
+  "scope": "original observed Wick witness first exact Duhamel derivative formula; floating time quadrature, empirical passive Gibbs field norms only",
+  "seed": 202612270627,
+  "n": 64,
+  "proposals": 512,
+  "u0_RMS": 7.186996546514607e-06,
+  "first_Duhamel_RMS": 1.674629877886044e-06,
+  "first_residual_trial_RMS": 1.7040173602423967e-06,
+  "C_grad_RMS": 1.2180503746259296e-07,
+  "six_twelve_max": 1.6940658945086007e-21,
+  "twelve_twentyfour_max": 4.235164736271502e-22,
+  "elapsed": 2.838894844055176
+}

@@ -1,0 +1,42 @@
+{
+  "scope": "actual physical passive Gibbs starts, conditional detector exact, true minus OU numerical paired path, squared dual residual cross replicas; no outward continuum or statistical bound",
+  "seed": 202612270626,
+  "n": 128,
+  "rep": 2,
+  "proposals": 640,
+  "h": [
+    0.001,
+    0.0005
+  ],
+  "audit": [
+    4.785736151986797e-20,
+    8.57025881977004e-15
+  ],
+  "u_gamma_RMS": 5.857956528419787e-06,
+  "psi_RMS": 5.2328847319305215e-08,
+  "grad_psi_RMS": 7.422307534320973e-07,
+  "C_grad_RMS": 1.5174343995197944e-07,
+  "rows": [
+    {
+      "rpsi_cross_mean": 1.0405607216519426e-12,
+      "rpsi_cross_SE": 3.834994139577653e-13,
+      "u_difference_cross_mean": 1.0072571669392066e-12,
+      "u_difference_cross_SE": 3.6653868943288837e-13,
+      "single_replica_RMS": 2.0241024305471498e-06,
+      "conditional_mean_estimate": 9.723967896945977e-08,
+      "raw_witness_RMS": 0.00011407490094894234
+    },
+    {
+      "rpsi_cross_mean": 1.0360948365533546e-12,
+      "rpsi_cross_SE": 3.920162156894328e-13,
+      "u_difference_cross_mean": 1.0016767549009573e-12,
+      "u_difference_cross_SE": 3.735413374275818e-13,
+      "single_replica_RMS": 2.0345880910935536e-06,
+      "conditional_mean_estimate": 9.713842338419508e-08,
+      "raw_witness_RMS": 0.00011406939501764161
+    }
+  ],
+  "paired_cross_delta": -4.4658850985879435e-15,
+  "paired_cross_delta_SE": 3.086612150851978e-14,
+  "elapsed": 44.52819323539734
+}

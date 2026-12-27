@@ -1,0 +1,54 @@
+{
+  "scope": "exact observed Wick first Duhamel and OU resolvent coefficient algebra, floating evaluation, recycled independent passive paired pilots not a true residual certificate",
+  "seed": 202612270628,
+  "n": 96,
+  "proposals": 512,
+  "number_wick": [
+    14242,
+    14242,
+    14241
+  ],
+  "number_raw": [
+    19150,
+    19150,
+    19150
+  ],
+  "gaussian_mean_source": -6.617444900424222e-24,
+  "u1_RMS": 1.2804098197559032e-06,
+  "Cgrad_psi0_RMS": 1.424866576061745e-07,
+  "psi1_RMS": 2.5501653788611134e-08,
+  "Cgrad_psi1_RMS": 6.891474839309669e-08,
+  "independent_u1_maxerr": 8.470329472543003e-21,
+  "independent_Cgrad_maxerr": 3.1234339930002325e-21,
+  "paired_replay": [
+    {
+      "level": 0,
+      "trial": "psi0",
+      "cross_mean": 1.0405607216519426e-12,
+      "cross_SE": 3.834994139577653e-13,
+      "replica_RMS": 2.0241024305471498e-06
+    },
+    {
+      "level": 0,
+      "trial": "psi1",
+      "cross_mean": 4.889117467651324e-13,
+      "cross_SE": 3.300982395470545e-13,
+      "replica_RMS": 1.8829077710976897e-06
+    },
+    {
+      "level": 1,
+      "trial": "psi0",
+      "cross_mean": 1.0360948365533546e-12,
+      "cross_SE": 3.920162156894328e-13,
+      "replica_RMS": 2.0345880910935536e-06
+    },
+    {
+      "level": 1,
+      "trial": "psi1",
+      "cross_mean": 4.867235516425286e-13,
+      "cross_SE": 3.189294029368276e-13,
+      "replica_RMS": 1.894776349733362e-06
+    }
+  ],
+  "elapsed": 2.121159076690674
+}
