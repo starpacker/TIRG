@@ -1,0 +1,8 @@
+{
+  "scope": "3-step artificial finite differences of analytic discrete tangent, no stationary or camera data",
+  "seed": 202612270897,
+  "eps": 0.0005,
+  "max_primal_error": 0.0,
+  "max_first_error": 1.1838798386065719e-08,
+  "max_second_coefficient_error": 1.920272871299687e-09
+}

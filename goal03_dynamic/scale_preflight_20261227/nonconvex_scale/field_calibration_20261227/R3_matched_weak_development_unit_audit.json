@@ -1,0 +1,10 @@
+{
+  "scope": "artificial movie coefficient shape, sign antithetic parity; no physical acquisition",
+  "seed": 202612270899,
+  "shape": [
+    2,
+    6,
+    3
+  ],
+  "forbidden_parity_max": 0.0
+}
