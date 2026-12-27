@@ -1,0 +1,68 @@
+{
+  "scope": "explicitly authorized R3 only full weak KL coefficient two-sided developmental screen; no finite driving, no R6/confirmation, no scientific gate",
+  "R": 3,
+  "r": 1.3109702761792865,
+  "c": -112.1878938557258,
+  "history": 24.0,
+  "sample": 4.0,
+  "stride": 0.02,
+  "h": 0.004,
+  "n": 16,
+  "seed": 202612270960,
+  "development_only": true,
+  "base_folder": "tirg_paired_R3_202612270960",
+  "signed_L2_history_upper": [
+    4.888606529209719e-07,
+    6.754571103597001e-12
+  ],
+  "blocks": [
+    {
+      "r": 1.3109702761792865,
+      "c": -112.1878938557258,
+      "history": 24.0,
+      "sample": 4.0,
+      "stride": 0.02,
+      "h": 0.004,
+      "n": 4,
+      "initial_seed": 202612270960,
+      "seed": 202612270964,
+      "noise_seed": 202612270968
+    },
+    {
+      "r": 1.3109702761792865,
+      "c": -112.1878938557258,
+      "history": 24.0,
+      "sample": 4.0,
+      "stride": 0.02,
+      "h": 0.004,
+      "n": 4,
+      "initial_seed": 202612270961,
+      "seed": 202612270965,
+      "noise_seed": 202612270969
+    },
+    {
+      "r": 1.3109702761792865,
+      "c": -112.1878938557258,
+      "history": 24.0,
+      "sample": 4.0,
+      "stride": 0.02,
+      "h": 0.004,
+      "n": 4,
+      "initial_seed": 202612270962,
+      "seed": 202612270966,
+      "noise_seed": 202612270970
+    },
+    {
+      "r": 1.3109702761792865,
+      "c": -112.1878938557258,
+      "history": 24.0,
+      "sample": 4.0,
+      "stride": 0.02,
+      "h": 0.004,
+      "n": 4,
+      "initial_seed": 202612270963,
+      "seed": 202612270967,
+      "noise_seed": 202612270971
+    }
+  ]
+}

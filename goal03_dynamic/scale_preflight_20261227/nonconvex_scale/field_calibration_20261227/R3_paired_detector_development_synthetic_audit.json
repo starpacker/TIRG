@@ -1,0 +1,14 @@
+{
+  "scope": "artificial tiny starting arrays, 9-step unit integration only, no equilibrium or physical research samples",
+  "seed": 202612270957,
+  "shape": [
+    1,
+    2,
+    2,
+    4,
+    2
+  ],
+  "resume_exact": true,
+  "finite_moment_nonnegative": true,
+  "expanded_aggregate_finite": true
+}
