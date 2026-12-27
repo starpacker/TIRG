@@ -1,0 +1,24 @@
+All listed file hashes verified.
+PASS auxr3/check.py
+PASS auxr3/curvature.py
+PASS auxr3/anchor.py
+PASS auxr3/band.py
+PASS auxr3/matched.py
+PASS auxr3/step.py
+PASS auxr3/original.py
+PASS cost/rule.py
+PASS screen_fisher/check.py
+PASS auxr3/triad.py
+PASS screen_pair/check.py
+PASS screen_fisher/rank.py
+PASS screen_r3/fixed.py
+PASS screen_pair/rankcheck.py
+PASS screen_r3/switch.py
+PASS theory/blocks.py
+PASS theory/curl.py
+PASS theory/filter.py
+PASS theory/memory.py
+PASS cost/budget.py
+PASS theory/visible.py
+PASS screen_r3/screen.py
+22 checks matched archived text; trajectories 0.
