@@ -1,0 +1,3 @@
+3 {'v0': 2.938474162283, 'marginal_curvature_lower': 2.7240710694034598, 'curvature_slope': 0.3439322241787355, 'gap': 2.636144106782, 'physical_gap': 2.636144106782, 'simple_gap': 2.443075728805, 'max_B_over_F': 0.3381719056669543}
+4 {'v0': 4.145689750176, 'marginal_curvature_lower': 2.0585018327506694, 'curvature_slope': 0.3037179468612128, 'gap': 1.855045435551, 'physical_gap': 1.043463057497, 'simple_gap': 1.647608888956, 'max_B_over_F': 0.8254456319145894}
+5 {'v0': 5.558174253646, 'marginal_curvature_lower': 0.9961864684188763, 'curvature_slope': 0.042599664887229334, 'gap': 0.756762654202, 'physical_gap': 0.272434555512, 'simple_gap': 0.403297709897, 'max_B_over_F': 4.420305117866977}
