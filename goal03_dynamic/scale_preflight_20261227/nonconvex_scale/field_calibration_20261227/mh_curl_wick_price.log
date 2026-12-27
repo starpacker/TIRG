@@ -1,0 +1,15 @@
+raw quartic terms 19325 Wick quadratic 30 Gaussian q=K+1.6 L2 squares 0.13437652388128965 165.38478113461812
+{
+  "scope": "upper on clipped summed squared interior affine direction tilt coefficients (white), fixed original path conditional on inherited TV, not KL; reference conditional curvature required separately",
+  "curl_HS_pi_2_sq": 3.2204593758205142,
+  "CG_gaussian_Wick_v2": 165.38478113461812,
+  "CG_gaussian_Wick_v4": 0.13437652388128962,
+  "CG_pi_4_upper": 36.805763419029276,
+  "DG4_upper": 180.43142537817516,
+  "proposal_centered_accepted_L4_upper": 0.18473660170650905,
+  "rejected_branch_shift_L4_upper": 0.048542799339822716,
+  "passive_gradient_4_upper": 0.1603647006058264,
+  "cap_affine_white_2_upper": 0.0033514983862023375,
+  "clip_squared_each": 9.999999999999999e-05,
+  "three_true_clipped_sum_squared_upper": 3.369762622461952e-05
+}
