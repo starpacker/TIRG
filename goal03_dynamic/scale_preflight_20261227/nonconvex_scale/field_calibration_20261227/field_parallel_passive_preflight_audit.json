@@ -1,0 +1,11 @@
+{
+  "scope": "artificial 12-step parallel arms vs paired serial bitwise replay",
+  "seed": 202612270838,
+  "shape": [
+    3,
+    3,
+    2,
+    7
+  ],
+  "exact": true
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "R4 passive static centered-source paired development; no arrow or R6",
+  "R": 4,
+  "r": -0.170406427386246,
+  "m": 1.2,
+  "center": 250.7931519592101,
+  "n": 16,
+  "h": 0.004,
+  "burn": 24.0,
+  "total": 30.0,
+  "blocks": [
+    {
+      "h": 0.004,
+      "n": 8,
+      "burn": 24.0,
+      "total": 30.0,
+      "initial_seed": 202612270840,
+      "seed": 202612270850
+    },
+    {
+      "h": 0.004,
+      "n": 8,
+      "burn": 24.0,
+      "total": 30.0,
+      "initial_seed": 202612270841,
+      "seed": 202612270851
+    }
+  ]
+}

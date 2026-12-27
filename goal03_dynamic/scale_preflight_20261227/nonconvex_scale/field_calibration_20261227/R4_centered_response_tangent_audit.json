@@ -1,0 +1,6 @@
+{
+  "scope": "five-step artificial centered g/H paired finite difference; no stationary sample",
+  "seed": 202612270842,
+  "steps": 5,
+  "max_error": 3.899709444254995e-10
+}
