@@ -1,0 +1,78 @@
+{
+  "scope": "original R3 fixed-drive conditional matched-hidden truncated interior Jeffreys upper; excludes unmatched support, endpoint hidden measure and global observed KL; no new random events",
+  "A_and_B": {
+    "curl_HS_sq_passive_upper": 3.2204593758205147,
+    "pure_gaussian_Df_HS_sq": 159.1488,
+    "A3_4_upper": 0.054760865686205654,
+    "MA4_upper": 0.1379992546611183,
+    "M4_upper": 0.14487777326109474,
+    "W4_upper": 0.4884914777457406,
+    "v4_upper": 0.14730094847898528,
+    "passive_phi4_upper": 0.006130358279991272,
+    "H_phi2_upper_per_frame": 6.513788888547073e-05,
+    "clip_abs_local_logratio": 0.5,
+    "matched_truncated_Jeffreys_upper_three_nat": 0.00019541848282866222,
+    "tail_table": [
+      {
+        "clip": 0.025,
+        "tail_any_three_true_upper": 0.3126618730718225,
+        "moment_order": 2
+      },
+      {
+        "clip": 0.05,
+        "tail_any_three_true_upper": 0.07816547308412788,
+        "moment_order": 2
+      },
+      {
+        "clip": 0.075,
+        "tail_any_three_true_upper": 0.03474021382714739,
+        "moment_order": 2
+      },
+      {
+        "clip": 0.1,
+        "tail_any_three_true_upper": 0.013504316724958576,
+        "moment_order": 4
+      },
+      {
+        "clip": 0.15,
+        "tail_any_three_true_upper": 0.0019280851089918541,
+        "moment_order": 6
+      },
+      {
+        "clip": 0.2,
+        "tail_any_three_true_upper": 0.0003431630043597858,
+        "moment_order": 6
+      },
+      {
+        "clip": 0.25,
+        "tail_any_three_true_upper": 6.559017752595433e-05,
+        "moment_order": 8
+      },
+      {
+        "clip": 0.3,
+        "tail_any_three_true_upper": 1.5259107101259364e-05,
+        "moment_order": 8
+      },
+      {
+        "clip": 0.4,
+        "tail_any_three_true_upper": 9.443947439919643e-07,
+        "moment_order": 10
+      },
+      {
+        "clip": 0.5,
+        "tail_any_three_true_upper": 7.958409096625364e-08,
+        "moment_order": 12
+      },
+      {
+        "clip": 0.75,
+        "tail_any_three_true_upper": 6.675131443099626e-09,
+        "moment_order": 16
+      },
+      {
+        "clip": 1.0,
+        "tail_any_three_true_upper": 6.42326395698062e-09,
+        "moment_order": 20
+      }
+    ]
+  }
+}
