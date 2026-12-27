@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic coefficient arrays; no passive or active physical movies",
+  "n": 4,
+  "n_movies": 4,
+  "mean_error": 0.0,
+  "paired_error": 0.0,
+  "pass_test": true
+}
