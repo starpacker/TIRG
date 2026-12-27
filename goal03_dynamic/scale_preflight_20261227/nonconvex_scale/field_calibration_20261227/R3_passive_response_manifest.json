@@ -1,0 +1,39 @@
+{
+  "scope": "static only; frozen R3 g=H=0 linear response, new independent roots, paired time step; no arrow",
+  "R": 3,
+  "r": 1.3109702761792865,
+  "m": 2,
+  "n": 24,
+  "h": 0.004,
+  "burn": 6.0,
+  "total": 12.0,
+  "blocks": [
+    {
+      "r": 1.3109702761792865,
+      "h": 0.004,
+      "n": 8,
+      "burn": 6.0,
+      "total": 12.0,
+      "initial_seed": 202612270824,
+      "seed": 202612270834
+    },
+    {
+      "r": 1.3109702761792865,
+      "h": 0.004,
+      "n": 8,
+      "burn": 6.0,
+      "total": 12.0,
+      "initial_seed": 202612270825,
+      "seed": 202612270835
+    },
+    {
+      "r": 1.3109702761792865,
+      "h": 0.004,
+      "n": 8,
+      "burn": 6.0,
+      "total": 12.0,
+      "initial_seed": 202612270826,
+      "seed": 202612270836
+    }
+  ]
+}
