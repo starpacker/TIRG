@@ -1,0 +1,31 @@
+{
+  "scope": "synthetic arrays only, prospective camera-specific time-odd bounded witness",
+  "seed": 202612270876,
+  "normalizers": [
+    0.28981258919032804,
+    0.2187535389489846,
+    0.14490028966321525
+  ],
+  "rows": [
+    {
+      "camera": "A",
+      "checks": {
+        "time_odd": 0.0,
+        "sign_parity": 0.0,
+        "translation": 6.661338147750939e-16,
+        "specific_neutral_projection": 2.0816681711721685e-16,
+        "max_abs": 0.9181294669540407
+      }
+    },
+    {
+      "camera": "B",
+      "checks": {
+        "time_odd": 0.0,
+        "sign_parity": 0.0,
+        "translation": 5.551115123125783e-16,
+        "specific_neutral_projection": 1.8503717077085943e-16,
+        "max_abs": 0.9575886614291231
+      }
+    }
+  ]
+}
