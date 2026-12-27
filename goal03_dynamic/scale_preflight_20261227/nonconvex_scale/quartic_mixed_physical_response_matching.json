@@ -1,0 +1,26 @@
+{
+  "scope": "first actual passive drift insertion around auxiliary OU, formal lambda*g\u00b2; not physical at lambda1 until remainder priced",
+  "n": 3,
+  "rows": [
+    {
+      "index": 0,
+      "mixed_lambda_g2_signed": -1.2918745656564923e-09,
+      "zero_lambda_check": 0.0,
+      "seconds": 6.127047061920166
+    },
+    {
+      "index": 128,
+      "mixed_lambda_g2_signed": -0.00019146345406209544,
+      "zero_lambda_check": 0.0,
+      "seconds": 13.70485782623291
+    },
+    {
+      "index": 162,
+      "mixed_lambda_g2_signed": -0.00028438434484311657,
+      "zero_lambda_check": 0.0,
+      "seconds": 12.721406936645508
+    }
+  ],
+  "elapsed": 19.889604806900024,
+  "max_base_replay": 0.0
+}
