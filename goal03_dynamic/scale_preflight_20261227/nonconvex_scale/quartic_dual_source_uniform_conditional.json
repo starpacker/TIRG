@@ -1,0 +1,19 @@
+{
+  "scope": "scalar source exact stationary identity with numerical conditional uniform quadrature, empirical only",
+  "seed": 202612270655,
+  "n": 32,
+  "proposals": 256,
+  "nodes": 8,
+  "max_relative_moment_replay": 1.340702774252347e-12,
+  "raw_scalar": {
+    "mean_norm": 0.004182560389261508,
+    "metric_SE": 0.004495850195987419,
+    "RMS": 0.02537886029626592
+  },
+  "conditional_scalar": {
+    "mean_norm": 0.0036611688191559113,
+    "metric_SE": 0.004351169087028024,
+    "RMS": 0.02450136735497667
+  },
+  "elapsed": 8.095464706420898
+}

@@ -1,0 +1,17 @@
+h1 rank1 1 mass 1.70571147902082909
+h1 rank3 54 mass 0.260481677378586357
+applied 1000, output 10745
+applied 2000, output 10745
+applied 3000, output 10745
+applied 4000, output 10745
+applied 5000, output 10745
+applied 6000, output 10745
+applied 7000, output 10745
+applied 8000, output 10745
+applied 9000, output 10745
+applied 10000, output 10745
+h1 rank5 10744 mass 0.00411253460284448125
+r1 rank1 1 mass 0.252916464214440905
+r1 rank3 54 mass 0.6314934792653876
+r1 rank5 10745 mass 0.902024021381993955
+rank7 Jensen squared 0.882769787312578046

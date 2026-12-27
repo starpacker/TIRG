@@ -1,0 +1,9 @@
+scalar basis 1 355 elapsed 2.615187644958496
+scalar basis 51 355 elapsed 3.3845908641815186
+scalar basis 101 355 elapsed 3.564704418182373
+scalar basis 151 355 elapsed 3.660017251968384
+scalar basis 201 355 elapsed 3.7548928260803223
+scalar basis 251 355 elapsed 3.853766918182373
+scalar basis 301 355 elapsed 3.9491982460021973
+scalar basis 351 355 elapsed 4.053088903427124
+{'scope': 'scalar actual passive Poisson residual Galerkin trial, lower rank exact algebra and top Jensen, floating not certified', 'n': 356, 'selected_rank': {1: 1, 3: 54, 5: 300}, 'base_lower': 1.3365754617161811, 'base_top_jensen': 0.9395582937277379, 'base_total': 1.6337697977911088, 'new_lower': 0.1856358502572915, 'new_top_jensen': 0.9073576281027537, 'new_total': 0.9261525436865153, 'lower_Hminus1': 0.016669212939154757, 'lower_Hminus2': 0.0021127347678947, 'mu_scalar_fee_candidate': 1.635076086285394, 'h1_global_coefficient': 0.03397342313816733, 'iterations': 20, 'elapsed': 4.170805931091309}
