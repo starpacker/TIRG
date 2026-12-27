@@ -1,0 +1,21 @@
+R 3 A 0 second time derivative base 46.6023886648211 mixed [np.float64(-10.140228232505399), np.float64(-15.214720122466586), np.float64(1.3721389776486426)]
+R 3 A 1 second time derivative base 582.9130852647111 mixed [np.float64(-99.46721621411511), np.float64(-66.11808754981007), np.float64(1.9189513210036324)]
+R 3 A 2 second time derivative base -1004.2349051159375 mixed [np.float64(171.6709913152774), np.float64(136.3191214095393), np.float64(-9.878881656489877)]
+R 3 B 0 second time derivative base 1102.1634821730556 mixed [np.float64(-8.816114879652154), np.float64(-0.444145418514843)]
+R 3 B 1 second time derivative base 1406.7215816318649 mixed [np.float64(-11.030516496235544), np.float64(0.41906642789318127)]
+R 3 B 2 second time derivative base -3872.791419042363 mixed [np.float64(39.42425395452108), np.float64(0.8233208904154647)]
+3 two-term Taylor (not exact fixed gap) log susceptibility -0.24812511655526184
+R 4 A 0 second time derivative base 46.6023886648211 mixed [np.float64(-19.277896580800213), np.float64(-18.232324626483848), np.float64(1.4006055935513828)]
+R 4 A 1 second time derivative base 582.9130852647111 mixed [np.float64(-162.31710133644384), np.float64(-78.98927422049309), np.float64(2.115243327956989)]
+R 4 A 2 second time derivative base -1004.2349051159375 mixed [np.float64(289.46320187204446), np.float64(164.27573223973118), np.float64(-10.441011035994531)]
+R 4 B 0 second time derivative base 1102.1634821730556 mixed [np.float64(-10.159884610551943), np.float64(-1.1861588798535507)]
+R 4 B 1 second time derivative base 1406.7215816318649 mixed [np.float64(-13.151874407869087), np.float64(-0.7362950784885598)]
+R 4 B 2 second time derivative base -3872.791419042363 mixed [np.float64(46.29889649775591), np.float64(6.434077050954993)]
+4 two-term Taylor (not exact fixed gap) log susceptibility -0.3728468866180874
+R 5 A 0 second time derivative base 46.6023886648211 mixed [np.float64(-31.28394994828975), np.float64(-20.35799795850813), np.float64(1.5078208946425633)]
+R 5 A 1 second time derivative base 582.9130852647111 mixed [np.float64(-238.33621291203582), np.float64(-88.3075145318741), np.float64(2.186620293518274)]
+R 5 A 2 second time derivative base -1004.2349051159375 mixed [np.float64(432.98849283427126), np.float64(183.96226989784412), np.float64(-11.033590304319375)]
+R 5 B 0 second time derivative base 1102.1634821730556 mixed [np.float64(-10.595333937197449), np.float64(-1.8030253341205658)]
+R 5 B 1 second time derivative base 1406.7215816318649 mixed [np.float64(-14.029214393722775), np.float64(-1.8702973061049342)]
+R 5 B 2 second time derivative base -3872.791419042363 mixed [np.float64(50.04651831079852), np.float64(11.494563545401185)]
+5 two-term Taylor (not exact fixed gap) log susceptibility -0.515727967867902

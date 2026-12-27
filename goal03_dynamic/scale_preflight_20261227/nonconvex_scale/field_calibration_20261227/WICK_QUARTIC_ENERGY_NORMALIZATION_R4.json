@@ -1,0 +1,32 @@
+{
+  "scope": "formal first equilibrium normalization correction only, not actual active steady moments",
+  "slopes": {
+    "A": {
+      "raw": -0.44287251362108226,
+      "gaussian_fixed_energy": -0.44069576290272794,
+      "true_passive_energy": -0.4369565057918068,
+      "closure_energy_derivative": -0.007478514221842318,
+      "radial_energy_derivative": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "B": {
+      "raw": -0.027178959287898825,
+      "gaussian_fixed_energy": -0.02921288009745542,
+      "true_passive_energy": -0.027720347436766702,
+      "closure_energy_derivative": -0.0029850653213774475,
+      "radial_energy_derivative": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "ratio_susceptibility": {
+    "raw": -0.3885145950452846,
+    "gaussian_fixed_energy": -0.3822700027078171,
+    "true_passive_energy": -0.38151581091827336
+  }
+}
