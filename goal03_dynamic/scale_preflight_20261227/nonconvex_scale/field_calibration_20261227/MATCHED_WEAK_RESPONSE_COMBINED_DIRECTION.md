@@ -1,0 +1,19 @@
+# Combined-direction weak movie response on an independently matched passive anchor
+This is a mathematical simplification for future frozen weak-response development, not a physical coefficient or new Gate D. For each scale separately, fix its independently calibrated passive r0 at g=H=0. Suppose the smooth local static-matching branch has r(g)=r0+r2 g²+o(g²), H(g)=c g+o(g²); parity and local uniqueness give r even and H odd. Here g,H,r are all effective simulation coordinates and c=H_eff'(0). The finite active H/g is not c.
+
+The actual drift expansion is
+ B_g=B0+g v+g² w+o(g²),  v=b+c e0,  w=−r2 X,
+where B0 is the physical passive gradient drift. The r2 term is conservative. A conservative perturbation present only at order g² gives no coefficient of time-reversal density difference at that order, for any camera. Therefore a single combined direction v at fixed r0 computes the full order-g and order-g² signed movie response along the calibrated branch. There is no need to determine r2 for these leading allowed orders. This does not mean mass curvature is irrelevant to finite-g errors.
+
+## Path likelihood identity
+For passive stationary reversible path P0, noise sqrt(2), write stationary density relative to μ0 as 1+g h+g² k+o(g²). With L=Δ+B0·∇ and mean-zero corrections, the stationary weak equations are Lh=div_μ v and Lk=div_μ(h v+w). Under a suitable differentiable likelihood expansion (or localized identity followed by controlled limit), use M_a=(1/√2)∫ a(X)·dW under passive law:
+ L1=h(X0)+M_v,
+ L2=k(X0)+h(X0)M_v+M_v²/2−(1/4)∫||v||²dt+M_w.
+For a fixed unchanged detector, the forward-minus-reversed conditional density coefficients are the baseline conditional expectations of L_j−L_j∘R given the noisy movie. In particular the detector is included in conditioning but adds no drift likelihood.
+
+If w=∇f, its part of k is f−μf. The time-odd part of M_w is ∫ w∘dX=f(XT)−f(X0); the signed stationary initial part is f(X0)−f(XT), exactly cancelling. Similarly adding c e0=∇(c z) to the first-order v changes h by c(z−μz), and its signed first-order path contribution cancels. Thus B's allowed linear signed response does NOT depend on c. At order g² the path response depends quadratically on v, but the purely conservative c² term is identically time-reversal even (the all-g conservative family is reversible). Hence A's allowed second-order signed coefficient is affine in c. It can be evaluated as a b² part plus a b/e0 mixed part with common passive innovations; this incorporates the mixed gH coefficient without separately estimating r'' or a pure H² arrow.
+
+At a regular reversible baseline, the hierarchy of allowed powers follows: A signed difference O(g²) gives I_A O(g^4); B signed difference O(g) gives I_B O(g²), provided nonzero coefficients and square-integrable density expansions are certified. These are permitted orders, not proven nonzero leading coefficients or an exponent. All covariance matching, density denominator/rare-tail, finite-drive and continuum errors remain separately priced.
+
+## Efficient next use after static gates
+Rather than fitting H/g from active movies or measuring several r(g) derivatives, use the independently obtained passive r0 and static H′ tangent; freeze a c interval and one time-odd camera witness in each geometry BEFORE new weak-response acquisition. Use generic v=b+c e0 and shared Brownian paths to accumulate b and e0 terms and their cross terms; test the exact cancellation of pure conservative response as a numerical control. A response uncertainty from c is affine, so price both interval endpoints without fitting to the desired sign. For B use the odd closure projection and common-prefix result from the phase-fiber theorem. This makes a low-cost single-witness feasibility pilot possible without changing the original zero-field witness or its Gate D. Still separate from finite active matched movie estimates and R6 static held-out data.
