@@ -1,0 +1,18 @@
+{
+  "scope": "independent candidate from monotonic static bracket by adjacent linear interpolation, no arrow",
+  "source_seed": 202612270796,
+  "r": 1.3109702761792865,
+  "seed": 202612270797,
+  "n": 24,
+  "h": [
+    0.004,
+    0.002
+  ],
+  "burn": 8.0,
+  "sample": 20.0,
+  "target": 0.28,
+  "tolerance": [
+    0.255,
+    0.305
+  ]
+}

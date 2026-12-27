@@ -1,0 +1,69 @@
+{
+  "scope": "root745 independently fails frozen xi equivalence, static-only latest-center refinement with original frozen Jacobian and same tolerances; new independent parallel blocks, no arrow",
+  "previous_root": 202612270745,
+  "previous_expanded_CI": [
+    [
+      -0.1264301494026918,
+      0.029050257408903414
+    ],
+    [
+      0.25001294911137256,
+      0.2787849046042635
+    ]
+  ],
+  "previous_pass": [
+    true,
+    false
+  ],
+  "jacobian": [
+    [
+      -0.02750390605905082,
+      0.5699415661421012
+    ],
+    [
+      -0.03932498481463104,
+      6.785138961243288e-05
+    ]
+  ],
+  "static_error": [
+    -0.048689945996894184,
+    -0.01560107314218201
+  ],
+  "unclipped_delta": [
+    -0.39660727944113683,
+    0.0662904741209724
+  ],
+  "new": [
+    -1.9815948315247183,
+    -7.704731877169397
+  ],
+  "physical_new": [
+    -0.7133741393488985,
+    -2.1485014738034747
+  ],
+  "next_seeds": [
+    202612270755,
+    202612270756,
+    202612270757,
+    202612270758
+  ],
+  "n": 32,
+  "blocks": 4,
+  "blockn": 8,
+  "h": [
+    0.004,
+    0.002
+  ],
+  "burn": 8.0,
+  "sample": 20.0,
+  "tolerances": [
+    [
+      -0.15,
+      0.15
+    ],
+    [
+      0.255,
+      0.305
+    ]
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "single frozen static paired protocol with independent block seeds; no tuning, no arrow",
+  "R": 5,
+  "r": -1.9815948315247183,
+  "H": -7.704731877169397,
+  "seed": 202612270755,
+  "tag": "validate3_parallel",
+  "blocks": [
+    {
+      "R": 5,
+      "r": -1.9815948315247183,
+      "H": -7.704731877169397,
+      "seed": 202612270755,
+      "n": 8,
+      "h": 0.004,
+      "burn": 8.0,
+      "sample": 20.0,
+      "tag": "validate3_parallel_block0"
+    },
+    {
+      "R": 5,
+      "r": -1.9815948315247183,
+      "H": -7.704731877169397,
+      "seed": 202612270756,
+      "n": 8,
+      "h": 0.004,
+      "burn": 8.0,
+      "sample": 20.0,
+      "tag": "validate3_parallel_block1"
+    },
+    {
+      "R": 5,
+      "r": -1.9815948315247183,
+      "H": -7.704731877169397,
+      "seed": 202612270757,
+      "n": 8,
+      "h": 0.004,
+      "burn": 8.0,
+      "sample": 20.0,
+      "tag": "validate3_parallel_block2"
+    },
+    {
+      "R": 5,
+      "r": -1.9815948315247183,
+      "H": -7.704731877169397,
+      "seed": 202612270758,
+      "n": 8,
+      "h": 0.004,
+      "burn": 8.0,
+      "sample": 20.0,
+      "tag": "validate3_parallel_block3"
+    }
+  ],
+  "n": 32
+}
