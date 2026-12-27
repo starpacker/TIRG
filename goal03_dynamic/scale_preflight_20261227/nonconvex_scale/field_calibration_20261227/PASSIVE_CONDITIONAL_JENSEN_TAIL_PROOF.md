@@ -1,0 +1,12 @@
+# Conditional Jensen normalization + strengthened passive response tails
+This is an exact arithmetic ideal-law inequality for fixed passive Gibbs models, no sampling and no active movie. R4 qualified passive anchor and R5 frozen candidate remain distinct from active/held-out protocols.
+
+Compare positive precision Gaussian K+m with true passive U=r||X||²/2+〈X,KX〉/2+u〈φ⁴〉/24. Write z uniform mode, variance v_y=Σ_{k≠0}1/(K+m), D=(m-r)||X||²/2−u〈φ⁴〉/24. The universal positive envelope D≤3(m-r)_+²/(2u) still applies. Condition Gaussian expectation on z rather than Jensen over all modes: E_y〈φ⁴〉=z⁴+6z²v_y+3v_y² exactly by Gaussian moments and translation. Hence normalization Eγ exp(D)≥sqrt(2m/π) exp(J)∫_0^∞exp(−Az²−u z⁴/24) dz, J=(m-r)v_y/2−u v_y²/8, A=r/2+u v_y/4. A>0 in both selected comparators. Lower bound via right Riemann sum on [0,4], Δ=1/128, monotonic positive integrand, exact rational exponential series with remainder, positive tails omitted. Combined with universal log-envelope upper gives strict upper μ/γ: R4 m1.2 ≤15.069094 (previous21); R5 candidate m.5 ≤548.529606 (ordinary unconditioned Jensen m.5 ~5783).
+
+For b=Π|∇φ|² and Gaussian mean c=Σ K/(K+m) at the uniform mode, the exact Gaussian E||b−c e0||² follows from 2 Σ_retained w_ij²v_iv_j and tiny rational-to-float center difference squared. Via density ratio upper, R4 centered source norm≤574.521544; R5≤7073.489645. Use the new two-scale passive gap lower (R4≥1.36869680, R5 candidate≥.49364072) and Dirichlet spectral theorem: response tail from time T ≤||source||₂ exp(−gap T)/gap. Directly average this bound at the frozen window's 376 times Δ=.016, rational outward price each term.
+
+|Passive scale|c (Gaussian uniform drift mean)|centered g tail window [18,24]|centered g tail [24,30]|
+|---|---:|---:|---:|
+|R4|250.7931519592101|≤1.030e−9|≤2.793e−13|
+|R5 candidate|511.06621170228266|≤.635919|≤.032892|
+R4 prior analytic centered-source window [24,30] tail ≤.622171 now <2.8e−13; original replay protocol unchanged and numerical sensitivity separate. R5 [24,30] is now viable for static H′ derivative after independent passive qualification, with finite horizon remainder small relative to expected susceptibility. Do not run arrow, freeze actual derivative interval, or assume numeric integrator error absent because this analytical tail is small. R5 passive candidate still not qualified. R6 static leaveout unchanged. No gate or critical exponent promotion.
