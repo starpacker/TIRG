@@ -1,0 +1,22 @@
+{
+  "scope": "preserved passive Gibbs scalar dual source correction diagnostic, not population",
+  "seed": 202612270655,
+  "n": 64,
+  "proposals": 512,
+  "M0": {
+    "mean": 6.084085134568501e-09,
+    "SE": 2.0419996700593443e-08,
+    "RMS": 1.621928506525989e-07
+  },
+  "M1": {
+    "mean": 1.349606821337941e-08,
+    "SE": 1.7591841726414426e-09,
+    "RMS": 1.941936613992166e-08
+  },
+  "combined": {
+    "mean": 1.958015334794791e-08,
+    "SE": 1.879027225895756e-08,
+    "RMS": 1.5042295467704192e-07
+  },
+  "elapsed": 3.8661434650421143
+}

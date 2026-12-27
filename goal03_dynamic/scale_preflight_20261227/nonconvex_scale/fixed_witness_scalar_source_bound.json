@@ -1,0 +1,9 @@
+{
+  "scope": "strict direct scalar canonical source fee using true R1 L2 and audited trial gradient; actual M remainder unpriced",
+  "gradient_upper": "7024142755797800109/1000000000000000000000000",
+  "gradient_upper_display": 7.0241427557978e-06,
+  "assembly_margin": "13289/5000000000000000",
+  "source_fee_upper": "1574898224346395477536869552347815961921486607/250000000000000000000000000000000000000000000000000",
+  "source_fee_upper_display": 6.299592897385582e-06,
+  "elapsed": 1.7368452548980713
+}

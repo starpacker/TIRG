@@ -1,0 +1,9 @@
+{
+  "scope": "strict physical passive scalar population norm C grad psi1, conditional actual u remainder unpriced",
+  "gaussian_square_upper": "2929/100000000000000000",
+  "density_ratio_upper": "3.116814",
+  "physical_Cpsi1_L2_upper": "302144803132537761/1000000000000000000000000",
+  "physical_Cpsi1_L2_upper_display": 3.0214480313253777e-07,
+  "contributions": 12823998,
+  "conversion": 17786
+}

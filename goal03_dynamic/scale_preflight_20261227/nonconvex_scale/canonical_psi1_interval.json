@@ -1,0 +1,10 @@
+{
+  "scope": "exact scalar canonical psi1 interval coefficient receipt",
+  "n": 4819,
+  "constant_interval": [
+    -14,
+    18
+  ],
+  "maxwidth": 5e-32,
+  "elapsed": 4.73554539680481
+}
