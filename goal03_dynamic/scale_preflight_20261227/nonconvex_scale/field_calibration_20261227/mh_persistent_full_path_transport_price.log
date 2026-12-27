@@ -1,0 +1,10 @@
+force cbc0d5fef790a5927ff9b009e52bece613bb10b5155f57e9304b0e0144dbc83f
+rare 0.0000000000000000000000000000000000000000000000000000000004019579
+Q cap 500.000 force cap 7.500 memory radius 0.481 Hessian norm max 1381.132834940501
+true source Q energy cap failure per step 0.000000000000000002335089460159 force cap per step 0.000000000590739982483862050847 64 source union 0.000000037807359028412896704323
+true original all-times E D upper 0.206875502252 far 0.0000000000002951691321807
+steps 16 true good memory norm L2 upper 0.057532669294 deterministic good memory norm upper 0.119104186383
+steps 48 true good memory norm L2 upper 0.172598007881 deterministic good memory norm upper 0.351668273401
+steps 64 true good memory norm L2 upper 0.230130677174 deterministic good memory norm upper 0.465187771307
+both sign Q energy via true branch 676.711433114076 Hessian 1789.081923502445 true per-source exception 0.0000000004028271367978387 64 union 0.0000000257809367550616727
+aux H(.9) both branch union via Gaussian completion 0.0000000002853198771113653
