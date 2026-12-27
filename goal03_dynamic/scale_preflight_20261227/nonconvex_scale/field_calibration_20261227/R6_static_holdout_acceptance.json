@@ -1,0 +1,35 @@
+{
+  "scope": "single frozen R6 independent static leaveout; finite burn/grid numerical equivalence; no continuum or active arrow",
+  "R": 6,
+  "r": -4.202383851257146,
+  "H": -12.734253030522915,
+  "n": 32,
+  "fine_point": [
+    0.01913312271083824,
+    0.284904019562025
+  ],
+  "fine_SE": [
+    0.03874542590318447,
+    0.0060244084036233025
+  ],
+  "paired_delta": [
+    0.013307297100575401,
+    3.645479451019895e-05
+  ],
+  "paired_SE": [
+    0.0005205633670826146,
+    0.00011211404956039556
+  ],
+  "expanded_interval": [
+    [
+      -0.07425768749250397,
+      0.11252393291418045
+    ],
+    [
+      0.2723520447101332,
+      0.2974559944139168
+    ]
+  ],
+  "static_holdout_qualified": true,
+  "receipt_sha256": "55c717a9ba444ca14146d13d25e9a60e2d19578cbd602f655b864299a1656543"
+}
