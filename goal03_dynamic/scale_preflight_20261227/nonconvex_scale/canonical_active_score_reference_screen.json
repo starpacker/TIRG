@@ -1,0 +1,14 @@
+{
+  "scope": "exact reference Gaussian active vector norm; score drift polynomial population RMS only diagnostic",
+  "seed": 202612270798,
+  "n": 512,
+  "mean_uniform": "-2215888284/1468303375",
+  "b_squared_exact": "4015868571963442876938008/468449487482335734375",
+  "b_squared_display": 8572.68217657058,
+  "b_variance": 8570.404646454452,
+  "input_mode_hist_max_fraction": 0.2488698428042341,
+  "martingale_score_RMS_T016_upper": 8.281392238782356,
+  "b_squared_sample": 8319.142570466392,
+  "drift_score_polynomial_RMS_sample": 335.57588047615803,
+  "drift_score_RMS_T016_minkowski_diagnostic": 2.6846070438092644
+}

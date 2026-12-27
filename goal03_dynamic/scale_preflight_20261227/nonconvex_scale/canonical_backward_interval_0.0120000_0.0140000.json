@@ -1,0 +1,9 @@
+{
+  "scope": "outward input coefficient intervals for fixed point/time cell; output norm not yet bounded",
+  "l": "3/250",
+  "h": "7/500",
+  "groups": 6,
+  "words": 7269,
+  "maxwidth": 9.94208069855844e-05,
+  "elapsed": 0.9068160057067871
+}

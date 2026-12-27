@@ -1,0 +1,61 @@
+{
+  "scope": "partial strict contributions",
+  "complete": 2,
+  "planned": 8,
+  "certified_cells": [
+    [
+      "3/250",
+      "7/500"
+    ],
+    [
+      "7/500",
+      "2/125"
+    ]
+  ],
+  "sum_upper": "14374588131017846973792039846656566871821981/50000000000000000000000000000000000000000000000000",
+  "sum_display": 2.8749176262035695e-07,
+  "rows": [
+    {
+      "scope": "strict physical passive conditional residual contribution over this entire cell",
+      "l": "3/250",
+      "h": "7/500",
+      "blocks": 2,
+      "gaussian_square_upper": "69131971354630052133971354629983/1000000000000000000000000000000000000000000",
+      "gaussian_RMS_upper": "8314563810244651201/1000000000000000000000000",
+      "prefix_transfer_upper": "56555092417866432770061/6250000000000000000000",
+      "physical_integral_contribution_upper": "470230924702633910606444258727191180493261/3125000000000000000000000000000000000000000000000",
+      "physical_integral_display": 1.5047389590484286e-07,
+      "receipts": [
+        {
+          "block": 0,
+          "display_square_upper": "2481678449676023/62500000000000000000000000"
+        },
+        {
+          "block": 1,
+          "display_square_upper": "5885023231962723/200000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "scope": "strict physical passive conditional residual contribution over this entire cell",
+      "l": "7/500",
+      "h": "2/125",
+      "blocks": 2,
+      "gaussian_square_upper": "3762207363322436762457363322433/125000000000000000000000000000000000000000",
+      "gaussian_RMS_upper": "5486133329274772019/1000000000000000000000000",
+      "prefix_transfer_upper": "249753074691728062490419/20000000000000000000000",
+      "physical_integral_contribution_upper": "1370178667155140880817786341404301596785961/10000000000000000000000000000000000000000000000000",
+      "physical_integral_display": 1.370178667155141e-07,
+      "receipts": [
+        {
+          "block": 0,
+          "display_square_upper": "18531219992085409/1000000000000000000000000000"
+        },
+        {
+          "block": 1,
+          "display_square_upper": "2313287782898811/200000000000000000000000000"
+        }
+      ]
+    }
+  ]
+}
