@@ -1,0 +1,6 @@
+{
+  "scope": "artificial arrays only, direct witness parity and aggregate",
+  "seed": 202612270926,
+  "mean_error": 0.0,
+  "parity_exact": true
+}

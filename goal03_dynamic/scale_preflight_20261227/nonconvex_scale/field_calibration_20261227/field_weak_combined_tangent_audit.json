@@ -1,0 +1,19 @@
+{
+  "scope": "ten artificial steps direct direction vs algebraic bivariate sum; no new physical trajectories",
+  "seed": 202612270925,
+  "state_errors": [
+    0.0,
+    1.548954742247588e-09,
+    4.9028600734857264e-08
+  ],
+  "witness_errors": [
+    [
+      1.4210854715202004e-14,
+      4.547473508864641e-12
+    ],
+    [
+      1.4210854715202004e-14,
+      3.637978807091713e-12
+    ]
+  ]
+}

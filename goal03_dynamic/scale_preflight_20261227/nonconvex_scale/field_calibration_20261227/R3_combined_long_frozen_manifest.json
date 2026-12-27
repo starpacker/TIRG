@@ -1,0 +1,66 @@
+{
+  "scope": "independent R3 development-only long-history direct combined direction replication; fixed c point, post-pilot preregistration; no finite driving, R6 arrow, confirmation set or Gate D",
+  "R": 3,
+  "r": 1.3109702761792865,
+  "n": 32,
+  "seed": 202612270930,
+  "h": 0.004,
+  "burn": 24.0,
+  "sample": 12.0,
+  "movie_stride": 0.02,
+  "Hprime_eff": -112.1878938557258,
+  "Hprime_scope": "frozen independent static numerical derivative; not rigorous c interval",
+  "T24_second_history_upper": 2.4331338678211865e-07,
+  "T24_first_history_upper": 3.3772855517990006e-12,
+  "static_and_witness_frozen": true,
+  "blocks": [
+    {
+      "r": 1.3109702761792865,
+      "Hprime_eff": -112.1878938557258,
+      "n": 8,
+      "h": 0.004,
+      "burn": 24.0,
+      "sample": 12.0,
+      "movie_stride": 0.02,
+      "initial_seed": 202612270930,
+      "seed": 202612270934,
+      "noise_seed": 202612270938
+    },
+    {
+      "r": 1.3109702761792865,
+      "Hprime_eff": -112.1878938557258,
+      "n": 8,
+      "h": 0.004,
+      "burn": 24.0,
+      "sample": 12.0,
+      "movie_stride": 0.02,
+      "initial_seed": 202612270931,
+      "seed": 202612270935,
+      "noise_seed": 202612270939
+    },
+    {
+      "r": 1.3109702761792865,
+      "Hprime_eff": -112.1878938557258,
+      "n": 8,
+      "h": 0.004,
+      "burn": 24.0,
+      "sample": 12.0,
+      "movie_stride": 0.02,
+      "initial_seed": 202612270932,
+      "seed": 202612270936,
+      "noise_seed": 202612270940
+    },
+    {
+      "r": 1.3109702761792865,
+      "Hprime_eff": -112.1878938557258,
+      "n": 8,
+      "h": 0.004,
+      "burn": 24.0,
+      "sample": 12.0,
+      "movie_stride": 0.02,
+      "initial_seed": 202612270933,
+      "seed": 202612270937,
+      "noise_seed": 202612270941
+    }
+  ]
+}
