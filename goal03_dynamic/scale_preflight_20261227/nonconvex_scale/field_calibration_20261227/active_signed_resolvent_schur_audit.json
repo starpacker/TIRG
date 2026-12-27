@@ -1,0 +1,37 @@
+{
+  "scope": "100 synthetic skew matrices and nondecaying counterexample family; no physical active data",
+  "seed": 202612270980,
+  "max_errors": [
+    7.993605777301127e-15,
+    8.999745393367675e-15,
+    3.375077994860476e-14,
+    0.0,
+    4.440892098500626e-16
+  ],
+  "counterexample": [
+    {
+      "b": 1.0,
+      "negative_cross_term": 0.5,
+      "damping": 1.5,
+      "signed_low_response_norm": 0.6666666666666669
+    },
+    {
+      "b": 10.0,
+      "negative_cross_term": 9.900990099009901,
+      "damping": 1.99009900990099,
+      "signed_low_response_norm": 0.5024875621890548
+    },
+    {
+      "b": 100.0,
+      "negative_cross_term": 99.9900009999,
+      "damping": 1.999900009999,
+      "signed_low_response_norm": 0.5000249987500625
+    },
+    {
+      "b": 1000.0,
+      "negative_cross_term": 999.999000001,
+      "damping": 1.999999000001,
+      "signed_low_response_norm": 0.5000002499998749
+    }
+  ]
+}

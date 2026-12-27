@@ -1,0 +1,20 @@
+{
+  "scope": "artificial arrays only, no actual paired receipt read",
+  "rows": [
+    {
+      "camera": "A",
+      "n_features": 222,
+      "parity_time_odd_max": 2.220446049250313e-16,
+      "FD_first": 1.7736111190824744e-11,
+      "FD_second": 6.167964577063687e-08
+    },
+    {
+      "camera": "B",
+      "n_features": 62,
+      "parity_time_odd_max": 0.0,
+      "FD_first": 1.2130584731151473e-11,
+      "FD_second": 2.4732668942712387e-08
+    }
+  ],
+  "synthetic_receipt_pipeline_pass": true
+}
