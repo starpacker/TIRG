@@ -1,0 +1,62 @@
+{
+  "scope": "synthetic three-state cyclic HMM exact weighted spectral completion, no actual physical spectra",
+  "rows": [
+    {
+      "step": 1,
+      "actual_net_injection": 2.383702092946478e-34,
+      "completed_square_bound": 2.3909346703242084e-34,
+      "naive_triangle_without_memory_subtraction": 2.383702092946478e-34,
+      "max_weighted_singular": 0.05500000000000002,
+      "noncontractive_histories": 0
+    },
+    {
+      "step": 2,
+      "actual_net_injection": 0.0871532799363971,
+      "completed_square_bound": 0.08727282899623674,
+      "naive_triangle_without_memory_subtraction": 0.0871532799363971,
+      "max_weighted_singular": 0.054395993823569626,
+      "noncontractive_histories": 0
+    },
+    {
+      "step": 3,
+      "actual_net_injection": 0.019700934039982063,
+      "completed_square_bound": 0.08488504389156513,
+      "naive_triangle_without_memory_subtraction": 0.09462664693519954,
+      "max_weighted_singular": 0.09257198817557238,
+      "noncontractive_histories": 0
+    },
+    {
+      "step": 4,
+      "actual_net_injection": 0.02133377875015931,
+      "completed_square_bound": 0.08088832473888985,
+      "naive_triangle_without_memory_subtraction": 0.09061197666706233,
+      "max_weighted_singular": 0.1369410153386842,
+      "noncontractive_histories": 0
+    },
+    {
+      "step": 5,
+      "actual_net_injection": 0.0204255857449778,
+      "completed_square_bound": 0.07716745336251905,
+      "naive_triangle_without_memory_subtraction": 0.08731788887989325,
+      "max_weighted_singular": 0.18637110960596692,
+      "noncontractive_histories": 0
+    },
+    {
+      "step": 6,
+      "actual_net_injection": 0.019718173751014968,
+      "completed_square_bound": 0.07395139594732211,
+      "naive_triangle_without_memory_subtraction": 0.08422739344929943,
+      "max_weighted_singular": 0.22284231721192505,
+      "noncontractive_histories": 0
+    },
+    {
+      "step": 7,
+      "actual_net_injection": 0.01900239629280151,
+      "completed_square_bound": 0.07099825907693355,
+      "naive_triangle_without_memory_subtraction": 0.08128817768755002,
+      "max_weighted_singular": 0.25890627296702184,
+      "noncontractive_histories": 0
+    }
+  ],
+  "max_bound_violation": 0.0
+}
