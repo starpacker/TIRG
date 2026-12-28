@@ -1,0 +1,86 @@
+{
+  "scope": "fixed high-only Gaussian solenoidal analytic trial C, static mean; signed cross separate, parameter fixture pending",
+  "rows": [
+    {
+      "pair": 2,
+      "gaussian": {
+        "mean_lower": -0.16333264462815925,
+        "mean_upper": -0.1633326446281592,
+        "sd_upper": 0.9409899475700985,
+        "variance_by_degree": {
+          "4": 0.2715424954799782,
+          "2": 0.018763106615665767,
+          "6": 0.5951564793323326
+        },
+        "wick_count": 33001,
+        "actual_Gibbs_mean_interval_from_CV": [
+          -1.5075184109623285,
+          1.18085312170601
+        ]
+      },
+      "residual_sd_upper": 0.11242005391068992,
+      "corrected_mean_interval": [
+        -0.15158827827512575,
+        -0.1515882782751257
+      ],
+      "actual_C_interval_candidate": [
+        -0.2273179055032508,
+        -0.07585865104700067
+      ]
+    },
+    {
+      "pair": 4,
+      "gaussian": {
+        "mean_lower": -0.17784398491434208,
+        "mean_upper": -0.17784398491434203,
+        "sd_upper": 0.9918316821162289,
+        "variance_by_degree": {
+          "4": 0.3219343256740025,
+          "2": 0.02517743183260305,
+          "6": 0.6366183281429024
+        },
+        "wick_count": 32716,
+        "actual_Gibbs_mean_interval_from_CV": [
+          -1.59465617631195,
+          1.2389682064832659
+        ]
+      },
+      "residual_sd_upper": 0.09921604748609633,
+      "corrected_mean_interval": [
+        -0.16838072717036348,
+        -0.16838072717036343
+      ],
+      "actual_C_interval_candidate": [
+        -0.23521572706523194,
+        -0.10154572727549498
+      ]
+    },
+    {
+      "pair": 5,
+      "gaussian": {
+        "mean_lower": 0.3398512617569812,
+        "mean_upper": 0.3398512617569813,
+        "sd_upper": 1.0534069530145502,
+        "variance_by_degree": {
+          "4": 0.3779864320055322,
+          "2": 0.053352055398229306,
+          "6": 0.6783277212556371
+        },
+        "wick_count": 32122,
+        "actual_Gibbs_mean_interval_from_CV": [
+          -1.164920001800139,
+          1.8446225253141018
+        ]
+      },
+      "residual_sd_upper": 0.09973882781053091,
+      "corrected_mean_interval": [
+        0.32288267355459277,
+        0.3228826735545929
+      ],
+      "actual_C_interval_candidate": [
+        0.2556955126554443,
+        0.3900698344537414
+      ]
+    }
+  ]
+}

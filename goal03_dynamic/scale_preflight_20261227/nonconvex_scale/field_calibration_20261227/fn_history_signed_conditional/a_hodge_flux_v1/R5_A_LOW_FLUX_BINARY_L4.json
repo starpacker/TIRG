@@ -1,0 +1,105 @@
+{
+  "scope": "exact rational charge-block Gaussian unweighted low polynomial r_b L4 upper, matched actual binary model",
+  "r": "-4462154872427011/2251799813685248",
+  "u": "7505999378950827/4503599627370496",
+  "m": "6547816333015511/2251799813685248",
+  "g": "8930491573653433/576460752303423488",
+  "rows": [
+    {
+      "held": 0,
+      "Gaussian_unweighted_L4_upper": 0.09361035379423498,
+      "block_audit": [
+        {
+          "xpower": 1,
+          "degree": 3,
+          "variance": 0.00020524977960608426,
+          "max_block_fractions": [
+            0.017501104483288583,
+            0.017501104483288583
+          ],
+          "fourth_over_variance2": 4.575099403495972
+        },
+        {
+          "xpower": 3,
+          "degree": 3,
+          "variance": 3.085185980145969e-07,
+          "max_block_fractions": [
+            0.04320565480089179,
+            0.04320565480089179
+          ],
+          "fourth_over_variance2": 6.888508932080261
+        },
+        {
+          "xpower": 0,
+          "degree": 4,
+          "variance": 0.00034319135486223466,
+          "max_block_fractions": [
+            0.01689138764304324,
+            0.009976654638768295,
+            0.01689138764304324
+          ],
+          "fourth_over_variance2": 12.000409823898215
+        },
+        {
+          "xpower": 2,
+          "degree": 4,
+          "variance": 3.8497222938786583e-07,
+          "max_block_fractions": [
+            0.04273805538515735,
+            0.038433638379217344,
+            0.04273805538515735
+          ],
+          "fourth_over_variance2": 29.096690139463192
+        }
+      ]
+    },
+    {
+      "held": 1,
+      "Gaussian_unweighted_L4_upper": 0.09895437560109649,
+      "block_audit": [
+        {
+          "xpower": 1,
+          "degree": 3,
+          "variance": 0.00020800576192981008,
+          "max_block_fractions": [
+            0.01807241682956505,
+            0.01807241682956505
+          ],
+          "fourth_over_variance2": 4.626517514660855
+        },
+        {
+          "xpower": 3,
+          "degree": 3,
+          "variance": 2.8521280172680546e-07,
+          "max_block_fractions": [
+            0.06637513103851894,
+            0.06637513103851894
+          ],
+          "fourth_over_variance2": 8.973761793466705
+        },
+        {
+          "xpower": 0,
+          "degree": 4,
+          "variance": 0.0003475413100482257,
+          "max_block_fractions": [
+            0.017242137366225076,
+            0.010186212084756075,
+            0.017242137366225076
+          ],
+          "fourth_over_variance2": 12.18790619398896
+        },
+        {
+          "xpower": 2,
+          "degree": 4,
+          "variance": 3.49107729467538e-07,
+          "max_block_fractions": [
+            0.058887910353545625,
+            0.04679612844676961,
+            0.058887910353545625
+          ],
+          "fourth_over_variance2": 37.40558194434746
+        }
+      ]
+    }
+  ]
+}

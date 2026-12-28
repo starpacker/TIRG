@@ -1,0 +1,145 @@
+{
+  "scope": "actual R5 binary even passive Gibbs full static first-order B coefficient via fixed Gaussian-solenoidal and ideal OU controls, true double Hodge PSD signed correction; not physical finite-drive KL or theta or Gate D",
+  "analytic_neutral_triad_checks": 10648,
+  "density_CV_upper": 0.6736309455801808,
+  "rows": [
+    {
+      "root": 0,
+      "pair": 2,
+      "actual_C_interval": [
+        -0.2273179054941618,
+        -0.07585865105608963
+      ],
+      "a_flux_norm_upper": 0.2682137543953989,
+      "b_flux_norm_upper": 0.5275314408067568,
+      "actual_flux_cross_interval": [
+        -0.08119431280622172,
+        0.09031376892330566
+      ],
+      "inverse_cross_interval": [
+        -0.11134275055330806,
+        0.11590247861185002
+      ],
+      "actual_full_static_KB_interval": [
+        -0.33866065604746987,
+        0.04004382755576036
+      ],
+      "strict_sign": "unresolved"
+    },
+    {
+      "root": 0,
+      "pair": 4,
+      "actual_C_interval": [
+        -0.23521572705615396,
+        -0.10154572728457292
+      ],
+      "a_flux_norm_upper": 0.2682137543953989,
+      "b_flux_norm_upper": 0.5109415521194021,
+      "actual_flux_cross_interval": [
+        -0.0772583076213712,
+        0.08265546956550014
+      ],
+      "inverse_cross_interval": [
+        -0.1071499297959642,
+        0.10984851076802866
+      ],
+      "actual_full_static_KB_interval": [
+        -0.34236565685211817,
+        0.008302783483455716
+      ],
+      "strict_sign": "unresolved"
+    },
+    {
+      "root": 0,
+      "pair": 5,
+      "actual_C_interval": [
+        0.2556955126645223,
+        0.39006983444466325
+      ],
+      "a_flux_norm_upper": 0.2682137543953989,
+      "b_flux_norm_upper": 0.4331004222352069,
+      "actual_flux_cross_interval": [
+        -0.06814519833723706,
+        0.058755631045468465
+      ],
+      "inverse_cross_interval": [
+        -0.0921543443075872,
+        0.0874595606617029
+      ],
+      "actual_full_static_KB_interval": [
+        0.16354116835693516,
+        0.47752939510636616
+      ],
+      "strict_sign": "positive"
+    },
+    {
+      "root": 1,
+      "pair": 2,
+      "actual_C_interval": [
+        -0.2273179054941618,
+        -0.07585865105608963
+      ],
+      "a_flux_norm_upper": 0.2682397380117991,
+      "b_flux_norm_upper": 0.5275314408067568,
+      "actual_flux_cross_interval": [
+        -0.08108666148938266,
+        0.09012089592564364
+      ],
+      "inverse_cross_interval": [
+        -0.11129577848218701,
+        0.1158128957003175
+      ],
+      "actual_full_static_KB_interval": [
+        -0.33861368397634883,
+        0.03995424464422784
+      ],
+      "strict_sign": "unresolved"
+    },
+    {
+      "root": 1,
+      "pair": 4,
+      "actual_C_interval": [
+        -0.23521572705615396,
+        -0.10154572728457292
+      ],
+      "a_flux_norm_upper": 0.2682397380117991,
+      "b_flux_norm_upper": 0.5109415521194021,
+      "actual_flux_cross_interval": [
+        -0.07713153433195781,
+        0.08251086725691535
+      ],
+      "inverse_cross_interval": [
+        -0.1070931812059041,
+        0.10978284766838287
+      ],
+      "actual_full_static_KB_interval": [
+        -0.34230890826205806,
+        0.00823712038380992
+      ],
+      "strict_sign": "unresolved"
+    },
+    {
+      "root": 1,
+      "pair": 5,
+      "actual_C_interval": [
+        0.2556955126645223,
+        0.39006983444466325
+      ],
+      "a_flux_norm_upper": 0.2682397380117991,
+      "b_flux_norm_upper": 0.4331004222352069,
+      "actual_flux_cross_interval": [
+        -0.06801682053724976,
+        0.05866812174864806
+      ],
+      "inverse_cross_interval": [
+        -0.09209578216521061,
+        0.08742143277090976
+      ],
+      "actual_full_static_KB_interval": [
+        0.16359973049931173,
+        0.47749126721557306
+      ],
+      "strict_sign": "positive"
+    }
+  ]
+}

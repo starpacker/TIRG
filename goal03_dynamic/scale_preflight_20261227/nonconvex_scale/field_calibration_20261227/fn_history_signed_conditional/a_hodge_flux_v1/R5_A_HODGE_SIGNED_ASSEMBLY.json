@@ -1,0 +1,178 @@
+{
+  "scope": "directed combination, common \u03b4=-div; C_new parent candidate formal input pending, no final strict certificate until C confirmed; no active KL or theta",
+  "C_scope": "fixed high-only Gaussian solenoidal analytic trial C, static mean; signed cross separate, parameter fixture pending",
+  "rows": [
+    {
+      "held": 0,
+      "low_Hminus1_flux_upper": 0.05132146136829032,
+      "low_Gaussian_L2_upper": 0.022635272853089528,
+      "low_Gaussian_L4_upper": 0.093610353794235,
+      "source_upper_by_interpolation_p": {
+        "2": 0.10278943013621622,
+        "4": 0.056977972622828235,
+        "6": 0.05132146136829032,
+        "8": 0.05380645362048428
+      },
+      "high_Hminus1_flux_upper": 0.2632579070985304,
+      "full_Y_upper": 0.2682137543953989,
+      "records": [
+        {
+          "pair": 2,
+          "B_upper": 0.5275314408067567,
+          "cross_interval": [
+            -0.08119431280622165,
+            0.09031376892330559
+          ],
+          "signed_inverse_interval": [
+            -0.11134275055330803,
+            0.11590247861184999
+          ],
+          "unsigned_inverse_abs": 0.1414911883003944,
+          "C_new_candidate": [
+            -0.2273179055032508,
+            -0.07585865104700067
+          ],
+          "complete_K_candidate_interval": [
+            -0.3386606560565589,
+            0.04004382756484936
+          ],
+          "candidate_sign_exclusion": false
+        },
+        {
+          "pair": 4,
+          "B_upper": 0.510941552119402,
+          "cross_interval": [
+            -0.07725830762137113,
+            0.08265546956550007
+          ],
+          "signed_inverse_interval": [
+            -0.10714992979596417,
+            0.10984851076802864
+          ],
+          "unsigned_inverse_abs": 0.1370415519705572,
+          "C_new_candidate": [
+            -0.23521572706523194,
+            -0.10154572727549498
+          ],
+          "complete_K_candidate_interval": [
+            -0.3423656568611962,
+            0.00830278349253369
+          ],
+          "candidate_sign_exclusion": false
+        },
+        {
+          "pair": 5,
+          "B_upper": 0.4331004222352067,
+          "cross_interval": [
+            -0.06814519833723696,
+            0.05875563104546838
+          ],
+          "signed_inverse_interval": [
+            -0.09215434430758715,
+            0.08745956066170285
+          ],
+          "unsigned_inverse_abs": 0.1161634902779373,
+          "C_new_candidate": [
+            0.2556955126554443,
+            0.3900698344537414
+          ],
+          "complete_K_candidate_interval": [
+            0.16354116834785706,
+            0.47752939511544434
+          ],
+          "candidate_sign_exclusion": true
+        }
+      ]
+    },
+    {
+      "held": 1,
+      "low_Hminus1_flux_upper": 0.05314822710265597,
+      "low_Gaussian_L2_upper": 0.023201433978847788,
+      "low_Gaussian_L4_upper": 0.09895437560109652,
+      "source_upper_by_interpolation_p": {
+        "2": 0.10865746645803426,
+        "4": 0.05930988706303771,
+        "6": 0.05314822710265597,
+        "8": 0.055578774682925346
+      },
+      "high_Hminus1_flux_upper": 0.2629217050843904,
+      "full_Y_upper": 0.2682397380117991,
+      "records": [
+        {
+          "pair": 2,
+          "B_upper": 0.5275314408067567,
+          "cross_interval": [
+            -0.0810866614893826,
+            0.09012089592564357
+          ],
+          "signed_inverse_interval": [
+            -0.11129577848218698,
+            0.11581289570031747
+          ],
+          "unsigned_inverse_abs": 0.14150489547499134,
+          "C_new_candidate": [
+            -0.2273179055032508,
+            -0.07585865104700067
+          ],
+          "complete_K_candidate_interval": [
+            -0.33861368398543784,
+            0.03995424465331684
+          ],
+          "candidate_sign_exclusion": false
+        },
+        {
+          "pair": 4,
+          "B_upper": 0.510941552119402,
+          "cross_interval": [
+            -0.07713153433195774,
+            0.08251086725691528
+          ],
+          "signed_inverse_interval": [
+            -0.10709318120590408,
+            0.10978284766838285
+          ],
+          "unsigned_inverse_abs": 0.1370548280798504,
+          "C_new_candidate": [
+            -0.23521572706523194,
+            -0.10154572727549498
+          ],
+          "complete_K_candidate_interval": [
+            -0.3423089082711361,
+            0.008237120392887905
+          ],
+          "candidate_sign_exclusion": false
+        },
+        {
+          "pair": 5,
+          "B_upper": 0.4331004222352067,
+          "cross_interval": [
+            -0.06801682053724967,
+            0.058668121748647974
+          ],
+          "signed_inverse_interval": [
+            -0.09209578216521055,
+            0.0874214327709097
+          ],
+          "unsigned_inverse_abs": 0.11617474379317143,
+          "C_new_candidate": [
+            0.2556955126554443,
+            0.3900698344537414
+          ],
+          "complete_K_candidate_interval": [
+            0.16359973049023366,
+            0.4774912672246512
+          ],
+          "candidate_sign_exclusion": true
+        }
+      ]
+    }
+  ],
+  "source_sha": {
+    "fn_field_R5_primal/A_FULL_MERGED_BOUND.json": "6059697a6089a56883350913d8a830bd7ab64a37d776f9b127cf3a5dbe36da3d",
+    "fn_history_signed_conditional/a_hodge_flux_v1/R5_A_LOW_FLUX_BINARY_NORM.json": "b308516618bfe4eb7436b346eb29ef6a683648a2390d88254d242969473fb652",
+    "fn_history_signed_conditional/a_hodge_flux_v1/R5_A_LOW_FLUX_BINARY_L4.json": "2ad856a1cbefaf8d3dcc6ce33aeabbb9f5f53106937431c1e791202fef3a367b",
+    "fn_field_R5_primal/HODGE_FOURTH_BOUND.json": "fa90703ee1a167e339308b593349dafdd364907ce889c8520473149749738bd7",
+    "fn_field_R5_primal/HODGE_CROSS_BOUND.json": "a158b0bd81bb4e6d1db86140a9c05e24d81771485b78f549910f367289b689eb",
+    "R5_PASSIVE_C_GAUSSIAN_HODGE_TRIAL.json": "eb3323ffd5f34fa54e5d5f89a33d58a488df2985ee09dc2a8b68d194e17408ac"
+  }
+}
