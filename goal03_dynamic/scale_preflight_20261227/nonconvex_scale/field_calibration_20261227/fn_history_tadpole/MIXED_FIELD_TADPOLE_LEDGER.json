@@ -1,0 +1,44 @@
+{
+  "3": {
+    "mixed_interval_exact": [
+      "-267599/200000000000",
+      "-1337993/1000000000000"
+    ],
+    "mixed_interval_decimal": [
+      -1.337995e-06,
+      -1.337993e-06
+    ],
+    "curvature": "54/2185",
+    "field_tadpole_exact": "-4428072852264/18631619545",
+    "field_correction_interval_exact": [
+      "740591309977408269/2328952443125000000000",
+      "148118483399124267/465790488625000000000"
+    ],
+    "field_correction_interval_decimal": [
+      0.0003179933159063047,
+      0.0003179937912351232
+    ],
+    "full_restricted_all_out_equal": true
+  },
+  "4": {
+    "mixed_interval_exact": [
+      "-1448683/1000000000000",
+      "-1448681/1000000000000"
+    ],
+    "mixed_interval_decimal": [
+      -1.448683e-06,
+      -1.448681e-06
+    ],
+    "curvature": "3456/128915",
+    "field_tadpole_exact": "-14435793634875739401348/28684295803631993525",
+    "field_correction_interval_exact": [
+      "402170383822411942917004269/551621073146769106250000000000",
+      "5228222207588172695790756171/7171073950907998381250000000000"
+    ],
+    "field_correction_interval_decimal": [
+      0.0007290700145449429,
+      0.0007290710210743507
+    ],
+    "full_restricted_all_out_equal": true
+  }
+}
