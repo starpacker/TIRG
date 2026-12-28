@@ -1,0 +1,28 @@
+{
+  "scope": "degree5 actual first-order shift source mean lower chaos, cross pairings exact; guarded coefficient arithmetic with independent long-double audit",
+  "cross_terms": 209664,
+  "chaoses": {
+    "0": {
+      "coefficients": 1,
+      "variance": 4.602056305718377e-21,
+      "upper": 4.602081599563273e-21
+    },
+    "2": {
+      "coefficients": 63,
+      "variance": 5.864783478085989e-17,
+      "upper": 5.864815712138293e-17
+    },
+    "4": {
+      "coefficients": 10740,
+      "variance": 8.315886701790741e-15,
+      "upper": 8.316002501434016e-15
+    },
+    "6": {
+      "coefficients": 197580,
+      "variance": 1.3363454780197735e-13,
+      "upper": 1.336349913975797e-13
+    }
+  },
+  "variance_upper": 1.420096466582167e-13,
+  "L2_upper": 3.768416731974009e-07
+}

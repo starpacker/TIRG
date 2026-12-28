@@ -1,0 +1,107 @@
+{
+  "cross_terms": 525672,
+  "rows": [
+    {
+      "visible": 0,
+      "hidden": 0,
+      "noise1": 1,
+      "variance_guarded": 3.5847468905008624e-07
+    },
+    {
+      "visible": 0,
+      "hidden": 1,
+      "noise1": 2,
+      "variance_guarded": 1.3611818486952623e-07
+    },
+    {
+      "visible": 1,
+      "hidden": 0,
+      "noise1": 0,
+      "variance_guarded": 5.5381763323583435e-12
+    },
+    {
+      "visible": 1,
+      "hidden": 0,
+      "noise1": 2,
+      "variance_guarded": 7.146570996067943e-08
+    },
+    {
+      "visible": 1,
+      "hidden": 1,
+      "noise1": 1,
+      "variance_guarded": 3.251859387187399e-05
+    },
+    {
+      "visible": 1,
+      "hidden": 2,
+      "noise1": 2,
+      "variance_guarded": 3.876648114406639e-06
+    },
+    {
+      "visible": 2,
+      "hidden": 0,
+      "noise1": 1,
+      "variance_guarded": 1.527362846212656e-05
+    },
+    {
+      "visible": 2,
+      "hidden": 1,
+      "noise1": 0,
+      "variance_guarded": 2.5633928166726996e-10
+    },
+    {
+      "visible": 2,
+      "hidden": 1,
+      "noise1": 2,
+      "variance_guarded": 5.3358574286696085e-06
+    },
+    {
+      "visible": 2,
+      "hidden": 2,
+      "noise1": 1,
+      "variance_guarded": 0.0003928058897398599
+    },
+    {
+      "visible": 3,
+      "hidden": 0,
+      "noise1": 0,
+      "variance_guarded": 1.3681431308806663e-10
+    },
+    {
+      "visible": 3,
+      "hidden": 0,
+      "noise1": 2,
+      "variance_guarded": 1.3142458866913155e-06
+    },
+    {
+      "visible": 3,
+      "hidden": 1,
+      "noise1": 1,
+      "variance_guarded": 0.0005593882348087797
+    },
+    {
+      "visible": 3,
+      "hidden": 2,
+      "noise1": 0,
+      "variance_guarded": 2.232937292628465e-09
+    },
+    {
+      "visible": 4,
+      "hidden": 0,
+      "noise1": 1,
+      "variance_guarded": 0.00014081858797906254
+    },
+    {
+      "visible": 4,
+      "hidden": 1,
+      "noise1": 0,
+      "variance_guarded": 3.251372961994502e-09
+    },
+    {
+      "visible": 5,
+      "hidden": 0,
+      "noise1": 0,
+      "variance_guarded": 8.45293375143402e-10
+    }
+  ]
+}

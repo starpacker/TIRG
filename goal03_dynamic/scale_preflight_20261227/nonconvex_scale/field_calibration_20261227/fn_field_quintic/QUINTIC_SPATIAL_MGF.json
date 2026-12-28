@@ -1,0 +1,25 @@
+{
+  "scope": "strict linear Gaussian reference W_l\u00b2 Mehler B3 upper with both projections dropped; no actual shift",
+  "variance_interval": [
+    4.411420107607167e-10,
+    4.41142010800456e-10
+  ],
+  "L2_upper": 2.100338093737425e-05,
+  "mid": 4.4114201078058635e-10,
+  "ball_radius": 1.9869593480834797e-20,
+  "lags": 84,
+  "spatial_points": 2197,
+  "W2_terms": 406,
+  "tilt_terms": [
+    406,
+    2578,
+    4252
+  ],
+  "Fmean": 2.329624986240797,
+  "phase": "mpmath interval 45 decimal digits with outward binary64 endpoint conversion",
+  "ball_guard": 1e-13,
+  "absolute_underflow_guard": 1e-290,
+  "exact_origin_independent": 7.1074080254009715,
+  "origin_ball_radius": 4.030837068700276e-10,
+  "symmetry_exact": true
+}

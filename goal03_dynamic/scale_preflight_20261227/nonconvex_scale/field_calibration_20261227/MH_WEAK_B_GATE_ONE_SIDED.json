@@ -1,0 +1,13 @@
+{
+  "scope": "rigorous one-sided reference contribution, actual gate a in [0,1], same proposal Gaussian for signed mean; actual nonlinear differences still to pay",
+  "matched_W_terms": 168,
+  "reference_mean_interval": [
+    -3.357813440280577e-06,
+    -3.357799747615607e-06
+  ],
+  "physical_mean_lower": -0.00014941594624031353,
+  "physical_abs_upper": 0.00026150259805308496,
+  "reference_gate_lower": -0.00020545927214669926,
+  "physical_remaining_margin": 0.00013440378435330071,
+  "gaussian_remaining_margin": 0.00011148545574155319
+}

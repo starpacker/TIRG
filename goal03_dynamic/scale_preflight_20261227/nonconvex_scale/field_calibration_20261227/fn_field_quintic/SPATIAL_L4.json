@@ -1,0 +1,19 @@
+{
+  "A_L4_upper": 6298.755544588604,
+  "B_L4_upper": 2505.976836588663,
+  "rho0_checks": 4,
+  "meanA_exact": 741.827333855757,
+  "meanB_exact": 421.3577463151601,
+  "B_cross_rational_exact": 6279919.899686789,
+  "A_variance_interval": [
+    39674321.209792234,
+    39674321.41048568
+  ],
+  "B_variance_interval": [
+    6279919.893854651,
+    6279919.905518922
+  ],
+  "scope": "unweighted global source spatial Abar/Bbar vector Mehler upper; no observed data",
+  "lags": 84,
+  "matmul_guard": 1e-10
+}

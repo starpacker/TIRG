@@ -1,0 +1,33 @@
+{
+  "scope": "actual degree5 first-order mean shift only; degree7 and noise chaoses separately; long-double coefficient audit completed; IEEE conditional certificate",
+  "degree_rows": {
+    "0": {
+      "low_upper": 4.6020862016448724e-21,
+      "high_upper": 0.0,
+      "combined_upper": 6.783867777046419e-11
+    },
+    "2": {
+      "low_upper": 5.864821576954004e-17,
+      "high_upper": 6.403108981570355e-22,
+      "combined_upper": 7.683516674187954e-09
+    },
+    "4": {
+      "low_upper": 8.316010817436516e-15,
+      "high_upper": 1.6457014910207294e-16,
+      "combined_upper": 1.0402065397627693e-07
+    },
+    "6": {
+      "low_upper": 1.3363512503257108e-13,
+      "high_upper": 5.901807161419403e-15,
+      "combined_upper": 4.423846035958603e-07
+    },
+    "8": {
+      "low_upper": 0.0,
+      "high_upper": 2.589748800518477e-13,
+      "combined_upper": 5.088957457592347e-07
+    }
+  },
+  "reference_L2_upper_display": 6.823183677981527e-07,
+  "density_transfer_display": 8.225841671978568e-07,
+  "pretransfer_remaining_margin": 0.0002812278073472687
+}

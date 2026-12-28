@@ -1,0 +1,11 @@
+{
+  "scope": "strict W quadratic shift L4 via per-Fourier vector Mehler + Holder; B3 reference bound using certified L4 spatial factors",
+  "Wq_L4_upper": 2.8507721535958877e-05,
+  "Wq_times_reference_B3_L2_upper": 4.7191868092707706e-06,
+  "mode_delta_L12_upper": [
+    0.009655220286186397,
+    0.008742408999927535,
+    0.007012844762028149
+  ],
+  "source_variance": 3.6215281599778573
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "reference main, exact charge-block r0 upper",
+  "degree_rows": {
+    "0": {
+      "low_upper": 1.3602656262739416e-18,
+      "high_upper": 0.0,
+      "combined_upper": 1.1663042597341147e-09
+    },
+    "2": {
+      "low_upper": 4.2051415337457486e-13,
+      "high_upper": 8.047610057314045e-18,
+      "combined_upper": 6.513074574432183e-07
+    },
+    "4": {
+      "low_upper": 3.0380634043002353e-09,
+      "high_upper": 2.076273642958202e-12,
+      "combined_upper": 5.6559558332433033e-05
+    },
+    "6": {
+      "low_upper": 3.7942496517199213e-08,
+      "high_upper": 5.771675780494521e-11,
+      "combined_upper": 0.00020238549232015233
+    },
+    "8": {
+      "low_upper": 0.0,
+      "high_upper": 5.440934853755172e-10,
+      "combined_upper": 2.3325811569493508e-05
+    }
+  },
+  "reference_L2_upper_display": 0.00021143175927133142,
+  "density_transfer_display": 0.00025489628570403075,
+  "pretransfer_remaining_margin": 7.047836644373547e-05
+}

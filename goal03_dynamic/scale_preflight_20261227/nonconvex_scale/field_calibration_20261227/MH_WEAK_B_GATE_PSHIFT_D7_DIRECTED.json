@@ -1,0 +1,12 @@
+{
+  "scope": "Wlin times deterministic raw source degree7 local mean first order shift ONLY; no harmonic/eta contractions, upstream exact masked raw coefficient guard",
+  "degree_upper": {
+    "4": "923391740056381/50000000000000000000",
+    "2": "128043209078837/20000000000000000000",
+    "6": "1883107392831043/100000000000000000000",
+    "0": "270496662049/100000000000000000000",
+    "8": "208267971367191/25000000000000000000",
+    "10": "70789556588013/50000000000000000000"
+  },
+  "L2_upper": 2.84264537797931e-05
+}

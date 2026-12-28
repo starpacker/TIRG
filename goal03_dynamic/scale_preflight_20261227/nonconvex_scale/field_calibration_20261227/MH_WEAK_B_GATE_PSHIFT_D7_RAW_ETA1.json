@@ -1,0 +1,6 @@
+{
+"raw_calls":15768534,"raw_distinct":2301392,"nonzero":2301392,"degree3":3514,"degree1":1,"rows":[
+{"common":0,"other":1,"count":1,"variance":0.000313372190376991916,"guarded_display":0.000313372202911879757},
+{"common":2,"other":1,"count":3514,"variance":0.00160794816738155338,"guarded_display":0.00160794823182246085},
+{"common":4,"other":1,"count":2301392,"variance":0.000270062424548890405,"guarded_display":0.000270062435351387702}
+]}
