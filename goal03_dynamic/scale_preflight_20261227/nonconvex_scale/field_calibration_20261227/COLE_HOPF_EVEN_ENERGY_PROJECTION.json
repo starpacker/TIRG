@@ -1,0 +1,158 @@
+{
+  "scope": "exact even passive mode energy leading term lower via four-Wick-cycle covariance transfer; upper all higher even readout terms. No RG/active claim",
+  "rows": [
+    {
+      "R": 3,
+      "k": [
+        1,
+        0,
+        0
+      ],
+      "Gaussian_quad_L2_sq": 0.27463425454108087,
+      "Gaussian_quad_square_variance": 0.13945975974175107,
+      "true_even_passive_quad_L2_sq_interval": [
+        0.027038496904488542,
+        0.5222300121776733
+      ],
+      "higher_even_L2_upper": 2.5097586371870717e-05,
+      "leading_even_L2_lower": 0.0016443386787547308,
+      "ratio_higher_to_leading_upper": 0.015263027438409033
+    },
+    {
+      "R": 3,
+      "k": [
+        1,
+        1,
+        0
+      ],
+      "Gaussian_quad_L2_sq": 0.2111531087206981,
+      "Gaussian_quad_square_variance": 0.06847424758222334,
+      "true_even_passive_quad_L2_sq_interval": [
+        0.03765994079618903,
+        0.3846462766452072
+      ],
+      "higher_even_L2_upper": 2.5097586371870717e-05,
+      "leading_even_L2_lower": 0.0019406169327352842,
+      "ratio_higher_to_leading_upper": 0.012932787480368867
+    },
+    {
+      "R": 3,
+      "k": [
+        1,
+        2,
+        0
+      ],
+      "Gaussian_quad_L2_sq": 0.12229699091555503,
+      "Gaussian_quad_square_variance": 0.019864149356569605,
+      "true_even_passive_quad_L2_sq_interval": [
+        0.02885249431536442,
+        0.21574148751574565
+      ],
+      "higher_even_L2_upper": 2.5097586371870717e-05,
+      "leading_even_L2_lower": 0.0016986021993205007,
+      "ratio_higher_to_leading_upper": 0.0147754349911419
+    },
+    {
+      "R": 4,
+      "k": [
+        1,
+        0,
+        0
+      ],
+      "Gaussian_quad_L2_sq": 0.2991460995221008,
+      "Gaussian_quad_square_variance": 0.1536687295265934,
+      "true_even_passive_quad_L2_sq_interval": [
+        0.10029836172099249,
+        0.4979938373232091
+      ],
+      "higher_even_L2_upper": 2.1915689219353115e-05,
+      "leading_even_L2_lower": 0.002742695230803896,
+      "ratio_higher_to_leading_upper": 0.007990566714526836
+    },
+    {
+      "R": 4,
+      "k": [
+        1,
+        1,
+        0
+      ],
+      "Gaussian_quad_L2_sq": 0.23823274867278138,
+      "Gaussian_quad_square_variance": 0.0808667187959424,
+      "true_even_passive_quad_L2_sq_interval": [
+        0.09398374734320236,
+        0.3824817500023604
+      ],
+      "higher_even_L2_upper": 2.1915689219353115e-05,
+      "leading_even_L2_lower": 0.00265495405812232,
+      "ratio_higher_to_leading_upper": 0.008254639718644579
+    },
+    {
+      "R": 4,
+      "k": [
+        1,
+        2,
+        0
+      ],
+      "Gaussian_quad_L2_sq": 0.15519904643477697,
+      "Gaussian_quad_square_variance": 0.029631963036670466,
+      "true_even_passive_quad_L2_sq_interval": [
+        0.0678801746211996,
+        0.2425179182483543
+      ],
+      "higher_even_L2_upper": 2.1915689219353115e-05,
+      "leading_even_L2_lower": 0.0022563273469490123,
+      "ratio_higher_to_leading_upper": 0.009712991888782151
+    },
+    {
+      "R": 5,
+      "k": [
+        1,
+        0,
+        0
+      ],
+      "Gaussian_quad_L2_sq": 0.3166039755008602,
+      "Gaussian_quad_square_variance": 0.16444481614319797,
+      "true_even_passive_quad_L2_sq_interval": [
+        0.0434345284395152,
+        0.5897734225622052
+      ],
+      "higher_even_L2_upper": 2.173546669762251e-05,
+      "leading_even_L2_lower": 0.0016143332079750178,
+      "ratio_higher_to_leading_upper": 0.01346405227263272
+    },
+    {
+      "R": 5,
+      "k": [
+        1,
+        1,
+        0
+      ],
+      "Gaussian_quad_L2_sq": 0.25668980814494036,
+      "Gaussian_quad_square_variance": 0.09004389334985652,
+      "true_even_passive_quad_L2_sq_interval": [
+        0.05455125061306613,
+        0.45882836567681456
+      ],
+      "higher_even_L2_upper": 2.173546669762251e-05,
+      "leading_even_L2_lower": 0.0018091641818209778,
+      "ratio_higher_to_leading_upper": 0.012014092980629934
+    },
+    {
+      "R": 5,
+      "k": [
+        1,
+        2,
+        0
+      ],
+      "Gaussian_quad_L2_sq": 0.17641090609107982,
+      "Gaussian_quad_square_variance": 0.036838019585067806,
+      "true_even_passive_quad_L2_sq_interval": [
+        0.047119348644012404,
+        0.30570246353814723
+      ],
+      "higher_even_L2_upper": 2.173546669762251e-05,
+      "leading_even_L2_lower": 0.0016814163430396245,
+      "ratio_higher_to_leading_upper": 0.012926879643818405
+    }
+  ]
+}

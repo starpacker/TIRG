@@ -1,0 +1,185 @@
+{
+  "scope": "finite-g exact modal exp Hermite upper and true even passive D2 transfer at actual calibrated R3\u20135; no active law or inverse RG match",
+  "rows": [
+    {
+      "R": 3,
+      "k": [
+        1,
+        0,
+        0
+      ],
+      "Gaussian_linear_L2": 0.28979038257734135,
+      "Gaussian_leading_energy_L2": 0.005240555834461464,
+      "Gaussian_remainder_L4_upper": 0.000544177281196878,
+      "actual_even_passive_remainder_L2_upper": 0.0005960728268041513,
+      "ratio_to_Gaussian_leading_energy_upper": 0.11374229101509145,
+      "chaos_L4_squared_upper": [
+        1.0874280202134747e-07,
+        1.0668627274791987e-10,
+        1.8715602700994025e-07,
+        1.2298382516052776e-10
+      ],
+      "tail_upper": 4.142416298516221e-13
+    },
+    {
+      "R": 3,
+      "k": [
+        1,
+        1,
+        0
+      ],
+      "Gaussian_linear_L2": 0.21869843740370773,
+      "Gaussian_leading_energy_L2": 0.004595139918660782,
+      "Gaussian_remainder_L4_upper": 0.00047341170686953195,
+      "actual_even_passive_remainder_L2_upper": 0.0005185586831836285,
+      "ratio_to_Gaussian_leading_energy_upper": 0.1128493783350907,
+      "chaos_L4_squared_upper": [
+        6.193326033664531e-08,
+        8.202595916591271e-11,
+        1.6199154672591487e-07,
+        1.1139693776772562e-10
+      ],
+      "tail_upper": 4.142416298516221e-13
+    },
+    {
+      "R": 3,
+      "k": [
+        1,
+        2,
+        0
+      ],
+      "Gaussian_linear_L2": 0.1444763695414201,
+      "Gaussian_leading_energy_L2": 0.0034970986676894755,
+      "Gaussian_remainder_L4_upper": 0.0003709974123456943,
+      "actual_even_passive_remainder_L2_upper": 0.00040637763455971345,
+      "ratio_to_Gaussian_leading_energy_upper": 0.11620422332213066,
+      "chaos_L4_squared_upper": [
+        2.7028766285008136e-08,
+        4.7508313013863684e-11,
+        1.1047891226411279e-07,
+        8.347886343646923e-11
+      ],
+      "tail_upper": 4.142416298516221e-13
+    },
+    {
+      "R": 4,
+      "k": [
+        1,
+        0,
+        0
+      ],
+      "Gaussian_linear_L2": 0.28979038257734135,
+      "Gaussian_leading_energy_L2": 0.004736661003719557,
+      "Gaussian_remainder_L4_upper": 0.0005057646073138589,
+      "actual_even_passive_remainder_L2_upper": 0.0005355610488054397,
+      "ratio_to_Gaussian_leading_energy_upper": 0.11306721092872801,
+      "chaos_L4_squared_upper": [
+        1.1299203701951999e-07,
+        9.056194982270261e-11,
+        1.4262196573557524e-07,
+        9.292877593421844e-11
+      ],
+      "tail_upper": 3.445304897158304e-13
+    },
+    {
+      "R": 4,
+      "k": [
+        1,
+        1,
+        0
+      ],
+      "Gaussian_linear_L2": 0.21869843740370773,
+      "Gaussian_leading_energy_L2": 0.0042269913828228475,
+      "Gaussian_remainder_L4_upper": 0.0004394849950901487,
+      "actual_even_passive_remainder_L2_upper": 0.00046537666238608694,
+      "ratio_to_Gaussian_leading_energy_upper": 0.11009643035404099,
+      "chaos_L4_squared_upper": [
+        6.43533651388164e-08,
+        7.212135563825063e-11,
+        1.286341239564266e-07,
+        8.710592801705018e-11
+      ],
+      "tail_upper": 3.445304897158304e-13
+    },
+    {
+      "R": 4,
+      "k": [
+        1,
+        2,
+        0
+      ],
+      "Gaussian_linear_L2": 0.1444763695414201,
+      "Gaussian_leading_energy_L2": 0.0034117339407709205,
+      "Gaussian_remainder_L4_upper": 0.0003567734620369383,
+      "actual_even_passive_remainder_L2_upper": 0.00037779229062558133,
+      "ratio_to_Gaussian_leading_energy_upper": 0.1107332216357454,
+      "chaos_L4_squared_upper": [
+        2.808494267113009e-08,
+        4.69841601752831e-11,
+        9.908275934634406e-08,
+        7.227250568350493e-11
+      ],
+      "tail_upper": 3.445304897158304e-13
+    },
+    {
+      "R": 5,
+      "k": [
+        1,
+        0,
+        0
+      ],
+      "Gaussian_linear_L2": 0.28979038257734135,
+      "Gaussian_leading_energy_L2": 0.004358467451989474,
+      "Gaussian_remainder_L4_upper": 0.0004904039724637407,
+      "actual_even_passive_remainder_L2_upper": 0.0005384911264931997,
+      "ratio_to_Gaussian_leading_energy_upper": 0.12355056735536686,
+      "chaos_L4_squared_upper": [
+        1.2506779674720706e-07,
+        8.487238993357389e-11,
+        1.1526642743175173e-07,
+        7.662805362604914e-11
+      ],
+      "tail_upper": 3.3158569881135357e-13
+    },
+    {
+      "R": 5,
+      "k": [
+        1,
+        1,
+        0
+      ],
+      "Gaussian_linear_L2": 0.21869843740370773,
+      "Gaussian_leading_energy_L2": 0.003924460279923397,
+      "Gaussian_remainder_L4_upper": 0.00042169715366768753,
+      "actual_even_passive_remainder_L2_upper": 0.0004630471775680381,
+      "ratio_to_Gaussian_leading_energy_upper": 0.1179900278101621,
+      "chaos_L4_squared_upper": [
+        7.123098054945113e-08,
+        6.881113054372388e-11,
+        1.0645506405473317e-07,
+        7.330209100240816e-11
+      ],
+      "tail_upper": 3.3158569881135357e-13
+    },
+    {
+      "R": 5,
+      "k": [
+        1,
+        2,
+        0
+      ],
+      "Gaussian_linear_L2": 0.1444763695414201,
+      "Gaussian_leading_energy_L2": 0.0032534065785672704,
+      "Gaussian_remainder_L4_upper": 0.0003448813056320059,
+      "actual_even_passive_remainder_L2_upper": 0.00037869905874377013,
+      "ratio_to_Gaussian_leading_energy_upper": 0.11640077856808816,
+      "chaos_L4_squared_upper": [
+        3.1086455243240315e-08,
+        4.729067342446094e-11,
+        8.77444580216783e-08,
+        6.457945039514878e-11
+      ],
+      "tail_upper": 3.3158569881135357e-13
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "scope": "actual binary R5 B linear coexact matrix, standard Gaussian matrix series tail via selfadjoint iB, true density transfer; operator norm not HS",
+  "Gaussian_HS_L2": 0.29610476166650807,
+  "variance_operator_upper": 0.0011022968266318563,
+  "Gaussian_operator_tail_threshold": 0.12366874542164123,
+  "true_operator_L2": {
+    "2": 0.14582616726209222,
+    "4": 0.1643853352166716,
+    "6": 0.18759076414812684,
+    "8": 0.2213731710939742
+  },
+  "true_operator_L4": {
+    "2": 0.1404913981061553,
+    "4": 0.14841238434827295,
+    "6": 0.15854200012075415,
+    "8": 0.1722269456543447
+  },
+  "true_operator_L8": {
+    "2": 0.14115388832143125,
+    "4": 0.14316378045521166,
+    "6": 0.14700496713616737,
+    "8": 0.1532182129825272
+  }
+}

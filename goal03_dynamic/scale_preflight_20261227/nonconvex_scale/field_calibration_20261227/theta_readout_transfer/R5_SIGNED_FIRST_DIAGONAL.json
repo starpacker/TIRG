@@ -1,0 +1,66 @@
+{
+  "scope": "exact actual Gibbs signed first correction with sym raw tensor diagonal norm; inner actual P-I unpriced",
+  "Gaussian_mean": [
+    3.243962351306335e-08,
+    3.243962351306336e-08
+  ],
+  "Gaussian_sd_upper": 1.0108029711428582e-07,
+  "time_rounding_fee": 2.0055761007765963e-21,
+  "true_Gibbs_C1_interval": [
+    -3.5651192611643425e-08,
+    1.0053043963777014e-07
+  ],
+  "by_group": [
+    {
+      "degree": 2,
+      "rank": 0,
+      "variance_raw_sym_upper": 1.2201473089822935e-15,
+      "L2_upper": 3.493060705144263e-08,
+      "nonzero_orbits": 27,
+      "covered_tuples": 258
+    },
+    {
+      "degree": 4,
+      "rank": 0,
+      "variance_raw_sym_upper": 5.839172942925231e-16,
+      "L2_upper": 2.4164380693337108e-08,
+      "nonzero_orbits": 25010,
+      "covered_tuples": 1124041
+    },
+    {
+      "degree": 4,
+      "rank": 2,
+      "variance_raw_sym_upper": 1.7793990793310206e-15,
+      "L2_upper": 4.2182924025380466e-08,
+      "nonzero_orbits": 705,
+      "covered_tuples": 26727
+    },
+    {
+      "degree": 4,
+      "rank": 3,
+      "variance_raw_sym_upper": 4.973412879568387e-17,
+      "L2_upper": 7.052242820244059e-09,
+      "nonzero_orbits": 3,
+      "covered_tuples": 42
+    },
+    {
+      "degree": 6,
+      "rank": 2,
+      "variance_raw_sym_upper": 8.606368532719824e-16,
+      "L2_upper": 2.9336612845929957e-08,
+      "nonzero_orbits": 310135,
+      "covered_tuples": 14536135
+    },
+    {
+      "degree": 6,
+      "rank": 3,
+      "variance_raw_sym_upper": 9.451451983348218e-16,
+      "L2_upper": 3.074321385826182e-08,
+      "nonzero_orbits": 1813,
+      "covered_tuples": 75176
+    }
+  ],
+  "calls": 1637851,
+  "absolute_mass_upper": 0.1468308992658987,
+  "cpu": 190.042982938
+}
