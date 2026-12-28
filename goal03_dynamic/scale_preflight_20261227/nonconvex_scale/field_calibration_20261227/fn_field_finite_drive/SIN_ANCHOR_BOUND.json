@@ -1,0 +1,240 @@
+{
+  "scope": "strict bounded smooth sine anchor uniform eps\u22641 source norm upper (reference only, actual stationary remainder still open)",
+  "Gaussian_Gchi2_L2_upper": 0.14376145193488707,
+  "Gaussian_BGchi2_L2_upper": 0.004073778553671672,
+  "passive_full_chi_even_moments": {
+    "2": 0.047439412162284866,
+    "4": 0.006331739560071518,
+    "6": 0.0024013082873715367,
+    "8": 0.0045225752269708475,
+    "10": 0.034445618097270786,
+    "12": 0.4781794834665969
+  },
+  "rows": [
+    {
+      "M": "1",
+      "anchor_density_upper": {
+        "2": 1.0484890932524293,
+        "4": 1.1002447734290508,
+        "6": 1.1653740242056538,
+        "8": 1.2681417733018894
+      },
+      "Ffull_reference_norm_upper": [
+        0.3257302884056631,
+        4,
+        4
+      ],
+      "sin_gradient_residual_upper": [
+        0.6301642901906853,
+        8,
+        8
+      ],
+      "sin_Bgrad_residual_upper": [
+        0.01743358669022453,
+        8,
+        8
+      ],
+      "total_source_norm_upper": 0.973328165286573
+    },
+    {
+      "M": "3/2",
+      "anchor_density_upper": {
+        "2": 1.048496650321083,
+        "4": 1.1014796241133,
+        "6": 1.1928328825372816,
+        "8": 1.4345496124784947
+      },
+      "Ffull_reference_norm_upper": [
+        0.32591302750296214,
+        4,
+        4
+      ],
+      "sin_gradient_residual_upper": [
+        0.2978826117497241,
+        8,
+        8
+      ],
+      "sin_Bgrad_residual_upper": [
+        0.00824096575494286,
+        8,
+        8
+      ],
+      "total_source_norm_upper": 0.632036605007629
+    },
+    {
+      "M": "2",
+      "anchor_density_upper": {
+        "2": 1.048497940035163,
+        "4": 1.1024179641678271,
+        "6": 1.2436138831762216,
+        "8": 1.7360364427698345
+      },
+      "Ffull_reference_norm_upper": [
+        0.32605181906039465,
+        4,
+        4
+      ],
+      "sin_gradient_residual_upper": [
+        0.18432715172875086,
+        8,
+        8
+      ],
+      "sin_Bgrad_residual_upper": [
+        0.005099437446785442,
+        8,
+        8
+      ],
+      "total_source_norm_upper": 0.5154784082359309
+    },
+    {
+      "M": "5/2",
+      "anchor_density_upper": {
+        "2": 1.048499817083492,
+        "4": 1.1044348363853351,
+        "6": 1.3877406731983046,
+        "8": 2.27722556540621
+      },
+      "Ffull_reference_norm_upper": [
+        0.3263499384578043,
+        4,
+        4
+      ],
+      "sin_gradient_residual_upper": [
+        0.1351116796204126,
+        8,
+        8
+      ],
+      "sin_Bgrad_residual_upper": [
+        0.003737884256836493,
+        8,
+        8
+      ],
+      "total_source_norm_upper": 0.46519950233505336
+    },
+    {
+      "M": "3",
+      "anchor_density_upper": {
+        "2": 1.048501374667673,
+        "4": 1.1078512263259603,
+        "6": 1.6675435145012638,
+        "8": 3.0621550852810553
+      },
+      "Ffull_reference_norm_upper": [
+        0.3268543040032948,
+        4,
+        4
+      ],
+      "sin_gradient_residual_upper": [
+        0.10536426183392217,
+        6,
+        8
+      ],
+      "sin_Bgrad_residual_upper": [
+        0.002930967099212186,
+        6,
+        8
+      ],
+      "total_source_norm_upper": 0.43514953293642916
+    },
+    {
+      "M": "7/2",
+      "anchor_density_upper": {
+        "2": 1.048502113901522,
+        "4": 1.1134552555472246,
+        "6": 2.0958169417091828,
+        "8": 4.163529962756365
+      },
+      "Ffull_reference_norm_upper": [
+        0.327679952099139,
+        4,
+        4
+      ],
+      "sin_gradient_residual_upper": [
+        0.08678363464616196,
+        6,
+        8
+      ],
+      "sin_Bgrad_residual_upper": [
+        0.0024141010763106766,
+        6,
+        8
+      ],
+      "total_source_norm_upper": 0.41687768782161166
+    },
+    {
+      "M": "4",
+      "anchor_density_upper": {
+        "2": 1.0485026822194994,
+        "4": 1.1233157967373455,
+        "6": 2.6913381617286514,
+        "8": 5.707006806727724
+      },
+      "Ffull_reference_norm_upper": [
+        0.3291276886152749,
+        4,
+        4
+      ],
+      "sin_gradient_residual_upper": [
+        0.07529417908038989,
+        6,
+        8
+      ],
+      "sin_Bgrad_residual_upper": [
+        0.002094493500981027,
+        6,
+        8
+      ],
+      "total_source_norm_upper": 0.4065163611966458
+    },
+    {
+      "M": "5",
+      "anchor_density_upper": {
+        "2": 1.0485034801409687,
+        "4": 1.1811260324852677,
+        "6": 4.677117917305103,
+        "8": 11.100371746529389
+      },
+      "Ffull_reference_norm_upper": [
+        0.33749054284461855,
+        4,
+        4
+      ],
+      "sin_gradient_residual_upper": [
+        0.056746721547539875,
+        4,
+        8
+      ],
+      "sin_Bgrad_residual_upper": [
+        0.0016164018552824076,
+        4,
+        8
+      ],
+      "total_source_norm_upper": 0.39585366624744084
+    },
+    {
+      "M": "6",
+      "anchor_density_upper": {
+        "2": 1.0485049056579845,
+        "4": 1.4469134355238313,
+        "6": 8.82859621053979,
+        "8": 22.954092832626056
+      },
+      "Ffull_reference_norm_upper": [
+        0.3735379761360572,
+        4,
+        4
+      ],
+      "sin_gradient_residual_upper": [
+        0.04361656276301366,
+        4,
+        8
+      ],
+      "sin_Bgrad_residual_upper": [
+        0.0012423958785374677,
+        4,
+        8
+      ],
+      "total_source_norm_upper": 0.41839693477760836
+    }
+  ]
+}

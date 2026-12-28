@@ -1,0 +1,186 @@
+{
+  "scope": "exact guarded Gaussian raw gradient chi_G and mixed vector G*chi second norm via charge-block Wick graphs; full zero triads, no physical samples",
+  "gradient_degree0_variance": 8.484015874168038e-05,
+  "gradient_degree2_variance": 7.99671809073095,
+  "gradient_L2_upper": 2.8278619009579824,
+  "gradient_L4_upper": 2.8483984140489205,
+  "gradient_fourth_graph_terms": 17,
+  "mixed_Gchi_variance_by_degree": {
+    "1": 0.0015211224345822439,
+    "3": 0.008368019726523408,
+    "5": 0.1879695658262272
+  },
+  "mixed_Gchi_L2_upper": 0.4448131157995826,
+  "mixed_graph_terms": 25,
+  "naive_Gchi_L2_upper": 0.5804054414763005,
+  "passive_chi_moment_upper": {
+    "2": 0.04743941216228486,
+    "4": 0.013601799970364075,
+    "6": 0.08110908109972623,
+    "8": 1.2971595912454204
+  },
+  "saturation_rows": [
+    {
+      "M": "1",
+      "cut_bound": "9/8",
+      "anchor_density_upper": {
+        "2": 1.0514862408262042,
+        "4": 1.1363249076967048,
+        "6": 1.319511205623348,
+        "8": 1.5681581113290513
+      },
+      "Ffull_reference_norm_upper": [
+        0.33102801505793583,
+        4,
+        4
+      ],
+      "tail_gradient_reference_norm_upper": [
+        2.8277051912418703,
+        8,
+        8,
+        1
+      ],
+      "Bgrad_reference_norm_upper": [
+        0.17957525203639227,
+        8,
+        6
+      ],
+      "residual_sum_upper": 3.3383084583361984
+    },
+    {
+      "M": "3/2",
+      "cut_bound": "13/8",
+      "anchor_density_upper": {
+        "2": 1.0525294253005197,
+        "4": 1.1869849366375194,
+        "6": 1.6261381244136845,
+        "8": 2.136326653739826
+      },
+      "Ffull_reference_norm_upper": [
+        0.3383265580756564,
+        4,
+        4
+      ],
+      "tail_gradient_reference_norm_upper": [
+        2.2002993738548526,
+        8,
+        8,
+        1
+      ],
+      "Bgrad_reference_norm_upper": [
+        0.2003118251743961,
+        6,
+        6
+      ],
+      "residual_sum_upper": 2.738937757104905
+    },
+    {
+      "M": "2",
+      "cut_bound": "17/8",
+      "anchor_density_upper": {
+        "2": 1.0543122075249343,
+        "4": 1.3154108471290147,
+        "6": 2.210659798993933,
+        "8": 3.078104902779026
+      },
+      "Ffull_reference_norm_upper": [
+        0.35615922376776066,
+        4,
+        4
+      ],
+      "tail_gradient_reference_norm_upper": [
+        1.9808469331031595,
+        8,
+        8,
+        1
+      ],
+      "Bgrad_reference_norm_upper": [
+        0.21858833323282117,
+        4,
+        6
+      ],
+      "residual_sum_upper": 2.5555944901037417
+    },
+    {
+      "M": "5/2",
+      "cut_bound": "21/8",
+      "anchor_density_upper": {
+        "2": 1.0564361108979226,
+        "4": 1.5576375167648973,
+        "6": 3.0836300096151974,
+        "8": 4.484168170146153
+      },
+      "Ffull_reference_norm_upper": [
+        0.38756690622174894,
+        4,
+        4
+      ],
+      "tail_gradient_reference_norm_upper": [
+        1.883930112108239,
+        6,
+        8,
+        1
+      ],
+      "Bgrad_reference_norm_upper": [
+        0.23786441117822824,
+        4,
+        6
+      ],
+      "residual_sum_upper": 2.5093614295082163
+    },
+    {
+      "M": "3",
+      "cut_bound": "25/8",
+      "anchor_density_upper": {
+        "2": 1.057912369261995,
+        "4": 1.9029742409701127,
+        "6": 4.2692561865163725,
+        "8": 6.486907933174775
+      },
+      "Ffull_reference_norm_upper": [
+        0.42838074475817667,
+        4,
+        4
+      ],
+      "tail_gradient_reference_norm_upper": [
+        1.7643706164672426,
+        4,
+        8,
+        1
+      ],
+      "Bgrad_reference_norm_upper": [
+        0.2629134014700775,
+        4,
+        6
+      ],
+      "residual_sum_upper": 2.4556647626954966
+    },
+    {
+      "M": "4",
+      "cut_bound": "33/8",
+      "anchor_density_upper": {
+        "2": 1.063233509493609,
+        "4": 3.273688248029838,
+        "6": 8.700825925637435,
+        "8": 14.208106771532869
+      },
+      "Ffull_reference_norm_upper": [
+        0.5618652157654539,
+        4,
+        4
+      ],
+      "tail_gradient_reference_norm_upper": [
+        1.5790501562716923,
+        4,
+        8,
+        2
+      ],
+      "Bgrad_reference_norm_upper": [
+        0.34483785009525664,
+        4,
+        6
+      ],
+      "residual_sum_upper": 2.4857532221324026
+    }
+  ]
+}

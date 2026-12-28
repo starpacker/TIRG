@@ -1,0 +1,11 @@
+{
+  "projected_target_lower": 0.00020159714383164977,
+  "projected_nuisance_residual_norm_upper": 2.891760260451145e-19,
+  "rank_uniform_entry_eta_sufficient": 6.277512098270889e-05,
+  "unit_nuisance_ratio_example_eta_sufficient": 7.378967597276917e-05,
+  "implementation_absolute_error": 2.720674699221633e-15,
+  "minimum_abs_Jp_to_overcome_rounding_only": 1.3495601413349489e-11,
+  "improvement_over_previous_four": 16418.370768131605,
+  "fraction_of_two_test_target": 0.80704594965967,
+  "formula": "|E F_iso| >= |Jp|(v-e_p)-||u||_2(||w_round||_2+||(e_J2,e_JM,e_Jc)||_2)-|other signed remainder|-e_impl; e_q=\u03a3_i |a_i| |delta_response_iq|. Uniform eta => e_q<=eta. u=(J\u00b2, JM, Jc)."
+}
