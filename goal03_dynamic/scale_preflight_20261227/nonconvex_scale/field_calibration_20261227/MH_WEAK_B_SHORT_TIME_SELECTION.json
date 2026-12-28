@@ -1,0 +1,266 @@
+{
+  "scope": "actual physical quartic Gibbs short-window h\u21920 coefficient, Gaussian comparison; not original finite-h or Gate D",
+  "rows": [
+    {
+      "c": 1.2,
+      "gaussian_mean": 0.00395938798568555,
+      "gauss_sd": 0.003692038944831285,
+      "CV_upper": 4.748759243434048,
+      "conditional_sign_lower": -0.013573216080700504,
+      "conditional_sign_upper": 0.021491992052071602,
+      "ntri": 24
+    },
+    {
+      "c": 1.3,
+      "gaussian_mean": 0.003911865250973024,
+      "gauss_sd": 0.003654878268629253,
+      "CV_upper": 2.9833706154926394,
+      "conditional_sign_lower": -0.006991991178858102,
+      "conditional_sign_upper": 0.014815721680804151,
+      "ntri": 24
+    },
+    {
+      "c": 1.4,
+      "gaussian_mean": 0.0038653014359541515,
+      "gauss_sd": 0.003618409754457019,
+      "CV_upper": 2.1737705380840135,
+      "conditional_sign_lower": -0.004000291083000327,
+      "conditional_sign_upper": 0.01173089395490863,
+      "ntri": 24
+    },
+    {
+      "c": 1.5,
+      "gaussian_mean": 0.0038196687601912247,
+      "gauss_sd": 0.0035826139408985345,
+      "CV_upper": 1.7088294593654703,
+      "conditional_sign_lower": -0.0023024074835496147,
+      "conditional_sign_upper": 0.009941745003932065,
+      "ntri": 24
+    },
+    {
+      "c": 1.6,
+      "gaussian_mean": 0.003774940496736389,
+      "gauss_sd": 0.003547472097848343,
+      "CV_upper": 1.4081706051648517,
+      "conditional_sign_lower": -0.0012205054340961381,
+      "conditional_sign_upper": 0.008770386427568918,
+      "ntri": 24
+    },
+    {
+      "c": 1.7,
+      "gaussian_mean": 0.003731090922800188,
+      "gauss_sd": 0.003512966192323126,
+      "CV_upper": 1.199580389937301,
+      "conditional_sign_lower": -0.0004829944320233421,
+      "conditional_sign_upper": 0.007945176277623719,
+      "ntri": 24
+    },
+    {
+      "c": 1.8,
+      "gaussian_mean": 0.003688095273163502,
+      "gauss_sd": 0.0034790788561757467,
+      "CV_upper": 1.0485011582845372,
+      "conditional_sign_lower": 4.0277062699989075e-05,
+      "conditional_sign_upper": 0.0073359134836270155,
+      "ntri": 24
+    },
+    {
+      "c": 1.9,
+      "gaussian_mean": 0.003645929696156591,
+      "gauss_sd": 0.003445793355589424,
+      "CV_upper": 0.9363548026269167,
+      "conditional_sign_lower": 0.00041944453879051545,
+      "conditional_sign_upper": 0.006872414853522668,
+      "ntri": 24
+    },
+    {
+      "c": 2.0,
+      "gaussian_mean": 0.0036045712120418125,
+      "gauss_sd": 0.0034130935622385585,
+      "CV_upper": 0.852429121165531,
+      "conditional_sign_lower": 0.0006951508663270667,
+      "conditional_sign_upper": 0.006513991557756559,
+      "ntri": 24
+    },
+    {
+      "c": 2.1,
+      "gaussian_mean": 0.003563997673648331,
+      "gauss_sd": 0.003380963926010943,
+      "CV_upper": 0.7905166483677544,
+      "conditional_sign_lower": 0.0008912894026058757,
+      "conditional_sign_upper": 0.006236705944690786,
+      "ntri": 24
+    },
+    {
+      "c": 2.2,
+      "gaussian_mean": 0.0035241877291180045,
+      "gauss_sd": 0.0033493894491936054,
+      "CV_upper": 0.7476076187466929,
+      "conditional_sign_lower": 0.0010201586587510758,
+      "conditional_sign_upper": 0.006028216799484933,
+      "ntri": 24
+    },
+    {
+      "c": 2.3,
+      "gaussian_mean": 0.0034851207866315884,
+      "gauss_sd": 0.003318355662031459,
+      "CV_upper": 0.7237837623332475,
+      "conditional_sign_lower": 0.0010833488408066249,
+      "conditional_sign_upper": 0.005886892732456552,
+      "ntri": 24
+    },
+    {
+      "c": 2.4,
+      "gaussian_mean": 0.003446776980993582,
+      "gauss_sd": 0.0032878485995743363,
+      "CV_upper": 0.7231833620333207,
+      "conditional_sign_lower": 0.001069059576896868,
+      "conditional_sign_upper": 0.005824494385090296,
+      "ntri": 24
+    },
+    {
+      "c": 2.5,
+      "gaussian_mean": 0.003409137141962521,
+      "gauss_sd": 0.003257854779733841,
+      "CV_upper": 0.7562099996519983,
+      "conditional_sign_lower": 0.0009455147801137321,
+      "conditional_sign_upper": 0.00587275950381131,
+      "ntri": 24
+    },
+    {
+      "c": 2.6,
+      "gaussian_mean": 0.0033721827642213247,
+      "gauss_sd": 0.003228361182476886,
+      "CV_upper": 0.8430321988354831,
+      "conditional_sign_lower": 0.000650570337922715,
+      "conditional_sign_upper": 0.006093795190519934,
+      "ntri": 24
+    },
+    {
+      "c": 2.7,
+      "gaussian_mean": 0.003335895978889501,
+      "gauss_sd": 0.0031993552300878074,
+      "CV_upper": 1.0180307882862867,
+      "conditional_sign_lower": 7.885385199535662e-05,
+      "conditional_sign_upper": 0.006592938105783646,
+      "ntri": 24
+    },
+    {
+      "c": 2.8,
+      "gaussian_mean": 0.0033002595264857004,
+      "gauss_sd": 0.0031708247684355414,
+      "CV_upper": 1.3358979627176262,
+      "conditional_sign_lower": -0.0009356388218019279,
+      "conditional_sign_upper": 0.007536157874773329,
+      "ntri": 24
+    },
+    {
+      "c": 2.9,
+      "gaussian_mean": 0.0032652567312552333,
+      "gauss_sd": 0.0031427580491866537,
+      "CV_upper": 1.8840746939331068,
+      "conditional_sign_lower": -0.0026559341783719183,
+      "conditional_sign_upper": 0.009186447640882386,
+      "ntri": 24
+    },
+    {
+      "c": 3.0,
+      "gaussian_mean": 0.0032308714767828846,
+      "gauss_sd": 0.003115143712908943,
+      "CV_upper": 2.809893435397895,
+      "conditional_sign_lower": -0.005522350392440979,
+      "conditional_sign_upper": 0.011984093346006749,
+      "ntri": 24
+    },
+    {
+      "c": 3.1,
+      "gaussian_mean": 0.0031970881828166106,
+      "gauss_sd": 0.003087970773014018,
+      "CV_upper": 4.373564068695367,
+      "conditional_sign_lower": -0.010308349835218956,
+      "conditional_sign_upper": 0.016702526200852177,
+      "ntri": 24
+    },
+    {
+      "c": 3.2,
+      "gaussian_mean": 0.003163891783232598,
+      "gauss_sd": 0.0030612286004906186,
+      "CV_upper": 7.048207453045612,
+      "conditional_sign_lower": -0.01841228245422177,
+      "conditional_sign_upper": 0.024740066020686964,
+      "ntri": 24
+    },
+    {
+      "c": 3.3,
+      "gaussian_mean": 0.00313126770507668,
+      "gauss_sd": 0.0030349069093836088,
+      "CV_upper": 11.713281842420603,
+      "conditional_sign_lower": -0.032417452290043176,
+      "conditional_sign_upper": 0.03867998770019653,
+      "ntri": 24
+    },
+    {
+      "c": 3.4,
+      "gaussian_mean": 0.0030992018486212976,
+      "gauss_sd": 0.003008995742976472,
+      "CV_upper": 16.864399815420892,
+      "conditional_sign_lower": -0.047645705403833366,
+      "conditional_sign_upper": 0.05384410910107596,
+      "ntri": 24
+    },
+    {
+      "c": 3.5,
+      "gaussian_mean": 0.0030676805683811066,
+      "gauss_sd": 0.0029834854606378474,
+      "CV_upper": 23.95462573704213,
+      "conditional_sign_lower": -0.06840059703310526,
+      "conditional_sign_upper": 0.07453595816986748,
+      "ntri": 24
+    },
+    {
+      "c": 3.6,
+      "gaussian_mean": 0.0030366906550339115,
+      "gauss_sd": 0.0029583667252951473,
+      "CV_upper": 35.09906521512991,
+      "conditional_sign_lower": -0.10079921596637079,
+      "conditional_sign_upper": 0.10687259727643861,
+      "ntri": 24
+    },
+    {
+      "c": 3.7,
+      "gaussian_mean": 0.003006219318197007,
+      "gauss_sd": 0.0029336304915006414,
+      "CV_upper": 53.05726848979408,
+      "conditional_sign_lower": -0.15264420131919912,
+      "conditional_sign_upper": 0.15865663995559312,
+      "ntri": 24
+    },
+    {
+      "c": 3.8,
+      "gaussian_mean": 0.002976254170012093,
+      "gauss_sd": 0.0029092679940575443,
+      "CV_upper": 82.74960386113831,
+      "conditional_sign_lower": -0.23776451986413819,
+      "conditional_sign_upper": 0.24371702820416236,
+      "ntri": 24
+    },
+    {
+      "c": 3.9,
+      "gaussian_mean": 0.0029467832094948634,
+      "gauss_sd": 0.0028852707371756704,
+      "CV_upper": 133.15829405299274,
+      "conditional_sign_lower": -0.38125094603383813,
+      "conditional_sign_upper": 0.3871445124528279,
+      "ntri": 24
+    },
+    {
+      "c": 4.0,
+      "gaussian_mean": 0.002917794807608049,
+      "gauss_sd": 0.002861630484128096,
+      "CV_upper": 221.08025514682225,
+      "conditional_sign_lower": -0.629732202759356,
+      "conditional_sign_upper": 0.6355677923745721,
+      "ntri": 24
+    }
+  ]
+}
