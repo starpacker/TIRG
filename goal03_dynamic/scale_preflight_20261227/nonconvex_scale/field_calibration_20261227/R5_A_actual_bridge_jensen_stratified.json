@@ -1,0 +1,158 @@
+{
+  "R": 5,
+  "cam": "A",
+  "scope": "stratified finite-old-static Jensen baseline empirical likelihood control; mathematical reference paths only, no strict physical population bound",
+  "nodes": [
+    {
+      "node": 0,
+      "roots": [
+        {
+          "root": 202612271151,
+          "sha": "a32bd0fbc72c65573442618740c7a672156bab8da9a5396942156d05c3a5699c",
+          "empirical_records": 152,
+          "mathematical_initial_indices": [
+            14,
+            36,
+            41,
+            73,
+            80,
+            102,
+            118,
+            142
+          ],
+          "pi_ESS": 58.62274225763664,
+          "baseline_mean_p": 0.957250114088611,
+          "baseline_mean_q": 0.9637860451418582,
+          "gamma": 2.7,
+          "p0_delta_direct": -0.016623974310120637,
+          "p0_delta_stationarity_control": 0.0038496544365680943,
+          "p0_delta_direct_chain_SE": 0.04683619553508555,
+          "p0_delta_stationarity_chain_SE": 0.00614969720491851,
+          "mesh": [
+            {
+              "h": 0.004,
+              "p_raw": 0.9386921648617498,
+              "q_raw": 1.2707109631376032,
+              "delta_raw": -0.33201879827585346,
+              "p_control": 1.0174527501810524,
+              "q_control": 1.1919503778183005,
+              "delta_control": -0.17449762763724808,
+              "delta_stationarity_control": null,
+              "math_MC_SE": 0.12681579475458102,
+              "stratum_SE_descriptive": 0.0848088765896594,
+              "ESS": [
+                4.153468832567893,
+                4.069679262084907
+              ]
+            },
+            {
+              "h": 0.002,
+              "p_raw": 0.8029216997336057,
+              "q_raw": 1.1055697641621205,
+              "delta_raw": -0.3026480644285148,
+              "p_control": 0.8816822850529086,
+              "q_control": 1.026809178842818,
+              "delta_control": -0.1451268937899094,
+              "delta_stationarity_control": null,
+              "math_MC_SE": 0.09715067278417956,
+              "stratum_SE_descriptive": 0.08625089529908544,
+              "ESS": [
+                5.036734585007046,
+                4.699847660110386
+              ]
+            },
+            {
+              "h": 0.001,
+              "p_raw": 0.7643090882072868,
+              "q_raw": 1.0489467809451074,
+              "delta_raw": -0.2846376927378206,
+              "p_control": 0.8430696735265896,
+              "q_control": 0.9701861956258049,
+              "delta_control": -0.1271165220992153,
+              "delta_stationarity_control": null,
+              "math_MC_SE": 0.09638138947234019,
+              "stratum_SE_descriptive": 0.08625786329911102,
+              "ESS": [
+                5.269106078004625,
+                5.153538397305258
+              ]
+            }
+          ]
+        },
+        {
+          "root": 202612271152,
+          "sha": "4137b83b7345a2ccd86f2ffe90710a469b899dad9ad7e8e46dd782244e2f11d5",
+          "empirical_records": 152,
+          "mathematical_initial_indices": [
+            11,
+            25,
+            48,
+            59,
+            89,
+            97,
+            121,
+            151
+          ],
+          "pi_ESS": 63.50207735514272,
+          "baseline_mean_p": 0.742419075705585,
+          "baseline_mean_q": 0.7506715207501656,
+          "gamma": 2.7,
+          "p0_delta_direct": -0.038389474778779964,
+          "p0_delta_stationarity_control": -0.008457954247244732,
+          "p0_delta_direct_chain_SE": 0.12151520395820166,
+          "p0_delta_stationarity_chain_SE": 0.012628369490583439,
+          "mesh": [
+            {
+              "h": 0.004,
+              "p_raw": 1.1714520052686812,
+              "q_raw": 1.0087523136727767,
+              "delta_raw": 0.16269969159590447,
+              "p_control": 1.0927255845558301,
+              "q_control": 1.0874787343856276,
+              "delta_control": 0.005246850170202544,
+              "delta_stationarity_control": null,
+              "math_MC_SE": 0.18235233613618604,
+              "stratum_SE_descriptive": 0.18274165943816073,
+              "ESS": [
+                4.163626521623718,
+                4.042430385359973
+              ]
+            },
+            {
+              "h": 0.002,
+              "p_raw": 1.0925655637446963,
+              "q_raw": 0.9906257017431898,
+              "delta_raw": 0.10193986200150651,
+              "p_control": 1.0138391430318452,
+              "q_control": 1.0693521224560405,
+              "delta_control": -0.05551297942419531,
+              "delta_stationarity_control": null,
+              "math_MC_SE": 0.2290767273587627,
+              "stratum_SE_descriptive": 0.21690111313877453,
+              "ESS": [
+                3.8847960032558557,
+                3.892336244412196
+              ]
+            },
+            {
+              "h": 0.001,
+              "p_raw": 1.1185670007621173,
+              "q_raw": 0.888965836744334,
+              "delta_raw": 0.2296011640177833,
+              "p_control": 1.039840580049266,
+              "q_control": 0.9676922574571849,
+              "delta_control": 0.07214832259208115,
+              "delta_stationarity_control": null,
+              "math_MC_SE": 0.21323672770016888,
+              "stratum_SE_descriptive": 0.19689123064565037,
+              "ESS": [
+                3.919108210618079,
+                3.826423214085409
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

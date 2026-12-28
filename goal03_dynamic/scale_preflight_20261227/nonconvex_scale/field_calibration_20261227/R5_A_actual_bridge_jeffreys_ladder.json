@@ -1,0 +1,242 @@
+{
+  "R": 5,
+  "cam": "A",
+  "scope": "pointwise Jeffreys price on mathematical nodes, empirical static and nested path sample nominal; exact data processing ladder structural only",
+  "results": [
+    {
+      "reference": "Hartree",
+      "nodes": [
+        {
+          "node": 0,
+          "roots": [
+            {
+              "root": 202612271151,
+              "price_keep_x": 0.24091194095121077,
+              "ladder": [
+                {
+                  "antithetic_pair_blocks": 1,
+                  "replicas": 2,
+                  "pointwise_joint_Jeffreys_price": 0.164215236760196,
+                  "log_square_envelope": 0.1722100131568796,
+                  "block_price_SE": 0.13628081289023689
+                },
+                {
+                  "antithetic_pair_blocks": 2,
+                  "replicas": 4,
+                  "pointwise_joint_Jeffreys_price": 0.0629893621764669,
+                  "log_square_envelope": 0.0639069593419159,
+                  "block_price_SE": 0.049052926874556306
+                },
+                {
+                  "antithetic_pair_blocks": 4,
+                  "replicas": 8,
+                  "pointwise_joint_Jeffreys_price": 0.05991474826806824,
+                  "log_square_envelope": 0.060644854415323135,
+                  "block_price_SE": 0.05171147914040379
+                },
+                {
+                  "antithetic_pair_blocks": 8,
+                  "replicas": 16,
+                  "pointwise_joint_Jeffreys_price": 0.059618898404960464,
+                  "log_square_envelope": 0.06033034419446544,
+                  "block_price_SE": null
+                }
+              ],
+              "delta": 0.3147212341525123
+            },
+            {
+              "root": 202612271152,
+              "price_keep_x": 0.05528709655868801,
+              "ladder": [
+                {
+                  "antithetic_pair_blocks": 1,
+                  "replicas": 2,
+                  "pointwise_joint_Jeffreys_price": 0.025162073328284157,
+                  "log_square_envelope": 0.025486829377682475,
+                  "block_price_SE": 0.012485589126092796
+                },
+                {
+                  "antithetic_pair_blocks": 2,
+                  "replicas": 4,
+                  "pointwise_joint_Jeffreys_price": 0.013357961204492232,
+                  "log_square_envelope": 0.013381438597490398,
+                  "block_price_SE": 0.012577645328968627
+                },
+                {
+                  "antithetic_pair_blocks": 4,
+                  "replicas": 8,
+                  "pointwise_joint_Jeffreys_price": 0.01147431037358108,
+                  "log_square_envelope": 0.011490517446739368,
+                  "block_price_SE": 0.01080618111838007
+                },
+                {
+                  "antithetic_pair_blocks": 8,
+                  "replicas": 16,
+                  "pointwise_joint_Jeffreys_price": 0.01107834034682928,
+                  "log_square_envelope": 0.011092308053092073,
+                  "block_price_SE": null
+                }
+              ],
+              "delta": -0.18010846445960382
+            }
+          ]
+        },
+        {
+          "node": 1,
+          "roots": [
+            {
+              "root": 202612271151,
+              "price_keep_x": 0.015172641069413243,
+              "ladder": [
+                {
+                  "antithetic_pair_blocks": 1,
+                  "replicas": 2,
+                  "pointwise_joint_Jeffreys_price": 0.012431489181794418,
+                  "log_square_envelope": 0.01275188289506382,
+                  "block_price_SE": 0.009190568769631959
+                },
+                {
+                  "antithetic_pair_blocks": 2,
+                  "replicas": 4,
+                  "pointwise_joint_Jeffreys_price": 0.005213966632607503,
+                  "log_square_envelope": 0.005228384720424374,
+                  "block_price_SE": 0.0037940525261211415
+                },
+                {
+                  "antithetic_pair_blocks": 4,
+                  "replicas": 8,
+                  "pointwise_joint_Jeffreys_price": 0.005146018144072193,
+                  "log_square_envelope": 0.0051594159788608,
+                  "block_price_SE": 0.0034796720061195598
+                },
+                {
+                  "antithetic_pair_blocks": 8,
+                  "replicas": 16,
+                  "pointwise_joint_Jeffreys_price": 0.003992683092396687,
+                  "log_square_envelope": 0.003996944912638546,
+                  "block_price_SE": null
+                }
+              ],
+              "delta": 0.07054930051873232
+            },
+            {
+              "root": 202612271152,
+              "price_keep_x": 0.008473300095272699,
+              "ladder": [
+                {
+                  "antithetic_pair_blocks": 1,
+                  "replicas": 2,
+                  "pointwise_joint_Jeffreys_price": 0.003144226010321413,
+                  "log_square_envelope": 0.0031740848509573807,
+                  "block_price_SE": 0.001940515166902837
+                },
+                {
+                  "antithetic_pair_blocks": 2,
+                  "replicas": 4,
+                  "pointwise_joint_Jeffreys_price": 0.00183747873500175,
+                  "log_square_envelope": 0.0018393820050344777,
+                  "block_price_SE": 0.0006761108539886036
+                },
+                {
+                  "antithetic_pair_blocks": 4,
+                  "replicas": 8,
+                  "pointwise_joint_Jeffreys_price": 0.001684482493159699,
+                  "log_square_envelope": 0.0016856423406996263,
+                  "block_price_SE": 0.0003145475467607057
+                },
+                {
+                  "antithetic_pair_blocks": 8,
+                  "replicas": 16,
+                  "pointwise_joint_Jeffreys_price": 0.0001144741135217781,
+                  "log_square_envelope": 0.00011447934105660062,
+                  "block_price_SE": null
+                }
+              ],
+              "delta": -0.009780247737126158
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "shell",
+      "nodes": [
+        {
+          "node": 0,
+          "roots": [
+            {
+              "root": 202612271151,
+              "price_keep_x": 0.27562420684212363,
+              "ladder": [
+                {
+                  "antithetic_pair_blocks": 1,
+                  "replicas": 2,
+                  "pointwise_joint_Jeffreys_price": 0.030684828458393223,
+                  "log_square_envelope": 0.030921496388002557,
+                  "block_price_SE": 0.0166754889807465
+                },
+                {
+                  "antithetic_pair_blocks": 2,
+                  "replicas": 4,
+                  "pointwise_joint_Jeffreys_price": 0.02664391430450487,
+                  "log_square_envelope": 0.026803450092240153,
+                  "block_price_SE": 0.013612169309923596
+                },
+                {
+                  "antithetic_pair_blocks": 4,
+                  "replicas": 8,
+                  "pointwise_joint_Jeffreys_price": 0.023000756739125827,
+                  "log_square_envelope": 0.023113508190957047,
+                  "block_price_SE": 0.022459970111445907
+                },
+                {
+                  "antithetic_pair_blocks": 8,
+                  "replicas": 16,
+                  "pointwise_joint_Jeffreys_price": 0.01365636374239616,
+                  "log_square_envelope": 0.013676145335010917,
+                  "block_price_SE": null
+                }
+              ],
+              "delta": 0.20713259665672967
+            },
+            {
+              "root": 202612271152,
+              "price_keep_x": 0.2577192209709518,
+              "ladder": [
+                {
+                  "antithetic_pair_blocks": 1,
+                  "replicas": 2,
+                  "pointwise_joint_Jeffreys_price": 0.18130469258790988,
+                  "log_square_envelope": 0.19691415472151896,
+                  "block_price_SE": 0.12307924015227795
+                },
+                {
+                  "antithetic_pair_blocks": 2,
+                  "replicas": 4,
+                  "pointwise_joint_Jeffreys_price": 0.1389685785087811,
+                  "log_square_envelope": 0.14933715788311896,
+                  "block_price_SE": 0.11133378627879795
+                },
+                {
+                  "antithetic_pair_blocks": 4,
+                  "replicas": 8,
+                  "pointwise_joint_Jeffreys_price": 0.12411890590872722,
+                  "log_square_envelope": 0.13034781128096204,
+                  "block_price_SE": 0.11249828968099358
+                },
+                {
+                  "antithetic_pair_blocks": 8,
+                  "replicas": 16,
+                  "pointwise_joint_Jeffreys_price": 0.0647040240356441,
+                  "log_square_envelope": 0.06528541601456049,
+                  "block_price_SE": null
+                }
+              ],
+              "delta": 0.3937417888436623
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
