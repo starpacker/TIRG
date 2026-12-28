@@ -64,3 +64,7 @@ p=3 时 weighted L² leakage amplitude O(R^-1/6)（p=4 时 O(R^-1/4)）。这**�
 ## 4. 严格范围及剩余
 
 这是**真实物理尺度 high conditional Gibbs 在 x=0 的**局部非扰动结果。在给定 safe-shell 条件下，不再需要真实空间绝对 L1 tightness假设来证明 extracted two-point locality。向真实活性 stationary Q、非零低背景、χ_rem residual high conditional score 与整个固定 h mixed response 传递仍另需证明；多壳 RG 如果逐壳积分会改变 effective interactions，不能把原 Gibbs proof 任意重复而不验证。原 active 512 已封存，不新增物理，Gate D NOT PASS。
+
+## 5. 原独立静态开发旧中心的条件算术审计
+
+固定 p=4，ũ=1/3，三个预声明数学高子壳 |k|²/R²≥1/3,1/2,2/3，对原 R3 H0 和此前六个独立静态五臂**既有中心**（R3–R5 两轮）逐个代入 exact discrete c=min(9|k|²+r_R)/R², n=N_H/R³；未改参数、未按结果选阈值。全部21个 arithmetic condition k4<1。对最宽的 1/3 高带，六旧开发的 k4 落在约 .3209–.4556（完整值于 JSON；原 H0 R3也 <1）。因此在这些已知 **physical parameter centers 的被动 high conditional reference** 中，证明并不只适用极薄壳，覆盖大量高模；但不证明真实 active conditional gap、最终 frozen 静态匹配、R→∞ envelope 或 Gate D。未来若可独立证 r_R/R²≥−.1，α²=1/3 的 asymptotic value k4≤[7(1/3)(4π/3)(1−(1/3)^{3/2})]/[2(3−.1)²]<.5，亦会满足 uniform closure；此处只是可检查的充分 mass 条件，不是对临界族的断言。脚本 shell_condition_audit.py 使用旧静态数据的 decimal 解析与 exact rational 计算条件。
