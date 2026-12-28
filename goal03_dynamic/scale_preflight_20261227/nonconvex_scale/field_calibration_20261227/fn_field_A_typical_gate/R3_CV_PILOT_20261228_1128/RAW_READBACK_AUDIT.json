@@ -1,0 +1,10 @@
+{
+  "scope": "posthoc read-only raw audit, zero physical steps",
+  "groups": 128,
+  "trajectories": 512,
+  "old_anchor_max": 0.0,
+  "antithetic_noise_max": 0.0,
+  "coarse_fine_noise_max": 0.0,
+  "Fourier_conjugation_max": 2.220446049250313e-16,
+  "exact_J_groups": 128
+}
