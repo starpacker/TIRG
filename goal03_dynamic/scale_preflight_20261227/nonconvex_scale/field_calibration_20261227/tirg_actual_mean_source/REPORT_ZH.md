@@ -43,3 +43,15 @@ m 非零、gradient quadratic 源严格非零；是 exact real finite-box result
 对于固定原 λ=J、r,u，中心漂移的真实 H 切向为
     ∂_H b_cent = e0 + m_H[−(r+u m²/2)e0−u mY−(u/2)Pψ²].
 所以物理共轭场的切向除了显式常数外，还精确带有 mean-induced thermal 和 gradient cubic 源；坐标 translation score 必须一起记账。这不假定 susceptibility m_H 的符号或规模，亦不等同 true static Schur response；actual calibration 仍要独立估计，不能根据箭头选择。
+
+## 复用此前更强真实原 R3 8×8 joint dual（非新物理）
+
+前置独立已核验的 [original thermal center band report](https://github.com/starpacker/TIRG/blob/0f258086deeb492ae5724e1c47e6b37bcab86eef/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/field_calibration_20261227/fn_history_original_thermal_center_band/REPORT_ZH.md) 给同一原 H=0 实际 true mean m∈[.8155494964047,.8518419727795]（exact 8×8 joint inverse support；本次仅复用旧证明，不重建 graph）。将此更强区间代入完全同一 algebra：
+
+|中心坐标量|更强严格外区间|
+|---|---:|
+| gradient quadratic coefficient −um/2 |[−.42592098638975,−.40777474820235]|
+| mass r+um²/2 |[1.33256049054297,1.36281737329444]|
+| center field H−rm−um³/6 |[−.95486299512144,−.90595600993350]|
+
+初始小型 g4 单独证明仍保留为独立宽区间；更强旧 dual 说明 source 的真非零性无需另购/重算物理。依然不是实际 p_R 或 critical arrow coefficient。
