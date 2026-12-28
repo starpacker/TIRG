@@ -1,0 +1,23 @@
+{
+  "target": 2.5,
+  "lambda_exact": [
+    3080897473082248,
+    1144350906251245
+  ],
+  "k_interval": [
+    0.10913718061234107,
+    0.10913718061234107
+  ],
+  "F": {
+    "count": 63162,
+    "max_relative_mass_error": 2.2144276805275784e-16
+  },
+  "H": {
+    "count": 1178,
+    "max_relative_mass_error": 2.187314709096823e-16
+  },
+  "offset": {
+    "count": 2554,
+    "max_relative_mass_error": 2.2194332923344555e-16
+  }
+}

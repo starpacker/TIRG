@@ -1,0 +1,9 @@
+{
+  "scope": "exact float-coefficient semantics, original Gaussian named basis normalized with rational v, exact reference damping A/B; J D/F deterministically recomputed from fixed 8351 Galerkin matrices, no refit",
+  "nterms": 18,
+  "max_fixture_error": 6.942281208919283e-18,
+  "input_sha": {
+    "MH_WEAK_B_CHARGED_TRIAL_8351_11.npz": "354f7abfa8e7b692f869e7c7a375e4acb130f1e868d2897aac148f6e3d73e10a"
+  },
+  "polynomial_sha": "5891624fc0255687b968b7dfefa2a36e39a01049a3bc1dd56fcd30d328a5c8f0"
+}

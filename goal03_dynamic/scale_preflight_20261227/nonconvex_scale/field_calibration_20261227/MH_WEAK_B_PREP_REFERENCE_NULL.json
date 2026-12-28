@@ -1,0 +1,26 @@
+{
+  "scope": "reference exact scalar cancellation and first-order deterministic trial diagnostic only",
+  "ref_coef_rational": "8385634251336655906483375083830823/20000000000000000000000000000000000000000000000000",
+  "reference_L2": 6.639355251516202e-20,
+  "det_L2": 1.635849639893261e-05,
+  "Ftrial_L2": 3.4347145184449906e-05,
+  "residual_gauss_L2": 3.3468107639809486e-05,
+  "rows": [
+    {
+      "root": 66301,
+      "L2": {
+        "det": 1.1828080022256748e-05,
+        "actual_trial": 2.626129601737036e-05,
+        "difference": 2.445248725058422e-05
+      }
+    },
+    {
+      "root": 66302,
+      "L2": {
+        "det": 1.2059598508140312e-05,
+        "actual_trial": 2.7319246136584076e-05,
+        "difference": 2.4692059485389928e-05
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "scope": "actual MH accepted-edge Dirichlet upper of deterministic first-order e_det=h r only; excludes rejection residual, e_a quadratic correction, J and full propagation",
+  "w_over_gauss_density_cap": 2.8896846428279943,
+  "rows": [
+    {
+      "leg": 0,
+      "a": {
+        "source_L2_gaussian": 0.0952718928565326,
+        "source_L4_gaussian": 0.3986847300176874,
+        "actual_mu_det_L2": 0.0001619533809459974,
+        "actual_mu_det_L4": 0.0005198071088479378,
+        "reference_difference_gauss_L2": 0.03799758818329326,
+        "shift_Taylor_bounds": [
+          0.009028062044666371,
+          0.0002506576732095346,
+          3.2821155380375872e-06,
+          1.8397242668919117e-08
+        ],
+        "actual_difference_gauss_L2": 0.04232124462656289,
+        "actual_sqrt_Dirichlet_det": 5.087081066641241e-05,
+        "actual_Dirichlet_det": 2.5878393778579783e-09
+      },
+      "b": {
+        "source_L2_gaussian": 0.42634656887314243,
+        "source_L4_gaussian": 1.0894347866225904,
+        "actual_mu_det_L2": 0.0007247496214619027,
+        "actual_mu_det_L4": 0.0014204104247672975,
+        "reference_difference_gauss_L2": 0.10619772134970078,
+        "shift_Taylor_bounds": [
+          0.017586787060356348,
+          0.0002635857112552044,
+          1.4420735666218812e-06
+        ],
+        "actual_difference_gauss_L2": 0.11221984453950122,
+        "actual_sqrt_Dirichlet_det": 0.00013489004198615018,
+        "actual_Dirichlet_det": 1.819532342702536e-08
+      }
+    },
+    {
+      "leg": 1,
+      "a": {
+        "source_L2_gaussian": 0.12861003333464263,
+        "source_L4_gaussian": 0.525567876219827,
+        "actual_mu_det_L2": 0.00021862512749157173,
+        "actual_mu_det_L4": 0.000685237977960829,
+        "reference_difference_gauss_L2": 0.04822433092768453,
+        "shift_Taylor_bounds": [
+          0.011320669839975584,
+          0.00029068560669399626,
+          3.6316090579903113e-06,
+          1.8827866484176922e-08
+        ],
+        "actual_difference_gauss_L2": 0.053372304573891374,
+        "actual_sqrt_Dirichlet_det": 6.415436088343205e-05,
+        "actual_Dirichlet_det": 4.115782020361636e-09
+      },
+      "b": {
+        "source_L2_gaussian": 0.3440452856219326,
+        "source_L4_gaussian": 0.9394064714183877,
+        "actual_mu_det_L2": 0.0005848450737607316,
+        "actual_mu_det_L4": 0.0012248027706488068,
+        "reference_difference_gauss_L2": 0.10273592323978886,
+        "shift_Taylor_bounds": [
+          0.016896368660654918,
+          0.00025094026740482485,
+          1.3953488652286374e-06
+        ],
+        "actual_difference_gauss_L2": 0.10874528596171056,
+        "actual_sqrt_Dirichlet_det": 0.00013071356718915878,
+        "actual_Dirichlet_det": 1.7086036647314724e-08
+      }
+    },
+    {
+      "leg": 2,
+      "a": {
+        "source_L2_gaussian": 0.19329329888797386,
+        "source_L4_gaussian": 0.7708014727870058,
+        "actual_mu_det_L2": 0.00032858067925923526,
+        "actual_mu_det_L4": 0.001004974745452053,
+        "reference_difference_gauss_L2": 0.05778718676755758,
+        "shift_Taylor_bounds": [
+          0.014000803102839868,
+          0.0003490333849331203,
+          4.1517716403716936e-06,
+          2.019401806797907e-08
+        ],
+        "actual_difference_gauss_L2": 0.06370605181209885,
+        "actual_sqrt_Dirichlet_det": 7.657568978970594e-05,
+        "actual_Dirichlet_det": 5.863836266769273e-09
+      },
+      "b": {
+        "source_L2_gaussian": 0.25046719826514274,
+        "source_L4_gaussian": 0.7226321866076456,
+        "actual_mu_det_L2": 0.0004257710050559778,
+        "actual_mu_det_L4": 0.0009421713935828924,
+        "reference_difference_gauss_L2": 0.09355872225271361,
+        "shift_Taylor_bounds": [
+          0.014999249224175832,
+          0.00022191328230062752,
+          1.2635721160125953e-06
+        ],
+        "actual_difference_gauss_L2": 0.09932928785196173,
+        "actual_sqrt_Dirichlet_det": 0.00011939538736474769,
+        "actual_Dirichlet_det": 1.425525852397815e-08
+      }
+    }
+  ]
+}

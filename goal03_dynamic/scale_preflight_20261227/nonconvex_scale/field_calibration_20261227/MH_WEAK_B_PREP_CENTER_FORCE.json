@@ -1,0 +1,32 @@
+{
+  "scope": "original actual MH proposal tangent constant-gradient exact separation, centered H^-1 bound, not full prep bound",
+  "constant_force": 2.329624986240797,
+  "constant_force_rational": [
+    1363400583,
+    585244660
+  ],
+  "gaussian_centered_force2_mean": 1.8610336005797459,
+  "gaussian_centered_force2_variance": 0.3999528516965511,
+  "actual_centered_force2_upper": 2.0829846400325107,
+  "centered_S_Hminus1_upper": 0.045639726555189955,
+  "rows": [
+    {
+      "n": 48,
+      "Hn_centered_L2_upper": 0.20359930026180895
+    },
+    {
+      "n": 52,
+      "Hn_centered_L2_upper": 0.2118463547885186
+    },
+    {
+      "n": 56,
+      "Hn_centered_L2_upper": 0.21979077687394744
+    },
+    {
+      "n": 60,
+      "Hn_centered_L2_upper": 0.22746383517816446
+    }
+  ],
+  "raw_monomials": 24243,
+  "wick_monomials": 24242
+}

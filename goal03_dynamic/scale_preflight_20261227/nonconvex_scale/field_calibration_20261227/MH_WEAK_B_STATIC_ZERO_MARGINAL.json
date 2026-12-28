@@ -1,0 +1,49 @@
+{
+  "scope": "strict zero-mode-marginal accepted-static T only for frozen one-edge damping weights; no actual four-step or Gate D",
+  "rows": [
+    {
+      "nonzero_tilt": "14/5",
+      "zero_tilt": "23/10",
+      "mean_log_tilt": 1.5354228127019143,
+      "variance2": 0.0626654846829352,
+      "variance4": 0.09117039897299041,
+      "max_centered_log": 3.534577187298086,
+      "marginal_second_upper": 1.1035702190288763,
+      "marginal_CV_upper": 0.5924528385119209,
+      "accepted_static_T_lower": 0.0009185773272387959
+    },
+    {
+      "nonzero_tilt": "29/10",
+      "zero_tilt": "47/20",
+      "mean_log_tilt": 1.7115060599524727,
+      "variance2": 0.043857696187607084,
+      "variance4": 0.08866803134771284,
+      "max_centered_log": 3.7559939400475275,
+      "marginal_second_upper": 1.1042087960644373,
+      "marginal_CV_upper": 0.5931122300903875,
+      "accepted_static_T_lower": 0.0009168318990465447
+    },
+    {
+      "nonzero_tilt": "27/10",
+      "zero_tilt": "9/4",
+      "mean_log_tilt": 1.3568990958296583,
+      "variance2": 0.08558064053770463,
+      "variance4": 0.09380747376998025,
+      "max_centered_log": 3.3306009041703417,
+      "marginal_second_upper": 1.1066383277351894,
+      "marginal_CV_upper": 0.5956142808202902,
+      "accepted_static_T_lower": 0.0009102041875812279
+    }
+  ],
+  "best": {
+    "nonzero_tilt": "14/5",
+    "zero_tilt": "23/10",
+    "mean_log_tilt": 1.5354228127019143,
+    "variance2": 0.0626654846829352,
+    "variance4": 0.09117039897299041,
+    "max_centered_log": 3.534577187298086,
+    "marginal_second_upper": 1.1035702190288763,
+    "marginal_CV_upper": 0.5924528385119209,
+    "accepted_static_T_lower": 0.0009185773272387959
+  }
+}
