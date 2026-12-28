@@ -1,0 +1,10 @@
+{
+  "scope": "Independent exact direct normal-order quartic tensor and all cross matchings on R2 sphere; projected coefficient, divergence signs and reduced spectral contractions verified",
+  "modes": 33,
+  "quartic_words": 543,
+  "hidden_matching_terms": 48,
+  "projected_nonzero_count": 24,
+  "spectral_M_count": 0,
+  "spectral_N_count": 1,
+  "all_exact_equal": true
+}

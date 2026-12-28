@@ -1,0 +1,3 @@
+{'pair': 2, 'FFT_directional_raw': -0.0018409105336603402, 'exact_poly': -0.001840910533660607, 'abs_error': 2.6693325973631514e-16}
+{'pair': 4, 'FFT_directional_raw': 0.0017873298856085605, 'exact_poly': 0.0017873298856281223, 'abs_error': 1.9561826133959534e-14}
+{'pair': 5, 'FFT_directional_raw': 0.0032444747906213724, 'exact_poly': 0.003244474790625875, 'abs_error': 4.502477005619515e-15}
