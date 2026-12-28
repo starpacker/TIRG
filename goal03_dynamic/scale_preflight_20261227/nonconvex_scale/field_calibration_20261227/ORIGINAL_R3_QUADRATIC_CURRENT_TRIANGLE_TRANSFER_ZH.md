@@ -1,0 +1,19 @@
+# 原 R3 盒 A 隐藏 Jp 机制的可计算 neutral pentad 与真 quadratic-current projection
+源自协作者原 r=u=1,H=0,g=.02,R3 continuous stationary 报告（同 K=9|k|² 和原相机）；与独立共轭场校准盒严格分开。此页只给 exact actual algebra及具体需复算既有真实矩，不采新样本。不把全局远尾或 reference Gaussian 当 typical finite lag。
+
+## 1. 真 B 三角电流到 A 隐藏通道的 physical geometry
+Original A modes a=(1,0,0), b=(1,1,0), c=(1,2,0)=2b−a. B observes a,b,d=(2,1,0)=a+b. Let e=(0,1,0). Spatial axis exchange is exact symmetry of actual homogeneous law; rotates B to hidden triple e,b,c=e+b. B 的 quadratic triangle current predictor of c-component after rotation has physical term κ X_b X_e（实际 κ 从原报告系数/phase normalization 确认，不能猜数值）。A 对应 c-vs-a,b² witness covector W=bar X_a X_b² (charge c)。
+Thus true source inner product of this quadratic term with W is exactly
+ **E[(κ X_bX_e)·bar W]=κ E[X_a X_e bar X_b |X_b|²].**
+This degree5 neutral pentad is physical static triad a+e=b times radial shell b; it is independently identifiable from original true steady moment certificate, not from A/B KL ratio. Under drive sign change (spin parity), static odd pentad flips sign; odd triangle current coefficient also flips. Their product is a concrete even Jp candidate. In a detector-noisy common b coupling, circular Gaussian E[Y_b barY_b²|X]=X_b barX_b²+2 E|N_b|² barX_b, so one must include/deconvolve lower-degree triad noise correction if using shared noisy b. Here formula latent actual static, before detector.
+
+Caution: original B predictor ≥93.75% error reduction pertains to its conditional current in a middle-frame D3, **not** full latent v_c. Rotated B does not observe a. Thus E[v_c bar W] is not automatically this pentad; residual hidden cross covariance can cancel. We will explicitly quantify using actual protected moments.
+
+## 2. Actual quadratic projection, independent static p-probe
+Let Q_j=X_p X_q over fixed true retained Fourier modes p+q=c (unordered pairs, include zero legs only if actual physical menu allows; no target formula provided to a learner, this is theoretical analysis). Choose full space or freeze physical subspace such as rotated triangle and other geometrically allowed channels. True Hermitian Gram G_ij=Eρ[bar Q_i Q_j] (degree4), ℓ_i=Eρ[bar Q_i v_c] (real current score-free: E[b_c barQ_i]+∑ C_cj E[∂_j barQ_i] in real orthonormal coordinates). Include all actual cubic/active response terms; ℓ has moments through degree5. Zero leg derivative included when present. M_i=Eρ[bar W Q_i] (degree5, odd static), N_W=E|W|² (degree6). Redundant algebraic Q removed or pseudoinverse in same true inner product; no unverified Gram inverse.
+
+For independent Q and true positive density G positive. Orthogonal latent projection Π_Q v_c=Q G^-1ℓ, Π_Q W similarly. Exact actual physical current pairing:
+ **Eρ[bar W v_c]=M G^-1ℓ+Eρ[bar W_perp v_c_perp].**
+Static independent proxy p_Q²=M G^-1 M* / N_W; odd current energy J_Q²=ℓ* G^-1ℓ. Then first term is signed overlap with magnitude bounded by √N_W p_Q J_Q. p_Q is measured only from independently defined static energy/charge-compatible observables; no extraction from A/B KL. The cosine/phase of their Gram overlap and residual covariance must be determined. Exact residual Cauchy uses true E|W_perp|²=N_W−M G^-1 M*, and actual E|v_c_perp|²=E|v_c|²−J_Q² from valid current/Hodge bounds. Because W_perp may correlate with hidden modes, do not replace this by B error percentage.
+
+This is an explicit physical finite-dimensional Jp decomposition whose constituent projected moments can in principle be bounded using original existing density moment ledger (including odd degree5 and true current pairing). Weak g parity explains why terms can be even second-order, but at fixed physical drive critical Jp dominance requires this physical projection residual, true temporal propagation, independently matched Wilson dimensions and uniform R estimates. Original single-box KL ordering is conditional evidence only; Gate D NOT PASS. No acquisition.
