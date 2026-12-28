@@ -1,0 +1,106 @@
+{
+  "rows": [
+    {
+      "R": 3,
+      "N_B": 123,
+      "loss_b": 43,
+      "loss_c": 63,
+      "delta_n_c_minus_b": -20,
+      "b_per_R2": "43/9",
+      "c_per_R2": "7",
+      "delta_per_R2": "-20/9"
+    },
+    {
+      "R": 4,
+      "N_B": 257,
+      "loss_b": 67,
+      "loss_c": 105,
+      "delta_n_c_minus_b": -38,
+      "b_per_R2": "67/16",
+      "c_per_R2": "105/16",
+      "delta_per_R2": "-19/8"
+    },
+    {
+      "R": 5,
+      "N_B": 515,
+      "loss_b": 109,
+      "loss_c": 169,
+      "delta_n_c_minus_b": -60,
+      "b_per_R2": "109/25",
+      "c_per_R2": "169/25",
+      "delta_per_R2": "-12/5"
+    },
+    {
+      "R": 6,
+      "N_B": 925,
+      "loss_b": 161,
+      "loss_c": 251,
+      "delta_n_c_minus_b": -90,
+      "b_per_R2": "161/36",
+      "c_per_R2": "251/36",
+      "delta_per_R2": "-5/2"
+    },
+    {
+      "R": 8,
+      "N_B": 2109,
+      "loss_b": 279,
+      "loss_c": 439,
+      "delta_n_c_minus_b": -160,
+      "b_per_R2": "279/64",
+      "c_per_R2": "439/64",
+      "delta_per_R2": "-5/2"
+    },
+    {
+      "R": 12,
+      "N_B": 7153,
+      "loss_b": 633,
+      "loss_c": 1001,
+      "delta_n_c_minus_b": -368,
+      "b_per_R2": "211/48",
+      "c_per_R2": "1001/144",
+      "delta_per_R2": "-23/9"
+    },
+    {
+      "R": 16,
+      "N_B": 17077,
+      "loss_b": 1125,
+      "loss_c": 1783,
+      "delta_n_c_minus_b": -658,
+      "b_per_R2": "1125/256",
+      "c_per_R2": "1783/256",
+      "delta_per_R2": "-329/128"
+    },
+    {
+      "R": 24,
+      "N_B": 57777,
+      "loss_b": 2547,
+      "loss_c": 4027,
+      "delta_n_c_minus_b": -1480,
+      "b_per_R2": "283/64",
+      "c_per_R2": "4027/576",
+      "delta_per_R2": "-185/72"
+    },
+    {
+      "R": 32,
+      "N_B": 137065,
+      "loss_b": 4543,
+      "loss_c": 7171,
+      "delta_n_c_minus_b": -2628,
+      "b_per_R2": "4543/1024",
+      "c_per_R2": "7171/1024",
+      "delta_per_R2": "-657/256"
+    },
+    {
+      "R": 48,
+      "N_B": 462781,
+      "loss_b": 10223,
+      "loss_c": 16155,
+      "delta_n_c_minus_b": -5932,
+      "b_per_R2": "10223/2304",
+      "c_per_R2": "1795/256",
+      "delta_per_R2": "-1483/576"
+    }
+  ],
+  "limit_formula": "-pi*(sqrt(5)-sqrt(2))",
+  "limit_display": -2.58193179288236
+}
