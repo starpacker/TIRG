@@ -1,0 +1,14 @@
+{
+  "scope": "frozen preparation h_trial\u00d7F_trial, Gaussian signed guarded moment/CV diagnostic; trial coefficient construction and h,K residual separate",
+  "high_no_cross_parts": [
+    1.7658531008428603e-12,
+    3.2064983229638944e-13,
+    2.874668520101632e-13,
+    1.177120528368576e-13
+  ],
+  "gaussian_mean": -2.0093758198342112e-07,
+  "gaussian_mean_guard": 2.3893411592130725e-12,
+  "gaussian_sd_upper": 3.778629247486064e-06,
+  "actual_gibbs_signed_lower": -1.0913051126058538e-06,
+  "actual_gibbs_signed_upper": 6.894299486390116e-07
+}
