@@ -1,0 +1,35 @@
+{
+  "scope": "conditional one-dimensional mathematical line, exact formula with ordinary numerical displays; not a population bound",
+  "rows": [
+    {
+      "perp_scale": 1.0,
+      "R": 0.1300642040402441,
+      "N": 0.0009458786805280693,
+      "integrated_price": 6.878806393192472e-06,
+      "antithetic_upper_display": 2.0470012993262e-05,
+      "odd_polynomial_upper_display": 0.0017496043704853732,
+      "ratio_antithetic": 2.9758088574087362,
+      "ratio_odd": 254.34708734015948
+    },
+    {
+      "perp_scale": 0.5,
+      "R": 0.053473466670234567,
+      "N": 0.000788647799719411,
+      "integrated_price": 1.16312891370568e-05,
+      "antithetic_upper_display": 3.432140195523635e-05,
+      "odd_polynomial_upper_display": 0.0013444281877702787,
+      "ratio_antithetic": 2.950782286538626,
+      "ratio_odd": 115.58720378526115
+    },
+    {
+      "perp_scale": 0.0,
+      "R": 3.9478969932768774e-07,
+      "N": 2.657013764471042e-08,
+      "integrated_price": 1.7882234912944848e-09,
+      "antithetic_upper_display": 3.024638768646812e-08,
+      "odd_polynomial_upper_display": 3.6795533641974654e-05,
+      "ratio_antithetic": 16.914210015534987,
+      "ratio_odd": 20576.585544874248
+    }
+  ]
+}
