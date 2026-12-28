@@ -1,0 +1,50 @@
+{
+  "scope": "actual K Galerkin Poisson trial, mathematical static diagnostic only, not a true prep certificate",
+  "fit": {
+    "root": 65151,
+    "n": 1024,
+    "spectrum": [
+      [
+        1.0,
+        -0.027523405393736336,
+        null,
+        null
+      ],
+      [
+        0.75,
+        0.009911277235260627,
+        0.002504174910208887,
+        0.3503482895677577
+      ]
+    ],
+    "accepted_control": 0.75
+  },
+  "rows": [
+    {
+      "root": 65101,
+      "n": 512,
+      "F_L2": 2.7855000099184312e-05,
+      "psi_L2": 0.0014897146379717677,
+      "terminal_L2": 0.00043446350332492607,
+      "residual_cross_square": 1.126165032307358e-10,
+      "residual_cross_L2": 1.0612092311638445e-05,
+      "residual_jensen_L2": 1.1601512032939858e-05,
+      "dirichlet": 1.3457987183781018e-08,
+      "signed_source_terminal": -2.827170460358043e-07,
+      "terminal_dirichlet": 7.360844827046692e-09
+    },
+    {
+      "root": 65102,
+      "n": 512,
+      "F_L2": 2.801869772729689e-05,
+      "psi_L2": 0.001441457792170891,
+      "terminal_L2": 0.00043051337943098825,
+      "residual_cross_square": 1.205955233224242e-10,
+      "residual_cross_L2": 1.0981599306222396e-05,
+      "residual_jensen_L2": 1.1965599518391787e-05,
+      "dirichlet": 1.432758356173286e-08,
+      "signed_source_terminal": -3.1322284752182465e-07,
+      "terminal_dirichlet": 8.265128129887729e-09
+    }
+  ]
+}

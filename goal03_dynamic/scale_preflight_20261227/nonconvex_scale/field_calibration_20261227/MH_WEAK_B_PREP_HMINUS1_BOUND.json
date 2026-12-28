@@ -1,0 +1,40 @@
+{
+  "scope": "strict real original passive source H^-1/Fourier moment bound; no preparation coefficient certification",
+  "raw_monomials": 24181,
+  "wick_monomials": 24242,
+  "gaussian_force2_mean": 7.28818617709718,
+  "gaussian_force2_variance": 3.655419239584836,
+  "actual_force2_upper": 7.959184417194119,
+  "actual_E_t_f2_upper": 0.0039795922085970594,
+  "S_Hminus1_upper": 0.0892142612881714,
+  "rows": [
+    {
+      "n": 48,
+      "sharp_grid_factor_upper": 4.461010519324782,
+      "Hn_L2_upper": 0.39798575808032227,
+      "Hn_rough_upper": 0.6180945332433525,
+      "gauge_residual_Hn_upper": 0.2977035240808876
+    },
+    {
+      "n": 52,
+      "sharp_grid_factor_upper": 4.641709553898026,
+      "Hn_L2_upper": 0.41410668896525993,
+      "Hn_rough_upper": 0.643333187154288,
+      "gauge_residual_Hn_upper": 0.3097623926169365
+    },
+    {
+      "n": 56,
+      "sharp_grid_factor_upper": 4.815777688943095,
+      "Hn_L2_upper": 0.42963604904711544,
+      "Hn_rough_upper": 0.6676183995089341,
+      "gauge_residual_Hn_upper": 0.32137875106501046
+    },
+    {
+      "n": 60,
+      "sharp_grid_factor_upper": 4.9839000438160665,
+      "Hn_L2_upper": 0.4446349607431354,
+      "Hn_rough_upper": 0.6910506964265698,
+      "gauge_residual_Hn_upper": 0.3325983205561931
+    }
+  ]
+}

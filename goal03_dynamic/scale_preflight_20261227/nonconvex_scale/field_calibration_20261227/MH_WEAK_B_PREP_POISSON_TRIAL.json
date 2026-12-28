@@ -1,0 +1,48 @@
+{
+  "scope": "actual K Poisson residual diagnostic, Gaussian reference inverse only, no claim true propagation",
+  "basis": {
+    "1": {
+      "F_L2": 1.8956642585664981e-07,
+      "psi_L2": 0.00011150966226861525,
+      "psi_dirichlet": 2.1138488124743512e-11
+    },
+    "3": {
+      "F_L2": 2.2547632228793626e-05,
+      "psi_L2": 0.0006074427639321016,
+      "psi_dirichlet": 1.2194027665889423e-08
+    },
+    "5": {
+      "F_L2": 2.590935598903993e-05,
+      "psi_L2": 0.0002446563204969841,
+      "psi_dirichlet": 5.931228123353337e-09
+    }
+  },
+  "rows": [
+    {
+      "root": 65101,
+      "n": 512,
+      "F_L2": 2.785500009918432e-05,
+      "psi_L2": 0.00046539757700484147,
+      "terminal_reference_diff_L2": 0.00039530540739436204,
+      "poisson_residual_cross_square": 1.743853478950239e-11,
+      "poisson_residual_jensen_L2": 9.303238403215401e-06,
+      "poisson_residual_cross_L2": 4.175947172738467e-06,
+      "actual_psi_Dirichlet": 9.83896497631647e-09,
+      "signed_source_terminal_reference": -3.883723128953308e-08,
+      "actual_terminal_reference_Dirichlet": 7.950318031619942e-09
+    },
+    {
+      "root": 65102,
+      "n": 512,
+      "F_L2": 2.8018697727296904e-05,
+      "psi_L2": 0.00047621041702208914,
+      "terminal_reference_diff_L2": 0.00040683765204402187,
+      "poisson_residual_cross_square": 1.9279770130319973e-11,
+      "poisson_residual_jensen_L2": 9.537883723699945e-06,
+      "poisson_residual_cross_L2": 4.390873504249465e-06,
+      "actual_psi_Dirichlet": 1.135697936188316e-08,
+      "signed_source_terminal_reference": 1.0912905757663504e-07,
+      "actual_terminal_reference_Dirichlet": 9.26235313723617e-09
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "scope": "stronger density comparison and directed recombination of frozen actual one-edge proof; four-step and Gate D still unproved",
+  "rejection_upper": 0.06645265666439999,
+  "accepted_static_same_c18": {
+    "target": 1.8,
+    "kind": "finite_damping",
+    "CV_upper": 0.35095609119620824,
+    "accepted_static_lower": 0.001508774516717561
+  },
+  "best_accepted_static": {
+    "short": {
+      "target": 2.3,
+      "kind": "short",
+      "CV_upper": 0.23563178151802974,
+      "accepted_static_lower": 0.0018300640185868239
+    },
+    "finite_damping": {
+      "target": 2.3,
+      "kind": "finite_damping",
+      "CV_upper": 0.23563178151802974,
+      "accepted_static_lower": 0.0016264908610172453
+    }
+  },
+  "source_cv18": 0.35095609119620824,
+  "old_J_over_h_lower": 5.8854098971299576e-05,
+  "new_J_over_h_lower": 0.001018779629233476,
+  "new_J_lower": 1.018779629233476e-06,
+  "reference_gate_lower": -0.0001145368842903049,
+  "physical_price_upper": 0.0001321328325934638,
+  "rows": [
+    {
+      "target": 1.3,
+      "kind": "short",
+      "CV_upper": 0.5422792390079564,
+      "accepted_static_lower": 0.001276082734489344
+    },
+    {
+      "target": 1.3,
+      "kind": "finite_damping",
+      "CV_upper": 0.5422792390079564,
+      "accepted_static_lower": 0.0011338584596034997
+    },
+    {
+      "target": 1.4,
+      "kind": "short",
+      "CV_upper": 0.4984856463087046,
+      "accepted_static_lower": 0.0013867934072407278
+    },
+    {
+      "target": 1.4,
+      "kind": "finite_damping",
+      "CV_upper": 0.4984856463087046,
+      "accepted_static_lower": 0.0012323019777953346
+    },
+    {
+      "target": 1.5,
+      "kind": "short",
+      "CV_upper": 0.45760474333485995,
+      "accepted_static_lower": 0.001483324320600839
+    },
+    {
+      "target": 1.5,
+      "kind": "finite_damping",
+      "CV_upper": 0.45760474333485995,
+      "accepted_static_lower": 0.0013181378307410955
+    },
+    {
+      "target": 1.6,
+      "kind": "short",
+      "CV_upper": 0.41945136820942996,
+      "accepted_static_lower": 0.0015667655452579776
+    },
+    {
+      "target": 1.6,
+      "kind": "finite_damping",
+      "CV_upper": 0.41945136820942996,
+      "accepted_static_lower": 0.0013923352163855748
+    },
+    {
+      "target": 1.7,
+      "kind": "short",
+      "CV_upper": 0.38396210657477314,
+      "accepted_static_lower": 0.0016378685715983826
+    },
+    {
+      "target": 1.7,
+      "kind": "finite_damping",
+      "CV_upper": 0.38396210657477314,
+      "accepted_static_lower": 0.0014555622929867972
+    },
+    {
+      "target": 1.8,
+      "kind": "short",
+      "CV_upper": 0.35095609119620824,
+      "accepted_static_lower": 0.0016977080104987304
+    },
+    {
+      "target": 1.8,
+      "kind": "finite_damping",
+      "CV_upper": 0.35095609119620824,
+      "accepted_static_lower": 0.001508774516717561
+    },
+    {
+      "target": 1.9,
+      "kind": "short",
+      "CV_upper": 0.32069493694742107,
+      "accepted_static_lower": 0.0017463159416078987
+    },
+    {
+      "target": 1.9,
+      "kind": "finite_damping",
+      "CV_upper": 0.32069493694742107,
+      "accepted_static_lower": 0.0015520003991680803
+    },
+    {
+      "target": 2.0,
+      "kind": "short",
+      "CV_upper": 0.2935774424640807,
+      "accepted_static_lower": 0.0017836404594652841
+    },
+    {
+      "target": 2.0,
+      "kind": "finite_damping",
+      "CV_upper": 0.2935774424640807,
+      "accepted_static_lower": 0.0015851937786410246
+    },
+    {
+      "target": 2.1,
+      "kind": "short",
+      "CV_upper": 0.27012007120543724,
+      "accepted_static_lower": 0.0018096605187733568
+    },
+    {
+      "target": 2.1,
+      "kind": "finite_damping",
+      "CV_upper": 0.27012007120543724,
+      "accepted_static_lower": 0.0016083359325361878
+    },
+    {
+      "target": 2.2,
+      "kind": "short",
+      "CV_upper": 0.2504956100637855,
+      "accepted_static_lower": 0.00182528465476852
+    },
+    {
+      "target": 2.2,
+      "kind": "finite_damping",
+      "CV_upper": 0.2504956100637855,
+      "accepted_static_lower": 0.0016222346582733555
+    },
+    {
+      "target": 2.3,
+      "kind": "short",
+      "CV_upper": 0.23563178151802974,
+      "accepted_static_lower": 0.0018300640185868239
+    },
+    {
+      "target": 2.3,
+      "kind": "finite_damping",
+      "CV_upper": 0.23563178151802974,
+      "accepted_static_lower": 0.0016264908610172453
+    },
+    {
+      "target": 2.4,
+      "kind": "short",
+      "CV_upper": 0.2265742731052907,
+      "accepted_static_lower": 0.0018234907145920352
+    },
+    {
+      "target": 2.4,
+      "kind": "finite_damping",
+      "CV_upper": 0.2265742731052907,
+      "accepted_static_lower": 0.0016206529452943137
+    },
+    {
+      "target": 2.5,
+      "kind": "short",
+      "CV_upper": 0.22380084163239428,
+      "accepted_static_lower": 0.0018058777136589752
+    },
+    {
+      "target": 2.5,
+      "kind": "finite_damping",
+      "CV_upper": 0.22380084163239428,
+      "accepted_static_lower": 0.0016049991746726363
+    },
+    {
+      "target": 2.6,
+      "kind": "short",
+      "CV_upper": 0.22698065270007922,
+      "accepted_static_lower": 0.0017783781831831789
+    },
+    {
+      "target": 2.6,
+      "kind": "finite_damping",
+      "CV_upper": 0.22698065270007922,
+      "accepted_static_lower": 0.0015805548600131107
+    },
+    {
+      "target": 2.7,
+      "kind": "short",
+      "CV_upper": 0.23648358274463002,
+      "accepted_static_lower": 0.001740303863257582
+    },
+    {
+      "target": 2.7,
+      "kind": "finite_damping",
+      "CV_upper": 0.23648358274463002,
+      "accepted_static_lower": 0.0015467080393692667
+    },
+    {
+      "target": 2.8,
+      "kind": "short",
+      "CV_upper": 0.2519272995381926,
+      "accepted_static_lower": 0.0016917193089475435
+    },
+    {
+      "target": 2.8,
+      "kind": "finite_damping",
+      "CV_upper": 0.2519272995381926,
+      "accepted_static_lower": 0.0015035161034207733
+    },
+    {
+      "target": 2.9,
+      "kind": "short",
+      "CV_upper": 0.27244572267557554,
+      "accepted_static_lower": 0.0016332764605849356
+    },
+    {
+      "target": 2.9,
+      "kind": "finite_damping",
+      "CV_upper": 0.27244572267557554,
+      "accepted_static_lower": 0.0014515587074357397
+    },
+    {
+      "target": 3.0,
+      "kind": "short",
+      "CV_upper": 0.2967894026112776,
+      "accepted_static_lower": 0.0015664634309125092
+    },
+    {
+      "target": 3.0,
+      "kind": "finite_damping",
+      "CV_upper": 0.2967894026112776,
+      "accepted_static_lower": 0.0013921589772957078
+    },
+    {
+      "target": 3.1,
+      "kind": "short",
+      "CV_upper": 0.32525536033905483,
+      "accepted_static_lower": 0.0014899774671818136
+    },
+    {
+      "target": 3.1,
+      "kind": "finite_damping",
+      "CV_upper": 0.32525536033905483,
+      "accepted_static_lower": 0.0013241585857755663
+    },
+    {
+      "target": 3.2,
+      "kind": "short",
+      "CV_upper": 0.3570882581827933,
+      "accepted_static_lower": 0.0014047658178910902
+    },
+    {
+      "target": 3.2,
+      "kind": "finite_damping",
+      "CV_upper": 0.3570882581827933,
+      "accepted_static_lower": 0.001248399758954721
+    },
+    {
+      "target": 3.3,
+      "kind": "short",
+      "CV_upper": 0.39235829719445964,
+      "accepted_static_lower": 0.0013102988228283169
+    },
+    {
+      "target": 3.3,
+      "kind": "finite_damping",
+      "CV_upper": 0.39235829719445964,
+      "accepted_static_lower": 0.0011644115527332443
+    },
+    {
+      "target": 3.4,
+      "kind": "short",
+      "CV_upper": 0.43037308607598734,
+      "accepted_static_lower": 0.001207917592966767
+    },
+    {
+      "target": 3.4,
+      "kind": "finite_damping",
+      "CV_upper": 0.43037308607598734,
+      "accepted_static_lower": 0.0010733863915488619
+    },
+    {
+      "target": 3.5,
+      "kind": "short",
+      "CV_upper": 0.4717365270712606,
+      "accepted_static_lower": 0.0010961893229318803
+    },
+    {
+      "target": 3.5,
+      "kind": "finite_damping",
+      "CV_upper": 0.4717365270712606,
+      "accepted_static_lower": 0.0009740503134457922
+    }
+  ]
+}
