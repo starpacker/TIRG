@@ -1,0 +1,70 @@
+{
+  "scope": "numerical feasibility of analytic Gaussian comparison; no certified expectation",
+  "rows": [
+    {
+      "root": 62061,
+      "precision": 1.2,
+      "n": 512,
+      "cap": 3.650422409393543,
+      "raw_gaussian_mean": 0.00018612942798649614,
+      "cap_mean": 0.0006794510349695072,
+      "cap_CS": 0.0008325303565850407,
+      "cap_local": 0.0006606012467555562,
+      "cap_remainder": 1.8849788213950715e-05,
+      "gaussian_mean_P2": 4.257289687629625e-07,
+      "gaussian_mean_derivative2": 0.12217453924539107
+    },
+    {
+      "root": 62061,
+      "precision": 1.7,
+      "n": 512,
+      "cap": 2.7685653671346673,
+      "raw_gaussian_mean": 0.00017347624931758656,
+      "cap_mean": 0.0004802803358810891,
+      "cap_CS": 0.0005859650406660409,
+      "cap_local": 0.0004680107808427087,
+      "cap_remainder": 1.2269555038380784e-05,
+      "gaussian_mean_P2": 3.9979771526328287e-07,
+      "gaussian_mean_derivative2": 0.1120452734722645
+    },
+    {
+      "root": 62061,
+      "precision": 2.2,
+      "n": 512,
+      "cap": 4.722733833622717,
+      "raw_gaussian_mean": 0.00016342678637576818,
+      "cap_mean": 0.0007718212133370725,
+      "cap_CS": 0.000940151898326523,
+      "cap_local": 0.0007531682941532893,
+      "cap_remainder": 1.8652919183782298e-05,
+      "gaussian_mean_P2": 3.7637643503173104e-07,
+      "gaussian_mean_derivative2": 0.10528989439269042
+    },
+    {
+      "root": 62061,
+      "precision": 2.7,
+      "n": 512,
+      "cap": 17.768436556047703,
+      "raw_gaussian_mean": 0.00015480385339655794,
+      "cap_mean": 0.0027506224477084496,
+      "cap_CS": 0.0033482588307046828,
+      "cap_local": 0.0026868838952158474,
+      "cap_remainder": 6.373855249260286e-05,
+      "gaussian_mean_P2": 3.551405198006739e-07,
+      "gaussian_mean_derivative2": 0.09998604453536918
+    },
+    {
+      "root": 62061,
+      "precision": 3.2,
+      "n": 512,
+      "cap": 145.99658717187415,
+      "raw_gaussian_mean": 0.0001471546984593094,
+      "cap_mean": 0.021484083761365423,
+      "cap_CS": 0.026144434039172836,
+      "cap_local": 0.02100300025989523,
+      "cap_remainder": 0.000481083501470175,
+      "gaussian_mean_P2": 3.358136410494072e-07,
+      "gaussian_mean_derivative2": 0.09549370610117328
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "rigorous directed upper for harmonic leading term only, assuming IEEE binary64 round-to-nearest normal arithmetic, exact rational inputs; not total gate bound",
+  "raw_terms": 755496,
+  "minimum_nonzero_contribution": 5.033902658078099e-10,
+  "coefficient_relative_mass_guard": 1e-08,
+  "chaoses": {
+    "0": {
+      "coefficients": 1,
+      "variance": 1.749143411910893e-16,
+      "upper": 1.7491434643851956e-16
+    },
+    "2": {
+      "coefficients": 147,
+      "variance": 2.4544147572224263e-12,
+      "upper": 2.4544148308548698e-12
+    },
+    "4": {
+      "coefficients": 28572,
+      "variance": 6.659320873937207e-10,
+      "upper": 6.659321073716834e-10
+    },
+    "6": {
+      "coefficients": 704508,
+      "variance": 2.5924811757122737e-08,
+      "upper": 2.5924812534867102e-08
+    }
+  },
+  "total_second_moment_upper": 2.659319923198399e-08,
+  "L2_upper": 0.00016307421387817264
+}

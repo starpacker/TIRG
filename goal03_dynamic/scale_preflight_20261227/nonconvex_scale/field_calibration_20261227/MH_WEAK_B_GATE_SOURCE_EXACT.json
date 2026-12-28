@@ -1,0 +1,63 @@
+{
+  "scope": "exact rational source Fourier fixtures, directed arithmetic, no population certificate",
+  "rows": [
+    {
+      "local2": 1.5022897338258077e-05,
+      "local_chaos_squared": [
+        6.312533872347181e-06,
+        8.399764162288731e-06,
+        2.2136010581899288e-07,
+        8.923919780317202e-08
+      ],
+      "W2": 1.5382689255236107e-08,
+      "P2": 1.7706335237564665e-08,
+      "local": [
+        0.0038759382526374273,
+        0.003875938252637428
+      ],
+      "bilocal_remainder": [
+        3.141023251643446e-05,
+        3.141023251643447e-05
+      ],
+      "source_envelope": [
+        5.199319283274123e-07,
+        5.199319283274125e-07
+      ],
+      "factor": 1.0,
+      "floating_crosscheck_envelope": 5.199319283274126e-07,
+      "floating_crosscheck_W2": 1.5382689255236103e-08,
+      "floating_crosscheck_P2": 1.770633523756466e-08,
+      "floating_crosscheck_local_norm": 0.0038759382526374294,
+      "floating_crosscheck_remainder": 3.14102325164345e-05
+    },
+    {
+      "local2": 2.2921387494736984e-06,
+      "local_chaos_squared": [
+        5.827378609813338e-07,
+        1.6723055618754532e-06,
+        1.946489104856768e-08,
+        1.763043556834364e-08
+      ],
+      "W2": 3.2159011303286363e-09,
+      "P2": 3.678621172066183e-09,
+      "local": [
+        0.001513981092838909,
+        0.0015139810928389095
+      ],
+      "bilocal_remainder": [
+        7.940452013649853e-06,
+        7.940452013649856e-06
+      ],
+      "source_envelope": [
+        9.230703435165827e-08,
+        9.23070343516583e-08
+      ],
+      "factor": 0.6666666666666666,
+      "floating_crosscheck_envelope": 9.230703435165837e-08,
+      "floating_crosscheck_W2": 3.2159011303286363e-09,
+      "floating_crosscheck_P2": 3.678621172066183e-09,
+      "floating_crosscheck_local_norm": 0.0015139810928389106,
+      "floating_crosscheck_remainder": 7.940452013649865e-06
+    }
+  ]
+}

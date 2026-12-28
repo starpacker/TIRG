@@ -1,0 +1,25 @@
+{
+  "scope": "harmonic-only linear-proposal Gaussian algebra, non-directed IEEE accumulation, no strict bound",
+  "W_monomials": 168,
+  "P_monomials": 4196,
+  "chaoses": {
+    "0": {
+      "coefficients": 1,
+      "variance": 1.7491434119110714e-16
+    },
+    "2": {
+      "coefficients": 147,
+      "variance": 2.4544147572224263e-12
+    },
+    "4": {
+      "coefficients": 28572,
+      "variance": 6.659320873937209e-10
+    },
+    "6": {
+      "coefficients": 704508,
+      "variance": 2.5924811757122747e-08
+    }
+  },
+  "total_second_moment": 2.6593198434188032e-08,
+  "L2": 0.00016307421143205947
+}
