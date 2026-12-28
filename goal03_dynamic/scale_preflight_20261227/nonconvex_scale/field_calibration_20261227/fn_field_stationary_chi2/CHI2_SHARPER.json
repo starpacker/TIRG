@@ -1,0 +1,9 @@
+{
+  "scope": "improved energy-based homogeneous \u03c73 gradient and \u03c72 one-sided/value bounds, still too gross for numeric entropy closure",
+  "chi3_grad_first_upper": 1383.7335364874268,
+  "chi3_grad_second_upper": 131.1771226243357,
+  "chi3_grad_C_upper": 1514.9106591117625,
+  "chi2_value_C_upper": 4297185.636559303,
+  "chi2_lower_relative_Q2_factor_upper": 0.17820000000000005,
+  "splice_radius_for_chi2_le_0p1_Q": 24875.585051703598
+}

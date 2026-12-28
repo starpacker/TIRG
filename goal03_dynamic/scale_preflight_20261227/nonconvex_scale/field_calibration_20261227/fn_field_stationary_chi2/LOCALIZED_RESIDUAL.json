@@ -1,0 +1,14 @@
+{
+  "scope": "finite exact S=30000 splice, rigorous full reference L2 and ACTUAL outer stationary E F\u00b2 localization; actual central E F\u00b2 and entropy closure unproved",
+  "splice_radius_inner": 30000,
+  "splice_radius_outer": 60000,
+  "chi2_fraction_Q_upper": 0.06875497018494883,
+  "tail_gradU_lower_R3": 0.17,
+  "tail_F_uniform_upper": 2.674397613056363e+91,
+  "outer_F_R4_coefficient_upper": 3.3017254482177325e+73,
+  "actual_stationary_log_E_exp_R2_upper": 107.59156581029124,
+  "actual_outer_log_E_F2_upper": -449999549.524354,
+  "reference_outer_log_E_F2_upper": -1.336499999999874e+16,
+  "reference_normalization_loss_log_upper": -449999991.6921586,
+  "reference_full_F_L2_upper": 0.395853667
+}
