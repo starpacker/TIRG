@@ -1,0 +1,47 @@
+{
+  "scope": "same rules prefix32 mathematical fixture, not independent or rigorous integral",
+  "rows": [
+    {
+      "held": 0,
+      "prefix32_gaussian_inverse_error_RMS": 5.91240953051019e-11,
+      "prefix32_a0_RMS": 1.1892311250190886,
+      "prefix32_LG_RMS": [
+        0.44296637577057474,
+        1.1892311250190901
+      ],
+      "prefix32_delta_L_RMS": [
+        0.03467327020295257,
+        0.08972628598410695
+      ],
+      "prefix32_gradient_norm_RMS": [
+        0.04076816711860309,
+        0.0643356963560626
+      ],
+      "prefix32_psi_RMS": [
+        0.0038058451795269536,
+        0.0039810398067589145
+      ]
+    },
+    {
+      "held": 1,
+      "prefix32_gaussian_inverse_error_RMS": 6.677845771732943e-11,
+      "prefix32_a0_RMS": 1.571908379712162,
+      "prefix32_LG_RMS": [
+        0.6887692480113208,
+        1.571908379725751
+      ],
+      "prefix32_delta_L_RMS": [
+        0.023922757197224743,
+        0.17374187295717855
+      ],
+      "prefix32_gradient_norm_RMS": [
+        0.04829098441857441,
+        0.07161658601075067
+      ],
+      "prefix32_psi_RMS": [
+        0.003677109996604104,
+        0.004828309761162291
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "scope": "signed actual Gibbs cross Gram interval between fixed a physical Hodge flux and b Hodge flux (same \u03b4=\u2212div), a low absent exactly; Gaussian signed mean and mixed graph variance, density CV transfer; not full inverse matrix or gate",
+  "toy": 2544,
+  "rows": [
+    {
+      "root": 0,
+      "pair": 2,
+      "Gaussian_mean_interval": [
+        0.004559727941630853,
+        0.004559728175453089
+      ],
+      "Gaussian_SD_upper": 0.12730121932550242,
+      "mixed_graph_terms": 597,
+      "restricted_a_Gaussian_L2_upper": 0.1150814212422041,
+      "restricted_a_Gaussian_L4_upper": 0.15917548777937954,
+      "restricted_a_Gibbs_L2_upper": 0.16753011436429008,
+      "actual_Gibbs_cross_interval": [
+        -0.08119431280622165,
+        0.09031376892330559
+      ],
+      "bridge_abs": 3.201961284208794e-17
+    },
+    {
+      "root": 0,
+      "pair": 4,
+      "Gaussian_mean_interval": [
+        0.0026985808474359945,
+        0.0026985810966929417
+      ],
+      "Gaussian_SD_upper": 0.11869539099015868,
+      "mixed_graph_terms": 597,
+      "restricted_a_Gaussian_L2_upper": 0.1150814212422041,
+      "restricted_a_Gaussian_L4_upper": 0.15917548777937954,
+      "restricted_a_Gibbs_L2_upper": 0.16753011436429008,
+      "actual_Gibbs_cross_interval": [
+        -0.07725830762137113,
+        0.08265546956550007
+      ],
+      "bridge_abs": 2.9019630890797345e-17
+    },
+    {
+      "root": 0,
+      "pair": 5,
+      "Gaussian_mean_interval": [
+        -0.004694783769419153,
+        -0.004694783522349429
+      ],
+      "Gaussian_SD_upper": 0.09419165640184836,
+      "mixed_graph_terms": 597,
+      "restricted_a_Gaussian_L2_upper": 0.1150814212422041,
+      "restricted_a_Gaussian_L4_upper": 0.15917548777937954,
+      "restricted_a_Gibbs_L2_upper": 0.16753011436429008,
+      "actual_Gibbs_cross_interval": [
+        -0.06814519833723696,
+        0.05875563104546838
+      ],
+      "bridge_abs": 4.5272864544108644e-17
+    },
+    {
+      "root": 1,
+      "pair": 2,
+      "Gaussian_mean_interval": [
+        0.004517117099668478,
+        0.004517117336592498
+      ],
+      "Gaussian_SD_upper": 0.12707815629701905,
+      "mixed_graph_terms": 597,
+      "restricted_a_Gaussian_L2_upper": 0.11488615286438814,
+      "restricted_a_Gaussian_L4_upper": 0.15884223932954886,
+      "restricted_a_Gibbs_L2_upper": 0.16721260999310109,
+      "actual_Gibbs_cross_interval": [
+        -0.0810866614893826,
+        0.09012089592564357
+      ],
+      "bridge_abs": 3.195892902366091e-17
+    },
+    {
+      "root": 1,
+      "pair": 4,
+      "Gaussian_mean_interval": [
+        0.0026896663386505714,
+        0.002689666586306972
+      ],
+      "Gaussian_SD_upper": 0.11849396348881105,
+      "mixed_graph_terms": 597,
+      "restricted_a_Gaussian_L2_upper": 0.11488615286438814,
+      "restricted_a_Gaussian_L4_upper": 0.15884223932954886,
+      "restricted_a_Gibbs_L2_upper": 0.16721260999310109,
+      "actual_Gibbs_cross_interval": [
+        -0.07713153433195774,
+        0.08251086725691528
+      ],
+      "bridge_abs": 2.896463266141582e-17
+    },
+    {
+      "root": 1,
+      "pair": 5,
+      "Gaussian_mean_interval": [
+        -0.004674349517601037,
+        -0.004674349271000654
+      ],
+      "Gaussian_SD_upper": 0.09403141502802596,
+      "mixed_graph_terms": 597,
+      "restricted_a_Gaussian_L2_upper": 0.11488615286438814,
+      "restricted_a_Gaussian_L4_upper": 0.15884223932954886,
+      "restricted_a_Gibbs_L2_upper": 0.16721260999310109,
+      "actual_Gibbs_cross_interval": [
+        -0.06801682053724967,
+        0.058668121748647974
+      ],
+      "bridge_abs": 4.518706306033633e-17
+    }
+  ]
+}

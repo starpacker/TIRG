@@ -1,0 +1,105 @@
+{
+  "scope": "second-order positive hat BL covariance staircase; exact binary R5 density",
+  "target": "6547816333015511/2251799813685248",
+  "ref": "3/2",
+  "p": 4,
+  "step": "1/500",
+  "wide": true,
+  "layers": [
+    {
+      "cut": 225,
+      "largest_support": 514,
+      "variance": 2.2693156732891833,
+      "lambda_BL": 0.0019455252918287938,
+      "input_limit": "24",
+      "output_limit": "19883/250",
+      "interpolation_node_epsilon_upper": 2.3265820426509925e-07,
+      "tail_normalized_upper": 3.5690578266871546e-41,
+      "seconds": 13.100658718998602,
+      "ntt_size": 131072,
+      "CRT_moduli": [
+        2305843009211596801,
+        2305843009210023937
+      ],
+      "integer_upper_bits": 105,
+      "direct_integer_checks": 5
+    },
+    {
+      "cut": 153,
+      "largest_support": 484,
+      "variance": 0.8049316076724515,
+      "lambda_BL": 0.002556094023698426,
+      "input_limit": "19883/250",
+      "output_limit": "33037/500",
+      "interpolation_node_epsilon_upper": 4.406614785992218e-07,
+      "tail_normalized_upper": 7.336865653377482e-51,
+      "seconds": 18.097528962998695,
+      "ntt_size": 262144,
+      "CRT_moduli": [
+        2305843009211596801,
+        2305843009210023937
+      ],
+      "integer_upper_bits": 107,
+      "direct_integer_checks": 5
+    },
+    {
+      "cut": 81,
+      "largest_support": 256,
+      "variance": 1.0162297100393265,
+      "lambda_BL": 0.005558507250893512,
+      "input_limit": "33037/500",
+      "output_limit": "6369/125",
+      "interpolation_node_epsilon_upper": 1.2423415734556756e-06,
+      "tail_normalized_upper": 7.290215395657871e-51,
+      "seconds": 15.241871395000999,
+      "ntt_size": 262144,
+      "CRT_moduli": [
+        2305843009211596801,
+        2305843009210023937
+      ],
+      "integer_upper_bits": 107,
+      "direct_integer_checks": 5
+    },
+    {
+      "cut": 45,
+      "largest_support": 92,
+      "variance": 0.6848472986721834,
+      "lambda_BL": 0.01370256441263387,
+      "input_limit": "6369/125",
+      "output_limit": "19269/500",
+      "interpolation_node_epsilon_upper": 9.840294867597422e-07,
+      "tail_normalized_upper": 7.284232288056722e-51,
+      "seconds": 11.06834267799968,
+      "ntt_size": 262144,
+      "CRT_moduli": [
+        2305843009211596801,
+        2305843009210023937
+      ],
+      "integer_upper_bits": 106,
+      "direct_integer_checks": 5
+    },
+    {
+      "cut": 9,
+      "largest_support": 32,
+      "variance": 0.939342898188399,
+      "lambda_BL": 0.0784939334040944,
+      "input_limit": "19269/500",
+      "output_limit": "24",
+      "interpolation_node_epsilon_upper": 1.460179520221297e-06,
+      "tail_normalized_upper": 7.369187582304386e-51,
+      "seconds": 8.218052221998732,
+      "ntt_size": 131072,
+      "CRT_moduli": [
+        2305843009211596801,
+        2305843009210023937
+      ],
+      "integer_upper_bits": 106,
+      "direct_integer_checks": 5
+    }
+  ],
+  "outer_node_epsilon_upper": 1.0645739717930304e-06,
+  "outer_tail_normalized_upper": 6.583654141340401e-190,
+  "raw_moment_upper": 22076208648533.883,
+  "Z_lower": 1414.7404100656747,
+  "Lp_density_upper": 1.5321608599068812
+}
