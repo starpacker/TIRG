@@ -1,0 +1,43 @@
+{
+  "scope": "exact rational original MH individual signed force line Cauchy Taylor interval, no population estimate",
+  "rows": [
+    {
+      "scale": 1.0,
+      "interval": [
+        -2.0588559708482976e-07,
+        -2.0588559708482968e-07
+      ],
+      "prior_interval": [
+        -2.0590086553954762e-07,
+        -2.058703286301118e-07
+      ],
+      "cells": [
+        0,
+        20,
+        0,
+        0
+      ],
+      "runtime_s": 0.14378929499980586,
+      "max_cell_width": 1.4369991402985444e-23
+    },
+    {
+      "scale": 0.0,
+      "interval": [
+        -8.586351647939578e-09,
+        -8.5863509715188e-09
+      ],
+      "prior_interval": [
+        -8.586436233291477e-09,
+        -8.586301627569354e-09
+      ],
+      "cells": [
+        12,
+        26,
+        2,
+        20
+      ],
+      "runtime_s": 0.24375776899978518,
+      "max_cell_width": 3.8561160982135153e-16
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "scope": "rigorous conservative envelope for true gate derivative line estimator, no population integration or statistical result",
+  "rows": [
+    {
+      "p": 2,
+      "physical_line_Lp_upper": 1.2008673963216332,
+      "weighted_mathematical_outer_Lp_upper": 1.9981240391614017,
+      "a0": 2.214437039829999,
+      "a1": 0.6076405408125387,
+      "a2": 0.01908347654860615,
+      "budgets": [
+        {
+          "ideal_nodes": 65536,
+          "tail_abs_bound_if_zero_exceedance": 0.020514028340872188
+        },
+        {
+          "ideal_nodes": 262144,
+          "tail_abs_bound_if_zero_exceedance": 0.010257014170436094
+        },
+        {
+          "ideal_nodes": 1048576,
+          "tail_abs_bound_if_zero_exceedance": 0.005128507085218047
+        },
+        {
+          "ideal_nodes": 4194304,
+          "tail_abs_bound_if_zero_exceedance": 0.0025642535426090235
+        }
+      ]
+    },
+    {
+      "p": 4,
+      "physical_line_Lp_upper": 8.925991284675135,
+      "weighted_mathematical_outer_Lp_upper": 19.15788424525984,
+      "a0": 19.58916032979729,
+      "a1": 2.190003171306651,
+      "a2": 0.04181579742215921,
+      "budgets": [
+        {
+          "ideal_nodes": 65536,
+          "tail_abs_bound_if_zero_exceedance": 0.019929220140561844
+        },
+        {
+          "ideal_nodes": 262144,
+          "tail_abs_bound_if_zero_exceedance": 0.0070460433525754
+        },
+        {
+          "ideal_nodes": 1048576,
+          "tail_abs_bound_if_zero_exceedance": 0.0024911525175702305
+        },
+        {
+          "ideal_nodes": 4194304,
+          "tail_abs_bound_if_zero_exceedance": 0.000880755419071925
+        }
+      ]
+    },
+    {
+      "p": 8,
+      "physical_line_Lp_upper": 96.72491660654809,
+      "weighted_mathematical_outer_Lp_upper": 235.78235335058665,
+      "a0": 230.98839038541752,
+      "a1": 9.18954550845437,
+      "a2": 0.10343332193311619,
+      "budgets": [
+        {
+          "ideal_nodes": 65536,
+          "tail_abs_bound_if_zero_exceedance": 0.07807485463178143
+        },
+        {
+          "ideal_nodes": 262144,
+          "tail_abs_bound_if_zero_exceedance": 0.02321179315772941
+        },
+        {
+          "ideal_nodes": 1048576,
+          "tail_abs_bound_if_zero_exceedance": 0.006900907393785823
+        },
+        {
+          "ideal_nodes": 4194304,
+          "tail_abs_bound_if_zero_exceedance": 0.0020516520431662463
+        }
+      ]
+    },
+    {
+      "p": 12,
+      "physical_line_Lp_upper": 446.0628912904427,
+      "weighted_mathematical_outer_Lp_upper": 1134.478609676582,
+      "a0": 1089.941592780952,
+      "a1": 22.764639491209547,
+      "a2": 0.18155139492616337,
+      "budgets": [
+        {
+          "ideal_nodes": 65536,
+          "tail_abs_bound_if_zero_exceedance": 0.2564967737337478
+        },
+        {
+          "ideal_nodes": 262144,
+          "tail_abs_bound_if_zero_exceedance": 0.07197697350748208
+        },
+        {
+          "ideal_nodes": 1048576,
+          "tail_abs_bound_if_zero_exceedance": 0.020197855278579452
+        },
+        {
+          "ideal_nodes": 4194304,
+          "tail_abs_bound_if_zero_exceedance": 0.005667831501862643
+        }
+      ]
+    }
+  ]
+}
