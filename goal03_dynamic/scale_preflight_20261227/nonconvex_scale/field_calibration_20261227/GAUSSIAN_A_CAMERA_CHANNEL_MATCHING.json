@@ -1,0 +1,99 @@
+{
+  "scope": "exact physical Gaussian static A closure channel resolution, not full movie or actual interacting matching",
+  "total": "1296*g**2*(m**4 + 150*m**3 + 7632*m**2 + 167400*m + 1329696)/((m + 9)*(m + 12)*(m + 18)*(m + 24)*(m + 36)*(m + 42)*(m + 45)*(2*m + 45))",
+  "rows": [
+    {
+      "triad": [
+        [
+          -2,
+          -2,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "visible_legs": 2,
+      "symbolic": "432*g**2*(m + 27)*(7*m + 72)/((m + 9)*(m + 18)*(m + 36)*(m + 42)*(m + 45)*(2*m + 45))",
+      "sign_all_m_positive": 1,
+      "numeric": 2.704179715081156e-07
+    },
+    {
+      "triad": [
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "visible_legs": 2,
+      "symbolic": "1296*g**2*(m**2 + 65*m + 828)/((m + 9)*(m + 12)*(m + 18)*(m + 24)*(m + 45)*(2*m + 45))",
+      "sign_all_m_positive": 1,
+      "numeric": 1.3118965805505547e-06
+    },
+    {
+      "triad": [
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "visible_legs": 2,
+      "symbolic": "-432*g**2*(2*m + 9)/((m + 9)*(m + 12)*(m + 18)*(m + 45)*(2*m + 45))",
+      "sign_all_m_positive": -1,
+      "numeric": -1.7000305836674204e-07
+    },
+    {
+      "triad": [
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "visible_legs": 2,
+      "symbolic": "-432*g**2*m*(5*m + 99)/((m + 9)*(m + 18)*(m + 36)*(m + 42)*(m + 45)*(2*m + 45))",
+      "sign_all_m_positive": -1,
+      "numeric": -3.2322423279466446e-08
+    }
+  ],
+  "total_numeric": 1.3799890704124617e-06
+}
