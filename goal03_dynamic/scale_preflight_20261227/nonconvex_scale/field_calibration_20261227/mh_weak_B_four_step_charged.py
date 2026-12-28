@@ -150,7 +150,7 @@ def run(root,lg):
    ee=np.eye(len(S['em']))[S['ia']];oo=np.eye(len(S['om']))[0]
    Pe,s1=invpow(vs[0],vs[1],ee);Po,s2=invpow(vs[2],vs[3],oo)
    pp=sum(Pe[j]@vs[4]@Po[3-j] for j in range(4));q=cp_exact(S,Pe[4],Po[4])
-   modes.append(dict(A=Pe[4],O=Po[4],P=pp,Cg=q,sp=(s1,s2),AA=np.array(Pe),OO=np.array(Po)))
+   modes.append(dict(A=Pe[4],O=Po[4],P=pp,Cg=q,sp=(s1,s2),AA=np.array(Pe),OO=np.array(Po),M1=vs[0],D1=vs[1],M2=vs[2],D2=vs[3],J=vs[4]))
   states.append(modes)
  # prep expectation C_h using independent fixed mathematical source panel (zero additional physical draws).
  # no pair kernel evaluations needed; compute actual Gibbs x, covariance with fixed S_l.
@@ -162,7 +162,7 @@ def run(root,lg):
    for j in range(2):
     md=states[l][j];p=cp_arr(x,S,md['A'],md['O']);est[l,j]+=f.T@(w*p);estg[l,j]+=f.T@p
   sw2+=sum(w)
- np.savez_compressed(HERE/f'MH_WEAK_B_CHARGED_TRIAL_{root}_{lg}.npz', **{f'{l}_{j}_{k}':states[l][j][k] for l in range(3)for j in range(3)for k in ('AA','OO')},hraw=hb[0],hcontrolled=hb[1])
+ np.savez_compressed(HERE/f'MH_WEAK_B_CHARGED_TRIAL_{root}_{lg}.npz', **{f'{l}_{j}_{k}':states[l][j][k] for l in range(3)for j in range(3)for k in ('AA','OO','M1','D1','M2','D2','J')},hraw=hb[0],hcontrolled=hb[1],hraw_all=np.array([prepare(*hr,n) for n in (48,52,56,60)]),hcontrolled_all=np.array([prepare(*hc,n) for n in (48,52,56,60)]),h_M=hc[0],h_D=hc[1],h_b=hc[2])
  rows=[]
  for j in range(3):
   pr=[];prop=[]
