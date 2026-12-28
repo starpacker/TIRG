@@ -1,0 +1,15 @@
+{
+  "scope": "independent full-state and observation enumeration toy; no physical acquisition",
+  "state_paths": 259,
+  "camera_movies": 99,
+  "state_path_conditional_error": 2.498001805406602e-16,
+  "camera_conditional_error": 2.4679227213193693e-16,
+  "weak_A_fourth_order_coefficient": 0.004065698394353036,
+  "hold_scores": [
+    0.0,
+    -0.19,
+    0.0,
+    0.19,
+    0.0
+  ]
+}
