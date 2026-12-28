@@ -1,0 +1,22 @@
+{
+  "mean_original_X0": {
+    "lo": "0.632579631967",
+    "hi": "1.033299189776",
+    "exact_lo": "11758073909201597502453048160677281/18587500000000000000000000000000000",
+    "exact_hi": "19206448689960902497546951839322719/18587500000000000000000000000000000",
+    "g4_center": "0.832939410872"
+  },
+  "centered_cubic_gradient_coefficient": {
+    "lo": "-0.516649594888",
+    "hi": "-0.316289815983"
+  },
+  "centered_mass": {
+    "lo": "1.20007849539",
+    "hi": "1.533853607796"
+  },
+  "centered_field": {
+    "lo": "-1.217176023241",
+    "hi": "-0.67476815896"
+  },
+  "scope": "Original true stationary continuous R3 H0 r=u=1 g=.02 density-ball only; algebraic reparam of same distribution, no physical new field"
+}
