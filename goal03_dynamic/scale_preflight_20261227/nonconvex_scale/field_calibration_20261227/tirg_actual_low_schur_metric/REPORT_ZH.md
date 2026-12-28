@@ -34,7 +34,7 @@ Therefore **||∇_H w_e||≤(R√c)⁻¹||QF||+||W_{∇q}||**; retains sign if u
 
 Using earlier actual slope identity, residual is
  Δ a₁=〈b, W_L^s〉−E W_{W_L^s}·∇_H w_e.
-Thus new bounds price high conditional-centered production and low flux separately; ∥W_{W_L^s}∥=O(1) for bounded fixed-camera test. Need actual signed b and high QF relative to calibrated Jp. Physical parity makes b an odd-sector quantity, not zero by low projection: unseen low modes can carry the compensating odd charge. Weak instantaneous slope differs from fixed h=.004 signed propagation; Gate D and theta>0 remain unproved. No new integration.
+Thus new bounds price high conditional-centered production and low flux separately; ∥W_{W_L^s}∥=O(1) for bounded fixed-camera test. Need actual signed b and high QF relative to calibrated Jp. Physical parity does not force b to vanish: for an odd physical score direction s_p, e is odd under the parity involution ℛ and j(ℛX)=−ℛj(X), so b(ℛx)=ℛ b(x) is vector ℛ-even, and F=j·∇e is scalar ℛ-even. In the transferred test F_test=j·∇η with η ℛ-even, F_test is scalar ℛ-odd; its projection onto the camera is zero, but unseen low odd coordinates remain. Weak instantaneous slope differs from fixed h=.004 signed propagation; Gate D and theta>0 remain unproved. No new integration.
 
 ## 3. Weighted conditional covariance gains a genuine high gap, mean remains
 
