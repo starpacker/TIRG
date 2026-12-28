@@ -1,0 +1,115 @@
+{
+  "scope": "actual stationary broad physical parameter package, entire latent path radial exceedance; exact rational bounds; no camera critical typicality or finite-gap contrast",
+  "theta": "4757/800000",
+  "exp_taylor_terms": 513,
+  "rows": [
+    {
+      "R": 3,
+      "threshold": 22,
+      "T": "2/125",
+      "M_R_upper": "3.70145954460449939",
+      "EV_upper": "2.40144348679139514",
+      "path_probability_upper": "0.00000342070935785457649",
+      "signed_leak_upper": "0.00000684141871570915298"
+    },
+    {
+      "R": 3,
+      "threshold": 23,
+      "T": "2/125",
+      "M_R_upper": "3.70145954460449939",
+      "EV_upper": "2.40144348679139514",
+      "path_probability_upper": "2.49156112817572801E-9",
+      "signed_leak_upper": "4.98312225635145601E-9"
+    },
+    {
+      "R": 3,
+      "threshold": 24,
+      "T": "2/125",
+      "M_R_upper": "3.70145954460449939",
+      "EV_upper": "2.40144348679139514",
+      "path_probability_upper": "1.31636414704637648E-12",
+      "signed_leak_upper": "2.63272829409275296E-12"
+    },
+    {
+      "R": 4,
+      "threshold": 22,
+      "T": "2/125",
+      "M_R_upper": "0.00292129293335457853",
+      "EV_upper": "1.59123397099011983",
+      "path_probability_upper": "2.08275278483422085E-14",
+      "signed_leak_upper": "4.16550556966844170E-14"
+    },
+    {
+      "R": 4,
+      "threshold": 23,
+      "T": "2/125",
+      "M_R_upper": "0.00292129293335457853",
+      "EV_upper": "1.59123397099011983",
+      "path_probability_upper": "7.60777854709466713E-22",
+      "signed_leak_upper": "1.52155570941893343E-21"
+    },
+    {
+      "R": 4,
+      "threshold": 24,
+      "T": "2/125",
+      "M_R_upper": "0.00292129293335457853",
+      "EV_upper": "1.59123397099011983",
+      "path_probability_upper": "1.29815868967474886E-29",
+      "signed_leak_upper": "2.59631737934949772E-29"
+    },
+    {
+      "R": 5,
+      "threshold": 22,
+      "T": "2/125",
+      "M_R_upper": "6.39975612014593798E-9",
+      "EV_upper": "1.30271179314694135",
+      "path_probability_upper": "9.98621548386069890E-28",
+      "signed_leak_upper": "1.99724309677213978E-27"
+    },
+    {
+      "R": 5,
+      "threshold": 23,
+      "T": "2/125",
+      "M_R_upper": "6.39975612014593798E-9",
+      "EV_upper": "1.30271179314694135",
+      "path_probability_upper": "2.97350306922995442E-42",
+      "signed_leak_upper": "5.94700613845990884E-42"
+    },
+    {
+      "R": 5,
+      "threshold": 24,
+      "T": "2/125",
+      "M_R_upper": "6.39975612014593798E-9",
+      "EV_upper": "1.30271179314694135",
+      "path_probability_upper": "2.00230373920376323E-57",
+      "signed_leak_upper": "4.00460747840752645E-57"
+    },
+    {
+      "R": 6,
+      "threshold": 22,
+      "T": "2/125",
+      "M_R_upper": "1.08863448329540545E-17",
+      "EV_upper": "1.17518043584892440",
+      "path_probability_upper": "1.63912255128337672E-47",
+      "signed_leak_upper": "3.27824510256675344E-47"
+    },
+    {
+      "R": 6,
+      "threshold": 23,
+      "T": "2/125",
+      "M_R_upper": "1.08863448329540545E-17",
+      "EV_upper": "1.17518043584892440",
+      "path_probability_upper": "1.29853719175650959E-72",
+      "signed_leak_upper": "2.59707438351301918E-72"
+    },
+    {
+      "R": 6,
+      "threshold": 24,
+      "T": "2/125",
+      "M_R_upper": "1.08863448329540545E-17",
+      "EV_upper": "1.17518043584892440",
+      "path_probability_upper": "7.88297920911933576E-99",
+      "signed_leak_upper": "1.57659584182386716E-98"
+    }
+  ]
+}

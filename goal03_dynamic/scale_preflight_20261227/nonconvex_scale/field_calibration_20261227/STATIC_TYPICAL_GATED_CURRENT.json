@@ -1,0 +1,365 @@
+{
+  "scope": "old unordered actual finite-step fields; source frozen weights, cross-root variance controls; original five-frame mean noise, observed |mean|\u22643; exact population localized short-gap lower identity, nominal estimate only; not original .004",
+  "rows": [
+    {
+      "R": 3,
+      "seed": 202612271131,
+      "camera": "A",
+      "level": "coarse",
+      "sha256": "a4e2b7d086bbd4aed8ac493e49009e73f7b3defc57c7a83c294b3176b8782bea",
+      "gate_mass": 0.9999950844618566,
+      "coeff_20_nominal": [
+        0.04658479897064388
+      ],
+      "chain_SE": [
+        0.11964346647822197
+      ]
+    },
+    {
+      "R": 3,
+      "seed": 202612271131,
+      "camera": "A",
+      "level": "fine",
+      "sha256": "a4e2b7d086bbd4aed8ac493e49009e73f7b3defc57c7a83c294b3176b8782bea",
+      "gate_mass": 0.9999946505018616,
+      "coeff_20_nominal": [
+        0.04552924193842697
+      ],
+      "chain_SE": [
+        0.11986985862502492
+      ]
+    },
+    {
+      "R": 3,
+      "seed": 202612271131,
+      "camera": "B",
+      "level": "coarse",
+      "sha256": "a4e2b7d086bbd4aed8ac493e49009e73f7b3defc57c7a83c294b3176b8782bea",
+      "gate_mass": 0.9999950844618566,
+      "coeff_20_nominal": [
+        244.9990622890947,
+        0.017974513016927374
+      ],
+      "chain_SE": [
+        11.380854330990786,
+        0.016800652477769802
+      ]
+    },
+    {
+      "R": 3,
+      "seed": 202612271131,
+      "camera": "B",
+      "level": "fine",
+      "sha256": "a4e2b7d086bbd4aed8ac493e49009e73f7b3defc57c7a83c294b3176b8782bea",
+      "gate_mass": 0.9999946505018616,
+      "coeff_20_nominal": [
+        245.0560424246963,
+        0.017666095775995004
+      ],
+      "chain_SE": [
+        11.414468922919248,
+        0.016951516400825394
+      ]
+    },
+    {
+      "R": 3,
+      "seed": 202612271132,
+      "camera": "A",
+      "level": "coarse",
+      "sha256": "a8fe051b44a4b8766bc6dd4acaa65a8cc78b9275d6064ea99b01076e6da0d617",
+      "gate_mass": 0.9997222221688598,
+      "coeff_20_nominal": [
+        -0.02681582512346762
+      ],
+      "chain_SE": [
+        0.10437085560585194
+      ]
+    },
+    {
+      "R": 3,
+      "seed": 202612271132,
+      "camera": "A",
+      "level": "fine",
+      "sha256": "a8fe051b44a4b8766bc6dd4acaa65a8cc78b9275d6064ea99b01076e6da0d617",
+      "gate_mass": 0.9997222221793381,
+      "coeff_20_nominal": [
+        -0.027905263488622975
+      ],
+      "chain_SE": [
+        0.10282639323428416
+      ]
+    },
+    {
+      "R": 3,
+      "seed": 202612271132,
+      "camera": "B",
+      "level": "coarse",
+      "sha256": "a8fe051b44a4b8766bc6dd4acaa65a8cc78b9275d6064ea99b01076e6da0d617",
+      "gate_mass": 0.9997222221688598,
+      "coeff_20_nominal": [
+        194.34234360984334,
+        0.02522963893050368
+      ],
+      "chain_SE": [
+        23.48566608430799,
+        0.03814634680399527
+      ]
+    },
+    {
+      "R": 3,
+      "seed": 202612271132,
+      "camera": "B",
+      "level": "fine",
+      "sha256": "a8fe051b44a4b8766bc6dd4acaa65a8cc78b9275d6064ea99b01076e6da0d617",
+      "gate_mass": 0.9997222221793381,
+      "coeff_20_nominal": [
+        194.32816156295203,
+        0.0253056119589117
+      ],
+      "chain_SE": [
+        23.4781094008973,
+        0.03815450221679498
+      ]
+    },
+    {
+      "R": 4,
+      "seed": 202612271141,
+      "camera": "A",
+      "level": "coarse",
+      "sha256": "57e03820aa18f73e1d827ceda632a1fa8168676b6c362bb2c3270b9bc7eec731",
+      "gate_mass": 0.9998718661601674,
+      "coeff_20_nominal": [
+        -0.14734221967264774
+      ],
+      "chain_SE": [
+        0.24373843308323562
+      ]
+    },
+    {
+      "R": 4,
+      "seed": 202612271141,
+      "camera": "A",
+      "level": "fine",
+      "sha256": "57e03820aa18f73e1d827ceda632a1fa8168676b6c362bb2c3270b9bc7eec731",
+      "gate_mass": 0.999870509662563,
+      "coeff_20_nominal": [
+        -0.15321127563251974
+      ],
+      "chain_SE": [
+        0.24716995056004099
+      ]
+    },
+    {
+      "R": 4,
+      "seed": 202612271141,
+      "camera": "B",
+      "level": "coarse",
+      "sha256": "57e03820aa18f73e1d827ceda632a1fa8168676b6c362bb2c3270b9bc7eec731",
+      "gate_mass": 0.9998718661601674,
+      "coeff_20_nominal": [
+        217.36202865319325,
+        -0.03322972279208521
+      ],
+      "chain_SE": [
+        61.00343327789314,
+        0.03194145259197064
+      ]
+    },
+    {
+      "R": 4,
+      "seed": 202612271141,
+      "camera": "B",
+      "level": "fine",
+      "sha256": "57e03820aa18f73e1d827ceda632a1fa8168676b6c362bb2c3270b9bc7eec731",
+      "gate_mass": 0.999870509662563,
+      "coeff_20_nominal": [
+        217.8724005187613,
+        -0.035192286671047034
+      ],
+      "chain_SE": [
+        60.810206641409096,
+        0.03270451023184336
+      ]
+    },
+    {
+      "R": 4,
+      "seed": 202612271142,
+      "camera": "A",
+      "level": "coarse",
+      "sha256": "d1fc5a0aa3b307fc276700dd868aca30d76040d4df2e2fbcdd6284e067b6c38f",
+      "gate_mass": 0.9998504882132803,
+      "coeff_20_nominal": [
+        -0.3210317774502478
+      ],
+      "chain_SE": [
+        0.13586722652741387
+      ]
+    },
+    {
+      "R": 4,
+      "seed": 202612271142,
+      "camera": "A",
+      "level": "fine",
+      "sha256": "d1fc5a0aa3b307fc276700dd868aca30d76040d4df2e2fbcdd6284e067b6c38f",
+      "gate_mass": 0.9998499613242533,
+      "coeff_20_nominal": [
+        -0.3189446262953657
+      ],
+      "chain_SE": [
+        0.136425444747938
+      ]
+    },
+    {
+      "R": 4,
+      "seed": 202612271142,
+      "camera": "B",
+      "level": "coarse",
+      "sha256": "d1fc5a0aa3b307fc276700dd868aca30d76040d4df2e2fbcdd6284e067b6c38f",
+      "gate_mass": 0.9998504882132803,
+      "coeff_20_nominal": [
+        249.25031971477955,
+        -0.05349522713061858
+      ],
+      "chain_SE": [
+        63.23090952468885,
+        0.04241056269291763
+      ]
+    },
+    {
+      "R": 4,
+      "seed": 202612271142,
+      "camera": "B",
+      "level": "fine",
+      "sha256": "d1fc5a0aa3b307fc276700dd868aca30d76040d4df2e2fbcdd6284e067b6c38f",
+      "gate_mass": 0.9998499613242533,
+      "coeff_20_nominal": [
+        251.81240779178103,
+        -0.0495246592017303
+      ],
+      "chain_SE": [
+        64.6753943190759,
+        0.03959282596688817
+      ]
+    },
+    {
+      "R": 5,
+      "seed": 202612271151,
+      "camera": "A",
+      "level": "coarse",
+      "sha256": "a32bd0fbc72c65573442618740c7a672156bab8da9a5396942156d05c3a5699c",
+      "gate_mass": 0.9998609841568508,
+      "coeff_20_nominal": [
+        -0.006855353521339771
+      ],
+      "chain_SE": [
+        0.1242635689844155
+      ]
+    },
+    {
+      "R": 5,
+      "seed": 202612271151,
+      "camera": "A",
+      "level": "fine",
+      "sha256": "a32bd0fbc72c65573442618740c7a672156bab8da9a5396942156d05c3a5699c",
+      "gate_mass": 0.9998611051470286,
+      "coeff_20_nominal": [
+        -0.003195605087509124
+      ],
+      "chain_SE": [
+        0.1271275337691469
+      ]
+    },
+    {
+      "R": 5,
+      "seed": 202612271151,
+      "camera": "B",
+      "level": "coarse",
+      "sha256": "a32bd0fbc72c65573442618740c7a672156bab8da9a5396942156d05c3a5699c",
+      "gate_mass": 0.9998609841568508,
+      "coeff_20_nominal": [
+        164.73120410081816,
+        0.030737132128520823
+      ],
+      "chain_SE": [
+        40.61068460255859,
+        0.056935082507602416
+      ]
+    },
+    {
+      "R": 5,
+      "seed": 202612271151,
+      "camera": "B",
+      "level": "fine",
+      "sha256": "a32bd0fbc72c65573442618740c7a672156bab8da9a5396942156d05c3a5699c",
+      "gate_mass": 0.9998611051470286,
+      "coeff_20_nominal": [
+        165.5957860096659,
+        0.029960712166181395
+      ],
+      "chain_SE": [
+        40.561852603135726,
+        0.05760719579711498
+      ]
+    },
+    {
+      "R": 5,
+      "seed": 202612271152,
+      "camera": "A",
+      "level": "coarse",
+      "sha256": "4137b83b7345a2ccd86f2ffe90710a469b899dad9ad7e8e46dd782244e2f11d5",
+      "gate_mass": 0.9993576154768656,
+      "coeff_20_nominal": [
+        -0.5132246326351322
+      ],
+      "chain_SE": [
+        0.2135357490563241
+      ]
+    },
+    {
+      "R": 5,
+      "seed": 202612271152,
+      "camera": "A",
+      "level": "fine",
+      "sha256": "4137b83b7345a2ccd86f2ffe90710a469b899dad9ad7e8e46dd782244e2f11d5",
+      "gate_mass": 0.9993792207975066,
+      "coeff_20_nominal": [
+        -0.5095586215824179
+      ],
+      "chain_SE": [
+        0.2127077386231635
+      ]
+    },
+    {
+      "R": 5,
+      "seed": 202612271152,
+      "camera": "B",
+      "level": "coarse",
+      "sha256": "4137b83b7345a2ccd86f2ffe90710a469b899dad9ad7e8e46dd782244e2f11d5",
+      "gate_mass": 0.9993576154768656,
+      "coeff_20_nominal": [
+        153.53638691592008,
+        -0.0810821876013455
+      ],
+      "chain_SE": [
+        32.7527865432083,
+        0.06284122140812588
+      ]
+    },
+    {
+      "R": 5,
+      "seed": 202612271152,
+      "camera": "B",
+      "level": "fine",
+      "sha256": "4137b83b7345a2ccd86f2ffe90710a469b899dad9ad7e8e46dd782244e2f11d5",
+      "gate_mass": 0.9993792207975066,
+      "coeff_20_nominal": [
+        153.05397311581984,
+        -0.08457497385727578
+      ],
+      "chain_SE": [
+        32.43080558393095,
+        0.06045667485881263
+      ]
+    }
+  ]
+}
