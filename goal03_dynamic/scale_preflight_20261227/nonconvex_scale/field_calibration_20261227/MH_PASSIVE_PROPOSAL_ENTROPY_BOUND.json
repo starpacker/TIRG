@@ -1,0 +1,16 @@
+{
+  "scope": "rigorous bound on true passive proposal forward/reverse KL and actual passive MH rejection probability; not camera arrow",
+  "density_cap": 2.7685653671346673,
+  "leading_coefficient_upper": 8824327.206324624,
+  "C5_upper": 7528530508.039514,
+  "C6_upper": 55069112156.20922,
+  "C7_upper": 349544735307.44196,
+  "h0001_terms": [
+    0.008824327206324622,
+    7.528530508039513e-06,
+    5.506911215620922e-08,
+    3.4954473530744196e-10
+  ],
+  "KL_upper": 0.008831911155489553,
+  "mean_reject_upper": 0.06645265666431086
+}

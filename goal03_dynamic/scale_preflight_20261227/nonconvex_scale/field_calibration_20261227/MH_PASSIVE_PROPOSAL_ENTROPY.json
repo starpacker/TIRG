@@ -1,0 +1,45 @@
+{
+  "scope": "actual original passive proposal entropy analytic coefficient formula, static mathematical cubature only; no rigorous population finite-h rejection endpoint",
+  "conditional_polynomial_error": 9.094947017729282e-13,
+  "triples": 599011,
+  "rows": [
+    {
+      "root": 9431,
+      "coeff_expect_display": [
+        7572231.749742097,
+        -6317023.301285596,
+        746939067.4924978,
+        -76517026.98455177,
+        23031526600.309975
+      ],
+      "coeff_SD_display": [
+        1403980.1093150072,
+        9911936.82091578,
+        240682386.67109442,
+        600794579.0893478,
+        11409163118.266693
+      ],
+      "KL_display": 0.007566661612022804,
+      "Pinsker_rejection_bound_display": 0.06150878641309225
+    },
+    {
+      "root": 9432,
+      "coeff_expect_display": [
+        7571428.473469371,
+        -6305132.887940674,
+        746568387.4862534,
+        -70780599.66929375,
+        22982321368.826843
+      ],
+      "coeff_SD_display": [
+        1398832.000980042,
+        9908038.92309674,
+        240133367.58528647,
+        593022519.7146417,
+        11329643424.374489
+      ],
+      "KL_display": 0.007565869861170639,
+      "Pinsker_rejection_bound_display": 0.06150556828926402
+    }
+  ]
+}
