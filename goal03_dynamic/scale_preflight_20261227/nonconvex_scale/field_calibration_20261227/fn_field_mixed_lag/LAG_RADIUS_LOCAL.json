@@ -1,0 +1,15 @@
+{
+  "scope": "certified lag radius from local Fourier charge bound, actual passive dynamics not OU replacement; .004 unproven",
+  "ell_upper": 0.0017600499617088162,
+  "Gaussian_F2_L2": 0.2519353975029656,
+  "Gaussian_F3_L2": 1.0509787373019126,
+  "Gaussian_R2_L2": 4.244537811251864,
+  "Gaussian_R3_L2": 54.75256249142759,
+  "grad2_L4": 13.12386728438275,
+  "grad3_L4": 126.71650393544958,
+  "gradL2_L4": 7098.824239677001,
+  "gradL3_L4": 117076.61923482055,
+  "C": 1175064.2812712681,
+  "lag_radius_half_margin_lower": 3.462843555111978e-11,
+  "fee_at004_upper": 4738.009992205826
+}

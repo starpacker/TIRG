@@ -1,0 +1,7 @@
+{
+  "scope": "absolute gradient Duhamel upper for actual-minus-OU half mixed integral at fixed h=.004, not sharp enough to prove sign",
+  "J2_grad_RQ_L4_upper": 1116.760416392471,
+  "J3_grad_RQ_L4_upper": 30513.58271448162,
+  "integrated_error_upper": 4.569920370202056,
+  "required_upper": 5.328817239686962e-07
+}
