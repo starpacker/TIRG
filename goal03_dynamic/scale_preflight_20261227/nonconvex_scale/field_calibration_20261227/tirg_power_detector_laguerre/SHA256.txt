@@ -1,0 +1,1 @@
+5c50d9ed8806c61337936c0a7b7cd70700f1e93193ac67bf793611f389daf048  tirg_power_detector_laguerre/REPORT_ZH.md
