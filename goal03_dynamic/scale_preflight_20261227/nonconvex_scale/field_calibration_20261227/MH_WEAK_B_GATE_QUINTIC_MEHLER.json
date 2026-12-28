@@ -1,0 +1,15 @@
+{
+  "scope": "positive Mehler plus Nelson 2-to-4 vector hypercontractivity; mathematical QMC diagnostic of exact polynomial majorant, not certified expectation",
+  "rows": [
+    {
+      "root": 62112,
+      "full_quintic_polynomial_L2": 2.4965587083127835e-05,
+      "bilocalonly_L2": 3.5171043326624333e-06
+    },
+    {
+      "root": 62113,
+      "full_quintic_polynomial_L2": 3.148300203807533e-05,
+      "bilocalonly_L2": 3.7720319848959555e-06
+    }
+  ]
+}

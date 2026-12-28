@@ -1,0 +1,28 @@
+{
+  "scope": "linearized proposal harmonic plus local residual lower chaos, cross pairings exact; guarded coefficient arithmetic with independent long-double audit",
+  "cross_terms": 1622472,
+  "chaoses": {
+    "0": {
+      "coefficients": 1,
+      "variance": 9.312498661010863e-21,
+      "upper": 9.319758231677678e-21
+    },
+    "2": {
+      "coefficients": 147,
+      "variance": 3.859955510139838e-13,
+      "upper": 3.859972729009419e-13
+    },
+    "4": {
+      "coefficients": 44028,
+      "variance": 2.4064040943087955e-09,
+      "upper": 2.406420807780491e-09
+    },
+    "6": {
+      "coefficients": 1576092,
+      "variance": 3.731527058602325e-08,
+      "upper": 3.731539013001491e-08
+    }
+  },
+  "variance_upper": 3.972219693507762e-08,
+  "L2_upper": 0.00019930428227982866
+}

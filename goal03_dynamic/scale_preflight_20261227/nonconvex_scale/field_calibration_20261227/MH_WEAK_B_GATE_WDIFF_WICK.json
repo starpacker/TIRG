@@ -1,0 +1,6 @@
+{"scope":"linear mean correction to W, degree5 only; exact Wick combinatorics, guarded diagnostic","raw_calls":2137680,"raw_distinct":196284,"rows":[
+{"source":1,"noise":0,"count":1,"variance":4.45365308500555806e-16,"guarded_display":4.45368147880746887e-16},
+{"source":2,"noise":1,"count":1482,"variance":1.05917368455449196e-12,"guarded_display":1.05917371757338258e-12},
+{"source":3,"noise":0,"count":941,"variance":1.66734740648907918e-11,"guarded_display":1.66734754680745527e-11},
+{"source":4,"noise":1,"count":134064,"variance":2.42288746796521698e-13,"guarded_display":2.42288754160555313e-13},
+{"source":5,"noise":0,"count":62220,"variance":9.52112616081974096e-12,"guarded_display":9.52112657152767177e-12}]}

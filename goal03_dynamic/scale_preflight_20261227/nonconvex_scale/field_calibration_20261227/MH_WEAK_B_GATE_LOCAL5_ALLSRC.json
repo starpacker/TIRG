@@ -1,0 +1,13 @@
+{
+"raw_calls":42049424,"raw_distinct":9763372,"nonzero":9763372,"degree3":9384,"degree1":2,"rows":[
+{"common":0,"other":1,"count":1,"variance":3.11049335671639284e-05,"guarded_display":3.11049375163252524e-05},
+{"common":0,"other":3,"count":1178,"variance":4.38778074934711233e-05,"guarded_display":4.38778092485834549e-05},
+{"common":1,"other":0,"count":1,"variance":0.00265067966382525689,"guarded_display":0.00265067996659936866},
+{"common":1,"other":2,"count":3514,"variance":0.000754138260056901912,"guarded_display":0.0007541382902224329},
+{"common":2,"other":1,"count":3514,"variance":0.00123840479149816781,"guarded_display":0.00123840484812436135},
+{"common":2,"other":3,"count":2635016,"variance":1.17624499937415746e-05,"guarded_display":1.17624504642395845e-05},
+{"common":3,"other":0,"count":1178,"variance":0.00392328138675405134,"guarded_display":0.00392328159396264798},
+{"common":3,"other":2,"count":4359084,"variance":0.000162581090008142128,"guarded_display":0.000162581096511385954},
+{"common":4,"other":1,"count":2301392,"variance":0.000270062424548890405,"guarded_display":0.000270062435351387648},
+{"common":5,"other":0,"count":467880,"variance":0.000740428339003001675,"guarded_display":0.000740428368620135832}
+]}

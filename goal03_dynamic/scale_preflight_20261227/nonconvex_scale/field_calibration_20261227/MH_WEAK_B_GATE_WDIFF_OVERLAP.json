@@ -1,0 +1,14 @@
+{
+  "scope": "source overlap Gaussian chaos product bound for first-order Wdiff and linear reference P; not actual full remainder",
+  "Wnorm": 5.243711460357449e-06,
+  "Pnorm": 0.31158227287216805,
+  "L2_upper_display": 3.7334374795154756e-05,
+  "by_degree": {
+    "4": 2.3022609143816718e-05,
+    "2": 9.268820736668486e-06,
+    "0": 1.2690775630720845e-06,
+    "6": 2.529941263118394e-05,
+    "8": 1.1576483925999342e-05,
+    "10": 1.4893469289302495e-06
+  }
+}

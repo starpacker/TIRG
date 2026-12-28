@@ -1,0 +1,21 @@
+{
+  "scope": "numerical source moment upper-envelope feasibility, no certificate",
+  "rows": [
+    {
+      "root": 62101,
+      "n": 512,
+      "L2": [
+        4.425563073625506e-05,
+        8.01097625914482e-05
+      ]
+    },
+    {
+      "root": 62102,
+      "n": 512,
+      "L2": [
+        4.6113250380383924e-05,
+        8.311109004604328e-05
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "reference local5 only, IEEE long double 64-significand round-nearest arithmetic, exact integer coefficient and norm guard audit",
+  "W_rows": 168,
+  "max_decimal_relative": 1.412926664619084e-40,
+  "max_parsed_relative": 4.334379654320833e-20,
+  "gamma_1e9": 5.4210108627213955e-11,
+  "coefficient_abs_mass_guard": 1e-08,
+  "final_combination_extra_inflation": 1e-06
+}
