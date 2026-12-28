@@ -1,0 +1,19 @@
+{
+  "scope": "pointwise directed upper only; not a population integral",
+  "rows": [
+    {
+      "scale": 1.0,
+      "basic_upper": 2.426002690371517e-07,
+      "parity_upper": 2.426002690371517e-07,
+      "derivative_upper": 2.3516504235021445e-07,
+      "ell_std_upper": 0.0008016567019354449
+    },
+    {
+      "scale": 0.0,
+      "basic_upper": 7.523316193773289e-08,
+      "parity_upper": 7.523316193773289e-08,
+      "derivative_upper": 6.468991448974054e-08,
+      "ell_std_upper": 0.0004545958844320798
+    }
+  ]
+}
