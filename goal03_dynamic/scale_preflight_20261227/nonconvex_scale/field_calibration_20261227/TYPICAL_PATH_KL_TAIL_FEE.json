@@ -1,0 +1,135 @@
+{
+  "scope": "actual stationary broad physical parameter package; convex split by reversal-invariant global path radial gate; rare-component observed KL contribution via actual reversed latent path paired Gaussian, no typical-component bound",
+  "n_min_lower": "223/1000000",
+  "terms": 769,
+  "rows": [
+    {
+      "R": 3,
+      "a": 23,
+      "path_prob_upper": "2.49156112817572801E-9",
+      "expected_radial_excess_upper": "1.50583126318356949E-12",
+      "rare_KL_upper_nat": "0.00770951727972712031",
+      "rare_KL_upper_micro_nat": "7709.51727972712031"
+    },
+    {
+      "R": 3,
+      "a": 24,
+      "path_prob_upper": "1.31636414704637648E-12",
+      "expected_radial_excess_upper": "3.15931023339265285E-16",
+      "rare_KL_upper_nat": "0.00000425018683320220288",
+      "rare_KL_upper_micro_nat": "4.25018683320220288"
+    },
+    {
+      "R": 3,
+      "a": 25,
+      "path_prob_upper": "5.04463410082866441E-16",
+      "expected_radial_excess_upper": "4.65556187102581280E-20",
+      "rare_KL_upper_nat": "1.69663208175206789E-9",
+      "rare_KL_upper_micro_nat": "0.00169663208175206789"
+    },
+    {
+      "R": 3,
+      "a": 26,
+      "path_prob_upper": "1.40227252544917937E-19",
+      "expected_radial_excess_upper": "4.81722989275193350E-24",
+      "rare_KL_upper_nat": "4.90481621084900329E-13",
+      "rare_KL_upper_micro_nat": "4.90481621084900329E-7"
+    },
+    {
+      "R": 4,
+      "a": 23,
+      "path_prob_upper": "7.60777854709466713E-22",
+      "expected_radial_excess_upper": "5.40369623256903288E-27",
+      "rare_KL_upper_nat": "3.13863606493524071E-15",
+      "rare_KL_upper_micro_nat": "3.13863606493524071E-9"
+    },
+    {
+      "R": 4,
+      "a": 24,
+      "path_prob_upper": "1.29815868967474886E-29",
+      "expected_radial_excess_upper": "1.16062172707615718E-35",
+      "rare_KL_upper_nat": "5.58848604714182955E-23",
+      "rare_KL_upper_micro_nat": "5.58848604714182955E-17"
+    },
+    {
+      "R": 4,
+      "a": 25,
+      "path_prob_upper": "1.03477872524821778E-37",
+      "expected_radial_excess_upper": "1.07379585973150271E-44",
+      "rare_KL_upper_nat": "4.64026336118117136E-31",
+      "rare_KL_upper_micro_nat": "4.64026336118117136E-25"
+    },
+    {
+      "R": 4,
+      "a": 26,
+      "path_prob_upper": "3.85315945250782611E-46",
+      "expected_radial_excess_upper": "4.27824440736440979E-54",
+      "rare_KL_upper_nat": "1.79698916247508382E-39",
+      "rare_KL_upper_micro_nat": "1.79698916247508382E-33"
+    },
+    {
+      "R": 5,
+      "a": 23,
+      "path_prob_upper": "2.97350306922995442E-42",
+      "expected_radial_excess_upper": "3.73457194119625939E-50",
+      "rare_KL_upper_nat": "1.53342086613530653E-35",
+      "rare_KL_upper_micro_nat": "1.53342086613530653E-29"
+    },
+    {
+      "R": 5,
+      "a": 24,
+      "path_prob_upper": "2.00230373920376323E-57",
+      "expected_radial_excess_upper": "4.76197236837583454E-67",
+      "rare_KL_upper_nat": "1.07747286415619988E-50",
+      "rare_KL_upper_micro_nat": "1.07747286415619988E-44"
+    },
+    {
+      "R": 5,
+      "a": 25,
+      "path_prob_upper": "3.04919806083681690E-73",
+      "expected_radial_excess_upper": "1.16815994606981279E-84",
+      "rare_KL_upper_nat": "1.70919173813749112E-66",
+      "rare_KL_upper_micro_nat": "1.70919173813749112E-60"
+    },
+    {
+      "R": 5,
+      "a": 26,
+      "path_prob_upper": "1.05011151477578421E-89",
+      "expected_radial_excess_upper": "5.51148624322826501E-103",
+      "rare_KL_upper_nat": "6.12172631932072748E-83",
+      "rare_KL_upper_micro_nat": "6.12172631932072748E-77"
+    },
+    {
+      "R": 6,
+      "a": 23,
+      "path_prob_upper": "1.29853719175650959E-72",
+      "expected_radial_excess_upper": "2.59263878322532380E-84",
+      "rare_KL_upper_nat": "8.03579069338178829E-66",
+      "rare_KL_upper_micro_nat": "8.03579069338178829E-60"
+    },
+    {
+      "R": 6,
+      "a": 24,
+      "path_prob_upper": "7.88297920911933576E-99",
+      "expected_radial_excess_upper": "1.76618995778695530E-113",
+      "rare_KL_upper_nat": "5.09035428750306931E-92",
+      "rare_KL_upper_micro_nat": "5.09035428750306931E-86"
+    },
+    {
+      "R": 6,
+      "a": 25,
+      "path_prob_upper": "3.66707160397782601E-126",
+      "expected_radial_excess_upper": "6.95470600906117098E-144",
+      "rare_KL_upper_nat": "2.46664009236176637E-119",
+      "rare_KL_upper_micro_nat": "2.46664009236176637E-113"
+    },
+    {
+      "R": 6,
+      "a": 26,
+      "path_prob_upper": "1.30719813618337327E-154",
+      "expected_radial_excess_upper": "1.58251445701144801E-175",
+      "rare_KL_upper_nat": "9.14452507823346321E-148",
+      "rare_KL_upper_micro_nat": "9.14452507823346321E-142"
+    }
+  ]
+}
