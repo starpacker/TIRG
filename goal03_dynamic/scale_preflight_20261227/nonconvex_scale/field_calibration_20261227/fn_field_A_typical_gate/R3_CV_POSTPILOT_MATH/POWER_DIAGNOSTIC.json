@@ -1,0 +1,76 @@
+{
+  "scope": "postpilot descriptive planning, not actual independent stationary draws or rigorous sample bound; no further runs",
+  "source_sha256": "254598384055f374aa0b4d1f3526f82c93e79b1da6bde000ec52e571a6a67a62",
+  "rows": [
+    {
+      "root": 202612271131,
+      "group_variance": [
+        0.0008119293136397269,
+        0.00013376874242364606,
+        2.3058713122106686e-07
+      ],
+      "nominal_independent_group_sample_size": {
+        "5e-05": {
+          "direct": 1247644,
+          "partial": 205555,
+          "full": 355
+        },
+        "2e-05": {
+          "direct": 7797770,
+          "partial": 1284716,
+          "full": 2215
+        },
+        "1e-05": {
+          "direct": 31191077,
+          "partial": 5138861,
+          "full": 8859
+        },
+        "5e-06": {
+          "direct": 124764307,
+          "partial": 20555441,
+          "full": 35433
+        }
+      },
+      "fine_full_mean": 2.0471935237161513e-05,
+      "fine_full_chain_se": 4.487228624221428e-05,
+      "exploratory_richardson_full_mean": 1.3409476174185619e-05,
+      "exploratory_richardson_full_chain_se": 3.132231403098191e-05,
+      "exploratory_richardson_group_var": 1.8533364989176098e-07
+    },
+    {
+      "root": 202612271132,
+      "group_variance": [
+        0.0010504056936440297,
+        0.00014066704182830986,
+        2.5139963394681473e-07
+      ],
+      "nominal_independent_group_sample_size": {
+        "5e-05": {
+          "direct": 1614096,
+          "partial": 216155,
+          "full": 387
+        },
+        "2e-05": {
+          "direct": 10088097,
+          "partial": 1350967,
+          "full": 2415
+        },
+        "1e-05": {
+          "direct": 40352386,
+          "partial": 5403866,
+          "full": 9658
+        },
+        "5e-06": {
+          "direct": 161409541,
+          "partial": 21615461,
+          "full": 38632
+        }
+      },
+      "fine_full_mean": -1.3417835010945371e-05,
+      "fine_full_chain_se": 4.696040163019709e-05,
+      "exploratory_richardson_full_mean": -4.767736544933626e-06,
+      "exploratory_richardson_full_chain_se": 5.3583770583091895e-05,
+      "exploratory_richardson_group_var": 2.3651105303224729e-07
+    }
+  ]
+}
