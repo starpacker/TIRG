@@ -1,0 +1,1525 @@
+{
+  "scope": "source geometry fixed before old static evaluation; \u03bb=.75, actual frozen gains/noise; sin(reversal odd R) times exact deconvolved char of mean; no physical acquisition",
+  "gains": [
+    0.2885197999048536,
+    0.21774921168216696,
+    0.14412645558229384
+  ],
+  "real_noise": [
+    0.004490803154892411,
+    0.004622948548526065,
+    0.005383546599837392
+  ],
+  "menu": {
+    "A": [
+      {
+        "camera": "A",
+        "endpoint": 0,
+        "lambda_": 0.75,
+        "ell": 4.718869753560625,
+        "normalizer": 6.005980759816185,
+        "contrast_derivative_factor": 9.530963548450377,
+        "terms": [
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              1,
+              -1,
+              0,
+              -1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2502058112220395
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              1,
+              -1,
+              0,
+              1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2502058112220395
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              -2,
+              0,
+              -1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.1251679862664721
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              -1,
+              -1,
+              0,
+              -1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2502058112220395
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              0,
+              -2,
+              1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.1251679862664721
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              -1,
+              -1,
+              0,
+              1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2502058112220395
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              0,
+              2,
+              -1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.1251679862664721
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.1251679862664721
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              0,
+              -2,
+              -1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.1251679862664721
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              -2,
+              0,
+              1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.1251679862664721
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              2,
+              0,
+              -1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.1251679862664721
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              -1,
+              1,
+              0,
+              -1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2502058112220395
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              -1,
+              1,
+              0,
+              1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2502058112220395
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              -1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2502058112220395
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              0,
+              2,
+              1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.1251679862664721
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2502058112220395
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              -1,
+              -1,
+              1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2502058112220395
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              -1,
+              1,
+              -1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2502058112220395
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              0,
+              2,
+              0,
+              -1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.1251679862664721
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              1,
+              1,
+              -1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2502058112220395
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.1251679862664721
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              0,
+              -2,
+              0,
+              -1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.1251679862664721
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              0,
+              -2,
+              0,
+              1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.1251679862664721
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2502058112220395
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2502058112220395
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.1251679862664721
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              -1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.1251679862664721
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              -1,
+              1,
+              1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2502058112220395
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2502058112220395
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              -2,
+              0,
+              0,
+              -1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.1251679862664721
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              -2,
+              0,
+              0,
+              1
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.1251679862664721
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              1,
+              -1,
+              1,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2502058112220395
+          }
+        ]
+      },
+      {
+        "camera": "A",
+        "endpoint": 2,
+        "lambda_": 0.75,
+        "ell": 4.309885789685525,
+        "normalizer": 6.005679166141387,
+        "contrast_derivative_factor": 8.705353046635008,
+        "terms": [
+          {
+            "component": 0,
+            "k": [
+              0,
+              1,
+              -1,
+              1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2501932469976304
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              -1,
+              -1,
+              1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2501932469976304
+          },
+          {
+            "component": 0,
+            "k": [
+              1,
+              0,
+              -2,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.12516170088620615
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              1,
+              1,
+              -1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2501932469976304
+          },
+          {
+            "component": 0,
+            "k": [
+              1,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.12516170088620615
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              -1,
+              -1,
+              -1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2501932469976304
+          },
+          {
+            "component": 0,
+            "k": [
+              -1,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.12516170088620615
+          },
+          {
+            "component": 0,
+            "k": [
+              1,
+              0,
+              0,
+              -2,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.12516170088620615
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2501932469976304
+          },
+          {
+            "component": 0,
+            "k": [
+              -1,
+              0,
+              -2,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.12516170088620615
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              -1,
+              1,
+              -1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2501932469976304
+          },
+          {
+            "component": 0,
+            "k": [
+              1,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.12516170088620615
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              1,
+              -1,
+              -1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2501932469976304
+          },
+          {
+            "component": 0,
+            "k": [
+              -1,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.12516170088620615
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              -1,
+              1,
+              1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2501932469976304
+          },
+          {
+            "component": 0,
+            "k": [
+              -1,
+              0,
+              0,
+              -2,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.12516170088620615
+          },
+          {
+            "component": 1,
+            "k": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2501932469976304
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              1,
+              -2,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.12516170088620615
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              1,
+              0,
+              2,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.12516170088620615
+          },
+          {
+            "component": 1,
+            "k": [
+              1,
+              0,
+              1,
+              -1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2501932469976304
+          },
+          {
+            "component": 1,
+            "k": [
+              -1,
+              0,
+              -1,
+              1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2501932469976304
+          },
+          {
+            "component": 1,
+            "k": [
+              -1,
+              0,
+              -1,
+              -1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2501932469976304
+          },
+          {
+            "component": 1,
+            "k": [
+              1,
+              0,
+              -1,
+              -1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2501932469976304
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              -1,
+              -2,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.12516170088620615
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              -1,
+              2,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.12516170088620615
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              -1,
+              0,
+              2,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.12516170088620615
+          },
+          {
+            "component": 1,
+            "k": [
+              -1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2501932469976304
+          },
+          {
+            "component": 1,
+            "k": [
+              1,
+              0,
+              -1,
+              1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.2501932469976304
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              -1,
+              0,
+              -2,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.12516170088620615
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              1,
+              0,
+              -2,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": 0.12516170088620615
+          },
+          {
+            "component": 1,
+            "k": [
+              -1,
+              0,
+              1,
+              -1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.2501932469976304
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": 0.0,
+            "coefficient_imag": -0.12516170088620615
+          }
+        ]
+      }
+    ],
+    "B": [
+      {
+        "camera": "B",
+        "endpoint": 0,
+        "lambda_": 0.75,
+        "ell": 4.718869753560625,
+        "normalizer": 4.002252095162091,
+        "contrast_derivative_factor": 14.30264319523931,
+        "terms": [
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              -1
+            ],
+            "coefficient_real": -0.2501407559476307,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "coefficient_real": -0.2501407559476307,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "coefficient_real": 0.2501407559476307,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              -1,
+              0,
+              -1,
+              0
+            ],
+            "coefficient_real": -0.2501407559476307,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              -1,
+              0,
+              1,
+              0
+            ],
+            "coefficient_real": 0.2501407559476307,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              0,
+              -1,
+              0,
+              -1
+            ],
+            "coefficient_real": 0.2501407559476307,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              0,
+              -1,
+              0,
+              1
+            ],
+            "coefficient_real": -0.2501407559476307,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              0,
+              1,
+              0,
+              -1,
+              0
+            ],
+            "coefficient_real": 0.2501407559476307,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              0,
+              -1,
+              -1,
+              0
+            ],
+            "coefficient_real": -0.2501407559476307,
+            "coefficient_imag": -0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "coefficient_real": 0.2501407559476307,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              -1
+            ],
+            "coefficient_real": 0.2501407559476307,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "coefficient_real": 0.2501407559476307,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "coefficient_real": -0.2501407559476307,
+            "coefficient_imag": -0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "coefficient_real": -0.2501407559476307,
+            "coefficient_imag": -0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              -1
+            ],
+            "coefficient_real": -0.2501407559476307,
+            "coefficient_imag": -0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              1
+            ],
+            "coefficient_real": 0.2501407559476307,
+            "coefficient_imag": 0.0
+          }
+        ]
+      },
+      {
+        "camera": "B",
+        "endpoint": 1,
+        "lambda_": 0.75,
+        "ell": 4.650937142196427,
+        "normalizer": 4.002222345818865,
+        "contrast_derivative_factor": 14.096847847973415,
+        "terms": [
+          {
+            "component": 0,
+            "k": [
+              1,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "coefficient_real": 0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "coefficient_real": -0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "coefficient_real": 0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              -1,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "coefficient_real": -0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "coefficient_real": -0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "coefficient_real": 0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "coefficient_real": 0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "coefficient_real": -0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              -1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "coefficient_real": 0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "coefficient_real": 0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "coefficient_real": -0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "coefficient_real": 0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              -1,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "coefficient_real": -0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              1,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "coefficient_real": 0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "coefficient_real": -0.25013889661367905,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "coefficient_real": -0.25013889661367905,
+            "coefficient_imag": 0.0
+          }
+        ]
+      },
+      {
+        "camera": "B",
+        "endpoint": 2,
+        "lambda_": 0.75,
+        "ell": 4.309885789685525,
+        "normalizer": 4.002051119840138,
+        "contrast_derivative_factor": 13.063690557798198,
+        "terms": [
+          {
+            "component": 0,
+            "k": [
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": -0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              1,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": 0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient_real": -0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              -1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              -1,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "coefficient_real": -0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              0,
+              1,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": -0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 0,
+            "k": [
+              -1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": 0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              1,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": 0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              -1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient_real": -0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              -1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": 0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              1,
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "coefficient_real": -0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": -0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              0,
+              -1,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient_real": -0.25012819499000855,
+            "coefficient_imag": 0.0
+          },
+          {
+            "component": 1,
+            "k": [
+              -1,
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "coefficient_real": 0.25012819499000855,
+            "coefficient_imag": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}

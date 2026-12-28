@@ -1,0 +1,125 @@
+{
+  "scope": "nominal exact-forward-generator second-order Duhamel remainder moment evaluation on approved unordered finite-step static samples; no population bound or fixed-gap claim",
+  "rows": [
+    {
+      "R": 3,
+      "seed": 202612271131,
+      "scale": 1.0,
+      "term_count": 320,
+      "raw_sha256": "a4e2b7d086bbd4aed8ac493e49009e73f7b3defc57c7a83c294b3176b8782bea",
+      "second_order_nominal_remainder_coefficient": 22355667.299801644,
+      "at_h004": 357.69067679682627,
+      "h004_contrast_first_derivative_scaling": 1.0
+    },
+    {
+      "R": 3,
+      "seed": 202612271131,
+      "scale": 0.25,
+      "term_count": 320,
+      "raw_sha256": "a4e2b7d086bbd4aed8ac493e49009e73f7b3defc57c7a83c294b3176b8782bea",
+      "second_order_nominal_remainder_coefficient": 241619.39114954838,
+      "at_h004": 3.865910258392774,
+      "h004_contrast_first_derivative_scaling": 0.3994988624876583
+    },
+    {
+      "R": 3,
+      "seed": 202612271132,
+      "scale": 1.0,
+      "term_count": 320,
+      "raw_sha256": "a8fe051b44a4b8766bc6dd4acaa65a8cc78b9275d6064ea99b01076e6da0d617",
+      "second_order_nominal_remainder_coefficient": 22382407.689313997,
+      "at_h004": 358.11852302902395,
+      "h004_contrast_first_derivative_scaling": 1.0
+    },
+    {
+      "R": 3,
+      "seed": 202612271132,
+      "scale": 0.25,
+      "term_count": 320,
+      "raw_sha256": "a8fe051b44a4b8766bc6dd4acaa65a8cc78b9275d6064ea99b01076e6da0d617",
+      "second_order_nominal_remainder_coefficient": 244145.25878965764,
+      "at_h004": 3.906324140634522,
+      "h004_contrast_first_derivative_scaling": 0.3994988624876583
+    },
+    {
+      "R": 4,
+      "seed": 202612271141,
+      "scale": 1.0,
+      "term_count": 320,
+      "raw_sha256": "57e03820aa18f73e1d827ceda632a1fa8168676b6c362bb2c3270b9bc7eec731",
+      "second_order_nominal_remainder_coefficient": 22402673.475141976,
+      "at_h004": 358.4427756022716,
+      "h004_contrast_first_derivative_scaling": 1.0
+    },
+    {
+      "R": 4,
+      "seed": 202612271141,
+      "scale": 0.25,
+      "term_count": 320,
+      "raw_sha256": "57e03820aa18f73e1d827ceda632a1fa8168676b6c362bb2c3270b9bc7eec731",
+      "second_order_nominal_remainder_coefficient": 247153.43587771445,
+      "at_h004": 3.954454974043431,
+      "h004_contrast_first_derivative_scaling": 0.3994988624876583
+    },
+    {
+      "R": 4,
+      "seed": 202612271142,
+      "scale": 1.0,
+      "term_count": 320,
+      "raw_sha256": "d1fc5a0aa3b307fc276700dd868aca30d76040d4df2e2fbcdd6284e067b6c38f",
+      "second_order_nominal_remainder_coefficient": 22330285.247935724,
+      "at_h004": 357.2845639669716,
+      "h004_contrast_first_derivative_scaling": 1.0
+    },
+    {
+      "R": 4,
+      "seed": 202612271142,
+      "scale": 0.25,
+      "term_count": 320,
+      "raw_sha256": "d1fc5a0aa3b307fc276700dd868aca30d76040d4df2e2fbcdd6284e067b6c38f",
+      "second_order_nominal_remainder_coefficient": 239530.98522783793,
+      "at_h004": 3.8324957636454067,
+      "h004_contrast_first_derivative_scaling": 0.3994988624876583
+    },
+    {
+      "R": 5,
+      "seed": 202612271151,
+      "scale": 1.0,
+      "term_count": 320,
+      "raw_sha256": "a32bd0fbc72c65573442618740c7a672156bab8da9a5396942156d05c3a5699c",
+      "second_order_nominal_remainder_coefficient": 22348665.997635297,
+      "at_h004": 357.57865596216476,
+      "h004_contrast_first_derivative_scaling": 1.0
+    },
+    {
+      "R": 5,
+      "seed": 202612271151,
+      "scale": 0.25,
+      "term_count": 320,
+      "raw_sha256": "a32bd0fbc72c65573442618740c7a672156bab8da9a5396942156d05c3a5699c",
+      "second_order_nominal_remainder_coefficient": 243379.22402322918,
+      "at_h004": 3.894067584371667,
+      "h004_contrast_first_derivative_scaling": 0.3994988624876583
+    },
+    {
+      "R": 5,
+      "seed": 202612271152,
+      "scale": 1.0,
+      "term_count": 320,
+      "raw_sha256": "4137b83b7345a2ccd86f2ffe90710a469b899dad9ad7e8e46dd782244e2f11d5",
+      "second_order_nominal_remainder_coefficient": 22352075.611955646,
+      "at_h004": 357.6332097912903,
+      "h004_contrast_first_derivative_scaling": 1.0
+    },
+    {
+      "R": 5,
+      "seed": 202612271152,
+      "scale": 0.25,
+      "term_count": 320,
+      "raw_sha256": "4137b83b7345a2ccd86f2ffe90710a469b899dad9ad7e8e46dd782244e2f11d5",
+      "second_order_nominal_remainder_coefficient": 243335.08973891975,
+      "at_h004": 3.8933614358227158,
+      "h004_contrast_first_derivative_scaling": 0.3994988624876583
+    }
+  ]
+}
