@@ -1,0 +1,50 @@
+{
+  "scope": "full Gaussian Hodge source F_epsilon for actual gradient-tilted reversible anchor, exact positive charge merge 515 modes; passive transfer valid eps=0 only, anchor eps=1 density still needed",
+  "covered_modes": 515,
+  "reps": 27,
+  "degree_variance": {
+    "0": "1.86818300635398619971838E-8",
+    "1": "0.000736935714575112390404818",
+    "2": "0.01682345029828110831196758",
+    "3": "0.001879740311474245168216276",
+    "4": "0.01718540119273213812449191"
+  },
+  "high_degree_variance": {
+    "0": "0",
+    "1": "0.000733402550209024651453508",
+    "2": "0.01478257528578652684904327",
+    "3": "0.001835172779390594630468323",
+    "4": "0.01668604631231929056474735"
+  },
+  "zero_degree_variance": {
+    "0": "1.86818300635398619971838E-8",
+    "1": "0.00000353316436608773894179708",
+    "2": "0.0020408750124945814630302",
+    "3": "0.0000445675320836505377082486",
+    "4": "0.000499354880412847559479868"
+  },
+  "rows": [
+    {
+      "eps": 0,
+      "Gaussian_full_source_L2_upper": 0.18441494021050278,
+      "Gaussian_full_source_L4_upper": 0.26552537371321455,
+      "Gaussian_high_L2_upper": 0.17739397283477762,
+      "Gaussian_zero_L2_upper": 0.050400878709973826,
+      "passive_density_transfer_only": {
+        "D2_upper": 0.29156178504228697,
+        "D4_upper": 0.27390707319853463
+      }
+    },
+    {
+      "eps": 1,
+      "Gaussian_full_source_L2_upper": 0.19137801911111074,
+      "Gaussian_full_source_L4_upper": 0.27715898608556233,
+      "Gaussian_high_L2_upper": 0.18449172590581248,
+      "Gaussian_zero_L2_upper": 0.05087582206890844,
+      "passive_density_transfer_only": {
+        "D2_upper": 0.30433614533161746,
+        "D4_upper": 0.2850773357612637
+      }
+    }
+  ]
+}

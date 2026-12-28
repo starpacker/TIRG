@@ -1,0 +1,21 @@
+{
+  "scope": "actual frozen R5 beta Gaussian exact rational mean and degree2 variance, auxiliary fourth upper; global passive path norm only, no finite-drive certificate",
+  "H": "-2168689225688105/281474976710656",
+  "g": "8930491573653433/576460752303423488",
+  "mean_zero_mode": 0.009210871768821906,
+  "mean_square": 8.484015874168038e-05,
+  "degree2_variance": 20.650552517718218,
+  "Gaussian_L2_upper": 4.544297234763254,
+  "Gaussian_L4_upper": 4.579618373623214,
+  "Gaussian_beta_normsquare_SD_upper": 3.6624988327016608,
+  "Gibbs_L2_upper_by_p": {
+    "2": 5.028678386375951,
+    "4": 5.646771206100725,
+    "6": 6.435586705989389,
+    "8": 7.589645066393692
+  },
+  "Gibbs_L2_lower": 4.264207406542841,
+  "Girsanov_M_L2_at_t004_upper": 0.2248893341784116,
+  "Girsanov_M_L2_at_t004_lower": 0.19070115262375748,
+  "product_graph_terms": 17
+}

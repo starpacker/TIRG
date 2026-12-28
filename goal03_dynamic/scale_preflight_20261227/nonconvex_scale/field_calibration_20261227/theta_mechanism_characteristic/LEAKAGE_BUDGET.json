@@ -1,0 +1,9 @@
+{
+  "det_positive_lower": 2.026549325436232e-06,
+  "uniform_entry_abs_error_sufficient_upper": 0.0001426238272394138,
+  "unit_ratio_Joverp_nuisance_allowance_if_only_J2": 0.00024979636403189056,
+  "JM_over_Jp_leakage_factor": 3.3775745284585743,
+  "Jc_over_Jp_leakage_factor": 2.349887892125829,
+  "standalone_abs_M_over_p_limit": 0.2960704468766735,
+  "standalone_abs_c_over_p_limit": 0.4255522160656561
+}

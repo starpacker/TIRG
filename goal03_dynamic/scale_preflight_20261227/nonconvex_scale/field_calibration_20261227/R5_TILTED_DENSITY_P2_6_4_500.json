@@ -1,0 +1,83 @@
+{
+  "scope": "exact binary passive tilted Gibbs comparator: 1D quartic reference x with actual H and independent high Gaussian a, conditional high BL hat upper; no data",
+  "p": 2,
+  "a": "6",
+  "c": "4",
+  "step": "1/500",
+  "H": "-2168689225688105/281474976710656",
+  "Lx": "4",
+  "high_S": 5.184625670750006,
+  "Zref_lower": 15957.697644025811,
+  "raw_upper": 7.858229106963595e+22,
+  "normalizer_w_lower": 1.0,
+  "Lp_density_upper": 2219101807.802511,
+  "tail_upper": 1.2249101800051866e-24,
+  "layers": [
+    {
+      "cut": 225,
+      "variance": 2.2445414847161573,
+      "lam": 0.0019455252918287938,
+      "tail": 1.3653267167226994e-104,
+      "ntt_size": 131072,
+      "CRT_moduli": [
+        2305843009211596801,
+        2305843009210023937
+      ],
+      "integer_upper_bits": 106,
+      "direct_integer_checks": 5
+    },
+    {
+      "cut": 153,
+      "variance": 0.7838211777026803,
+      "lam": 0.002554938015820943,
+      "tail": 1.2480190997242587e-15,
+      "ntt_size": 131072,
+      "CRT_moduli": [
+        2305843009211596801,
+        2305843009210023937
+      ],
+      "integer_upper_bits": 105,
+      "direct_integer_checks": 5
+    },
+    {
+      "cut": 81,
+      "variance": 0.9725967155513475,
+      "lam": 0.005547293183796223,
+      "tail": 1.259176158826491e-15,
+      "ntt_size": 131072,
+      "CRT_moduli": [
+        2305843009211596801,
+        2305843009210023937
+      ],
+      "integer_upper_bits": 105,
+      "direct_integer_checks": 5
+    },
+    {
+      "cut": 45,
+      "variance": 0.6321920419710534,
+      "lam": 0.013672202130233308,
+      "tail": 1.2481879199126219e-15,
+      "ntt_size": 65536,
+      "CRT_moduli": [
+        2305843009211662337,
+        2305843009211596801
+      ],
+      "integer_upper_bits": 105,
+      "direct_integer_checks": 5
+    },
+    {
+      "cut": 9,
+      "variance": 0.7619962986322434,
+      "lam": 0.07416691361783921,
+      "tail": 1.2559391826741426e-15,
+      "ntt_size": 32768,
+      "CRT_moduli": [
+        2305843009211662337,
+        2305843009211596801
+      ],
+      "integer_upper_bits": 104,
+      "direct_integer_checks": 5
+    }
+  ],
+  "CV_upper": 2219101807.802511
+}

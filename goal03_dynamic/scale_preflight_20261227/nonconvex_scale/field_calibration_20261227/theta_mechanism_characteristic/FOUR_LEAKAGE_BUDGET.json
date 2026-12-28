@@ -1,0 +1,16 @@
+{
+  "source_only_scope": "all nuisance directions at Gaussian anchor only; finite-scale response errors remain unverified",
+  "determinant": [
+    -6.203292914942177e-19,
+    -6.203292914942175e-19
+  ],
+  "sigma_min_lower": 1.502364008518043e-08,
+  "rank_uniform_entry_eta_sufficient": 3.755910021295107e-09,
+  "projected_target_lower": 1.2278754492678042e-08,
+  "projected_nuisance_residual_norm_upper": 1.625025578662346e-21,
+  "implementation_absolute_error": 4.148654917603881e-15,
+  "target_amplitude_loss_vs_two": 20343.786837732354,
+  "unit_nuisance_ratio_example_eta_sufficient": 4.494336071152471e-09,
+  "minimum_abs_Jp_to_overcome_rounding_only": 3.378726172982585e-07,
+  "formula": "|E F_iso| >= |Jp|(v-e_p)-||u||_2(||w_round||_2+||(e_J2,e_JM,e_Jc)||_2)-|other signed remainder|-e_impl; e_q=\u03a3_i |a_i| |delta_response_iq|. Uniform eta => e_q<=eta. u=(J\u00b2, JM, Jc)."
+}
