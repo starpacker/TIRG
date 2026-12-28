@@ -20,3 +20,10 @@ A modes a,b,c=2b−a，B modes a,b,d=a+b；真实连续稳态和独立圆噪声 
 
 ## 3. 还需哪些实际物理机制
 这个约化允许最强方向随着 scale 转动，并将角向障碍缩至 polylog 数量的 charge-compatible basis。它没有证明最低共振 m=1 必定主导：A 的 m=0 时间相位/功率，m≥2 的有限 harmonics 及其 radial envelopes 都可能贡献额外幂；整个 core 外的 KL/后验尾需要实际支付。要获得 ξ^{o(1)} 比率，必须对这些 remaining harmonics 的 signed physical coefficients 给真实相对统一界并对 B 的两种 physical probes 下端付款，或利用协作者 strongest-event 定理。原 R3 已证同一 c 帧距投影 >54%，D3 projected sign 正，协作者同期进一步证 >73.81% 与 D5 主导；都只在一个真实有限盒。不得将 Fourier selection rule 当作 fixed-drive 3D RG closure。Gate D 保持未过。
+
+## 4. 从固定 typical core 扩展到 subpower moment 家族（严格对角论证）
+若独立证明同一物理归一白化的真实电影在每个固定阶都有 E||Y||^k≤ξ^{o(1)}（协作者分箱的条件，当前 actual critical family 未证），无需额外假设 uniform exponential tails 即可扩展**角向高阶截断**。对每个整数 n 选足够晚的单调阈值，使 k=n² 及 k=2 的矩上界均≤ξ^{1/n}；令 n(ξ)逐段增加且趋∞，R=ξ^{1/n(ξ)}。Markov 给 P(||Y||>R)≤ξ^{1/n−n}，而 |posterior|≤1，故 H_out 超任意固定幂小。同时 E||Z||²≤E||Y||²≤R²（独立零均噪声），在 ||y||≤R 有真实 Jensen denominator m≥π^-15 exp(−4R²)（complex variance convention）。
+取 contour s=1，15 个角向 Fourier indices 的 ∑_{||n||_1>N}exp(−2||n||_1)≤C exp(−N)（以指数吸收固定维数多项式计数）。Parseval与 radial volume给
+    ∫_{||y||≤R} |d−d_{≤N}|²/m ≤C(1+R)^30 exp[(2 sinh²(1)+4)R²−N].
+给定任意固定 p，N=ceil[(2sinh²(1)+5)R²+(p+2)log ξ] 即使此费用≤ξ^(−p+o(1))；N=ξ^{o(1)}。两个独立 translation 约束使保留 angular indices 的个数至多 C(N+1)^13=ξ^{o(1)}（由一个 a 和一个 b 的整数相位索引解出，det=1）；A/B 的 charge constraint 都成立。因而在**已证上述 moment hypothesis 的**临界家族中，不可能把额外幂次的信息藏在超出 subpower angular indices 的 winding 上。
+这个证明只支付 high-angle tail；仍须给所保留的径向 envelope、m=0 与每个 angular sector 的真实 signed amplitude/实际 m-denominator 付款。m_core^-1=e^{O(R²)} 本身未必次幂，不能用于把 retained absolute coefficients 随意升级为 posterior upper。最强事件、实际 conditional source bounds 或 weighted norms 仍是必要接口。当前 original R≥4 物理白化 moment hypothesis 本身也未证。
