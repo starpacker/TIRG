@@ -1,0 +1,27 @@
+{
+  "scope": "strict analytical bounds on actual accepted midpoint-source quartic expectation difference, no samples",
+  "rows": [
+    {
+      "damped": false,
+      "Hessian_L2": 0.7657081142976813,
+      "Hessian_trace_L2": 0.924347177921132,
+      "third_deriv_L2": 5.280653011897128,
+      "fourth_deriv_HS": 16.04357711018882,
+      "Taylor2_price": 0.006228181414548731,
+      "Taylor3_price": 0.005902049026330305,
+      "Taylor4_price": 0.0005740738936807174,
+      "accepted_midpoint_diff_upper": 0.012704304334559753
+    },
+    {
+      "damped": true,
+      "Hessian_L2": 0.6808658561298039,
+      "Hessian_trace_L2": 0.8217981197565813,
+      "third_deriv_L2": 4.695651850319358,
+      "fourth_deriv_HS": 14.265260375802288,
+      "Taylor2_price": 0.005538107875638371,
+      "Taylor3_price": 0.005248208080944742,
+      "Taylor4_price": 0.0005104413164604382,
+      "accepted_midpoint_diff_upper": 0.01129675727304355
+    }
+  ]
+}

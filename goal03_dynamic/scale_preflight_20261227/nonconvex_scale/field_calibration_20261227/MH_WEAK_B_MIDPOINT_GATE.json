@@ -1,0 +1,61 @@
+{
+  "scope": "exact symmetric accepted midpoint algebra; mathematical static integration development only, no population finite-step sign",
+  "labels": [
+    "accepted source T",
+    "accepted midpoint T",
+    "first midpoint IBP visible-gate correction",
+    "pure cubic wedge correction",
+    "score residual times wedge",
+    "direct J/h"
+  ],
+  "runs": [
+    {
+      "root": 72501,
+      "nodes": 4096,
+      "means": [
+        0.0027407274833562297,
+        0.0026573308254806156,
+        4.197905705444788e-05,
+        2.965441646376918e-06,
+        2.849782684030867e-05,
+        0.002865963443287398
+      ],
+      "SD": [
+        0.002727366359688093,
+        0.002616150930500984,
+        0.0005431827038748938,
+        0.0002499409540760301,
+        0.0013368887108853973,
+        0.033646605437422775
+      ],
+      "midpoint_sum": 0.0027307731510217486,
+      "direct": 0.002865963443287398,
+      "max_exact_log_identity_error": 5.573319583618286e-14,
+      "max_ell_mid_identity_error": 6.994405055138486e-14
+    },
+    {
+      "root": 72502,
+      "nodes": 4096,
+      "means": [
+        0.002781429977904106,
+        0.0027022879113977674,
+        4.928848433796553e-05,
+        4.393823826869038e-06,
+        3.327994184457306e-05,
+        0.0030904966539251418
+      ],
+      "SD": [
+        0.0026052520359230243,
+        0.002483306334688242,
+        0.0005313647282442056,
+        0.00027319899108114786,
+        0.0013136946713399455,
+        0.03308898509366546
+      ],
+      "midpoint_sum": 0.002789250161407175,
+      "direct": 0.0030904966539251418,
+      "max_exact_log_identity_error": 5.861977570020827e-14,
+      "max_ell_mid_identity_error": 7.09432512735475e-14
+    }
+  ]
+}

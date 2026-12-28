@@ -1,0 +1,23 @@
+{
+  "scope": "mathematical sample-free actual Gibbs IBP and moment prices, no observation endpoint",
+  "rows": [
+    {
+      "damped": false,
+      "ungated_signed_abs": 0.0002436491000857038,
+      "F_L2_upper": 0.024479341698707625,
+      "gate_bias_abs": 0.0023005256526361178,
+      "midpoint_source_diff_upper": 0.0025441747527218217,
+      "tight_HG2": 66.56942003845064,
+      "tight_HGG2": 17232.384774502098
+    },
+    {
+      "damped": true,
+      "ungated_signed_abs": 0.00021661960442327584,
+      "F_L2_upper": 0.021767302847317288,
+      "gate_bias_abs": 0.002045652992032722,
+      "midpoint_source_diff_upper": 0.002262272596455998,
+      "tight_HG2": 59.19422019836186,
+      "tight_HGG2": 15323.236498782593
+    }
+  ]
+}
