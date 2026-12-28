@@ -1,0 +1,181 @@
+{
+  "scope": "true actual passive MH static pair cubature and exact Gaussian Wick AR-control; no physical trajectories or population certificate",
+  "runs": [
+    {
+      "root": 8351,
+      "nodes": 4096,
+      "ESS": 3617.2062475790844,
+      "acceptance": 0.9508167382457563,
+      "real_raw": {
+        "status": "development",
+        "lambda_min": 0.002453954354836335,
+        "lambda_max": 0.23145864748667408,
+        "initial": 1.724620017757367e-06,
+        "early": 6.447096461299892e-06,
+        "late": 5.452237276984179e-07,
+        "diff": -5.9018727336014555e-06
+      },
+      "real_control": {
+        "status": "development",
+        "lambda_min": 0.002491650990545158,
+        "lambda_max": 0.21154171303301317,
+        "initial": 5.397938284483932e-07,
+        "early": 5.238172143997912e-06,
+        "late": 4.148088435009216e-06,
+        "diff": -1.0900837089886953e-06
+      },
+      "gaussian_exact": {
+        "status": "development",
+        "lambda_min": 0.0017000000000000348,
+        "lambda_max": 0.20542887845299998,
+        "initial": 7.996612728236661e-07,
+        "early": 1.0349485857551321e-05,
+        "late": 1.0524652839183738e-05,
+        "diff": 1.7516698163241844e-07
+      },
+      "gaussian_cubature": {
+        "status": "development",
+        "lambda_min": 0.0016761995550745035,
+        "lambda_max": 0.2288341784204136,
+        "initial": 1.9844874621326257e-06,
+        "early": 1.6054293697888555e-05,
+        "late": 1.289095890047421e-05,
+        "diff": -3.1633347974143374e-06
+      },
+      "gaussian_mass_relative_error": 0.0453671788218825,
+      "gaussian_source_relative_error": 0.26617715717339585
+    },
+    {
+      "root": 8352,
+      "nodes": 4096,
+      "ESS": 3613.3761628340167,
+      "acceptance": 0.950220414754087,
+      "real_raw": {
+        "status": "development",
+        "lambda_min": 0.002442608765148624,
+        "lambda_max": 0.2194347262911614,
+        "initial": 1.216553991633654e-06,
+        "early": -3.5474553027743785e-06,
+        "late": -1.1068023792605837e-05,
+        "diff": -7.520568489831446e-06
+      },
+      "real_control": {
+        "status": "development",
+        "lambda_min": 0.002462653233855666,
+        "lambda_max": 0.21388860718098188,
+        "initial": 6.416973584454899e-07,
+        "early": 1.0619696335248227e-05,
+        "late": 1.0715692682876107e-05,
+        "diff": 9.599634762788433e-08
+      },
+      "gaussian_exact": {
+        "status": "development",
+        "lambda_min": 0.0017000000000000348,
+        "lambda_max": 0.20542887845299998,
+        "initial": 7.996612728236661e-07,
+        "early": 1.0349485857551321e-05,
+        "late": 1.0524652839183738e-05,
+        "diff": 1.7516698163241844e-07
+      },
+      "gaussian_cubature": {
+        "status": "development",
+        "lambda_min": 0.001685165863666932,
+        "lambda_max": 0.21530703293625456,
+        "initial": 1.3745179060118926e-06,
+        "early": 3.2758093769524684e-06,
+        "late": -2.204473988026519e-06,
+        "diff": -5.480283364978983e-06
+      },
+      "gaussian_mass_relative_error": 0.039024398940524056,
+      "gaussian_source_relative_error": 0.2504997320375089
+    },
+    {
+      "root": 8353,
+      "nodes": 8192,
+      "ESS": 7222.983344225874,
+      "acceptance": 0.9510831379637261,
+      "real_raw": {
+        "status": "development",
+        "lambda_min": 0.002481446651384639,
+        "lambda_max": 0.21578539534686964,
+        "initial": 6.03698777506443e-08,
+        "early": -5.96846788926893e-06,
+        "late": -8.703048516627132e-06,
+        "diff": -2.734580627358207e-06
+      },
+      "real_control": {
+        "status": "development",
+        "lambda_min": 0.0025000628362473187,
+        "lambda_max": 0.21008276102968193,
+        "initial": 1.1599247769457311e-06,
+        "early": 5.905557417247344e-06,
+        "late": 3.258952143067442e-06,
+        "diff": -2.6466052741799027e-06
+      },
+      "gaussian_exact": {
+        "status": "development",
+        "lambda_min": 0.0017000000000000348,
+        "lambda_max": 0.20542887845299998,
+        "initial": 7.996612728236661e-07,
+        "early": 1.0349485857551321e-05,
+        "late": 1.0524652839183738e-05,
+        "diff": 1.7516698163241844e-07
+      },
+      "gaussian_cubature": {
+        "status": "development",
+        "lambda_min": 0.0016834362041651396,
+        "lambda_max": 0.21597781091201904,
+        "initial": -2.998936263713305e-07,
+        "early": -4.66187387165451e-07,
+        "late": -3.221738206051985e-07,
+        "diff": 1.440135665602508e-07
+      },
+      "gaussian_mass_relative_error": 0.03071078532610272,
+      "gaussian_source_relative_error": 0.2636357054883985
+    },
+    {
+      "root": 8354,
+      "nodes": 8192,
+      "ESS": 7229.625738343296,
+      "acceptance": 0.9512588317223075,
+      "real_raw": {
+        "status": "development",
+        "lambda_min": 0.002480917001940891,
+        "lambda_max": 0.21405877265906986,
+        "initial": 9.455611837438118e-07,
+        "early": 3.5163050914189413e-06,
+        "late": -3.7232485793735755e-07,
+        "diff": -3.8886299493562955e-06
+      },
+      "real_control": {
+        "status": "development",
+        "lambda_min": 0.002495776005507294,
+        "lambda_max": 0.2046858510953384,
+        "initial": 9.72115012529485e-07,
+        "early": 5.882098981923808e-06,
+        "late": 4.094884001687475e-06,
+        "diff": -1.7872149802363297e-06
+      },
+      "gaussian_exact": {
+        "status": "development",
+        "lambda_min": 0.0017000000000000348,
+        "lambda_max": 0.20542887845299998,
+        "initial": 7.996612728236661e-07,
+        "early": 1.0349485857551321e-05,
+        "late": 1.0524652839183738e-05,
+        "diff": 1.7516698163241844e-07
+      },
+      "gaussian_cubature": {
+        "status": "development",
+        "lambda_min": 0.0016882189945766346,
+        "lambda_max": 0.21248625246977776,
+        "initial": 7.731074440379341e-07,
+        "early": 9.435010735420183e-06,
+        "late": 8.179631834381745e-06,
+        "diff": -1.2553789010384378e-06
+      },
+      "gaussian_mass_relative_error": 0.022748523454826246,
+      "gaussian_source_relative_error": 0.1916025649987942
+    }
+  ]
+}
