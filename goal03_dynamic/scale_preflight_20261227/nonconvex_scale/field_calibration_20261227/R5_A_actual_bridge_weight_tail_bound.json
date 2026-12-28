@@ -1,0 +1,25 @@
+{
+  "scope": "actual unconditioned path mass bounds plus Gaussian detector M<=1; rigorous inequality structure, displayed constants conservative analytic",
+  "roots": [
+    {
+      "held": 0,
+      "L": 100.0,
+      "B": 149247.02530439704,
+      "total_time": 0.056,
+      "log_actual_exit_upper": -144.4538952862877,
+      "logRN_drift_upper": 311845443.8709586,
+      "log_cutoff_for_exp_minus80_martingale_tail": 312161340.2812559,
+      "scope": "global conservative bound; not a practical clipping threshold"
+    },
+    {
+      "held": 1,
+      "L": 100.0,
+      "B": 149233.7520047694,
+      "total_time": 0.056,
+      "log_actual_exit_upper": -144.4538952862877,
+      "logRN_drift_upper": 311789978.3238942,
+      "log_cutoff_for_exp_minus80_martingale_tail": 312105846.6399116,
+      "scope": "global conservative bound; not a practical clipping threshold"
+    }
+  ]
+}
