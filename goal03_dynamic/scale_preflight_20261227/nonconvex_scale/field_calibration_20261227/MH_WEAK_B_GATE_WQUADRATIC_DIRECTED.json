@@ -1,0 +1,58 @@
+{
+  "scope": "actual W quadratic shift only times signed B1 linear-reference P, conditioned on audited P coefficients; Gaussian L2 bound; not actual full gate",
+  "P_degree_variance_upper": {
+    "3": 0.0946557704421739,
+    "1": 0.004041395446169563,
+    "5": 0.0012614235574156523
+  },
+  "complex_chaos3_L4_factor": 3.1054227990714813,
+  "parts": {
+    "11": {
+      "exponents": [
+        10,
+        12,
+        14,
+        "420/103"
+      ],
+      "L2_upper": 2.5002236502135e-07,
+      "upper_fraction": "5000447300427/20000000000000000000"
+    },
+    "13": {
+      "exponents": [
+        24,
+        24,
+        5,
+        "60/13"
+      ],
+      "L2_upper": 9.8596075475934e-07,
+      "upper_fraction": "49298037737967/50000000000000000000"
+    },
+    "31": {
+      "exponents": [
+        24,
+        5,
+        24,
+        "60/13"
+      ],
+      "L2_upper": 8.2137710042256e-07,
+      "upper_fraction": "5133606877641/6250000000000000000"
+    },
+    "33": {
+      "exponents": [
+        28,
+        7,
+        7,
+        "28/5"
+      ],
+      "L2_upper": 5.74076107857716e-06,
+      "upper_fraction": "143519026964429/25000000000000000000"
+    }
+  },
+  "L2_upper": 7.79812129878041e-06,
+  "L2_upper_fraction": "779812129878041/100000000000000000000",
+  "input_sha256": {
+    "MH_QUINTIC_B1_PLOW.txt": "78035ba15d503bab877e22e926ce6ac06c5616530505ed843a10563e9ff0eb15",
+    "MH_WEAK_B_GATE_QUINTIC_B1_ALLSRC.json": "5dbe75e21b0fc9700fc569b8dbb6848cb0a5e55fcb582afb6153ee83ccf40b40"
+  },
+  "h": "1/1000"
+}

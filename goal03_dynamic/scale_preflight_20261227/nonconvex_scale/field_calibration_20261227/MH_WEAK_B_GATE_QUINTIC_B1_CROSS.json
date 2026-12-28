@@ -1,0 +1,2 @@
+{
+"scope":"exact cross-contraction combinatorics; long double guarded diagnostics","groups":115,"max_group_coefficients":19046152,"rows":[{"r":1,"degree":6,"calls":83199936,"coefficients":79683424,"variance":5.77166977793608249e-11,"guarded_display":5.7716700088245124e-11},{"r":2,"degree":4,"calls":1145088,"coefficients":547417,"variance":2.07627148363515091e-12,"guarded_display":2.07627156668663542e-12},{"r":3,"degree":2,"calls":5928,"coefficients":247,"variance":8.04760168780632232e-18,"guarded_display":8.04760200971203563e-18}]}

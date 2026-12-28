@@ -1,0 +1,27 @@
+{
+  "scope": "guarded diagnostic actual first-order W shift lower chaos x reference P lower chaos",
+  "cross_terms": 23487547,
+  "chaoses": {
+    "0": {
+      "count": 1,
+      "variance": 3.360035296617439e-15,
+      "upper": 3.360342126791097e-15
+    },
+    "2": {
+      "count": 331,
+      "variance": 1.0076560591155928e-14,
+      "upper": 1.0076831657682589e-14
+    },
+    "4": {
+      "count": 456170,
+      "variance": 1.9069689994589801e-13,
+      "upper": 1.9070110833752721e-13
+    },
+    "6": {
+      "count": 22205732,
+      "variance": 1.7601289030616051e-12,
+      "upper": 1.760144567595155e-12
+    }
+  },
+  "L2_upper": 1.4015287545095733e-06
+}

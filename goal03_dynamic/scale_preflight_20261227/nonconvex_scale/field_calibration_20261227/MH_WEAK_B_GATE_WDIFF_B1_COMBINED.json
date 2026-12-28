@@ -1,0 +1,48 @@
+{
+  "scope": "first-order W mean shift against linear reference incl quintic B1; exact selected cross terms, guarded diagnostic; actual W second shift and P perturbation not included",
+  "degree_rows": {
+    "0": {
+      "low": 5.7968458033581475e-08,
+      "cross": 0.0,
+      "no_cross": 0.0,
+      "remaining_overlap": 8.761530286630274e-08,
+      "sum": 1.4558376089988422e-07
+    },
+    "2": {
+      "low": 1.0038342322157872e-07,
+      "cross": 2.436865178844807e-08,
+      "no_cross": 0.0,
+      "remaining_overlap": 1.0200613609832968e-06,
+      "sum": 1.1448134359933235e-06
+    },
+    "4": {
+      "low": 4.366933802309433e-07,
+      "cross": 3.129923523716149e-07,
+      "no_cross": 0.0,
+      "remaining_overlap": 3.6085731915784578e-06,
+      "sum": 4.358258924181016e-06
+    },
+    "6": {
+      "low": 1.3267044009858244e-06,
+      "cross": 3.726414475476915e-07,
+      "no_cross": 4.835796924555734e-07,
+      "remaining_overlap": 6.094779879853799e-06,
+      "sum": 8.27770542084289e-06
+    },
+    "8": {
+      "low": 0.0,
+      "cross": 0.0,
+      "no_cross": 6.932236136670764e-06,
+      "remaining_overlap": 4.970887057666069e-06,
+      "sum": 1.1903123194336833e-05
+    },
+    "10": {
+      "low": 0.0,
+      "cross": 0.0,
+      "no_cross": 0.0,
+      "remaining_overlap": 1.5468423808474401e-06,
+      "sum": 1.5468423808474401e-06
+    }
+  },
+  "L2_upper_display": 1.5261837486026023e-05
+}

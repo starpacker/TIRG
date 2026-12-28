@@ -1,0 +1,48 @@
+{
+  "scope": "guarded first-order W shift, improved no-cross charge Gram; second shift separate, audited bounds still to finalize",
+  "degree_rows": {
+    "0": {
+      "low": 5.7968458033581475e-08,
+      "cross": 0.0,
+      "no_cross": 0,
+      "remaining_overlap": 8.761530286630274e-08,
+      "sum": 1.4558376089988422e-07
+    },
+    "2": {
+      "low": 1.0038342322157872e-07,
+      "cross": 2.436865178844807e-08,
+      "no_cross": 0,
+      "remaining_overlap": 1.0200613609832968e-06,
+      "sum": 1.1448134359933235e-06
+    },
+    "4": {
+      "low": 4.366933802309433e-07,
+      "cross": 3.129923523716149e-07,
+      "no_cross": 0,
+      "remaining_overlap": 3.6085731915784578e-06,
+      "sum": 4.358258924181016e-06
+    },
+    "6": {
+      "low": 1.3267044009858244e-06,
+      "cross": 3.726414475476915e-07,
+      "no_cross": 1.9864035216034838e-07,
+      "remaining_overlap": 6.094779879853799e-06,
+      "sum": 7.992766080547662e-06
+    },
+    "8": {
+      "low": 0.0,
+      "cross": 0.0,
+      "no_cross": 9.613363186344968e-07,
+      "remaining_overlap": 4.970887057666069e-06,
+      "sum": 5.932223376300565e-06
+    },
+    "10": {
+      "low": 0.0,
+      "cross": 0.0,
+      "no_cross": 0,
+      "remaining_overlap": 1.5468423808474401e-06,
+      "sum": 1.5468423808474401e-06
+    }
+  },
+  "L2_upper_display": 1.1036055384091635e-05
+}

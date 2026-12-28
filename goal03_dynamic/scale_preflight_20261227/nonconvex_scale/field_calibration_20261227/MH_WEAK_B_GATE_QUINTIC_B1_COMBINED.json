@@ -1,0 +1,33 @@
+{
+  "scope": "guarded linearized local5 plus quintic B1 bound only; actual nonlinear source drift and quintic must be added; long-double coefficient audit completed; IEEE conditional certificate",
+  "degree_rows": {
+    "0": {
+      "low_upper": 1.3602656262739416e-18,
+      "high_upper": 0.0,
+      "combined_upper": 1.1663042597341147e-09
+    },
+    "2": {
+      "low_upper": 4.2051415337457486e-13,
+      "high_upper": 8.047610057314045e-18,
+      "combined_upper": 6.513074574432183e-07
+    },
+    "4": {
+      "low_upper": 3.0380634043002353e-09,
+      "high_upper": 2.076273642958202e-12,
+      "combined_upper": 5.6559558332433033e-05
+    },
+    "6": {
+      "low_upper": 3.7942496517199213e-08,
+      "high_upper": 5.771675780494521e-11,
+      "combined_upper": 0.00020238549232015233
+    },
+    "8": {
+      "low_upper": 0.0,
+      "high_upper": 2.89133520610986e-09,
+      "combined_upper": 5.377113729604257e-05
+    }
+  },
+  "reference_L2_upper_display": 0.0002169115731105756,
+  "density_transfer_display": 0.00026150259782472017,
+  "pretransfer_remaining_margin": 6.499855260449124e-05
+}
