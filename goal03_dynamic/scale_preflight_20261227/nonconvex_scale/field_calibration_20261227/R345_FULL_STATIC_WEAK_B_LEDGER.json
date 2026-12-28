@@ -1,0 +1,227 @@
+{
+  "scope": "independent conjugate-field/mass-calibrated finite continuous even passive R3/R4/R5 weak B first-order static generator antisymmetry, not active finite-drive KL or theta or Gate D",
+  "strict_count": 18,
+  "minimum_margin_by_R": {
+    "3": 0.12216073298813913,
+    "4": 0.09549874292973087,
+    "5": 0.010638010457633431
+  },
+  "rows": [
+    {
+      "R": 3,
+      "root": 0,
+      "pair": 2,
+      "interval": [
+        -0.27269764192787915,
+        -0.12232183162758409
+      ],
+      "sign": "negative",
+      "margin": 0.12232183162758409,
+      "source": "fn_history_R3_proof/R3_FULL_CERTIFICATE.json"
+    },
+    {
+      "R": 3,
+      "root": 0,
+      "pair": 4,
+      "interval": [
+        -0.28467517727981595,
+        -0.14981286423313142
+      ],
+      "sign": "negative",
+      "margin": 0.14981286423313142,
+      "source": "fn_history_R3_proof/R3_FULL_CERTIFICATE.json"
+    },
+    {
+      "R": 3,
+      "root": 0,
+      "pair": 5,
+      "interval": [
+        0.356627434291219,
+        0.4827292638856791
+      ],
+      "sign": "positive",
+      "margin": 0.356627434291219,
+      "source": "fn_history_R3_proof/R3_FULL_CERTIFICATE.json"
+    },
+    {
+      "R": 3,
+      "root": 1,
+      "pair": 2,
+      "interval": [
+        -0.27285874056732407,
+        -0.12216073298813913
+      ],
+      "sign": "negative",
+      "margin": 0.12216073298813913,
+      "source": "fn_history_R3_proof/R3_FULL_CERTIFICATE.json"
+    },
+    {
+      "R": 3,
+      "root": 1,
+      "pair": 4,
+      "interval": [
+        -0.2848237388251597,
+        -0.1496643026877877
+      ],
+      "sign": "negative",
+      "margin": 0.1496643026877877,
+      "source": "fn_history_R3_proof/R3_FULL_CERTIFICATE.json"
+    },
+    {
+      "R": 3,
+      "root": 1,
+      "pair": 5,
+      "interval": [
+        0.3565089030989343,
+        0.4828477950779638
+      ],
+      "sign": "positive",
+      "margin": 0.3565089030989343,
+      "source": "fn_history_R3_proof/R3_FULL_CERTIFICATE.json"
+    },
+    {
+      "R": 4,
+      "root": 0,
+      "pair": 2,
+      "interval": [
+        -0.2514013231738585,
+        -0.09559290938577882
+      ],
+      "sign": "negative",
+      "margin": 0.09559290938577882,
+      "source": "fn_history_R4_proof/R4_FULL_CERTIFICATE.json"
+    },
+    {
+      "R": 4,
+      "root": 0,
+      "pair": 4,
+      "interval": [
+        -0.2627941946698396,
+        -0.121015875182491
+      ],
+      "sign": "negative",
+      "margin": 0.121015875182491,
+      "source": "fn_history_R4_proof/R4_FULL_CERTIFICATE.json"
+    },
+    {
+      "R": 4,
+      "root": 0,
+      "pair": 5,
+      "interval": [
+        0.30142807800706006,
+        0.4336346520792324
+      ],
+      "sign": "positive",
+      "margin": 0.30142807800706006,
+      "source": "fn_history_R4_proof/R4_FULL_CERTIFICATE.json"
+    },
+    {
+      "R": 4,
+      "root": 1,
+      "pair": 2,
+      "interval": [
+        -0.2514954896299064,
+        -0.09549874292973087
+      ],
+      "sign": "negative",
+      "margin": 0.09549874292973087,
+      "source": "fn_history_R4_proof/R4_FULL_CERTIFICATE.json"
+    },
+    {
+      "R": 4,
+      "root": 1,
+      "pair": 4,
+      "interval": [
+        -0.26288394385359515,
+        -0.12092612599873546
+      ],
+      "sign": "negative",
+      "margin": 0.12092612599873546,
+      "source": "fn_history_R4_proof/R4_FULL_CERTIFICATE.json"
+    },
+    {
+      "R": 4,
+      "root": 1,
+      "pair": 5,
+      "interval": [
+        0.3013534920937824,
+        0.43370923799251004
+      ],
+      "sign": "positive",
+      "margin": 0.3013534920937824,
+      "source": "fn_history_R4_proof/R4_FULL_CERTIFICATE.json"
+    },
+    {
+      "R": 5,
+      "root": 0,
+      "pair": 2,
+      "interval": [
+        -0.3108809835274117,
+        -0.011994425002263243
+      ],
+      "sign": "negative",
+      "margin": 0.011994425002263243,
+      "source": "R5_ACTUAL_KB_FULL_LEDGER.json"
+    },
+    {
+      "R": 5,
+      "root": 0,
+      "pair": 4,
+      "interval": [
+        -0.3234248629110291,
+        -0.010638010457633431
+      ],
+      "sign": "negative",
+      "margin": 0.010638010457633431,
+      "source": "R5_ACTUAL_KB_FULL_LEDGER.json"
+    },
+    {
+      "R": 5,
+      "root": 0,
+      "pair": 5,
+      "interval": [
+        0.1635411683557964,
+        0.4775293951075049
+      ],
+      "sign": "positive",
+      "margin": 0.1635411683557964,
+      "source": "R5_ACTUAL_KB_FULL_LEDGER.json"
+    },
+    {
+      "R": 5,
+      "root": 1,
+      "pair": 2,
+      "interval": [
+        -0.3108340114562907,
+        -0.012060374243081734
+      ],
+      "sign": "negative",
+      "margin": 0.012060374243081734,
+      "source": "R5_ACTUAL_KB_FULL_LEDGER.json"
+    },
+    {
+      "R": 5,
+      "root": 1,
+      "pair": 4,
+      "interval": [
+        -0.323368114320969,
+        -0.010703673557279227
+      ],
+      "sign": "negative",
+      "margin": 0.010703673557279227,
+      "source": "R5_ACTUAL_KB_FULL_LEDGER.json"
+    },
+    {
+      "R": 5,
+      "root": 1,
+      "pair": 5,
+      "interval": [
+        0.16359973049817297,
+        0.4774912672167118
+      ],
+      "sign": "positive",
+      "margin": 0.16359973049817297,
+      "source": "R5_ACTUAL_KB_FULL_LEDGER.json"
+    }
+  ]
+}
