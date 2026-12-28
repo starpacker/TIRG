@@ -1,0 +1,15 @@
+{
+  "scope": "deterministic algebraic fixture actual R3 projector; pure passive highest homogeneous drift N3=-P(phi^3), actual multiplier (u/6)^3; not stationary sample or counterexample to signed integration cancellation",
+  "n_modes": 123,
+  "inputs": {
+    "(1, 0, 0)": 1,
+    "(-1, 0, 0)": 1,
+    "(1, 1, 0)": 2,
+    "(-1, -1, 0)": 2
+  },
+  "Sa": 1,
+  "Sb": 4,
+  "N3_cubed_Sa": -802662,
+  "N3_cubed_Sb": -1578048,
+  "top_S1": 1632600
+}
