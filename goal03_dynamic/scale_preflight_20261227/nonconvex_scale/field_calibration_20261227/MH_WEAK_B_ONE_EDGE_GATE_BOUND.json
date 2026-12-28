@@ -1,0 +1,44 @@
+{
+  "scope": "sample-free analytical upper displays with directed interval; physical MH one-edge gate remainder prices only; no positive coefficient declared from insufficient bound",
+  "fgrad": {
+    "Taylor_first": 1.8090583900655286,
+    "Taylor_second": 0.29746758422154734,
+    "harmonic": 0.8193930402199998,
+    "nonlinear": 21.088776141861665,
+    "fgrad_L2": 24.014695156368738
+  },
+  "rows": [
+    {
+      "damped": false,
+      "U_L2": 0.028138859348876548,
+      "L_L2": 0.021086054755112812,
+      "V_L2": 0.04187940870938235,
+      "UG_L2": 1.4457601488126786,
+      "VG_L2": 1.4673353727653868,
+      "LG_L2": 1.864041308799529,
+      "Gnl_visible_L4": 22.068411999197956,
+      "W_L2": 0.0031604174982281293,
+      "C_L2": 0.0028070383449938273,
+      "C_ungated_mean_abs": 0.0001420994308141994,
+      "C_rejected_abs": 0.00026380054660262624,
+      "C_total_abs": 0.00040589997741682563,
+      "gate_derivative_abs_upper": 0.07589646278680207
+    },
+    {
+      "damped": true,
+      "U_L2": 0.025016363201948267,
+      "L_L2": 0.018754315751265852,
+      "V_L2": 0.03725968644853081,
+      "UG_L2": 1.2852247585168142,
+      "VG_L2": 1.3055453289362318,
+      "LG_L2": 1.6580443061142067,
+      "Gnl_visible_L4": 22.068411999197956,
+      "W_L2": 0.0028099254468097238,
+      "C_L2": 0.0024967628039407165,
+      "C_ungated_mean_abs": 0.00012640012012336748,
+      "C_rejected_abs": 0.00023464139476089523,
+      "C_total_abs": 0.0003610415148842627,
+      "gate_derivative_abs_upper": 0.06747950301725875
+    }
+  ]
+}
