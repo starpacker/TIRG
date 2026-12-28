@@ -1,0 +1,9 @@
+{
+  "scope": "accepted J and J+[H,K] score L4 via exact field chi-square fourth moment, physical H cubic proposal difference, and deterministic residual h*r-only wedge; all actual gate remainder terms unproved",
+  "f_L4": 5.6135206622735465,
+  "T_L4": 0.33039284758465154,
+  "H_delta_L4": 0.15875179475615117,
+  "combined_T_L4": 0.4891446423408027,
+  "J_det_Q_abs": 2.1706134984012233e-07,
+  "combined_det_Q_abs": 3.2135803516858834e-07
+}
