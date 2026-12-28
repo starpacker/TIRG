@@ -1,0 +1,25 @@
+OK SHA256SUMS
+OK main/transfer.py 
+OK rg/transfer_check.py 
+OK control/check.py 
+OK rg/calibration.py 
+OK joint/shared.py 
+OK local/window.py --separate
+OK rg/check.py 
+OK local/window.py 
+OK r3/pilot.py 
+OK factor
+1 2
+2 12
+3 66
+4 848
+5 11593
+2000 1192155 8.63604
+4000 2132950 21.4908
+6000 2408285 35.1041
+8000 2500762 52.7812
+10000 2526265 69.0665
+2527154 80.7585
+orbit masses checked 2538747, nonconstant and partial columns checked 11597
+long double diagnostic max abs 1.6820854605e-15, max scaled above allowance 0
+OK full Wick

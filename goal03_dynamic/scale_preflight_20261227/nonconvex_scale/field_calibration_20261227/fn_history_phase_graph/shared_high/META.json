@@ -1,0 +1,18 @@
+{
+  "columns": [
+    "a",
+    "c",
+    "D3_low"
+  ],
+  "trial_hashes": {
+    "a": "39491284974a2c6475f3694c0c2df3de596158a58431e1bdb60d141354fb1d0d",
+    "c": "a7476ca7d3650a18bd9330bff98e2d3cd424a769fa89cafb228cf376f05d39f1",
+    "D3_low": "0236f472c94b68ee0b3141ccfc3da3de81df4170cc0a37707436eee6bfca35ce"
+  },
+  "source_sha256": "bd6ced4ac10e3cacbe50bbece785ecc61d0f89921a61801eccc9bad09b4823b3",
+  "max_trial": [
+    15768.567752116438,
+    15529.418667556292,
+    591.7619775526518
+  ]
+}
