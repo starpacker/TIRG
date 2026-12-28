@@ -1,0 +1,12 @@
+prepared 2 S 5.644371489996938
+prepared 3 S 5.514000611177215
+prepared 4 S 5.395147718573482
+prepared 5 S 5.285853345866981
+prepared 6 S 5.184625670750006
+499 1276.2176161778466
+999 1411.198948712219
+1499 1411.8246639525348
+1999 1411.824677226544
+2499 1411.824677226544
+2999 1411.824677226544
+{'scope': 'directed binary active-calibrated even passive R5 conditional Gaussian exact Wick normalizer lower, no new physical information', 'mass_choices': ['2', '3', '4', '5', '6'], 'step': '1/500', 'L': 6, 'Z_lower': 1411.824677226544, 'combined_old_second_upper': 2909724.053908586, 'CV_upper': 0.6780778758557603, 'D2_upper': 1.2082175324522733}

@@ -1,0 +1,16 @@
+{
+  "scope": "directed binary active-calibrated even passive R5 conditional Gaussian exact Wick normalizer lower, no new physical information",
+  "mass_choices": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "step": "1/500",
+  "L": 6,
+  "Z_lower": 1411.824677226544,
+  "combined_old_second_upper": 2909724.053908586,
+  "CV_upper": 0.6780778758557603,
+  "D2_upper": 1.2082175324522733
+}
