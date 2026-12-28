@@ -1,0 +1,26 @@
+{
+  "scope": "Original actual R3 static M_bc source exact Wick norm, true density sigma radius to original Gaussian; no physical data nor old source replay",
+  "reference_center_exact": "0",
+  "source_words": 3854,
+  "rank_norm2_upper": {
+    "2": "0.000000001669",
+    "3": "0.000000560882",
+    "4": "0.000000253096",
+    "5": "0.000000608734",
+    "6": "0.000000980877"
+  },
+  "total_norm2_upper": "0.000002405256",
+  "norm_upper": "0.001550888530",
+  "sigma": "4251917227372341/10000000000000000",
+  "M_bc_abs_upper": "0.000659424966",
+  "Fprime_abs_upper": "0.001318849931",
+  "h_linear_term_abs_upper": "0.000005275400",
+  "exact_norm2": "39784183944890389247065447520816026164040651034946302545139391786125055777161680754627913730585186951834272/16540524871201053455503179966921011853378711087594552483544360180198139425742372923009926159333392681196297445769",
+  "exact_fee": "6594249654329561737279676253/10000000000000000000000000000000",
+  "tail_sha256": "cadf0ca9a2011b02181819ce8482cbfa7a527cabe91bc61b9ed71e762973fe92",
+  "not_proven": [
+    "M_bc sign",
+    "finite h arrow",
+    "pJ dominance"
+  ]
+}

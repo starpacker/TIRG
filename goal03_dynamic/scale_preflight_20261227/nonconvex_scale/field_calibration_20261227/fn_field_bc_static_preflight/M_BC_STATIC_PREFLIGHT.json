@@ -1,0 +1,43 @@
+{
+  "scope": "Original actual R3 continuous stationary g=.02,H=0,r=u=1; rigorous coarse absolute signed-source interval via old density prices and actual gap r=1; no source replay or new physical data",
+  "original_files_sha256": {
+    "tirg_original_ca938c0/goal03_dynamic/density_history_filter/moments.json": "7b56b6fecd2d5264d7273095e2f8a70b95a6e17531939e5dd6fbf6b165a3d87f",
+    "tirg_original_ca938c0/goal03_dynamic/density_history_filter/moments.py": "f3ba737924bb20f2d34927ac1c52a7c6928351e9ab9389eabbeade10970eff6c",
+    "tirg_original_ca938c0/goal03_dynamic/hodge_force/check.py": "dd7f723ff6c03c9ad4be8187d961cbb0d4db35979dea4939beb1e3253b61b9d7"
+  },
+  "q": {
+    "b": "10487/500",
+    "c": "23987/500"
+  },
+  "D4_upper": {
+    "b": "0.613330092185",
+    "c": "0.471459611230"
+  },
+  "P_bounds": {
+    "b": [
+      "0.041706168932",
+      "0.054505104251"
+    ],
+    "c": [
+      "0.019473244457",
+      "0.022312581645"
+    ]
+  },
+  "cross_A_upper": "0.071742681564",
+  "cross_B_upper": "0.074949766159",
+  "M_bc_abs_upper": "0.147948340338",
+  "F_prime_abs_upper": "0.295896680675",
+  "h_linear_term_abs_upper": "0.001183586723",
+  "exact_rational": {
+    "A": "3587134078157781738594399998328526796937747/50000000000000000000000000000000000000000000",
+    "B": "7494976615835484939818159478533414572162731/100000000000000000000000000000000000000000000",
+    "M_bc_abs": "927340197233916696133444134460085586841599033/6268000000000000000000000000000000000000000000",
+    "F_prime_abs": "927340197233916696133444134460085586841599033/3134000000000000000000000000000000000000000000",
+    "linear_term": "927340197233916696133444134460085586841599033/783500000000000000000000000000000000000000000000"
+  },
+  "not_proven": [
+    "M_bc sign",
+    "finite h nonzero or Jp upper",
+    "true correlated source cancellation"
+  ]
+}
