@@ -1,0 +1,13 @@
+{
+  "scope": "obstruction to entropy-exponential stationary Hellinger closure for ANY scalar radial B cutoff M_B with fixed sin \u03c7_M5 anchor, actual binary R5; not impossibility of actual stationary contraction by other methods",
+  "mu_mean_norm2_upper": 6.339568153200208,
+  "mu_x_variance_lower": 0.30290375998432095,
+  "mu_x4_upper": 0.9236275677276556,
+  "anchor_Z_upper": 1.0239869865234874,
+  "anchor_x_variance_lower": 0.25846724783645364,
+  "LSI_alpha_upper": 3.868962154279425,
+  "required_exp_parameter_lower": 0.12923362391822682,
+  "ray_minimax_F0_R2_coefficient_lower": 1.139570098873821,
+  "necessary_exp_parameter_upper": 0.08021335405638068,
+  "intervals_disjoint": true
+}

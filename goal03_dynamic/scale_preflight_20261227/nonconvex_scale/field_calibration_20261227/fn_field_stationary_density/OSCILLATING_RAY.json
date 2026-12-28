@@ -1,0 +1,42 @@
+{
+  "scope": "exact oscillating sin-anchor homogeneous ray; any B cutoff with direction-wise leading quadratic limit independent of sin phase",
+  "search": "top 500 neutral triads by total shell stiffness, no physical sampling",
+  "support": [
+    [
+      -4,
+      2,
+      2
+    ],
+    [
+      -2,
+      -2,
+      4
+    ],
+    [
+      -2,
+      4,
+      -2
+    ],
+    [
+      2,
+      -4,
+      2
+    ],
+    [
+      2,
+      2,
+      -4
+    ],
+    [
+      4,
+      -2,
+      -2
+    ]
+  ],
+  "chi3": 6.692515222246417,
+  "grad_chi3_squared": 67.20218778719823,
+  "M4": 90.0,
+  "ratio_lower": 0.7466909754133135,
+  "necessary_exp_parameter_upper": 0.09300292454452803,
+  "required_exp_parameter_lower": 0.12923362391822682
+}

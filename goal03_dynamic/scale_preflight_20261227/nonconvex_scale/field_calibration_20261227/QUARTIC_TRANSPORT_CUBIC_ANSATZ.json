@@ -1,0 +1,97 @@
+{
+  "scope": "exact rational constraints for shell-symmetric neutral cubic \u03c7\u221e, finite Galerkin; inconsistency only excludes this polynomial ansatz, not transport integral",
+  "rows": [
+    {
+      "R": 1,
+      "N": 7,
+      "unknown_shell_triads": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          9
+        ]
+      ],
+      "constraints_seen": 2,
+      "rank": 1,
+      "consistent": false,
+      "contradiction": {
+        "nonzero_rhs": "-9",
+        "certificate": [
+          {
+            "word": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "coeff": {
+              "1": "6"
+            },
+            "rhs": "18",
+            "weight": "1"
+          },
+          {
+            "word": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "coeff": {
+              "1": "8"
+            },
+            "rhs": "36",
+            "weight": "-3/4"
+          }
+        ]
+      }
+    }
+  ]
+}

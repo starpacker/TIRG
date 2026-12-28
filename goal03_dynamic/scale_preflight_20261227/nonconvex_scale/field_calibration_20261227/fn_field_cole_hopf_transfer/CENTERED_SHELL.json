@@ -1,0 +1,35 @@
+{
+  "scope": "true passive shell-centered C\u2212E[C|interior], separate from uncentered and camera conditional effects",
+  "rows": [
+    {
+      "k": [
+        1,
+        0,
+        0
+      ],
+      "symmetric_boundary_modes": 150,
+      "shell_gap_lower": 151.01840516847523,
+      "conditional_centered_Hminus1_upper": 0.00013310611559050347
+    },
+    {
+      "k": [
+        1,
+        1,
+        0
+      ],
+      "symmetric_boundary_modes": 212,
+      "shell_gap_lower": 124.01840516847525,
+      "conditional_centered_Hminus1_upper": 0.00016899990876088113
+    },
+    {
+      "k": [
+        1,
+        2,
+        0
+      ],
+      "symmetric_boundary_modes": 322,
+      "shell_gap_lower": 79.01840516847525,
+      "conditional_centered_Hminus1_upper": 0.00025447845429079323
+    }
+  ]
+}

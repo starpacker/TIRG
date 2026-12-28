@@ -1,0 +1,21 @@
+{
+  "scope": "original frozen max-L1 bounded tests evaluated as mathematical OU trial at actual engineering h=.004 and fixed original detector gains; true passive generator errors and projection not certified; no physical data",
+  "terms": 364,
+  "frozen_sha": "36edfcab1c3ed48714c84e9dc979e88f761edf47cb45ddf26017dc267a274a69",
+  "rows": [
+    {
+      "seed": 202612281701,
+      "actual_Gibbs_OU_trial_half_coefficient": -0.00015529839032961607,
+      "actual_Gibbs_nominal_sd": 0.0016308492985575517,
+      "Gaussian_OU_trial_half_coefficient": -0.00011009356575290895,
+      "Gaussian_nominal_sd": 0.0015637761276932182
+    },
+    {
+      "seed": 202612281702,
+      "actual_Gibbs_OU_trial_half_coefficient": 1.1575613620732194e-05,
+      "actual_Gibbs_nominal_sd": 0.0014507273468930704,
+      "Gaussian_OU_trial_half_coefficient": 9.104452713236634e-06,
+      "Gaussian_nominal_sd": 0.0014503676063599973
+    }
+  ]
+}

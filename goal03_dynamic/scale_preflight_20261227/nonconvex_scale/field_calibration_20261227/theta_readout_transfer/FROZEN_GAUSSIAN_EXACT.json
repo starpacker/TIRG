@@ -1,0 +1,25 @@
+{
+  "scope": "Gaussian exact response only: verifies source bounded-characteristic implementation and actual-engineering matched OU time/gain mismatch; no true interacting claim",
+  "rows": [
+    {
+      "mode": "source",
+      "half_mixed_coefficient": [
+        0.00020159714383163614,
+        0.0002015971438316362
+      ],
+      "D3_cache": 232,
+      "D4_cache": 1215,
+      "term_count": 364
+    },
+    {
+      "mode": "actual_engineering",
+      "half_mixed_coefficient": [
+        -1.2398643895803403e-05,
+        -1.23986438958034e-05
+      ],
+      "D3_cache": 232,
+      "D4_cache": 1215,
+      "term_count": 364
+    }
+  ]
+}
