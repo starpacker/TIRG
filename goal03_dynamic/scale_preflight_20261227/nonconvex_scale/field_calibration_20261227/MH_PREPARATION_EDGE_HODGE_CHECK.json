@@ -1,0 +1,70 @@
+{
+  "scope": "exact Gaussian rational weighted projection and original discrete MH deterministic algebra only, not a physical KL or new acquisition",
+  "panels": [
+    {
+      "a": 0.0,
+      "force_mean": 2.3766440923555257,
+      "linear_correction": 2.3469106577305463,
+      "mean_square_force": 7.5915731670648885,
+      "mean_square_nongradient": 1.1961928996850457,
+      "fraction": 0.15756851358221538,
+      "gaussian_orthogonality_exact": true
+    },
+    {
+      "a": 0.7,
+      "force_mean": 2.3353425904253933,
+      "linear_correction": 2.288073091238743,
+      "mean_square_force": 7.324718319245857,
+      "mean_square_nongradient": 1.1420277416739801,
+      "fraction": 0.1559142197554925,
+      "gaussian_orthogonality_exact": true
+    },
+    {
+      "a": 1.0,
+      "force_mean": 2.318318839079975,
+      "linear_correction": 2.2641917871602084,
+      "mean_square_force": 7.216238827121328,
+      "mean_square_nongradient": 1.1202666749260086,
+      "fraction": 0.15524246103325004,
+      "gaussian_orthogonality_exact": true
+    },
+    {
+      "a": 2.0,
+      "force_mean": 2.2641917871602084,
+      "linear_correction": 2.1895534888228387,
+      "mean_square_force": 6.877148800095965,
+      "mean_square_nongradient": 1.053194871656727,
+      "fraction": 0.15314411571871628,
+      "gaussian_orthogonality_exact": true
+    }
+  ],
+  "fixtures": [
+    {
+      "scale": 1.0,
+      "coboundary_error": 3.469446951953614e-18,
+      "finite_signed_flux_error": 2.6020852139652106e-18,
+      "force_decomposition_error": 4.84869951806108e-19,
+      "gradient_dir_error": 2.0516574550377698e-14,
+      "raw_edge": 1.1064567046019993e-05,
+      "residual_edge": -0.007998794745970091
+    },
+    {
+      "scale": 3.0,
+      "coboundary_error": 5.551115123125783e-17,
+      "finite_signed_flux_error": 2.0816681711721685e-17,
+      "force_decomposition_error": 5.485677294651096e-18,
+      "gradient_dir_error": 2.429584311514077e-13,
+      "raw_edge": 0.0002987190957279101,
+      "residual_edge": -0.023769318477137886
+    },
+    {
+      "scale": 6.0,
+      "coboundary_error": 1.3877787807814457e-17,
+      "finite_signed_flux_error": 4.718447854656915e-16,
+      "force_decomposition_error": 4.440892098500626e-16,
+      "gradient_dir_error": 2.8878843760793416e-12,
+      "raw_edge": 0.002389098973928284,
+      "residual_edge": -0.04600594306906256
+    }
+  ]
+}

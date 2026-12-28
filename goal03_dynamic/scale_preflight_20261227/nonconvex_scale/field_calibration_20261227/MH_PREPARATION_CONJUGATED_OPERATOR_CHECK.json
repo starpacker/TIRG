@@ -1,0 +1,8 @@
+{
+  "scope": "finite ring exact matrix toy, independent from actual physical original MH",
+  "first_conjugation_error": 1.1102230246251565e-16,
+  "second_conjugation_error": 2.6645352591003757e-15,
+  "finite_conjugation_error": 1.7763568394002505e-15,
+  "first_fd_error": 8.919111005312175e-10,
+  "second_fd_error": 1.07171279939422e-06
+}

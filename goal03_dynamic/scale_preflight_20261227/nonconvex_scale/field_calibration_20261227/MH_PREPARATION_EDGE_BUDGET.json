@@ -1,0 +1,21 @@
+{
+  "prep_spectral_envelope_upper": 19.994698098823005,
+  "prep_linear_gauge_remainder_l2_upper": 0.29839311643623856,
+  "scope": "original MH exact rational Gaussian contractions, conservative analytic numeric displays; not observation-conditioned and not Gate D",
+  "a": 0.7,
+  "gauss_cap": 3.1020647762258946,
+  "gauss_r2": 1.1420277416739801,
+  "gauss_r_dot_x2": 0.08222553080198813,
+  "gauss_r_phi6": 954.8023392236183,
+  "gauss_A2": 0.001189225600056438,
+  "gauss_B2": 0.015403324648947083,
+  "gauss_r_dot_G_l2_upper": 8.333986621074876,
+  "midpoint_l2_upper": 0.08544438544375194,
+  "trapezoid_l2_upper": 0.008928312858806827,
+  "edge_energy_upper": 0.008906206184905778,
+  "raw_force_gauss2": 7.324718319245857,
+  "Tzzz": 24.09195612552027,
+  "TzzG_upper": 137.27673488778828,
+  "TzGG_upper": 17388.217092390147,
+  "TGGG_upper": 4827121.448188994
+}
