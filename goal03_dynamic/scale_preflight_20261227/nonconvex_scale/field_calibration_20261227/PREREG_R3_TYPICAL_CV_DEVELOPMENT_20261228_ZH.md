@@ -1,0 +1,34 @@
+# 待授权：独立共轭场 R3 原 .004 典型场 control-variate 小额物理开发
+状态：**仅数学方案冻结，未执行任何新增物理轨迹，等待 owner 对512次积分开发的明确授权。** 非原零场 MH/continuum Gate D confirmation，不做 R4–R6，不改变 gate，不新采 stationary starts。
+
+## 1. Fixed scope, original statistic, bounded cost
+- Original approved independent conjugate-field R3 development parameters: r=1.4523611275675177,H=−2.2997887474011196,u=R/3,g as existing FieldModel. Actual FieldStrang symmetric passive stochastic trapezoid + tamed active halves unchanged.
+- Five original detector frames t=0,.004,.008,.012,.016; use source-only frozen compact smooth typical A pair witness from fn_field_A_typical_gate/FROZEN_PAIR_MENU.json, original averaged pairs (0,1)+(3,4), exactly same bounded statistic; detector Gaussian integration analytic/reference quadrature. No optimization of test, phase, gate or endpoint after new results.
+- Approved prior unordered independent roots 202612271131 and 202612271132, fine states only. Verify source receipt SHA256 before reading. Exactly 4 original chains × 8 evenly spaced indices floor((j+0.5)*150/8), j=0..7 (9,28,46,65,84,103,121,140), per root =32 anchors each, total64 pre-fixed starts. Use same anchor for coarse/fine pair. These are finite-burn old states, not independent true stationary draws.
+- For each anchor, two independently seeded common normal groups, each with antithetic ± normal path, 4 paths; each paired actual δ=.001 and .0005, total **64×4×2=512 numerical full-five-frame trajectory integrations** maximum. Generate exact per-trajectory seed from frozen SeedSequence([20261228, 103500, root index, chain index, anchor j, independent group]); hash manifest before physical runs. Independent RNG for random discrete insertion J and antithetic uses same J. Fine1,fine2 standard noise combine to coarse as prior FieldStrang paired code. No additional true measurements/trajectories if any solver error; record the failed receipt and stop/diagnose without silently repurchasing.
+- Actual latent substep values are numerical integration controls only; final observer never receives extra states, no extra frame, no hidden force readout. Preserve direct bounded detector-averaged pair statistic computed from original five frames, as well as mathematical control comparison. No automatic gate status change.
+
+## 2. Exact discrete control identities (for actual numerical kernel)
+Let Pδ be actual numerical FieldStrang one-step and Qδ the existing explicit Gaussian mathematical OU reference (not an extra physical path; a cheap control driven by same normal variates, with exact own marginal). m=.004/δ. Let H_x(z) be frozen detector-averaged skew pair witness (x fixed first latent frame, z second; H_x(x) may vanish by symmetry but not assumed). Define
+ A(x)=(Qδ^m H_x)(x),
+ D_δ=Eπ[(Pδ^m H_X0)(X0)], at true numerical stationary π_δ.
+Reference ν is reversible so Eν A=0. Exact telescoping
+ Pδ^m−Qδ^m=Σ_{j=0}^{m−1}Pδ^j(Pδ−Qδ)Qδ^(m−1−j).
+Choose J uniform {0,...,m−1}, along actual pair X_J. Qδ step from X_J coupled to actual next state via same Gaussian normals (valid marginals). With exact Gaussian expectation for future Q continuation, dynamic estimator
+ B= m[(Qδ^(m−1−J) H_X0)(X_(J+1))−(Qδ^(m−1−J) H_X0)(Qδ(X_J; same noise))].
+E[B|X0] = true numerical pair response minus A(X0), exact for each anchor, no stationarity assumption. Anchored partial CV =A(X0)+B, conditional expectation exact same numerical detector-averaged pair statistic.
+
+Reference stationary Poisson ψ solves (I−Qδ)ψ=A. Finite deterministic quadrature approximate ψhat (from previously defined continuous ∫ Q_t A divided by δ, fixed math rule); add **exact deterministic residual** A−(I−Qδ)ψhat, not silently discard approximation:
+ C=ψhat(Pδ(X0;ζ0))−ψhat(Qδ(X0;ζ0))+[A−(I−Qδ)ψhat](X0).
+For true numerical stationary πδ, Eπ C=Eπ A. Full stationary CV estimator C+B. Dynamic coupling may reuse actual continuation if each reference marginal correct; choose J independent of normal path. Apply to pair 0,1 and pair3,4 (same original film), average. For coarse J=0..3, fine J_f=2J+Bernoulli(1/2) uniform0..7, paired (frozen RNG). No trajectory overlap assumption; pair averages reside within same 5-frame film.
+
+**Important** full stationary CV is unbiased only under actual πδ, not conditional fixed old anchor. For this pilot preserve partial CV with exact conditional mean, full CV and raw direct. Compare full minus partial stationarity correction C−A separately; do not claim old roots stationary or treat drift of this correction as .004 physics sign.
+
+## 3. Frozen development deliverables / stop criterion
+- Raw paired actual states (include math substep states kept separate from observer dataset), physical seed/normalization, step-solver status and exact cost ledger; all 512 max requests or explicit early stop. Independent groups nested in anchor; root-specific, chain-aware statistics; do not count orbit/coupled/antithetic/pair subtasks as independent stationary starts.
+- For each old root and δ separately: raw direct detector-averaged pair statistic, partial CV, full CV; conditional across paths variance within anchors, between-anchor variance, total nominal variance, antithetic paired effect, mean/paired error, C−A correction, coarse/fine exact paired differences, solver residual. List all negative and inconsistent roots; source hashes and all used states.
+- Engineering development criterion (not scientific Gate D): both root fine pilot nominal conditional variance of full CV lower by ≥10× than raw direct, and partial CV/mean-correction diagnostics not pathological; report fixed ratio even if criterion fails. If fails, stop physical pilot at its ceiling, no automatic additional data. If passes, discuss a separate genuinely independent stationary validation with independently pre-registered probabilistic criteria and continuum/discretization bias, explicit further approval required. Neither this pilot nor old static roots provide strict actual population KL lower, full movie upper, Jp exponent, or gate pass.
+- Existing mathematical reference power (hypothetical): variance ~6.6e−7 T-scale vs direct pair ~.00789 (~1.2e4 reduction), old unordered physical **static initial control only** variance ~2.5–3.0e−7. Actual dynamic variance/actual π unknown. This pilot exists solely to measure efficiency before any large run.
+
+### 固定 conditional variance 指标（不按结果另选主指标）
+每个 anchor 下两个 independent normal groups 各将正/负 antithetic 的完整五帧 estimator 平均（实际 physical runs cost相同）；记 Z_{a,1},Z_{a,2}。对每个 root/level/arm，conditional noise variance diagnostic 定为 (1/32)Σ_a (Z_{a,1}−Z_{a,2})²/2。raw direct、partial CV、full CV 使用相同 anchors/group/size；full-vs-direct ratio 按这个定义为上一节 primary development ratio。另报告 antithetic group means 的 root mean 与 between-anchor variation、实际 stationary correction C−A 的 mean/variance；二者不是 independent stationary population CI。若 pilot conditional variance 降低但两根 means/偏差诊断不一致，必须保留并停止自动进入更大 physical experiment。
