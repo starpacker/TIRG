@@ -1,0 +1,35 @@
+{
+  "scope": "harmonic part of OU gate gradient \u00d7 common rho linear Wick part of U_N, mixed both directions and exact true K twin, outer actual nonlinear shift; inner nonlinear mean correction and all quartic/N\u00b2 log derivative components remain separate",
+  "rows": [
+    {
+      "twin": false,
+      "weight": "base",
+      "raw": 600,
+      "actual_outer_shift_L2": 1.9310385436801136e-08
+    },
+    {
+      "twin": false,
+      "weight": "outer",
+      "raw": 600,
+      "actual_outer_shift_L2": 3.713308852471824e-08
+    },
+    {
+      "twin": true,
+      "weight": "base",
+      "raw": 1512,
+      "actual_outer_shift_L2": 1.975836775001286e-08
+    }
+  ],
+  "prices": {
+    "J": {
+      "direct": 3.572945796706446e-09,
+      "actual_K_insertion": 5.316654675868728e-09,
+      "sum": 8.889600472575175e-09
+    },
+    "combined": {
+      "direct": 5.289724964113412e-09,
+      "actual_K_insertion": 7.871275570549541e-09,
+      "sum": 1.3161000534662954e-08
+    }
+  }
+}

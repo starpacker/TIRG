@@ -1,0 +1,35 @@
+{
+  "scope": "harmonic part of OU gate gradient \u00d7 centered harmonic bulk P0, mixed both directions and exact true K twin, outer actual nonlinear shift; inner nonlinear mean correction and all quartic/N\u00b2 log derivative components remain separate",
+  "rows": [
+    {
+      "twin": false,
+      "weight": "base",
+      "raw": 600,
+      "actual_outer_shift_L2": 1.3524802060421707e-08
+    },
+    {
+      "twin": false,
+      "weight": "outer",
+      "raw": 600,
+      "actual_outer_shift_L2": 2.600802805282308e-08
+    },
+    {
+      "twin": true,
+      "weight": "base",
+      "raw": 1512,
+      "actual_outer_shift_L2": 1.3972321632624535e-08
+    }
+  ],
+  "prices": {
+    "J": {
+      "direct": 5.547701984194688e-09,
+      "actual_K_insertion": 8.295937544930969e-09,
+      "sum": 1.3843639529125657e-08
+    },
+    "combined": {
+      "direct": 7.356522450379598e-09,
+      "actual_K_insertion": 1.100081636866995e-08,
+      "sum": 1.8357338819049548e-08
+    }
+  }
+}

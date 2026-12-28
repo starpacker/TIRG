@@ -1,0 +1,19 @@
+{
+  "scope": "quartic local log derivative OU gate gradient \u00d7 common rho harmonic U, mixed both directions actual K twin, reference inner and actual outer nonlinear shift; inner quartic shift/N\u00b2 derivative separately priced",
+  "base": 3.620212628802079e-08,
+  "outer": 6.961955939451814e-08,
+  "twin": 3.85723691690954e-08,
+  "mixture": 5.2900109745545776e-08,
+  "prices": {
+    "J": {
+      "direct": 6.698794040296862e-09,
+      "actual_K_insertion": 1.0180097173163522e-08,
+      "sum": 1.6878891213460383e-08
+    },
+    "combined": {
+      "direct": 9.917524664683231e-09,
+      "actual_K_insertion": 1.5071573210996513e-08,
+      "sum": 2.498909787567974e-08
+    }
+  }
+}

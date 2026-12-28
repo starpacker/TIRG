@@ -1,0 +1,28 @@
+{
+  "scope": "actual centered harmonic bulk\u00d7rho nonlinear U cross both sides together, common rejection scalar after edge symmetry; V source/twin exact orbit, actual K conditional neighbors, true gates. Bulk\u00d7rho nonlinear/OU gradient/tails separate",
+  "base": {
+    "L2": 2.7334833579953297e-08,
+    "L4": 1.50629232097877e-07
+  },
+  "outer": {
+    "L2": 5.2565482210178854e-08,
+    "L4": 2.8966794708673336e-07
+  },
+  "twin": {
+    "L2": 2.8846154984804277e-08,
+    "L4": 1.5455149406217128e-07
+  },
+  "mixture_L2": 3.9740329443162535e-08,
+  "prices": {
+    "J": {
+      "direct": 5.057850724958815e-09,
+      "actual_K_insertion": 7.64762903840649e-09,
+      "sum": 1.2705479763365305e-08
+    },
+    "combined": {
+      "direct": 7.488117863203043e-09,
+      "actual_K_insertion": 1.1322269226146102e-08,
+      "sum": 1.8810387089349143e-08
+    }
+  }
+}

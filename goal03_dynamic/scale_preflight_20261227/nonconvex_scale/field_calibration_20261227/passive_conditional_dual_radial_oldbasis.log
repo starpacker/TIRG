@@ -1,0 +1,5 @@
+development 202612281704 (512, 231)
+development 202612281705 (512, 231)
+frozen old 1e-05 1.5840702859561024
+{'held': 0, 'seed': 202612281701, 'dual_RMS_development_spline': 1.6899628121875705, 'dual_RMS_old_opposite_spline': 1.6892089735668423, 'conditional_old_vs_dev': 0.008631229523678759, 'mean': -0.0205675997162808}
+{'held': 1, 'seed': 202612281702, 'dual_RMS_development_spline': 1.5856056711975306, 'dual_RMS_old_opposite_spline': 1.5831980569945179, 'conditional_old_vs_dev': 0.032843613301945636, 'mean': -0.0883424446807263}

@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/4872c398e3bc/tirg_static_drift_draft/nonconvex_scale/field_calibration_20261227/fn_history_signed_conditional/cubic_projection_v1/cubic_projection_nominal.py", line 161, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/4872c398e3bc/tirg_static_drift_draft/nonconvex_scale/field_calibration_20261227/fn_history_signed_conditional/cubic_projection_v1/cubic_projection_nominal.py", line 121, in main
+    S0=apply_trial(Y,B,P,cam,CAM[cam],GP,GA,co[c],cg[c])
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4872c398e3bc/tirg_static_drift_draft/nonconvex_scale/field_calibration_20261227/fn_history_signed_conditional/cubic_projection_v1/cubic_projection_nominal.py", line 106, in apply_trial
+    p,aa,Lp,Lt,act=project_terms(Y,B,P,cam,ps,globalpass,globalact)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4872c398e3bc/tirg_static_drift_draft/nonconvex_scale/field_calibration_20261227/fn_history_signed_conditional/cubic_projection_v1/cubic_projection_nominal.py", line 103, in project_terms
+    p0=oriented_evaluate(Y,P,cam,ps);aa=oriented_evaluate(Y,B,cam,ps)-p0
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4872c398e3bc/tirg_static_drift_draft/nonconvex_scale/field_calibration_20261227/fn_history_signed_conditional/cubic_projection_v1/cubic_projection_nominal.py", line 44, in oriented_evaluate
+    ids=[M.idx[p]for p in ps];z=Y[:,ids]/S;b=B[:,ids]/S;rates=M.K[ids]+M.m[0];db=b+z*rates
+         ~~~~~^^^
+TypeError: unhashable type: 'numpy.ndarray'

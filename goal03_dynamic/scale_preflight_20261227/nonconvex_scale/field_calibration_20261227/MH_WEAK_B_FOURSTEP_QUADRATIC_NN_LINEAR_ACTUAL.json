@@ -1,0 +1,16 @@
+{
+  "scope": "strict actual linear Wick part of nonlinear U_N quadratic insertion times common conditional rho",
+  "twin_hold_mixture_L4": 2.347616248085891e-08,
+  "prices": {
+    "J": {
+      "direct": 4.386635654345221e-10,
+      "actual_K_insertion": 6.578504548640573e-10,
+      "sum": 1.0965140202985794e-09
+    },
+    "combined": {
+      "direct": 6.494387950315257e-10,
+      "actual_K_insertion": 9.739436788980969e-10,
+      "sum": 1.6233824739296225e-09
+    }
+  }
+}

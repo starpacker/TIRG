@@ -1,0 +1,19 @@
+{
+  "scope": "both actual P\u00d7rho nonlinear U directions; signed orbit and exact K twins when possible, remaining W3\u00d7W3 generic; no gate change",
+  "prices": {
+    "J": {
+      "harmonic_bulk": 1.2705479763365307e-08,
+      "signed_N_linear": 2.171230687314473e-08,
+      "W3_W3": 4.130596529096114e-07,
+      "coefficient_difference": 4.364483670952202e-10,
+      "sum": 4.4791388791321667e-07
+    },
+    "combined": {
+      "harmonic_bulk": 1.8810387089349143e-08,
+      "signed_N_linear": 3.2144940961946865e-08,
+      "W3_W3": 6.272448791377808e-07,
+      "coefficient_difference": 6.461592070885266e-10,
+      "sum": 6.788463663961653e-07
+    }
+  }
+}

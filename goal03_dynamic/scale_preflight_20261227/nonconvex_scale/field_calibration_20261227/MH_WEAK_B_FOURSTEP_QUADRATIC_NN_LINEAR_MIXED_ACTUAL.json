@@ -1,0 +1,28 @@
+{
+  "scope": "actual common rho gate mean linear Wick \u00d7 full nonlinear U_N signed mixed wedge; actual common mean shift, actual K conditional neighbors; nonlinear\u00d7nonlinear and h\u00b2 tail separate",
+  "base": {
+    "L2": 2.0750014570971124e-08,
+    "L4": 8.590340052140854e-08
+  },
+  "outer": {
+    "L2": 3.9903755279899625e-08,
+    "L4": 1.6519872461582657e-07
+  },
+  "twin": {
+    "L2": 2.8073820479889722e-08,
+    "L4": 1.043770028855231e-07
+  },
+  "mixture_L4": 1.1471062887111408e-07,
+  "prices": {
+    "J": {
+      "direct": 2.314604361340823e-09,
+      "actual_K_insertion": 3.2144282287248666e-09,
+      "sum": 5.52903259006569e-09
+    },
+    "combined": {
+      "direct": 3.4267579663583325e-09,
+      "actual_K_insertion": 4.758941840794398e-09,
+      "sum": 8.185699807152732e-09
+    }
+  }
+}

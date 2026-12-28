@@ -1,0 +1,35 @@
+{
+  "scope": "both endpoint harmonic OU gate gradient factors, mixed both directions and exact true K twin, outer actual nonlinear shift; inner nonlinear mean correction and all quartic/N\u00b2 log derivative components remain separate",
+  "rows": [
+    {
+      "twin": false,
+      "weight": "base",
+      "raw": 1320,
+      "actual_outer_shift_L2": 2.012600854474359e-09
+    },
+    {
+      "twin": false,
+      "weight": "outer",
+      "raw": 1320,
+      "actual_outer_shift_L2": 3.8704168395595585e-09
+    },
+    {
+      "twin": true,
+      "weight": "base",
+      "raw": 2952,
+      "actual_outer_shift_L2": 2.3166613524373954e-09
+    }
+  ],
+  "prices": {
+    "J": {
+      "direct": 4.1279406375744805e-10,
+      "actual_K_insertion": 6.545956247711355e-10,
+      "sum": 1.0673896885285837e-09
+    },
+    "combined": {
+      "direct": 5.473849904098462e-10,
+      "actual_K_insertion": 8.680256119143626e-10,
+      "sum": 1.415410602324209e-09
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "signed twin independent proposal orbit wedge polynomial for common harmonic gate component, actual common nonlinear mean shift, before true gates and common rho factors",
+  "rows": [
+    {
+      "full": false,
+      "raw": 54,
+      "actual_poly_L2": 3.7868505802500624e-08,
+      "actual_poly_L4": 7.614799864630798e-08
+    },
+    {
+      "full": true,
+      "raw": 648,
+      "actual_poly_L2": 1.0931696009441321e-08,
+      "actual_poly_L4": 2.1982033758348586e-08
+    }
+  ]
+}
