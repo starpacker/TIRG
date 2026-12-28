@@ -1,0 +1,35 @@
+{
+  "T": "2/125",
+  "actual_S_H2_upper": "1.003992031841",
+  "actual_S_H4_upper": "1.498939023007",
+  "exact_score2_moment": "126/125",
+  "exact_score4_moment": "78878/15625",
+  "observed_coarsening": {
+    "A_KL": {
+      "posterior_variance_upper": "0.000022723323",
+      "covariance_L2_upper": "0.103490843463",
+      "covariance_L1_upper": "0.004785928289",
+      "exact_H": "22723323/1000000000000"
+    },
+    "A_JS": {
+      "posterior_variance_upper": "0.000019643006",
+      "covariance_L2_upper": "0.099789754317",
+      "covariance_L1_upper": "0.004449735953",
+      "exact_H": "9821503/500000000000"
+    },
+    "B_KL": {
+      "posterior_variance_upper": "0.000070691140",
+      "covariance_L2_upper": "0.137443818522",
+      "covariance_L1_upper": "0.008441366544",
+      "exact_H": "3534557/50000000000"
+    }
+  },
+  "stationary_boundary": {
+    "v0_norm": "0.505177012315",
+    "delta_w2_upper": "0.098451643414",
+    "S_o2_upper": "0.049225821707",
+    "weighted_boundary_L2_upper": "0.069615824677",
+    "exact_boundary": "543873630286467008066198270714417636546574077553/7812500000000000000000000000000000000000000000000"
+  },
+  "label_Fisher_direct_derivative_L2_upper": "1.003992031841"
+}
