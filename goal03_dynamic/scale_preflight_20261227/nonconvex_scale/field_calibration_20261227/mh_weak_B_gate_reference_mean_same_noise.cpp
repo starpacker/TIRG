@@ -48,6 +48,8 @@ void add_moment(Key k,int degree,long double coef,long double ab){
 struct Wterm {int d; array<int,3> t;long double c;};
 struct Rterm{Key k;I128 n;};
 
+Key packsrc(int *t,int n){assert(n<=8);sort(t,t+n);Key k=0;for(int j=0;j<n;j++){assert(t[j]<123&&t[j]>=0);k=(k<<7)|t[j];}return k;}
+void unpacksrc(Key k,int*t,int n){for(int j=n-1;j>=0;j--){t[j]=k&127;k>>=7;}assert(k==0);}
 void contractions(){
  ifstream in("MH_LOCAL5_W.txt");int n;in>>n;
  map<array<int,3>,vector<Wterm>> groups;
@@ -68,16 +70,16 @@ void contractions(){
     if(!ok)continue;
     int t[8],m=0;for(int a=0;a<nr;a++)t[m++]=remain[a];for(int a=0;a<e;a++)if(!(used&(1<<a)))t[m++]=src[a];
     long double c=wf*pc*ways,ab=abs(wf)*mass*ways;
-    auto &z=acc[m][pack(t,m)];z.val+=c;z.ab+=ab;calls++;
+    auto &z=acc[m][packsrc(t,m)];z.val+=c;z.ab+=ab;calls++;
    }
   }
  };
  for(auto [k,n]:raw){if(!n)continue;int p[5];unpack(k,p,5);long double c=(long double)n/den;process(p,5,c,abs(c));}
  ifstream low("MH_QUINTIC_B1_PLOW.txt");int nn;low>>nn;
  for(int j=0;j<nn;j++){int d,p[3];long double c,a;low>>d>>p[0]>>p[1]>>p[2]>>c>>a;for(int k=0;k<d;k++)if(p[k]>=246)p[k]-=123;process(p,d,c,a);}
- cout<<setprecision(18)<<"{\"scope\":\"conditional reference mean via exact same-noise Wick pairing, guarded source L2\",\"calls\":"<<calls<<",\"rows\":[";
+ assert(calls<1000000000);cout<<setprecision(18)<<"{\"scope\":\"conditional reference mean via exact same-noise Wick pairing, guarded source L2\",\"calls\":"<<calls<<",\"rows\":[";
  bool first=true;for(int m=0;m<=8;m++)if(!acc[m].empty()){
-  long double v=0,u=0;for(auto [k,z]:acc[m]){int t[8];unpack(k,t,m);long double norm=1;int prev=-1,mult=0;for(int i=0;i<m;i++){mult=t[i]==prev?mult+1:1;norm*=var(t[i])*mult;prev=t[i];}long double up=abs(z.val)+1e-6L*z.ab;v+=z.val*z.val*norm;u+=up*up*norm*(1+1e-6L);}
+  long double v=0,u=0;for(auto [k,z]:acc[m]){int t[8];unpacksrc(k,t,m);long double norm=1;int prev=-1,mult=0;for(int i=0;i<m;i++){mult=t[i]==prev?mult+1:1;norm*=var(t[i])*mult;prev=t[i];}long double up=abs(z.val)+1e-6L*z.ab;v+=z.val*z.val*norm;u+=up*up*norm*(1+1e-6L);}
   if(!first)cout<<",";first=false;cout<<"{\"degree\":"<<m<<",\"count\":"<<acc[m].size()<<",\"variance\":"<<(double)v<<",\"upper\":"<<nextafter((double)u,numeric_limits<double>::infinity())<<"}";
  }
  cout<<"]}\n";

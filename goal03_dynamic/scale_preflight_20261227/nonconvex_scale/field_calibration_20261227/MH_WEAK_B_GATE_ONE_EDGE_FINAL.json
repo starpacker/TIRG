@@ -1,0 +1,28 @@
+{
+  "scope": "strict original quartic MH single-edge weak B commutator, reference damping weights only; no actual four-step propagation or Gate D",
+  "h": 0.001,
+  "physical_static_accepted_lower": 0.0007009045713999998,
+  "physical_cross_abs_upper": 0.0003610415149,
+  "cv_upper": 0.673353342,
+  "reference_centered_mean_upper": 4.675e-06,
+  "reference_gaussian_product_L2_upper": 0.000211432,
+  "reference_gate_lower": -0.00013070125139685534,
+  "gaussian_remainder_components_upper": {
+    "W1_times_reference_P": 1.2e-05,
+    "native_packet_Wq_ref_and_local_Pshift_except_W0D5": 5.652e-05,
+    "W0_times_D5_first_mean": 6.830000000000001e-07,
+    "quintic_B3_ref_Wl": 2.1003390000000002e-05,
+    "quintic_B3_ref_W1": 8.839457000000001e-06,
+    "quintic_B3_ref_Wq": 4.719187000000001e-06,
+    "true_full_quintic_yshift_all_W": 2.0912430000000002e-05,
+    "B1_factor_rationalization_guard": 1.0000000000000002e-12
+  },
+  "gaussian_remainder_total_upper": 0.00012467746500000002,
+  "physical_remainder_total_upper": 0.0001503077061318451,
+  "actual_gate_derivative_lower": -0.00028100895752870044,
+  "J_over_h_lower": 5.8854098971299576e-05,
+  "J_lower": 5.885409897129958e-08,
+  "single_edge_positive": true,
+  "full_four_step_pass": false,
+  "Gate_D_pass": false
+}

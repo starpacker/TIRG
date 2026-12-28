@@ -1,0 +1,17 @@
+{
+  "scope": "W1 x signed B1 linear reference, IEEE arithmetic guard with wide final round-up",
+  "exact_Wtri_count": 72,
+  "max_decimal_relative": 0.0,
+  "max_longdouble_relative": 4.334379654320833e-20,
+  "momentum_audit": {
+    "MH_WEAK_B_GATE_WDIFF_HIGH.txt": {
+      "5": 196284
+    },
+    "MH_WEAK_B_GATE_WDIFF_LOW.txt": {
+      "3": 2423,
+      "1": 1
+    }
+  },
+  "guarded_display": 1.1036055384091635e-05,
+  "strict_conservative_upper": 1.2e-05
+}

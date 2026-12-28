@@ -17,7 +17,7 @@ def I(x):
 def upper(x):
  # Exact rational upward rounding onto decimal 1e-20 grid via interval comparison.
  d=10**20;k=int(float(x.b)*d)+1
- while I(F(k,d))<x.b:k+=1
+ while not bool(I(F(k,d)).a>=x.b):k+=1
  return F(k,d)
 def disp(x):return float(upper(x))
 def filehash(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
