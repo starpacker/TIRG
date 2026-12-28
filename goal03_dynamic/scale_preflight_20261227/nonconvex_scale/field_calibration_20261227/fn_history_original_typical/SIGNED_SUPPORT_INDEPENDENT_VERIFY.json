@@ -1,0 +1,33 @@
+{
+  "scope": "independent exact replay of frozen support coefficients; no optimizer, unchanged source and historical matrix",
+  "forms_sha256": "143c64113a9f7894357aabcb3a1092063053f6d2e216390372690ee154cc94da",
+  "results": [
+    {
+      "file": "SIGNED_SUPPORT_GRID_R50.json",
+      "ratio": "1/2",
+      "nodes": 181,
+      "min_lower": 8.97629031782069e-06,
+      "positive": true,
+      "worst_t": "44/5",
+      "sha256": "3f0d0f154348dadcdf0da6057a53cc1730be29b13e723f0945a36d5af30cf765"
+    },
+    {
+      "file": "SIGNED_SUPPORT_GRID_R53.json",
+      "ratio": "53/100",
+      "nodes": 361,
+      "min_lower": 3.054590800726256e-06,
+      "positive": true,
+      "worst_t": "44/5",
+      "sha256": "d13e06b8598be586bfb521df459866fd121703deb5c500fe13047c8ac012719a"
+    },
+    {
+      "file": "SIGNED_SUPPORT_GRID_R54.json",
+      "ratio": "27/50",
+      "nodes": 361,
+      "min_lower": 6.78223707708878e-07,
+      "positive": true,
+      "worst_t": "44/5",
+      "sha256": "d14d3a15abb01441d099617874a7d3018223f1493a959ce3914e1daad4f60558"
+    }
+  ]
+}

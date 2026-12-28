@@ -1,0 +1,21 @@
+{
+  "scope": "independently reverified stored support vectors, zero floating optimization",
+  "ratio": "27/50",
+  "points": 361,
+  "strict_min": 6.78223707708878e-07,
+  "worst_t": "44/5",
+  "raw_moment_bounds": {
+    "x": [
+      5.3898602722566964e-06,
+      2.896970980906587e-05
+    ],
+    "y_proxy": [
+      0.0007553606607436938,
+      0.0018904210723241625
+    ]
+  },
+  "t_opt_range_protected": true,
+  "original_forms_hash_verified": true,
+  "all_9x9_inverse_gram_and_residual_width_reverified": true,
+  "all_grid_nodes_valid": true
+}
