@@ -1,0 +1,263 @@
+{
+  "scope": "actual quartic transport e_c ray, unit g,u choice; effective marginal \u03c73 cross Hessian + projected curl; no physical trajectory or finite lag",
+  "rows": [
+    {
+      "effective_marginal_chi3_cross_hessian": "27*sqrt(2)/10",
+      "effective_marginal_chi3_cross_numeric": 3.8183766184073566,
+      "R": 3,
+      "Ablock": [
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "Bblock": [
+        [
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "Zblock": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "grad_chi": [
+        "45/2"
+      ],
+      "Ja": [
+        "1"
+      ],
+      "Jb": [
+        "1"
+      ],
+      "Sylvester": [
+        [
+          "126*sqrt(2)/5"
+        ]
+      ],
+      "projected_curl_unit_g": "-9*sqrt(2)",
+      "projected_curl_value": -12.727922061357855,
+      "exact_nonzero": true,
+      "physical_curl_unit_g": "-9*sqrt(2)"
+    },
+    {
+      "effective_marginal_chi3_cross_hessian": "-2151*sqrt(2)/70",
+      "effective_marginal_chi3_cross_numeric": -43.45676246663611,
+      "R": 4,
+      "Ablock": [
+        [
+          -3,
+          -2,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "Bblock": [
+        [
+          -3,
+          -1,
+          0
+        ],
+        [
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "Zblock": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "grad_chi": [
+        "45/2"
+      ],
+      "Ja": [
+        "-1/2",
+        "1"
+      ],
+      "Jb": [
+        "-1/2",
+        "1"
+      ],
+      "Sylvester": [
+        [
+          "444*sqrt(2)/35",
+          "1347*sqrt(2)/35"
+        ],
+        [
+          "1158*sqrt(2)/35",
+          "66*sqrt(2)/35"
+        ]
+      ],
+      "projected_curl_unit_g": "-54*sqrt(2)/5",
+      "projected_curl_value": -15.273506473629427,
+      "exact_nonzero": true,
+      "physical_curl_unit_g": "-9*sqrt(2)"
+    },
+    {
+      "effective_marginal_chi3_cross_hessian": "-981*sqrt(2)/20",
+      "effective_marginal_chi3_cross_numeric": -69.3671752344003,
+      "R": 5,
+      "Ablock": [
+        [
+          -3,
+          -2,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "Bblock": [
+        [
+          -3,
+          -1,
+          0
+        ],
+        [
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "Zblock": [
+        [
+          -4,
+          -2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "grad_chi": [
+        "45*sqrt(2)/2",
+        "0"
+      ],
+      "Ja": [
+        "-1/2",
+        "1"
+      ],
+      "Jb": [
+        "-1/2",
+        "1"
+      ],
+      "Sylvester": [
+        [
+          "-18*sqrt(2)/5",
+          "171*sqrt(2)/5"
+        ],
+        [
+          "144*sqrt(2)/5",
+          "-27*sqrt(2)/5"
+        ]
+      ],
+      "projected_curl_unit_g": "-54*sqrt(2)/5",
+      "projected_curl_value": -15.273506473629427,
+      "exact_nonzero": true,
+      "physical_curl_unit_g": "-9*sqrt(2)"
+    },
+    {
+      "effective_marginal_chi3_cross_hessian": "6093*sqrt(2)/68",
+      "effective_marginal_chi3_cross_numeric": 126.71769464028336,
+      "R": 6,
+      "Ablock": [
+        [
+          -5,
+          -2,
+          0
+        ],
+        [
+          -3,
+          -2,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "Bblock": [
+        [
+          -5,
+          -3,
+          0
+        ],
+        [
+          -3,
+          -1,
+          0
+        ],
+        [
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "Zblock": [
+        [
+          -4,
+          -2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "grad_chi": [
+        "45*sqrt(2)/2",
+        "0"
+      ],
+      "Ja": [
+        "-1/2",
+        "-1/2",
+        "1"
+      ],
+      "Jb": [
+        "-1/2",
+        "-1/2",
+        "1"
+      ],
+      "Sylvester": [
+        [
+          "5607*sqrt(2)/1955",
+          "5346*sqrt(2)/85",
+          "-12258*sqrt(2)/1955"
+        ],
+        [
+          "6111*sqrt(2)/85",
+          "18612*sqrt(2)/1955",
+          "-783*sqrt(2)/1955"
+        ],
+        [
+          "-15777*sqrt(2)/1955",
+          "-4302*sqrt(2)/1955",
+          "180*sqrt(2)/17"
+        ]
+      ],
+      "projected_curl_unit_g": "-117*sqrt(2)/10",
+      "projected_curl_value": -16.54629867976521,
+      "exact_nonzero": true,
+      "physical_curl_unit_g": "-9*sqrt(2)"
+    }
+  ]
+}
