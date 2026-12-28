@@ -1,0 +1,108 @@
+{
+  "scope": "directed Gaussian L4 via exact Wick momentum-block contractions; no true Gibbs density transfer claimed",
+  "R": 5,
+  "rows": [
+    {
+      "held": 0,
+      "reference_mass": "29/10",
+      "polynomial_L4_upper": 0.09377953597477723,
+      "x_polynomial_L4_upper": 0.12831227278904364,
+      "weighted_L4_envelope": 0.1591060459307977,
+      "block_audit": [
+        {
+          "xpower": 1,
+          "degree": 3,
+          "variance": 0.0002053782096525126,
+          "max_block_fractions": [
+            0.01751003455858581,
+            0.01751003455858581
+          ],
+          "fourth_over_variance2": 4.575903110272723
+        },
+        {
+          "xpower": 3,
+          "degree": 3,
+          "variance": 3.088108459624681e-07,
+          "max_block_fractions": [
+            0.043221601587889444,
+            0.043221601587889444
+          ],
+          "fourth_over_variance2": 6.88994414291005
+        },
+        {
+          "xpower": 0,
+          "degree": 4,
+          "variance": 0.0003434653451248016,
+          "max_block_fractions": [
+            0.0168997712307013,
+            0.009980664657482086,
+            0.0168997712307013
+          ],
+          "fourth_over_variance2": 12.004639646274784
+        },
+        {
+          "xpower": 2,
+          "degree": 4,
+          "variance": 3.854238900122165e-07,
+          "max_block_fractions": [
+            0.04275840145474108,
+            0.038457996781555225,
+            0.04275840145474108
+          ],
+          "fourth_over_variance2": 29.11064134757249
+        }
+      ]
+    },
+    {
+      "held": 1,
+      "reference_mass": "29/10",
+      "polynomial_L4_upper": 0.0991472000781209,
+      "x_polynomial_L4_upper": 0.13924943972061488,
+      "weighted_L4_envelope": 0.17012219808849272,
+      "block_audit": [
+        {
+          "xpower": 1,
+          "degree": 3,
+          "variance": 0.00020813749723216568,
+          "max_block_fractions": [
+            0.018081695664183228,
+            0.018081695664183228
+          ],
+          "fourth_over_variance2": 4.627352609776491
+        },
+        {
+          "xpower": 3,
+          "degree": 3,
+          "variance": 2.8554889949823663e-07,
+          "max_block_fractions": [
+            0.06639135128015425,
+            0.06639135128015425
+          ],
+          "fourth_over_variance2": 8.975221615213883
+        },
+        {
+          "xpower": 0,
+          "degree": 4,
+          "variance": 0.00034782086741641695,
+          "max_block_fractions": [
+            0.017250719944870378,
+            0.010190473627121593,
+            0.017250719944870378
+          ],
+          "fourth_over_variance2": 12.192275812864866
+        },
+        {
+          "xpower": 2,
+          "degree": 4,
+          "variance": 3.4957911341277313e-07,
+          "max_block_fractions": [
+            0.058909689363137605,
+            0.04682961997930332,
+            0.058909689363137605
+          ],
+          "fourth_over_variance2": 37.42238495022928
+        }
+      ]
+    }
+  ]
+}

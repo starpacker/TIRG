@@ -1,0 +1,442 @@
+{
+  "scope": "exact independent toy Fourier edge enumeration, all graph types including complete K4 matching; each input signed-permutation invariant",
+  "fixtures": [
+    [
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        "integer_sum": 32
+      },
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        "integer_sum": 16
+      },
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        "integer_sum": 64
+      },
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          3,
+          1,
+          1
+        ],
+        "integer_sum": 128
+      },
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0
+        ],
+        "integer_sum": 64
+      },
+      {
+        "graph": [
+          0,
+          0,
+          4,
+          4,
+          0,
+          0
+        ],
+        "integer_sum": 256
+      },
+      {
+        "graph": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "integer_sum": 16
+      },
+      {
+        "graph": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "integer_sum": 64
+      },
+      {
+        "graph": [
+          0,
+          1,
+          1,
+          1,
+          3,
+          0
+        ],
+        "integer_sum": 64
+      },
+      {
+        "graph": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "integer_sum": 128
+      },
+      {
+        "graph": [
+          0,
+          1,
+          3,
+          3,
+          1,
+          0
+        ],
+        "integer_sum": 256
+      },
+      {
+        "graph": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "integer_sum": 256
+      },
+      {
+        "graph": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "integer_sum": 256
+      }
+    ],
+    [
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        "integer_sum": 9860
+      },
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        "integer_sum": 3364
+      },
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        "integer_sum": 195112
+      },
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          3,
+          1,
+          1
+        ],
+        "integer_sum": 1458236
+      },
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0
+        ],
+        "integer_sum": 498916
+      },
+      {
+        "graph": [
+          0,
+          0,
+          4,
+          4,
+          0,
+          0
+        ],
+        "integer_sum": 73994404
+      },
+      {
+        "graph": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "integer_sum": 502
+      },
+      {
+        "graph": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "integer_sum": 73666
+      },
+      {
+        "graph": [
+          0,
+          1,
+          1,
+          1,
+          3,
+          0
+        ],
+        "integer_sum": 74098
+      },
+      {
+        "graph": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "integer_sum": 820874
+      },
+      {
+        "graph": [
+          0,
+          1,
+          3,
+          3,
+          1,
+          0
+        ],
+        "integer_sum": 10942870
+      },
+      {
+        "graph": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "integer_sum": 12739990
+      },
+      {
+        "graph": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "integer_sum": 7548592
+      }
+    ],
+    [
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        "integer_sum": 1540
+      },
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        "integer_sum": 484
+      },
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        "integer_sum": 10648
+      },
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          3,
+          1,
+          1
+        ],
+        "integer_sum": 56188
+      },
+      {
+        "graph": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0
+        ],
+        "integer_sum": 20284
+      },
+      {
+        "graph": [
+          0,
+          0,
+          4,
+          4,
+          0,
+          0
+        ],
+        "integer_sum": 850084
+      },
+      {
+        "graph": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "integer_sum": 262
+      },
+      {
+        "graph": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "integer_sum": 7354
+      },
+      {
+        "graph": [
+          0,
+          1,
+          1,
+          1,
+          3,
+          0
+        ],
+        "integer_sum": 9082
+      },
+      {
+        "graph": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "integer_sum": 41662
+      },
+      {
+        "graph": [
+          0,
+          1,
+          3,
+          3,
+          1,
+          0
+        ],
+        "integer_sum": 319750
+      },
+      {
+        "graph": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "integer_sum": 259030
+      },
+      {
+        "graph": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "integer_sum": 209152
+      }
+    ]
+  ],
+  "total": 39,
+  "passed": true
+}

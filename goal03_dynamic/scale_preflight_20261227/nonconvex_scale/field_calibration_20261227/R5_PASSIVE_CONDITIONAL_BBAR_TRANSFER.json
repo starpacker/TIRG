@@ -1,0 +1,20 @@
+{
+  "scope": "strict actual R5 even passive Gibbs exact conditional source centering error for fixed polynomial control, no final residual moment or KL/scale certificate",
+  "g_binary_vs_algebraic_weighted_L4_fee_upper": 3.929334087789999e-15,
+  "rows": [
+    {
+      "held": 0,
+      "actual_center_discrepancy_L2_upper": 0.20951197537957839,
+      "previous_single_group_upper": 0.2889723827224068,
+      "gaussian_L4": 0.15866114473888077,
+      "density_L2": 1.7437191472646407
+    },
+    {
+      "held": 1,
+      "actual_center_discrepancy_L2_upper": 0.22395865820327449,
+      "previous_single_group_upper": 0.3088981762262622,
+      "gaussian_L4": 0.16960146082503527,
+      "density_L2": 1.7437191472646407
+    }
+  ]
+}

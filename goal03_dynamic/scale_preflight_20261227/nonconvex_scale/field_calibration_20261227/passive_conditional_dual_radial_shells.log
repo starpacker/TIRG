@@ -1,0 +1,5 @@
+development 202612281704 (512, 168)
+development 202612281705 (512, 168)
+frozen cubic 0.01 9.13047034176788
+{'held': 0, 'seed': 202612281701, 'dual_RMS_development_spline': 9.819873123725925, 'dual_RMS_old_opposite_spline': 9.819007937336014, 'conditional_old_vs_dev': 0.008631229523678759, 'mean': 0.05705052560858159}
+{'held': 1, 'seed': 202612281702, 'dual_RMS_development_spline': 8.920568879645955, 'dual_RMS_old_opposite_spline': 8.917871388977103, 'conditional_old_vs_dev': 0.032843613301945636, 'mean': -0.6309030913895254}
