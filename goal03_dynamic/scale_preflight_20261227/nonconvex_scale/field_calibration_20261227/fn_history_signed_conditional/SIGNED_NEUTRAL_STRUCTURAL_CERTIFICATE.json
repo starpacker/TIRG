@@ -1,0 +1,98 @@
+{
+  "scope": "strict rational constants for structural neutral conditional inverse inequality; no certification of Gibbs QMC moments or actual active dynamic exponent",
+  "rows": [
+    {
+      "R": 3,
+      "r": "14523611275675177/10000000000000000",
+      "u": "1",
+      "N": 123,
+      "high_modes": 122,
+      "min_K": 9,
+      "closure_charges": {
+        "A": [
+          0,
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0,
+          0
+        ]
+      },
+      "eta": "104523611275675177/10000000000000000",
+      "neutral_gap_exact": "104523611275675177/5000000000000000",
+      "neutral_gap_lower": "4180944451027/200000000000",
+      "physical_neutral_gap_exact": "104523611275675177/5000000000000000",
+      "physical_neutral_gap_lower": "4180944451027/200000000000",
+      "compressed_inverse_cap_exact": "5000000000000000/104523611275675177",
+      "compressed_inverse_cap_upper": "47836081619/1000000000000",
+      "signed_mid_and_radius_factor_exact": "2500000000000000/104523611275675177",
+      "signed_factor_upper": "2391804081/100000000000",
+      "from_certificate_sha256": "80dadc90626f78690f3665b83ec1d404849aec7715a7f4146f097d8e8bbef004",
+      "parent_global_gap_exact": "1318072053391/500000000000"
+    },
+    {
+      "R": 4,
+      "r": "-783919686473071/10000000000000000",
+      "u": "4/3",
+      "N": 257,
+      "high_modes": 256,
+      "min_K": 9,
+      "closure_charges": {
+        "A": [
+          0,
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0,
+          0
+        ]
+      },
+      "eta": "89216080313526929/10000000000000000",
+      "neutral_gap_exact": "89216080313526929/5000000000000000",
+      "neutral_gap_lower": "3568643212541/200000000000",
+      "physical_neutral_gap_exact": "802944722821742361/80000000000000000",
+      "physical_neutral_gap_lower": "10036809035271/1000000000000",
+      "compressed_inverse_cap_exact": "5000000000000000/89216080313526929",
+      "compressed_inverse_cap_upper": "14010927129/250000000000",
+      "signed_mid_and_radius_factor_exact": "2500000000000000/89216080313526929",
+      "signed_factor_upper": "14010927129/500000000000",
+      "from_certificate_sha256": "105de25985068b3c7dd3447dc548d86ee81e652dcbe8af0ae9b113889b9c6818",
+      "parent_global_gap_exact": "1855045435551/1000000000000"
+    },
+    {
+      "R": 5,
+      "r": "-19815948315247183/10000000000000000",
+      "u": "5/3",
+      "N": 515,
+      "high_modes": 514,
+      "min_K": 9,
+      "closure_charges": {
+        "A": [
+          0,
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0,
+          0
+        ]
+      },
+      "eta": "70184051684752817/10000000000000000",
+      "neutral_gap_exact": "70184051684752817/5000000000000000",
+      "neutral_gap_lower": "280736206739/20000000000",
+      "physical_neutral_gap_exact": "631656465162775353/125000000000000000",
+      "physical_neutral_gap_lower": "2526625860651/500000000000",
+      "compressed_inverse_cap_exact": "5000000000000000/70184051684752817",
+      "compressed_inverse_cap_upper": "35620628049/500000000000",
+      "signed_mid_and_radius_factor_exact": "2500000000000000/70184051684752817",
+      "signed_factor_upper": "35620628049/1000000000000",
+      "from_certificate_sha256": "a0b54d23b0febe9a9203f690a454ac98b13a79382f2a54027f3056e340bd242a",
+      "parent_global_gap_exact": "378381327101/500000000000"
+    }
+  ]
+}

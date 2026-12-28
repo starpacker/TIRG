@@ -1,0 +1,47 @@
+{
+  "scope": "exact rational Gaussian control polynomial moments and directed HC envelope; no true Gibbs transfer claimed",
+  "R": 3,
+  "toy_direct_enumeration": true,
+  "rows": [
+    {
+      "held": 0,
+      "m": "29/10",
+      "gaussian_weighted_RMS_upper": 0.004995418661212244,
+      "gaussian_weighted_L4_envelope": 0.05964916904560739,
+      "qmc_Jensen_bound_display": 0.004070930750613072,
+      "norm2_by_chaos_P": {
+        "0": 1.2409148319435083e-06,
+        "2": 1.8686276239383477e-06,
+        "4": 8.532355790906928e-05,
+        "6": 1.3004511722080902e-09
+      },
+      "norm2_by_chaos_xP": {
+        "1": 2.441862935229099e-06,
+        "3": 1.5703381083825254e-05,
+        "5": 4.10983498992618e-05,
+        "7": 1.8527785707384675e-09
+      },
+      "reference_g_binary_rational": "5764607523034235/288230376151711744"
+    },
+    {
+      "held": 1,
+      "m": "29/10",
+      "gaussian_weighted_RMS_upper": 0.005197407997945489,
+      "gaussian_weighted_L4_envelope": 0.06292951166945816,
+      "qmc_Jensen_bound_display": 0.0042485206101439315,
+      "norm2_by_chaos_P": {
+        "0": 4.661199485143941e-06,
+        "2": 5.433313429569784e-06,
+        "4": 8.442451037906242e-05,
+        "6": 1.3223206693876728e-08
+      },
+      "norm2_by_chaos_xP": {
+        "1": 7.703945214496964e-06,
+        "3": 1.908826399928261e-05,
+        "5": 3.9197002433369516e-05,
+        "7": 1.770874192852883e-08
+      },
+      "reference_g_binary_rational": "5764607523034235/288230376151711744"
+    }
+  ]
+}

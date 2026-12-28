@@ -1,0 +1,59 @@
+{
+  "scope": "only scalar harmonic rejection mean component direct edge; source orbit signed wedge and actual proposal mean; no K increment or nonlinear gate component price",
+  "rows": [
+    {
+      "full": false,
+      "weight": "base",
+      "raw": 14,
+      "actual_poly_L2": 5.84955613731497e-06,
+      "actual_poly_L4": 1.2076602817178139e-05,
+      "J_abs_price": 6.238764839020151e-07,
+      "combined_abs_price": 8.272905381660092e-07
+    },
+    {
+      "full": false,
+      "weight": "outer",
+      "raw": 14,
+      "actual_poly_L2": 1.12491527174561e-05,
+      "actual_poly_L4": 2.322422516781086e-05,
+      "J_abs_price": 1.1997631409115274e-06,
+      "combined_abs_price": 1.5909442335581402e-06
+    },
+    {
+      "full": false,
+      "weight": "all",
+      "raw": 14,
+      "actual_poly_L2": 2.2948264981777454e-05,
+      "actual_poly_L4": 4.7377430780007095e-05,
+      "J_abs_price": 2.4475161076161093e-06,
+      "combined_abs_price": 3.2455253084322367e-06
+    },
+    {
+      "full": true,
+      "weight": "base",
+      "raw": 168,
+      "actual_poly_L2": 1.6886214052593128e-06,
+      "actual_poly_L4": 3.4862149436969953e-06,
+      "J_abs_price": 1.8009762796095284e-07,
+      "combined_abs_price": 2.388182074540879e-07
+    },
+    {
+      "full": true,
+      "weight": "outer",
+      "raw": 168,
+      "actual_poly_L2": 3.2473506747892446e-06,
+      "actual_poly_L4": 6.704256326178041e-06,
+      "J_abs_price": 3.463417861845306e-07,
+      "combined_abs_price": 4.5926604075523754e-07
+    },
+    {
+      "full": true,
+      "weight": "all",
+      "raw": 168,
+      "actual_poly_L2": 6.624593482332038e-06,
+      "actual_poly_L4": 1.3676686207174978e-05,
+      "J_abs_price": 7.065370417890528e-07,
+      "combined_abs_price": 9.369024552425476e-07
+    }
+  ]
+}

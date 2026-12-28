@@ -1,0 +1,16 @@
+{
+  "scope": "strict actual full quadratic insertion of harmonic U only times common conditional centered rejection rho, genuine independent K neighbors, score L4 and rho L4, no remaining nonlinear U, OU-gradient or mixed bulk terms",
+  "twin_hold_mixture_L4": 5.008154448218578e-06,
+  "prices": {
+    "J": {
+      "direct": 9.393353954883894e-08,
+      "actual_K_insertion": 1.403388089717083e-07,
+      "sum": 2.3427234852054723e-07
+    },
+    "combined": {
+      "direct": 1.3906804563815549e-07,
+      "actual_K_insertion": 2.0777077053222942e-07,
+      "sum": 3.468388161703849e-07
+    }
+  }
+}

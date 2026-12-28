@@ -1,0 +1,28 @@
+{
+  "scope": "actual common rho gate mean harmonic\u00d7first nonlinear U signed mixed wedge; actual common mean shift, actual K conditional neighbors; nonlinear\u00d7nonlinear and h\u00b2 tail separate",
+  "base": {
+    "L2": 3.3514666743442267e-07,
+    "L4": 1.328181861356593e-06
+  },
+  "outer": {
+    "L2": 6.445112731511069e-07,
+    "L4": 2.554197470296578e-06
+  },
+  "twin": {
+    "L2": 4.5507469279771137e-07,
+    "L4": 1.6276798903595951e-06
+  },
+  "mixture_L4": 1.784072446977647e-06,
+  "prices": {
+    "J": {
+      "direct": 3.578693853855439e-08,
+      "actual_K_insertion": 4.9993386768881195e-08,
+      "sum": 8.578032530743558e-08
+    },
+    "combined": {
+      "direct": 5.29823492847509e-08,
+      "actual_K_insertion": 7.401491124654063e-08,
+      "sum": 1.2699726053129152e-07
+    }
+  }
+}

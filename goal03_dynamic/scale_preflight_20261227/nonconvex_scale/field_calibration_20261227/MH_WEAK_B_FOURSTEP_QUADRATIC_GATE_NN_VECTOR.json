@@ -1,0 +1,31 @@
+{
+  "scope": "full orbit common rho nonlinear\u00d7nonlinear vector contraction; marginal moments suffice for all actual K pairs, no actual nonlinear-center approximations",
+  "rows": {
+    "base": {
+      "Z_L4": 0.00023696620196203466,
+      "Y_L4": 0.008288360532011967,
+      "single_poly_L2": 1.9640613157629047e-06,
+      "outputs": 42,
+      "raw": 134064
+    },
+    "outer": {
+      "Z_L4": 0.00045571805440609305,
+      "Y_L4": 0.008288360532011967,
+      "single_poly_L2": 3.7771555358647433e-06,
+      "outputs": 42,
+      "raw": 134064
+    }
+  },
+  "prices": {
+    "J": {
+      "direct": 3.470832017380748e-07,
+      "actual_K_insertion": 3.6095558332829837e-07,
+      "sum": 7.080387850663731e-07
+    },
+    "combined": {
+      "direct": 5.13854612222417e-07,
+      "actual_K_insertion": 5.34392590513931e-07,
+      "sum": 1.048247202736348e-06
+    }
+  }
+}
