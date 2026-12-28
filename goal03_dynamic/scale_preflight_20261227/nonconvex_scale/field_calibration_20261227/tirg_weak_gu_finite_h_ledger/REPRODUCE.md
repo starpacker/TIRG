@@ -1,0 +1,9 @@
+# Reproduction
+Run from the directory containing the sibling tirg_weak_gu_renormalized_lowscore folder (not from inside this directory):
+python tirg_weak_gu_finite_h_ledger/low_triad_kernel.py
+python tirg_weak_gu_finite_h_ledger/verify_wick_kernel.py
+python tirg_weak_gu_finite_h_ledger/low_vertex_boundary.py
+The files below are gzip-compressed immutable exact rational ledgers; the source scripts write uncompressed JSON. The calculations are reference OU weak Taylor components only, not new physical simulations.
+b2853143835e2ebf2219f99fa040e12971d289c71f6ca55460f9610d5204a9a9  LOW_TRIAD_KERNEL.json
+3f82b15014eb8a88e617ad9783368709b33b189ebbcd736223d5e835f19dc8a1  LOW_VERTEX_BOUNDARY.json
+b3718becd45df34ccb6d7e73a5493ef9a767b6514fd14ea824e98d1e4a697ee5  WICK_CROSSCHECK.json
