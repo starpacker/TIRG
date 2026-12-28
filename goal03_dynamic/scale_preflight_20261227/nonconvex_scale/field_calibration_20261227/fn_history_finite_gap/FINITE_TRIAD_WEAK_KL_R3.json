@@ -1,0 +1,30 @@
+{
+  "scope": "actual passive weak epsilon finite-lag B triad, original two of five frames; coefficient lower only; no finite-drive or scale exponent",
+  "rows": [
+    {
+      "R": 3,
+      "h": ".004",
+      "epsilon_definition": "g_actual=epsilon * frozen_binary_g; uniform gradient field slope arbitrary",
+      "g": "5764607523034235/288230376151711744",
+      "camera_raw_complex_noise": [
+        "215498875301743/288230376151711744",
+        "8086897916737557/18446744073709551616",
+        "8251551286086683/36893488147419103232"
+      ],
+      "signed_weak_difference_lower": 1.0194841512996497e-05,
+      "actual_noise": {
+        "P2_upper": 0.0027776510292342477,
+        "W2_upper": 0.011110604116936991,
+        "weak_epsilon_KL_coefficient_lower": 4.677279128174438e-09,
+        "weak_g_KL_coefficient_lower": 1.1693197820436096e-05
+      },
+      "conservative_double_noise": {
+        "P2_upper": 0.0028575897767034483,
+        "W2_upper": 0.011430359106813793,
+        "weak_epsilon_KL_coefficient_lower": 4.5464360526153464e-09,
+        "weak_g_KL_coefficient_lower": 1.1366090131538366e-05
+      },
+      "finite_h_sha256": "479ea3e3edd5895261c8a3797f89ac1e22d36cfc43374735effbe8c2a0800dea"
+    }
+  ]
+}
