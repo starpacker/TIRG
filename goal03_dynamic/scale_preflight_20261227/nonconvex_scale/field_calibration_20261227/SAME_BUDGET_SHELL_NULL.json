@@ -1,0 +1,246 @@
+{
+  "scope": "same-budget signed triad geometry, Gaussian first-order control only; equilateral candidate not frozen, no proof of actual interacting scale exponent",
+  "B_actual_equivalent": {
+    "qs": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        -2,
+        -1,
+        0
+      ]
+    ],
+    "K": [
+      9,
+      18,
+      45
+    ],
+    "lambda_values": [
+      "26814014656182743/2251799813685248",
+      "47080212979349975/2251799813685248",
+      "107878807948851671/2251799813685248"
+    ],
+    "curl_coeff": [
+      "1435786334324269977/60591011861461463",
+      "890467227571116810/60591011861461463",
+      "-745490092688342691/60591011861461463"
+    ],
+    "symmetry_permutations": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "lag_diagnostic": [
+      [
+        {
+          "t": 0.0001,
+          "duhamel_positive": 9.959733061480519e-05,
+          "signed_component": 0.0023600940442928646
+        },
+        {
+          "t": 0.004,
+          "duhamel_positive": 0.0034110001305654577,
+          "signed_component": 0.08082828167719028
+        },
+        {
+          "t": 0.02,
+          "duhamel_positive": 0.009411213111592943,
+          "signed_component": 0.2230114790941967
+        },
+        {
+          "t": 0.1,
+          "duhamel_positive": 0.005323646402079656,
+          "signed_component": 0.12615103326475743
+        }
+      ],
+      [
+        {
+          "t": 0.0001,
+          "duhamel_positive": 9.959725904250252e-05,
+          "signed_component": 0.001463717016907405
+        },
+        {
+          "t": 0.004,
+          "duhamel_positive": 0.0034070829388090904,
+          "signed_component": 0.050071712048035205
+        },
+        {
+          "t": 0.02,
+          "duhamel_positive": 0.009148610712317814,
+          "signed_component": 0.13445126210718752
+        },
+        {
+          "t": 0.1,
+          "duhamel_positive": 0.003111602168342375,
+          "signed_component": 0.04572922073794327
+        }
+      ],
+      [
+        {
+          "t": 0.0001,
+          "duhamel_positive": 9.959720567316836e-05,
+          "signed_component": -0.0012254083206030043
+        },
+        {
+          "t": 0.004,
+          "duhamel_positive": 0.003404163762487772,
+          "signed_component": -0.04188361080065474
+        },
+        {
+          "t": 0.02,
+          "duhamel_positive": 0.008955708877391324,
+          "signed_component": -0.11018783208904867
+        },
+        {
+          "t": 0.1,
+          "duhamel_positive": 0.0019389855101255011,
+          "signed_component": -0.023856582738209908
+        }
+      ]
+    ]
+  },
+  "E_candidate": {
+    "qs": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        -1
+      ]
+    ],
+    "K": [
+      18,
+      18,
+      18
+    ],
+    "lambda_values": [
+      "47080212979349975/2251799813685248",
+      "47080212979349975/2251799813685248",
+      "47080212979349975/2251799813685248"
+    ],
+    "curl_coeff": [
+      "0",
+      "0",
+      "0"
+    ],
+    "symmetry_permutations": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "lag_diagnostic": [
+      [
+        {
+          "t": 0.0001,
+          "duhamel_positive": 9.968689220337541e-05,
+          "signed_component": 0.0
+        },
+        {
+          "t": 0.004,
+          "duhamel_positive": 0.003529438810531385,
+          "signed_component": 0.0
+        },
+        {
+          "t": 0.02,
+          "duhamel_positive": 0.0107593254396921,
+          "signed_component": 0.0
+        },
+        {
+          "t": 0.1,
+          "duhamel_positive": 0.005180641949707809,
+          "signed_component": 0.0
+        }
+      ],
+      [
+        {
+          "t": 0.0001,
+          "duhamel_positive": 9.968689220337541e-05,
+          "signed_component": 0.0
+        },
+        {
+          "t": 0.004,
+          "duhamel_positive": 0.003529438810531385,
+          "signed_component": 0.0
+        },
+        {
+          "t": 0.02,
+          "duhamel_positive": 0.0107593254396921,
+          "signed_component": 0.0
+        },
+        {
+          "t": 0.1,
+          "duhamel_positive": 0.005180641949707809,
+          "signed_component": 0.0
+        }
+      ],
+      [
+        {
+          "t": 0.0001,
+          "duhamel_positive": 9.968689220337541e-05,
+          "signed_component": 0.0
+        },
+        {
+          "t": 0.004,
+          "duhamel_positive": 0.003529438810531385,
+          "signed_component": 0.0
+        },
+        {
+          "t": 0.02,
+          "duhamel_positive": 0.0107593254396921,
+          "signed_component": 0.0
+        },
+        {
+          "t": 0.1,
+          "duhamel_positive": 0.005180641949707809,
+          "signed_component": 0.0
+        }
+      ]
+    ]
+  }
+}

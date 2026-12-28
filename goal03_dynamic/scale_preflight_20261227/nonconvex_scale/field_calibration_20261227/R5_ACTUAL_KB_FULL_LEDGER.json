@@ -1,0 +1,146 @@
+{
+  "scope": "actual R5 continuous calibrated even passive, full static first-order B coefficients for both frozen roots; not active finite-drive KL, theta, or Gate D",
+  "density_CV_upper": 0.6736309455801808,
+  "V_Gibbs_L2_upper": 4213.684129359548,
+  "strict_count": 6,
+  "rows": [
+    {
+      "root": 0,
+      "pair": 2,
+      "actual_C_interval": [
+        -0.19953823297410367,
+        -0.10840322935672758
+      ],
+      "inverse_cross_interval": [
+        -0.11134275055330807,
+        0.09640880435446433
+      ],
+      "actual_full_static_KB_interval": [
+        -0.3108809835274117,
+        -0.011994425002263274
+      ],
+      "strict_sign": "negative",
+      "parameter_fee1_upper": 3.068220955719284e-15,
+      "parameter_fee2_upper": 1.1654345290724768e-16,
+      "C_rate_bridge_upper": 8.053509362953203e-13,
+      "method": "second C Poisson plus full signed joint flux"
+    },
+    {
+      "root": 0,
+      "pair": 4,
+      "actual_C_interval": [
+        -0.21627493311506488,
+        -0.12048652122566204
+      ],
+      "a_flux_norm_upper": 0.2682137543953989,
+      "b_flux_norm_upper": 0.5109415521194021,
+      "actual_flux_cross_interval": [
+        -0.0772583076213712,
+        0.08265546956550014
+      ],
+      "inverse_cross_interval": [
+        -0.1071499297959642,
+        0.10984851076802866
+      ],
+      "actual_full_static_KB_interval": [
+        -0.3234248629110291,
+        -0.010638010457633431
+      ],
+      "strict_sign": "negative",
+      "C_rate_bridge_upper": 7.298959866912702e-13
+    },
+    {
+      "root": 0,
+      "pair": 5,
+      "actual_C_interval": [
+        0.2556955126633835,
+        0.390069834445802
+      ],
+      "a_flux_norm_upper": 0.2682137543953989,
+      "b_flux_norm_upper": 0.4331004222352069,
+      "actual_flux_cross_interval": [
+        -0.06814519833723706,
+        0.058755631045468465
+      ],
+      "inverse_cross_interval": [
+        -0.0921543443075872,
+        0.0874595606617029
+      ],
+      "actual_full_static_KB_interval": [
+        0.1635411683557964,
+        0.4775293951075049
+      ],
+      "strict_sign": "positive",
+      "C_rate_bridge_upper": 1.1386940881884687e-12
+    },
+    {
+      "root": 1,
+      "pair": 2,
+      "actual_C_interval": [
+        -0.19953823297410367,
+        -0.10840322935672758
+      ],
+      "inverse_cross_interval": [
+        -0.11129577848218702,
+        0.09634285511364583
+      ],
+      "actual_full_static_KB_interval": [
+        -0.3108340114562907,
+        -0.012060374243081763
+      ],
+      "strict_sign": "negative",
+      "parameter_fee1_upper": 3.068220955719284e-15,
+      "parameter_fee2_upper": 1.1654345290724768e-16,
+      "C_rate_bridge_upper": 8.053509362953203e-13,
+      "method": "second C Poisson plus full signed joint flux"
+    },
+    {
+      "root": 1,
+      "pair": 4,
+      "actual_C_interval": [
+        -0.21627493311506488,
+        -0.12048652122566204
+      ],
+      "a_flux_norm_upper": 0.2682397380117991,
+      "b_flux_norm_upper": 0.5109415521194021,
+      "actual_flux_cross_interval": [
+        -0.07713153433195781,
+        0.08251086725691535
+      ],
+      "inverse_cross_interval": [
+        -0.1070931812059041,
+        0.10978284766838287
+      ],
+      "actual_full_static_KB_interval": [
+        -0.323368114320969,
+        -0.010703673557279227
+      ],
+      "strict_sign": "negative",
+      "C_rate_bridge_upper": 7.298959866912702e-13
+    },
+    {
+      "root": 1,
+      "pair": 5,
+      "actual_C_interval": [
+        0.2556955126633835,
+        0.390069834445802
+      ],
+      "a_flux_norm_upper": 0.2682397380117991,
+      "b_flux_norm_upper": 0.4331004222352069,
+      "actual_flux_cross_interval": [
+        -0.06801682053724976,
+        0.05866812174864806
+      ],
+      "inverse_cross_interval": [
+        -0.09209578216521061,
+        0.08742143277090976
+      ],
+      "actual_full_static_KB_interval": [
+        0.16359973049817297,
+        0.4774912672167118
+      ],
+      "strict_sign": "positive",
+      "C_rate_bridge_upper": 1.1386940881884687e-12
+    }
+  ]
+}
