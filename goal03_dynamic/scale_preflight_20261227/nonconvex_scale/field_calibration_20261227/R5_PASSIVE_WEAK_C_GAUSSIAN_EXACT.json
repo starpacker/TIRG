@@ -1,0 +1,119 @@
+{
+  "scope": "exact rational simple OU cubic projected weak C moments; true R5 density CV transfer; trial constants exact rational, active g binary implementation",
+  "rows": [
+    {
+      "held": 0,
+      "pair": 2,
+      "raw_terms": 32976,
+      "fixture_error": 1.0899097809685292e-18,
+      "mean_lower": -0.16333264462815922,
+      "mean_upper": -0.16333264462815916,
+      "sd_upper": 0.94246727778729,
+      "variance_by_degree": {
+        "4": 0.2721093124420671,
+        "2": 0.015388068559844276,
+        "6": 0.6007471886978735
+      },
+      "wick_count": 33001,
+      "actual_Gibbs_mean_interval_from_CV": [
+        -1.509628748331237,
+        1.1829634590749185
+      ]
+    },
+    {
+      "held": 0,
+      "pair": 4,
+      "raw_terms": 32784,
+      "fixture_error": 7.375972833862786e-18,
+      "mean_lower": -0.17784398491434208,
+      "mean_upper": -0.17784398491434203,
+      "sd_upper": 0.9930479171624943,
+      "variance_by_degree": {
+        "4": 0.32134811783505396,
+        "2": 0.022713776610262214,
+        "6": 0.6420822713354519
+      },
+      "wick_count": 32812,
+      "actual_Gibbs_mean_interval_from_CV": [
+        -1.5963935443273347,
+        1.2407055744986506
+      ]
+    },
+    {
+      "held": 0,
+      "pair": 5,
+      "raw_terms": 32136,
+      "fixture_error": 3.968963468538537e-18,
+      "mean_lower": 0.33985126175698127,
+      "mean_upper": 0.3398512617569814,
+      "sd_upper": 1.0596157648775952,
+      "variance_by_degree": {
+        "4": 0.3849127298155293,
+        "2": 0.05659042094289113,
+        "6": 0.6812824184187108
+      },
+      "wick_count": 32170,
+      "actual_Gibbs_mean_interval_from_CV": [
+        -1.1737891683132387,
+        1.8534916918272013
+      ]
+    },
+    {
+      "held": 1,
+      "pair": 2,
+      "raw_terms": 32976,
+      "fixture_error": 2.1758848619029037e-18,
+      "mean_lower": -0.16333264462815922,
+      "mean_upper": -0.16333264462815916,
+      "sd_upper": 0.9426305027673926,
+      "variance_by_degree": {
+        "4": 0.27208386895657133,
+        "2": 0.01390024627599261,
+        "6": 0.6025681495149434
+      },
+      "wick_count": 33001,
+      "actual_Gibbs_mean_interval_from_CV": [
+        -1.5098619120281827,
+        1.1831966227718642
+      ]
+    },
+    {
+      "held": 1,
+      "pair": 4,
+      "raw_terms": 32784,
+      "fixture_error": 1.388623042892835e-17,
+      "mean_lower": -0.17784398491434208,
+      "mean_upper": -0.17784398491434203,
+      "sd_upper": 0.9921250466468621,
+      "variance_by_degree": {
+        "4": 0.3202386874824902,
+        "2": 0.02171199526739694,
+        "6": 0.6423614254341511
+      },
+      "wick_count": 32812,
+      "actual_Gibbs_mean_interval_from_CV": [
+        -1.5950752418157237,
+        1.2393872719870396
+      ]
+    },
+    {
+      "held": 1,
+      "pair": 5,
+      "raw_terms": 32136,
+      "fixture_error": 1.8431636658052515e-17,
+      "mean_lower": 0.33985126175698127,
+      "mean_upper": 0.3398512617569814,
+      "sd_upper": 1.0618934465339462,
+      "variance_by_degree": {
+        "4": 0.38777448557911753,
+        "2": 0.05851152761897823,
+        "6": 0.6813316785936473
+      },
+      "wick_count": 32170,
+      "actual_Gibbs_mean_interval_from_CV": [
+        -1.177042792085324,
+        1.8567453155992866
+      ]
+    }
+  ]
+}

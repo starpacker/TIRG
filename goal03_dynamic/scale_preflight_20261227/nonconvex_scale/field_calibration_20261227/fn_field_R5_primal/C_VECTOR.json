@@ -1,0 +1,35 @@
+{
+  "scope": "exact rational OU divergence-free vector C and Gaussian fourth Euclidean norm; true Gibbs Hminus1 bound, not frozen-rate binary residual proof",
+  "rows": [
+    {
+      "pair": 2,
+      "divergence_OU_exact_zero": true,
+      "vector_count": 42,
+      "norm2_raw_count": 384,
+      "norm2_wick_count": 412,
+      "E_gaussian_C2": 6.074959567847691,
+      "E_gaussian_C4": 258.1725930714708,
+      "Gibbs_metric_L2_upper": 5.293170807112806
+    },
+    {
+      "pair": 4,
+      "divergence_OU_exact_zero": true,
+      "vector_count": 42,
+      "norm2_raw_count": 360,
+      "norm2_wick_count": 394,
+      "E_gaussian_C2": 8.615197208786226,
+      "E_gaussian_C4": 352.97503558074305,
+      "Gibbs_metric_L2_upper": 5.72366717510106
+    },
+    {
+      "pair": 5,
+      "divergence_OU_exact_zero": true,
+      "vector_count": 42,
+      "norm2_raw_count": 348,
+      "norm2_wick_count": 394,
+      "E_gaussian_C2": 10.186517684384857,
+      "E_gaussian_C4": 360.8741444029833,
+      "Gibbs_metric_L2_upper": 5.755423903972059
+    }
+  ]
+}

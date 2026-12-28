@@ -1,0 +1,15 @@
+{
+  "scope": "deterministic nonphysical Fourier fixture; full native drift\u2212active and evaluate residual versus C++ raw polynomial",
+  "orbit_maps": 48,
+  "native": [
+    0.144996844511479,
+    0.19940697378705222,
+    0.21302872098194667
+  ],
+  "raw_polynomial": [
+    0.1449968445114789,
+    0.1994069737870522,
+    0.2130287209819468
+  ],
+  "max_abs_error": 1.3877787807814457e-16
+}
