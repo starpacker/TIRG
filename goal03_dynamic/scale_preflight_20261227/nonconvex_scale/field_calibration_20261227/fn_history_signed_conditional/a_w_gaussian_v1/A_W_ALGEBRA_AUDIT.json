@@ -1,0 +1,21 @@
+{
+  "toy_exact": [
+    {
+      "d": 4,
+      "neutral_count": 90,
+      "norm": "16397/163296",
+      "contraction2": "11605886939/7839681583104"
+    },
+    {
+      "d": 5,
+      "neutral_count": 360,
+      "norm": "21467/119070",
+      "contraction2": "4152760417/1417766490000"
+    }
+  ],
+  "diagram_checks": 256,
+  "actual_R5_deterministic_source_identity_error": [
+    5.329070518200751e-15,
+    7.105427357601002e-15
+  ]
+}

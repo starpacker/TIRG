@@ -1,0 +1,174 @@
+{
+  "scope": "analytic Gaussian convolution exact interval upper checks and independent numerical hat integral sanity",
+  "rows": [
+    {
+      "variance": "1/10",
+      "step": "1/20",
+      "quadratic": "1/10",
+      "analytic_nodes": 81,
+      "hat_integral_checks": 5,
+      "ntt_size": 1024,
+      "CRT_moduli": [
+        2305843009213683713,
+        2305843009213682689
+      ],
+      "integer_upper_bits": 99,
+      "direct_integer_checks": 5
+    },
+    {
+      "variance": "1/10",
+      "step": "1/20",
+      "quadratic": "3",
+      "analytic_nodes": 81,
+      "hat_integral_checks": 5,
+      "ntt_size": 1024,
+      "CRT_moduli": [
+        2305843009213683713,
+        2305843009213682689
+      ],
+      "integer_upper_bits": 99,
+      "direct_integer_checks": 5
+    },
+    {
+      "variance": "1/10",
+      "step": "1/40",
+      "quadratic": "1/10",
+      "analytic_nodes": 161,
+      "hat_integral_checks": 5,
+      "ntt_size": 2048,
+      "CRT_moduli": [
+        2305843009213683713,
+        2305843009213622273
+      ],
+      "integer_upper_bits": 100,
+      "direct_integer_checks": 5
+    },
+    {
+      "variance": "1/10",
+      "step": "1/40",
+      "quadratic": "3",
+      "analytic_nodes": 161,
+      "hat_integral_checks": 5,
+      "ntt_size": 2048,
+      "CRT_moduli": [
+        2305843009213683713,
+        2305843009213622273
+      ],
+      "integer_upper_bits": 100,
+      "direct_integer_checks": 5
+    },
+    {
+      "variance": "4/5",
+      "step": "1/20",
+      "quadratic": "1/10",
+      "analytic_nodes": 81,
+      "hat_integral_checks": 5,
+      "ntt_size": 1024,
+      "CRT_moduli": [
+        2305843009213683713,
+        2305843009213682689
+      ],
+      "integer_upper_bits": 99,
+      "direct_integer_checks": 5
+    },
+    {
+      "variance": "4/5",
+      "step": "1/20",
+      "quadratic": "3",
+      "analytic_nodes": 81,
+      "hat_integral_checks": 5,
+      "ntt_size": 1024,
+      "CRT_moduli": [
+        2305843009213683713,
+        2305843009213682689
+      ],
+      "integer_upper_bits": 99,
+      "direct_integer_checks": 5
+    },
+    {
+      "variance": "4/5",
+      "step": "1/40",
+      "quadratic": "1/10",
+      "analytic_nodes": 161,
+      "hat_integral_checks": 5,
+      "ntt_size": 2048,
+      "CRT_moduli": [
+        2305843009213683713,
+        2305843009213622273
+      ],
+      "integer_upper_bits": 100,
+      "direct_integer_checks": 5
+    },
+    {
+      "variance": "4/5",
+      "step": "1/40",
+      "quadratic": "3",
+      "analytic_nodes": 161,
+      "hat_integral_checks": 5,
+      "ntt_size": 2048,
+      "CRT_moduli": [
+        2305843009213683713,
+        2305843009213622273
+      ],
+      "integer_upper_bits": 100,
+      "direct_integer_checks": 5
+    },
+    {
+      "variance": "3",
+      "step": "1/20",
+      "quadratic": "1/10",
+      "analytic_nodes": 81,
+      "hat_integral_checks": 5,
+      "ntt_size": 1024,
+      "CRT_moduli": [
+        2305843009213683713,
+        2305843009213682689
+      ],
+      "integer_upper_bits": 99,
+      "direct_integer_checks": 5
+    },
+    {
+      "variance": "3",
+      "step": "1/20",
+      "quadratic": "3",
+      "analytic_nodes": 81,
+      "hat_integral_checks": 5,
+      "ntt_size": 1024,
+      "CRT_moduli": [
+        2305843009213683713,
+        2305843009213682689
+      ],
+      "integer_upper_bits": 99,
+      "direct_integer_checks": 5
+    },
+    {
+      "variance": "3",
+      "step": "1/40",
+      "quadratic": "1/10",
+      "analytic_nodes": 161,
+      "hat_integral_checks": 5,
+      "ntt_size": 2048,
+      "CRT_moduli": [
+        2305843009213683713,
+        2305843009213622273
+      ],
+      "integer_upper_bits": 100,
+      "direct_integer_checks": 5
+    },
+    {
+      "variance": "3",
+      "step": "1/40",
+      "quadratic": "3",
+      "analytic_nodes": 161,
+      "hat_integral_checks": 5,
+      "ntt_size": 2048,
+      "CRT_moduli": [
+        2305843009213683713,
+        2305843009213622273
+      ],
+      "integer_upper_bits": 100,
+      "direct_integer_checks": 5
+    }
+  ],
+  "total_analytic_nodes": 1452
+}

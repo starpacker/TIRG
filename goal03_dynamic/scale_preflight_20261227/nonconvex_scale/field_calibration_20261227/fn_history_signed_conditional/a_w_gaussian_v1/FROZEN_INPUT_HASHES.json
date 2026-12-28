@@ -1,0 +1,8 @@
+{
+  "R5_PASSIVE_CONDITIONAL_DUAL_SHELL.json": "fc60e33154a0cb3ebd3d918b7a10aa8bfcb2b1649dc7b6e8fc42841abe99175d",
+  "R5_PASSIVE_CONDITIONAL_BBAR_CONTROL.json": "cca9ade96c284cb0c05cdbe114d9047262350f916039b03558e8e07bcbc08bb8",
+  "passive_conditional_bbar_control.py": "1d6a57de5eec0fe23201a37c994c2d938e52b45791d08fd260fad54bb73dd3eb",
+  "static_active_triad_hodge.py": "5cbb8e47491cab563806fc6a7dc27f002b9e95008e54210341bf38487cdae1b2",
+  "passive_conditional_dual_shell_R5.py": "fdd2faf7dbe4d4dabe5a88531b203f2cdc669ab0785557e45d860fe1bcc54cf5",
+  "field_static_preflight.py": "098744a91631dae674a2a7ac5c295390398d148dcd1abdb8e25e13ca242a069e"
+}

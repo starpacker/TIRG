@@ -1,0 +1,83 @@
+{
+  "scope": "actual binary even passive R5 static sign of C only, inverse residual cross term unpriced, guarded native overlap and directed matched density",
+  "rows": [
+    {
+      "held": 0,
+      "pair": 2,
+      "actual_C_interval": [
+        -0.2273345009776363,
+        -0.07615255049724616
+      ],
+      "generator_parameter_plus_drive_fee_upper": 1.0030561524192662e-12,
+      "density_covariance_sup": 1.0000000000000002,
+      "density_L2_upper": 1.20572743638156,
+      "density_CV_upper": 0.6736309455801809,
+      "residual_sd_upper": 0.11221422610579064
+    },
+    {
+      "held": 0,
+      "pair": 4,
+      "actual_C_interval": [
+        -0.23572684567120014,
+        -0.10092871540709732
+      ],
+      "generator_parameter_plus_drive_fee_upper": 1.0032563162116394e-12,
+      "density_covariance_sup": 1.0000000000000002,
+      "density_L2_upper": 1.20572743638156,
+      "density_CV_upper": 0.6736309455801809,
+      "residual_sd_upper": 0.10005339804126581
+    },
+    {
+      "held": 0,
+      "pair": 5,
+      "actual_C_interval": [
+        0.25417349746367496,
+        0.3907670865692394
+      ],
+      "generator_parameter_plus_drive_fee_upper": 1.003576446045047e-12,
+      "density_covariance_sup": 1.0000000000000002,
+      "density_L2_upper": 1.20572743638156,
+      "density_CV_upper": 0.6736309455801809,
+      "residual_sd_upper": 0.1013860705181177
+    },
+    {
+      "held": 1,
+      "pair": 2,
+      "actual_C_interval": [
+        -0.22696189356604,
+        -0.07687487515984089
+      ],
+      "generator_parameter_plus_drive_fee_upper": 1.0030479073346439e-12,
+      "density_covariance_sup": 1.0000000000000002,
+      "density_L2_upper": 1.20572743638156,
+      "density_CV_upper": 0.6736309455801809,
+      "residual_sd_upper": 0.11140151695000211
+    },
+    {
+      "held": 1,
+      "pair": 4,
+      "actual_C_interval": [
+        -0.2356675179148564,
+        -0.10152397574032755
+      ],
+      "generator_parameter_plus_drive_fee_upper": 1.0032487095624119e-12,
+      "density_covariance_sup": 1.0000000000000002,
+      "density_L2_upper": 1.20572743638156,
+      "density_CV_upper": 0.6736309455801809,
+      "residual_sd_upper": 0.09956753252850337
+    },
+    {
+      "held": 1,
+      "pair": 5,
+      "actual_C_interval": [
+        0.25418748756966153,
+        0.39093730621359607
+      ],
+      "generator_parameter_plus_drive_fee_upper": 1.0035883961408105e-12,
+      "density_covariance_sup": 1.0000000000000002,
+      "density_L2_upper": 1.20572743638156,
+      "density_CV_upper": 0.6736309455801809,
+      "residual_sd_upper": 0.10150203129708364
+    }
+  ]
+}

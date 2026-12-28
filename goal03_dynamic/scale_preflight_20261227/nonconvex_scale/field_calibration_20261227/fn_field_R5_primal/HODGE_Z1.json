@@ -1,0 +1,1 @@
+{"calls":6729912,"meanfield":0.00176004996170881031908317,"chaos":[{"degree":0,"count":0,"variance_upper":0},{"degree":2,"count":7890,"variance_upper":0.00512823844297041344394731},{"degree":4,"count":1887252,"variance_upper":0.0240188099750059732925578},{"degree":6,"count":4636920,"variance_upper":0.0221009913937758473528964}]}

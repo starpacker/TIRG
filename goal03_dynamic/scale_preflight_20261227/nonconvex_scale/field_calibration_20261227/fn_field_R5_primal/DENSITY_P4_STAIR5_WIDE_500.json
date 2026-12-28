@@ -1,0 +1,108 @@
+{
+  "scope": "strict R5 binary Gaussian density Lp via nested BL and exact fixed-point convolution",
+  "row": {
+    "target": "6547816333015511/2251799813685248",
+    "ref": "3/2",
+    "cuts": [
+      225,
+      153,
+      81,
+      45,
+      9
+    ],
+    "step": "1/500",
+    "layers": [
+      {
+        "cut": 225,
+        "modes": 514,
+        "variance": 2.2693156732891833,
+        "lambda_BL": 0.0019455252918287938,
+        "input_limit": "24",
+        "output_limit": "19883/250",
+        "tail_normalized_upper": 3.5690578266871546e-41,
+        "seconds": 7.429653663000863,
+        "ntt_size": 131072,
+        "CRT_moduli": [
+          2305843009211596801,
+          2305843009210023937
+        ],
+        "integer_upper_bits": 105,
+        "direct_integer_checks": 5
+      },
+      {
+        "cut": 153,
+        "modes": 484,
+        "variance": 0.8049316076724515,
+        "lambda_BL": 0.002556094023698426,
+        "input_limit": "19883/250",
+        "output_limit": "33037/500",
+        "tail_normalized_upper": 7.336865653377482e-51,
+        "seconds": 9.421176428999388,
+        "ntt_size": 262144,
+        "CRT_moduli": [
+          2305843009211596801,
+          2305843009210023937
+        ],
+        "integer_upper_bits": 107,
+        "direct_integer_checks": 5
+      },
+      {
+        "cut": 81,
+        "modes": 256,
+        "variance": 1.0162297100393265,
+        "lambda_BL": 0.005558507250893512,
+        "input_limit": "33037/500",
+        "output_limit": "6369/125",
+        "tail_normalized_upper": 7.290215395657871e-51,
+        "seconds": 7.804209943000387,
+        "ntt_size": 262144,
+        "CRT_moduli": [
+          2305843009211596801,
+          2305843009210023937
+        ],
+        "integer_upper_bits": 107,
+        "direct_integer_checks": 5
+      },
+      {
+        "cut": 45,
+        "modes": 92,
+        "variance": 0.6848472986721834,
+        "lambda_BL": 0.01370256441263387,
+        "input_limit": "6369/125",
+        "output_limit": "19269/500",
+        "tail_normalized_upper": 7.284232288056722e-51,
+        "seconds": 6.606394772001295,
+        "ntt_size": 262144,
+        "CRT_moduli": [
+          2305843009211596801,
+          2305843009210023937
+        ],
+        "integer_upper_bits": 106,
+        "direct_integer_checks": 5
+      },
+      {
+        "cut": 9,
+        "modes": 32,
+        "variance": 0.939342898188399,
+        "lambda_BL": 0.0784939334040944,
+        "input_limit": "19269/500",
+        "output_limit": "24",
+        "tail_normalized_upper": 7.369187582304386e-51,
+        "seconds": 4.453646513999047,
+        "ntt_size": 131072,
+        "CRT_moduli": [
+          2305843009211596801,
+          2305843009210023937
+        ],
+        "integer_upper_bits": 106,
+        "direct_integer_checks": 5
+      }
+    ],
+    "Z_lower": 1414.7404100656747,
+    "second_upper": 52390074212779.055,
+    "p": 4,
+    "Lp_density_upper": 1.9016714861880908,
+    "outer_tail_normalized_upper": 6.583654141340401e-190,
+    "seconds": 37.22792567099896
+  }
+}
