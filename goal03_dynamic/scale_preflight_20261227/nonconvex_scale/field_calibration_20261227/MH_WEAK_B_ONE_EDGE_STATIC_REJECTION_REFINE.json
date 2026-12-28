@@ -1,0 +1,13 @@
+{
+  "scope": "strict original accepted one-edge reference-lag weighted B certificate and signed four-step dual correction partial ledger; not actual four-step response nor Gate D",
+  "accepted_T_lower": 0.0019047020118374684,
+  "J_over_h_lower": 0.0012969907800536994,
+  "reference_four_J_lower": 5.187963120214798e-06,
+  "signed_dual_correction_lower": -7.2205e-07,
+  "remaining_positive_partial_budget": 4.465913120214798e-06,
+  "unpaid": [
+    "actual dual propagation residual",
+    "quadratic/cross primal residual",
+    "actual prepared source and terminal witness defect"
+  ]
+}

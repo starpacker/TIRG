@@ -1,0 +1,38 @@
+{
+  "scope": "actual signed preparation residual aggregate, Gaussian reference dual, mathematical QMC diagnostics only",
+  "source_groups": 195,
+  "rows": [
+    {
+      "root": 66501,
+      "n": 512,
+      "static": 1.771805173967198e-07,
+      "ungated_joint": -9.289973079990151e-08,
+      "accepted_joint": -8.40656104590624e-08,
+      "rejected_joint": -8.83412034083913e-09,
+      "joint_Q_L2": 7.800719761870468e-06,
+      "accepted_signed_total": 9.311490693765745e-08,
+      "ungated_signed_total": 8.428078659681833e-08,
+      "ungated_signed_sd": 5.256998315542504e-06,
+      "dual_cost_display": 1.0648656662577186e-06,
+      "forward_sum_L2": 0.1668314935492835,
+      "dual_sum_L2": 9.791825244181476e-06,
+      "symmetric_rejection_display": 5.18378552070096e-07
+    },
+    {
+      "root": 66502,
+      "n": 512,
+      "static": 1.8549700170976238e-07,
+      "ungated_joint": -5.866641865771346e-08,
+      "accepted_joint": -5.1773970574364566e-08,
+      "rejected_joint": -6.892448083348973e-09,
+      "joint_Q_L2": 7.59526771993186e-06,
+      "accepted_signed_total": 1.33723031135398e-07,
+      "ungated_signed_total": 1.268305830520489e-07,
+      "ungated_signed_sd": 5.311543734755694e-06,
+      "dual_cost_display": 9.122857198249816e-07,
+      "forward_sum_L2": 0.14968715045668787,
+      "dual_sum_L2": 9.21043328839439e-06,
+      "symmetric_rejection_display": 5.047257180661678e-07
+    }
+  ]
+}

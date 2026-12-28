@@ -1,0 +1,274 @@
+{
+  "scope": "T weighted full projected sextic loggate, linear reference and actual nonlinear proposal mean shift; exact momentum block norm majorant",
+  "reference_L2_upper": 0.00011102173283472387,
+  "shift_L2_upper": 5.444181324505518e-05,
+  "actual_L2_upper": 0.00014755792251992244,
+  "reference_signed_mean_abs_upper": 4.227471056380791e-06,
+  "reference_conditional_norm_upper": 4.289869920150404e-05,
+  "shift_conditional_norm_upper": 5.361358609540569e-05,
+  "by_order": [
+    5.1664359320422854e-05,
+    2.7183232402004706e-06,
+    1.0413371100102701e-07,
+    2.58009896958421e-09,
+    4.548883135511801e-11,
+    3.563050480391366e-13
+  ],
+  "by_output": [
+    {
+      "source": 4,
+      "noise": 0,
+      "L2_upper": 6.701533114421491e-05
+    },
+    {
+      "source": 4,
+      "noise": 6,
+      "L2_upper": 2.3079194395342146e-10
+    },
+    {
+      "source": 5,
+      "noise": 1,
+      "L2_upper": 6.481564748222201e-05
+    },
+    {
+      "source": 8,
+      "noise": 0,
+      "L2_upper": 1.8934807262060606e-05
+    },
+    {
+      "source": 2,
+      "noise": 2,
+      "L2_upper": 7.900904881290177e-06
+    },
+    {
+      "source": 6,
+      "noise": 2,
+      "L2_upper": 5.458646988299284e-06
+    },
+    {
+      "source": 7,
+      "noise": 1,
+      "L2_upper": 2.534709107185391e-05
+    },
+    {
+      "source": 4,
+      "noise": 2,
+      "L2_upper": 1.009959588197145e-05
+    },
+    {
+      "source": 14,
+      "noise": 0,
+      "L2_upper": 6.727475928066095e-09
+    },
+    {
+      "source": 5,
+      "noise": 3,
+      "L2_upper": 8.566875072639333e-07
+    },
+    {
+      "source": 8,
+      "noise": 2,
+      "L2_upper": 1.2083370542361292e-06
+    },
+    {
+      "source": 9,
+      "noise": 1,
+      "L2_upper": 4.378488947372414e-06
+    },
+    {
+      "source": 2,
+      "noise": 4,
+      "L2_upper": 7.012044356819463e-08
+    },
+    {
+      "source": 0,
+      "noise": 4,
+      "L2_upper": 2.4962920004079586e-08
+    },
+    {
+      "source": 13,
+      "noise": 1,
+      "L2_upper": 1.8231712381003565e-09
+    },
+    {
+      "source": 16,
+      "noise": 0,
+      "L2_upper": 8.250448305079661e-11
+    },
+    {
+      "source": 6,
+      "noise": 4,
+      "L2_upper": 3.7023773361002946e-08
+    },
+    {
+      "source": 7,
+      "noise": 3,
+      "L2_upper": 2.470458869011682e-07
+    },
+    {
+      "source": 20,
+      "noise": 0,
+      "L2_upper": 3.636803903771951e-15
+    },
+    {
+      "source": 14,
+      "noise": 2,
+      "L2_upper": 1.79775748458499e-12
+    },
+    {
+      "source": 5,
+      "noise": 5,
+      "L2_upper": 4.103147905541745e-09
+    },
+    {
+      "source": 8,
+      "noise": 4,
+      "L2_upper": 3.9109735906262115e-10
+    },
+    {
+      "source": 9,
+      "noise": 3,
+      "L2_upper": 3.869683243547401e-09
+    },
+    {
+      "source": 0,
+      "noise": 0,
+      "L2_upper": 9.88491860932791e-06
+    },
+    {
+      "source": 19,
+      "noise": 1,
+      "L2_upper": 2.446400009581555e-16
+    },
+    {
+      "source": 0,
+      "noise": 6,
+      "L2_upper": 2.959489794748256e-10
+    },
+    {
+      "source": 13,
+      "noise": 3,
+      "L2_upper": 8.427963280504849e-14
+    },
+    {
+      "source": 16,
+      "noise": 2,
+      "L2_upper": 4.8985656865784304e-15
+    },
+    {
+      "source": 7,
+      "noise": 5,
+      "L2_upper": 1.8970638325393653e-11
+    },
+    {
+      "source": 3,
+      "noise": 1,
+      "L2_upper": 7.762887843952756e-05
+    },
+    {
+      "source": 0,
+      "noise": 2,
+      "L2_upper": 2.3324569042303854e-06
+    },
+    {
+      "source": 10,
+      "noise": 0,
+      "L2_upper": 3.937211391176451e-06
+    },
+    {
+      "source": 1,
+      "noise": 3,
+      "L2_upper": 6.002315075192618e-07
+    },
+    {
+      "source": 12,
+      "noise": 0,
+      "L2_upper": 3.584905269581383e-07
+    },
+    {
+      "source": 3,
+      "noise": 3,
+      "L2_upper": 1.1428899840649346e-06
+    },
+    {
+      "source": 10,
+      "noise": 2,
+      "L2_upper": 2.6627569003240513e-08
+    },
+    {
+      "source": 11,
+      "noise": 1,
+      "L2_upper": 1.233247593597277e-07
+    },
+    {
+      "source": 1,
+      "noise": 5,
+      "L2_upper": 4.941154357784424e-09
+    },
+    {
+      "source": 15,
+      "noise": 1,
+      "L2_upper": 1.6368640003890564e-11
+    },
+    {
+      "source": 18,
+      "noise": 0,
+      "L2_upper": 6.693989913444772e-13
+    },
+    {
+      "source": 12,
+      "noise": 2,
+      "L2_upper": 2.8434611722713755e-10
+    },
+    {
+      "source": 22,
+      "noise": 0,
+      "L2_upper": 9.075869267856972e-18
+    },
+    {
+      "source": 3,
+      "noise": 5,
+      "L2_upper": 6.365351603819835e-09
+    },
+    {
+      "source": 4,
+      "noise": 4,
+      "L2_upper": 8.627747447694915e-08
+    },
+    {
+      "source": 17,
+      "noise": 1,
+      "L2_upper": 9.447961935206864e-14
+    },
+    {
+      "source": 10,
+      "noise": 4,
+      "L2_upper": 1.317890190968834e-12
+    },
+    {
+      "source": 1,
+      "noise": 1,
+      "L2_upper": 3.726790794535699e-05
+    },
+    {
+      "source": 11,
+      "noise": 3,
+      "L2_upper": 2.8632403917077955e-11
+    },
+    {
+      "source": 2,
+      "noise": 0,
+      "L2_upper": 4.437638907149693e-05
+    },
+    {
+      "source": 2,
+      "noise": 6,
+      "L2_upper": 1.62688351296241e-10
+    },
+    {
+      "source": 6,
+      "noise": 0,
+      "L2_upper": 4.857657848634871e-05
+    }
+  ]
+}
