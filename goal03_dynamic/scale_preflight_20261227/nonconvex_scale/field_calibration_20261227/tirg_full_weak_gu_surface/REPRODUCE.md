@@ -1,0 +1,8 @@
+From parent directory with sibling tirg_weak_gu_finite_h_ledger, run:
+python tirg_full_weak_gu_surface/zero_channel.py
+python tirg_full_weak_gu_surface/verify_surface.py
+The independent audit scripts originally import low_triad_kernel, low_vertex_boundary; set PYTHONPATH=tirg_weak_gu_finite_h_ledger and run the copied files in this directory. Raw ledgers and compressed equivalents are exact rational calculations, not physical integrations.
+47493bc86021697424349f2f5674f7aaddd25c9914aeb672cb226abf9a3ed8b7  SURFACE_LEDGER.json
+281cd72d725e999e211060d19e717f40359b5d5e8bd9eae9ee34255187ccf241  ZERO_CHANNEL_LEDGER.json
+1ec2e02aa01cb6a0bca4062916fda9d8359c500644650968f53133475abfcc98  INDEPENDENT_SURFACE.json
+0ec17a29487aad5134043c5d74580f85e65e95f5b5e4ead05508b75f743c0830  INDEPENDENT_ZERO.json
