@@ -1,0 +1,209 @@
+{
+  "scope": "stationary passive Gaussian domination analytic (numerical display), no physical trajectory or primary upper",
+  "N": 123,
+  "Kmax": 81,
+  "sumK": 6372,
+  "force_R2_coef": 206.4528,
+  "T_R2_coef": 6.6064896,
+  "mgf_gamma_strict_lower": 0.006306929880986517,
+  "best": {
+    "a": 0.7,
+    "M2": 3.6663943992531345,
+    "force_mean_zero": 2.3353425904253933,
+    "force_vector_var": 1.8708933045910703,
+    "log_density_domination": 1.132067946620747,
+    "T_mean_upper_display": 0.7270960222050915
+  },
+  "all": [
+    {
+      "a": 0.0,
+      "M2": 4.167795382223709,
+      "force_mean_zero": 2.3766440923555257,
+      "force_vector_var": 1.9431360253364671,
+      "log_density_domination": 2.171314793510659,
+      "T_mean_upper_display": 2.1304521957143754
+    },
+    {
+      "a": 0.1,
+      "M2": 4.063590931441449,
+      "force_mean_zero": 2.370600999508288,
+      "force_vector_var": 1.932452717366985,
+      "log_density_domination": 1.8759168606895757,
+      "T_mean_upper_display": 1.577334877690991
+    },
+    {
+      "a": 0.2,
+      "M2": 3.9747079513493517,
+      "force_mean_zero": 2.3646070091676155,
+      "force_vector_var": 1.9218947349672164,
+      "log_density_domination": 1.637317117180035,
+      "T_mean_upper_display": 1.2361075122312244
+    },
+    {
+      "a": 0.3,
+      "M2": 3.897645861231027,
+      "force_mean_zero": 2.358661207607993,
+      "force_vector_var": 1.911459379589892,
+      "log_density_domination": 1.4493085282617653,
+      "T_mean_upper_display": 1.018996954299177
+    },
+    {
+      "a": 0.4,
+      "M2": 3.829903224594188,
+      "force_mean_zero": 2.352762709711363,
+      "force_vector_var": 1.9011440420977073,
+      "log_density_domination": 1.3075391938007823,
+      "T_mean_upper_display": 0.8797992424186122
+    },
+    {
+      "a": 0.5,
+      "M2": 3.769644742315128,
+      "force_mean_zero": 2.3469106577305463,
+      "force_vector_var": 1.8909461987803835,
+      "log_density_domination": 1.208866499829229,
+      "T_mean_upper_display": 0.7930914894582581
+    },
+    {
+      "a": 0.6,
+      "M2": 3.715493121268947,
+      "force_mean_zero": 2.341104220119394,
+      "force_vector_var": 1.8808634075915411,
+      "log_density_domination": 1.1509632053939236,
+      "T_mean_upper_display": 0.7446995189138026
+    },
+    {
+      "a": 0.7,
+      "M2": 3.6663943992531345,
+      "force_mean_zero": 2.3353425904253933,
+      "force_vector_var": 1.8708933045910703,
+      "log_density_domination": 1.132067946620747,
+      "T_mean_upper_display": 0.7270960222050915
+    },
+    {
+      "a": 0.8,
+      "M2": 3.6215281599778573,
+      "force_mean_zero": 2.329624986240797,
+      "force_vector_var": 1.8610336005797459,
+      "log_density_domination": 1.1508220126979327,
+      "T_mean_upper_display": 0.7371656436227887
+    },
+    {
+      "a": 0.9,
+      "M2": 3.580246099773685,
+      "force_mean_zero": 2.3239506482086,
+      "force_vector_var": 1.8512820779138182,
+      "log_density_domination": 1.2061595219699273,
+      "T_mean_upper_display": 0.775243112917613
+    },
+    {
+      "a": 1.0,
+      "M2": 3.5420290230006293,
+      "force_mean_zero": 2.318318839079975,
+      "force_vector_var": 1.841636587488205,
+      "log_density_domination": 1.2972316884720343,
+      "T_mean_upper_display": 0.8449702928674379
+    },
+    {
+      "a": 1.1,
+      "M2": 3.506456123333231,
+      "force_mean_zero": 2.3127288428200043,
+      "force_vector_var": 1.8320950458777312,
+      "log_density_domination": 1.4233534502743619,
+      "T_mean_upper_display": 0.9538453084320649
+    },
+    {
+      "a": 1.2,
+      "M2": 3.4731826418460354,
+      "force_mean_zero": 2.3071799637587747,
+      "force_vector_var": 1.8226554326266247,
+      "log_density_domination": 1.5839651228449545,
+      "T_mean_upper_display": 1.1145618816009537
+    },
+    {
+      "a": 1.3,
+      "M2": 3.441923352497818,
+      "force_mean_zero": 2.3016715257851,
+      "force_vector_var": 1.8133157876771693,
+      "log_density_domination": 1.7786043664351456,
+      "T_mean_upper_display": 1.3474702423536444
+    },
+    {
+      "a": 1.4,
+      "M2": 3.4124401754095532,
+      "force_mean_zero": 2.2962028715803413,
+      "force_vector_var": 1.8040742089290565,
+      "log_density_domination": 2.0068853710569603,
+      "T_mean_upper_display": 1.6848265940372866
+    },
+    {
+      "a": 1.5,
+      "M2": 3.384532762201229,
+      "force_mean_zero": 2.2907733618899386,
+      "force_vector_var": 1.7949288499215663,
+      "log_density_domination": 2.2684831806507635,
+      "T_mean_upper_display": 2.178065658053367
+    },
+    {
+      "a": 1.6,
+      "M2": 3.358031253260271,
+      "force_mean_zero": 2.285382374830466,
+      "force_vector_var": 1.7858779176312556,
+      "log_density_domination": 2.5631217346258763,
+      "T_mean_upper_display": 2.9103579148519128
+    },
+    {
+      "a": 1.7,
+      "M2": 3.3327906438863097,
+      "force_mean_zero": 2.2800293052301392,
+      "force_vector_var": 1.7769196703783263,
+      "log_density_domination": 2.890564637193652,
+      "T_mean_upper_display": 4.018636139546614
+    },
+    {
+      "a": 1.8,
+      "M2": 3.3086863571275305,
+      "force_mean_zero": 2.2747135640008582,
+      "force_vector_var": 1.7680524158353175,
+      "log_density_domination": 3.2506079548154534,
+      "T_mean_upper_display": 5.732962428888008
+    },
+    {
+      "a": 1.9,
+      "M2": 3.2856107320691574,
+      "force_mean_zero": 2.2694345775399887,
+      "force_vector_var": 1.759274509132184,
+      "log_density_domination": 3.6430745398703035,
+      "T_mean_upper_display": 8.448323700986913
+    },
+    {
+      "a": 2.0,
+      "M2": 3.2634702139965297,
+      "force_mean_zero": 2.2641917871602084,
+      "force_vector_var": 1.7505843510522268,
+      "log_density_domination": 4.06780951570879,
+      "T_mean_upper_display": 12.858361331159225
+    }
+  ],
+  "denominator_bad_markov": [
+    {
+      "q_over_passive_floor": 0.9048374180359595,
+      "probability_upper": 1.0
+    },
+    {
+      "q_over_passive_floor": 0.7788007830714049,
+      "probability_upper": 1.0
+    },
+    {
+      "q_over_passive_floor": 0.6065306597126334,
+      "probability_upper": 0.7270960222050915
+    },
+    {
+      "q_over_passive_floor": 0.36787944117144233,
+      "probability_upper": 0.36354801110254575
+    },
+    {
+      "q_over_passive_floor": 0.1353352832366127,
+      "probability_upper": 0.18177400555127288
+    }
+  ]
+}

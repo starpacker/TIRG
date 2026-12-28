@@ -1,0 +1,297 @@
+{
+  "scope": "deterministic actual original Fourier algebra and exact enumerated finite toy only; no physical movie acquisition or population estimate",
+  "actual": [
+    {
+      "scale": 1.0,
+      "accepted": 12,
+      "holds": 4,
+      "proposal_identity_err": 1.4433441421213278e-18,
+      "accepted_DB_error": 6.938893903907228e-18,
+      "edge_sumdiff_error": 1.2705494208814505e-21,
+      "TF_minus_TR": 2.0875038405656214e-10,
+      "tel_T": 2.0875038405655642e-10,
+      "SF_minus_SR": 1.294910349200813e-05,
+      "tel_S": 1.2949103492008128e-05,
+      "weight_diff": -1.0680256679052036e-10,
+      "covariance_piece": -2.4274709136391813e-12,
+      "even_piece": -1.043751879310989e-10
+    },
+    {
+      "scale": 3.0,
+      "accepted": 12,
+      "holds": 4,
+      "proposal_identity_err": 2.1399440379432644e-17,
+      "accepted_DB_error": 5.551115123125783e-17,
+      "edge_sumdiff_error": 4.0657581468206416e-20,
+      "TF_minus_TR": 1.69087811085805e-08,
+      "tel_T": 1.690878110858124e-08,
+      "SF_minus_SR": 0.00034960595940968344,
+      "tel_S": 0.00034960595940968344,
+      "weight_diff": -1.0035249742301744e-08,
+      "covariance_piece": -1.580885797100646e-09,
+      "even_piece": -8.454363787607254e-09
+    },
+    {
+      "scale": 6.0,
+      "accepted": 12,
+      "holds": 4,
+      "proposal_identity_err": 1.1736488517155585e-16,
+      "accepted_DB_error": 2.220446049250313e-16,
+      "edge_sumdiff_error": 2.710505431213761e-19,
+      "TF_minus_TR": 2.70540497737288e-07,
+      "tel_T": 2.705404977372998e-07,
+      "SF_minus_SR": 0.002796312133664995,
+      "tel_S": 0.002796312133664994,
+      "weight_diff": -1.95680687986588e-07,
+      "covariance_piece": -6.041719208595235e-08,
+      "even_piece": -1.3526349591416392e-07
+    }
+  ],
+  "toy": {
+    "paths": 4076,
+    "central_density_and_weak_score_identity_error": 1.9984014443252818e-15,
+    "KL": 0.0006876881596217209,
+    "true_chi_upper": 0.0013781949031838121,
+    "Jensen_floor_chi_upper": 0.0015173567302227593,
+    "movies": [
+      {
+        "movie": [
+          1,
+          0,
+          1
+        ],
+        "passive_prob": 0.17662642015790966,
+        "F": 0.9884138893552286,
+        "R": 0.9884138893552287,
+        "conditional_even": -3.8173124123312504e-18,
+        "conditional_covariance": 4.296874273176885e-18,
+        "weak_signed": -3.683035091294472e-18,
+        "den_floor": 0.9325084636114624
+      },
+      {
+        "movie": [
+          1,
+          0,
+          0
+        ],
+        "passive_prob": 0.06419047690464645,
+        "F": 0.9884138893552253,
+        "R": 0.9886641719462163,
+        "conditional_even": -0.00934959603477004,
+        "conditional_covariance": 0.009099313443778533,
+        "weak_signed": 5.334618750687145e-06,
+        "den_floor": 0.9410872508015041
+      },
+      {
+        "movie": [
+          1,
+          2,
+          1
+        ],
+        "passive_prob": 0.047507600128103816,
+        "F": 0.9469597748606623,
+        "R": 0.9469597748606619,
+        "conditional_even": 1.0590675372200416e-17,
+        "conditional_covariance": 3.993790039348305e-18,
+        "weak_signed": 3.637201642977921e-18,
+        "den_floor": 0.9086188847623392
+      },
+      {
+        "movie": [
+          1,
+          2,
+          2
+        ],
+        "passive_prob": 0.04750760012810373,
+        "F": 1.1040970029264956,
+        "R": 1.0873835278344601,
+        "conditional_even": 0.03646514688267108,
+        "conditional_covariance": -0.0197516717906354,
+        "weak_signed": 0.016269166775876004,
+        "den_floor": 0.8784499264281802
+      },
+      {
+        "movie": [
+          1,
+          1,
+          0
+        ],
+        "passive_prob": 0.07290084840317443,
+        "F": 0.9714767781482924,
+        "R": 1.018112181634053,
+        "conditional_even": -0.00904821943012528,
+        "conditional_covariance": -0.03758718405563659,
+        "weak_signed": -0.047815681207188154,
+        "den_floor": 0.9362094098843394
+      },
+      {
+        "movie": [
+          1,
+          1,
+          2
+        ],
+        "passive_prob": 0.028763300226710073,
+        "F": 1.0795799996388666,
+        "R": 0.9488903578774724,
+        "conditional_even": 0.03463856125074054,
+        "conditional_covariance": 0.09605108051065336,
+        "weak_signed": 0.1340371872743212,
+        "den_floor": 0.8968734049895771
+      },
+      {
+        "movie": [
+          1,
+          1,
+          1
+        ],
+        "passive_prob": 0.044137548176464286,
+        "F": 1.0795799996388662,
+        "R": 1.0795799996388666,
+        "conditional_even": -2.782659717772122e-18,
+        "conditional_covariance": -2.3738966006097344e-17,
+        "weak_signed": -2.794174171776696e-17,
+        "den_floor": 0.9276750882410787
+      },
+      {
+        "movie": [
+          2,
+          2,
+          1
+        ],
+        "passive_prob": 0.04750760012810376,
+        "F": 1.0873835278344597,
+        "R": 1.1040970029264947,
+        "conditional_even": -0.03646514688267104,
+        "conditional_covariance": 0.019751671790635417,
+        "weak_signed": -0.01626916677587598,
+        "den_floor": 0.9086188847623391
+      },
+      {
+        "movie": [
+          2,
+          2,
+          2
+        ],
+        "passive_prob": 0.04750760012810374,
+        "F": 0.9272976957548058,
+        "R": 0.9272976957548055,
+        "conditional_even": 6.489908813941006e-18,
+        "conditional_covariance": 1.7116243025778477e-18,
+        "weak_signed": 2.8527071709630797e-18,
+        "den_floor": 0.8784499264281802
+      },
+      {
+        "movie": [
+          2,
+          1,
+          2
+        ],
+        "passive_prob": 0.018744299901393695,
+        "F": 0.9488903578774722,
+        "R": 0.9488903578774724,
+        "conditional_even": -9.037765632327734e-20,
+        "conditional_covariance": -1.4460425011724375e-18,
+        "weak_signed": 5.78417000468975e-18,
+        "den_floor": 0.8968734049895771
+      },
+      {
+        "movie": [
+          2,
+          1,
+          1
+        ],
+        "passive_prob": 0.028763300226710066,
+        "F": 0.948890357877473,
+        "R": 1.079579999638867,
+        "conditional_even": -0.03463856125074054,
+        "conditional_covariance": -0.09605108051065339,
+        "weak_signed": -0.13403718727432123,
+        "den_floor": 0.9276750882410787
+      },
+      {
+        "movie": [
+          2,
+          1,
+          0
+        ],
+        "passive_prob": 0.047507600128103795,
+        "F": 1.0440992342900175,
+        "R": 1.0181121816340535,
+        "conditional_even": -0.044616531805493805,
+        "conditional_covariance": 0.07060358446145726,
+        "weak_signed": 0.02702192303470464,
+        "den_floor": 0.9362094098843394
+      },
+      {
+        "movie": [
+          0,
+          1,
+          2
+        ],
+        "passive_prob": 0.047507600128103795,
+        "F": 1.0181121816340533,
+        "R": 1.0440992342900175,
+        "conditional_even": 0.04461653180549378,
+        "conditional_covariance": -0.0706035844614572,
+        "weak_signed": -0.02702192303470463,
+        "den_floor": 0.896873404989577
+      },
+      {
+        "movie": [
+          0,
+          1,
+          1
+        ],
+        "passive_prob": 0.07290084840317444,
+        "F": 1.018112181634053,
+        "R": 0.9714767781482911,
+        "conditional_even": 0.009048219430125275,
+        "conditional_covariance": 0.03758718405563658,
+        "weak_signed": 0.047815681207188154,
+        "den_floor": 0.9276750882410787
+      },
+      {
+        "movie": [
+          0,
+          1,
+          0
+        ],
+        "passive_prob": 0.12040844853127841,
+        "F": 0.9592161622583802,
+        "R": 0.9592161622583808,
+        "conditional_even": -2.982697427103957e-18,
+        "conditional_covariance": -8.73001770527361e-18,
+        "weak_signed": -4.84688331904393e-18,
+        "den_floor": 0.9362094098843394
+      },
+      {
+        "movie": [
+          0,
+          0,
+          1
+        ],
+        "passive_prob": 0.06419047690464648,
+        "F": 0.9886641719462151,
+        "R": 0.9884138893552249,
+        "conditional_even": 0.00934959603477004,
+        "conditional_covariance": -0.009099313443778527,
+        "weak_signed": -5.334618750676414e-06,
+        "den_floor": 0.9325084636114628
+      },
+      {
+        "movie": [
+          0,
+          0,
+          0
+        ],
+        "passive_prob": 0.023328431395270063,
+        "F": 0.9886641719462173,
+        "R": 0.988664171946217,
+        "conditional_even": -9.34957778439425e-19,
+        "conditional_covariance": -6.571936229030521e-18,
+        "weak_signed": 5.83667817025777e-18,
+        "den_floor": 0.9410872508015046
+      }
+    ]
+  }
+}
