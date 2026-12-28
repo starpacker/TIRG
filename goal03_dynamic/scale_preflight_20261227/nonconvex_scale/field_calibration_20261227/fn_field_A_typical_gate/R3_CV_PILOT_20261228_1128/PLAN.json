@@ -1,0 +1,4374 @@
+{
+  "scope": "fixed pilot plan, no acquisition",
+  "protocol_sha": "31afcaaf135927a39aee229e0c17dd14f55aec5f03cee017df16e80215f0c004",
+  "movie_frames": [
+    0,
+    0.004,
+    0.008,
+    0.012,
+    0.016
+  ],
+  "dt": [
+    0.001,
+    0.0005
+  ],
+  "cost_ceiling": 512,
+  "rows": [
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        0,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        3
+      ],
+      "Jfine": [
+        2,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        3
+      ],
+      "Jfine": [
+        4,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        1,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        2
+      ],
+      "Jfine": [
+        7,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        1,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        3
+      ],
+      "Jfine": [
+        1,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        2,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        3
+      ],
+      "Jfine": [
+        4,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        2,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        3
+      ],
+      "Jfine": [
+        2,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        3,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        1
+      ],
+      "Jfine": [
+        5,
+        2
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        3,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        2
+      ],
+      "Jfine": [
+        7,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        4,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        3
+      ],
+      "Jfine": [
+        7,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        4,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        0
+      ],
+      "Jfine": [
+        5,
+        1
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        5,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        2
+      ],
+      "Jfine": [
+        4,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        5,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        1
+      ],
+      "Jfine": [
+        5,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        6,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        3
+      ],
+      "Jfine": [
+        7,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        6,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        3
+      ],
+      "Jfine": [
+        1,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        7,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        3
+      ],
+      "Jfine": [
+        4,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 0,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        0,
+        7,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        2
+      ],
+      "Jfine": [
+        0,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        0,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        0
+      ],
+      "Jfine": [
+        2,
+        1
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        0,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        3
+      ],
+      "Jfine": [
+        0,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        1,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        3
+      ],
+      "Jfine": [
+        6,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        1,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        3
+      ],
+      "Jfine": [
+        3,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        2,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        0
+      ],
+      "Jfine": [
+        3,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        2,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        2
+      ],
+      "Jfine": [
+        7,
+        4
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        3,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        2
+      ],
+      "Jfine": [
+        4,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        3,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        2
+      ],
+      "Jfine": [
+        3,
+        4
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        4,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        1
+      ],
+      "Jfine": [
+        5,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        4,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        0
+      ],
+      "Jfine": [
+        3,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        5,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        3
+      ],
+      "Jfine": [
+        3,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        5,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        3
+      ],
+      "Jfine": [
+        4,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        6,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        3
+      ],
+      "Jfine": [
+        7,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        6,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        0
+      ],
+      "Jfine": [
+        4,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        7,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        1
+      ],
+      "Jfine": [
+        4,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 1,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        1,
+        7,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        3
+      ],
+      "Jfine": [
+        5,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        0,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        0
+      ],
+      "Jfine": [
+        3,
+        1
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        0,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        0
+      ],
+      "Jfine": [
+        3,
+        1
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        1,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        0
+      ],
+      "Jfine": [
+        4,
+        1
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        1,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        1
+      ],
+      "Jfine": [
+        3,
+        2
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        2,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        0
+      ],
+      "Jfine": [
+        2,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        2,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        1
+      ],
+      "Jfine": [
+        7,
+        2
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        3,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        0
+      ],
+      "Jfine": [
+        7,
+        1
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        3,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        0
+      ],
+      "Jfine": [
+        0,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        4,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        2
+      ],
+      "Jfine": [
+        0,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        4,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        2
+      ],
+      "Jfine": [
+        0,
+        4
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        5,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        1
+      ],
+      "Jfine": [
+        5,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        5,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        3
+      ],
+      "Jfine": [
+        5,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        6,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        1
+      ],
+      "Jfine": [
+        3,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        6,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        3
+      ],
+      "Jfine": [
+        5,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        7,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        2
+      ],
+      "Jfine": [
+        3,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 2,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        2,
+        7,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        1
+      ],
+      "Jfine": [
+        6,
+        2
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        0,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        3
+      ],
+      "Jfine": [
+        0,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        0,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        0
+      ],
+      "Jfine": [
+        4,
+        1
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        1,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        0
+      ],
+      "Jfine": [
+        5,
+        1
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        1,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        1
+      ],
+      "Jfine": [
+        6,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        2,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        2
+      ],
+      "Jfine": [
+        2,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        2,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        2
+      ],
+      "Jfine": [
+        1,
+        4
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        3,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        1
+      ],
+      "Jfine": [
+        7,
+        2
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        3,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        1
+      ],
+      "Jfine": [
+        0,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        4,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        1
+      ],
+      "Jfine": [
+        5,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        4,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        3
+      ],
+      "Jfine": [
+        3,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        5,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        3
+      ],
+      "Jfine": [
+        4,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        5,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        2
+      ],
+      "Jfine": [
+        5,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        6,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        2
+      ],
+      "Jfine": [
+        6,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        6,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        2
+      ],
+      "Jfine": [
+        1,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        7,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        3
+      ],
+      "Jfine": [
+        6,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271131,
+      "root_index": 0,
+      "chain": 3,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        0,
+        3,
+        7,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        0
+      ],
+      "Jfine": [
+        7,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        0,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        1
+      ],
+      "Jfine": [
+        3,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        0,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        2
+      ],
+      "Jfine": [
+        6,
+        4
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        1,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        3
+      ],
+      "Jfine": [
+        7,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        1,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        1
+      ],
+      "Jfine": [
+        6,
+        2
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        2,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        1
+      ],
+      "Jfine": [
+        2,
+        2
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        2,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        1
+      ],
+      "Jfine": [
+        1,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        3,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        3
+      ],
+      "Jfine": [
+        7,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        3,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        2
+      ],
+      "Jfine": [
+        2,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        4,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        3
+      ],
+      "Jfine": [
+        6,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        4,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        3
+      ],
+      "Jfine": [
+        1,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        5,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        0
+      ],
+      "Jfine": [
+        7,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        5,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        0
+      ],
+      "Jfine": [
+        2,
+        1
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        6,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        1
+      ],
+      "Jfine": [
+        2,
+        2
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        6,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        2
+      ],
+      "Jfine": [
+        5,
+        4
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        7,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        0
+      ],
+      "Jfine": [
+        3,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 0,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        0,
+        7,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        1
+      ],
+      "Jfine": [
+        6,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        0,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        2
+      ],
+      "Jfine": [
+        7,
+        4
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        0,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        3
+      ],
+      "Jfine": [
+        1,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        1,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        2
+      ],
+      "Jfine": [
+        4,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        2
+      ],
+      "Jfine": [
+        5,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        2,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        1
+      ],
+      "Jfine": [
+        3,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        2,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        0
+      ],
+      "Jfine": [
+        3,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        3,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        3
+      ],
+      "Jfine": [
+        1,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        3,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        3
+      ],
+      "Jfine": [
+        6,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        4,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        0
+      ],
+      "Jfine": [
+        1,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        4,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        0
+      ],
+      "Jfine": [
+        3,
+        1
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        5,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        2
+      ],
+      "Jfine": [
+        1,
+        4
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        5,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        0
+      ],
+      "Jfine": [
+        4,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        6,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        2
+      ],
+      "Jfine": [
+        7,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        6,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        2
+      ],
+      "Jfine": [
+        5,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        7,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        2
+      ],
+      "Jfine": [
+        5,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 1,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        1,
+        7,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        0
+      ],
+      "Jfine": [
+        1,
+        1
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        0,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        1
+      ],
+      "Jfine": [
+        6,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        0,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        2
+      ],
+      "Jfine": [
+        7,
+        4
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        1,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        2
+      ],
+      "Jfine": [
+        2,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        1,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        0
+      ],
+      "Jfine": [
+        7,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        2,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        3
+      ],
+      "Jfine": [
+        3,
+        6
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        2,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        3
+      ],
+      "Jfine": [
+        2,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        3,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        1
+      ],
+      "Jfine": [
+        2,
+        2
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        3,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        3
+      ],
+      "Jfine": [
+        2,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        4,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        0
+      ],
+      "Jfine": [
+        0,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        4,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        1
+      ],
+      "Jfine": [
+        3,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        5,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        1
+      ],
+      "Jfine": [
+        3,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        5,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        1
+      ],
+      "Jfine": [
+        2,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        6,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        2
+      ],
+      "Jfine": [
+        4,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        6,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        3
+      ],
+      "Jfine": [
+        3,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        7,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        3
+      ],
+      "Jfine": [
+        7,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 2,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        2,
+        7,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        1
+      ],
+      "Jfine": [
+        0,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        0,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        0
+      ],
+      "Jfine": [
+        5,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 0,
+      "static_time_index": 9,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        0,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        1
+      ],
+      "Jfine": [
+        0,
+        2
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        1,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        2
+      ],
+      "Jfine": [
+        4,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 1,
+      "static_time_index": 28,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        1,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        1
+      ],
+      "Jfine": [
+        1,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        2,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        3
+      ],
+      "Jfine": [
+        0,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 2,
+      "static_time_index": 46,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        2,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        2
+      ],
+      "Jfine": [
+        6,
+        5
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        3,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        0
+      ],
+      "Jfine": [
+        2,
+        0
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 3,
+      "static_time_index": 65,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        3,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        0
+      ],
+      "Jfine": [
+        0,
+        1
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        4,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        3
+      ],
+      "Jfine": [
+        2,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 4,
+      "static_time_index": 84,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        4,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        3
+      ],
+      "Jfine": [
+        4,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        5,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        1,
+        1
+      ],
+      "Jfine": [
+        3,
+        3
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 5,
+      "static_time_index": 103,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        5,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        3
+      ],
+      "Jfine": [
+        4,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        6,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        3
+      ],
+      "Jfine": [
+        7,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 6,
+      "static_time_index": 121,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        6,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        3,
+        3
+      ],
+      "Jfine": [
+        6,
+        7
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 0,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        7,
+        0
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        0,
+        1
+      ],
+      "Jfine": [
+        1,
+        2
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    },
+    {
+      "root": 202612271132,
+      "root_index": 1,
+      "chain": 3,
+      "anchor_index": 7,
+      "static_time_index": 140,
+      "group": 1,
+      "entropy": [
+        20261228,
+        103500,
+        1,
+        3,
+        7,
+        1
+      ],
+      "normal_spawn_key": [
+        0
+      ],
+      "insertion_spawn_key": [
+        1
+      ],
+      "J": [
+        2,
+        1
+      ],
+      "Jfine": [
+        5,
+        2
+      ],
+      "antithetic_signs": [
+        1,
+        -1
+      ]
+    }
+  ],
+  "old_receipts": {
+    "202612271131": "a4e2b7d086bbd4aed8ac493e49009e73f7b3defc57c7a83c294b3176b8782bea",
+    "202612271132": "a8fe051b44a4b8766bc6dd4acaa65a8cc78b9275d6064ea99b01076e6da0d617"
+  }
+}
