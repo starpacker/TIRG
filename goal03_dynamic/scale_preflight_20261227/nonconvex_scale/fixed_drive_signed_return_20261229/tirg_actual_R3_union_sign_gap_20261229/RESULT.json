@@ -1,0 +1,28 @@
+{
+  "scope": "conditional true original R3; inherited original Gaussian density comparison. No new trajectories or confirmation access.",
+  "gamma_drift_half_squared_per_leg": [
+    "0.079785863390537602",
+    "0.062988023328919603",
+    "0.042288155911925139",
+    "0.042288155911925139"
+  ],
+  "union_odd_gap": "80.922000000000000000",
+  "union_odd_A_content_gap": "140.870000000000000000",
+  "gamma_variance_ZB_upper": "0.070702940665499025",
+  "gamma_variance_ZC_upper": "0.004650386035749711",
+  "mu_real_B_drift_squared_upper": "0.596241252357122144",
+  "mu_real_extra_C_drift_squared_upper": "0.142567138535437418",
+  "mu_real_union_drift_squared_upper": "0.738808390892559561",
+  "pB_squared_upper_reproduced": "0.012138028340167896",
+  "pUnion_initial_squared_upper": "0.009129882984757663",
+  "pUnion_fiveframe_squared_upper": "0.015040350111898139",
+  "pB_lower_inherited": "21740740818799/250000000000000000",
+  "sign_synergy_delta_upper": "0.014953387148622943",
+  "odd_A_Hermite_variance_upper": "0.001311152819785192",
+  "conditional_static_synergy_odd_only_if_even_shape_zero_NOT_FULL_BOUND": "0.010489222558281530",
+  "sha256_inputs": {
+    "mass_checked.json": "3e806096b3fbe5ab9090c845c287db3e720c86b5959b2c3b9f9c4725aab95b5c",
+    "joint.json": "df7922360a4365b4912df60686eeee703d64e7f858d35223b32f42636fc60b6b",
+    "moments.json": "7b56b6fecd2d5264d7273095e2f8a70b95a6e17531939e5dd6fbf6b165a3d87f"
+  }
+}
