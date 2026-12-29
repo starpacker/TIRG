@@ -1,0 +1,7 @@
+PASS  pointwise active/cubic endpoint signs, retained coercivity
+PASS  full weighted action derivative (16), observed coordinate and initial correction
+PASS  discrete prefix summation by parts, degrees 2 and 3
+PASS  exponent margins, secant noise relative to energy = -19/200
+PASS  tilted vs ordinary marginal difference, positive moments
+PASS  linear tilt, sharp endpoint coefficient, stopped log-likelihood bracket
+Scope: exact algebra only. No trajectory, asymptotic, mass-window or Gate D validation.

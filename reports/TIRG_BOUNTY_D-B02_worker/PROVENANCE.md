@@ -12,3 +12,10 @@
 | [tirg_actual_projected_cubic_rare_energy/REPORT_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/tirg_actual_projected_cubic_rare_energy/REPORT_ZH.md) | d115f24a793c1f83a7aa9eb0d2dd20a312d9c05eed77d297cc5f5d05f57bdb16 |
 
 复算环境为 Python 3.12.16。含符号计算的项目使用 SymPy 1.14.0。verify.log 只记录脚本覆盖的代数、几何或端点核验。数学证明、上游前提、跨尺度物理结论三者分别评价。
+
+## 第二轮新增的协作参考
+
+- [new12_0.md](https://github.com/starpacker/TIRG/blob/879275ee85f438fcb5c70f27b6cd3cf47d145f04/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/TIRG_Phase03_BOUNTIES_20261229/STATUS_ZH.md)  c955474a95c88d1fa1523c79d074da657a17f1b5b2d885063f1dac3ac0a0490d
+- [new14_7.md](https://github.com/starpacker/TIRG/blob/879275ee85f438fcb5c70f27b6cd3cf47d145f04/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/TIRG_Phase03_Agent3_Current/critical/gain.md)  73ee6d7897b015374c0c072c825e0d5ac470c8e3054abcf5a6c7b5f5148f6a14
+
+复算以子目录 *.py 为准。符号推导使用 Python 3.12 和 SymPy 1.14。旧收据沿用旧前提，不作为新样本或独立重复试验。
