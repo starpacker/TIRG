@@ -1,0 +1,4 @@
+PASS secants, gap, score and gradient comparison
+static upper loss 0.006268079965 interval 0.014208303146 0.026744463080 full scale 0.000093063732 0.000175175057
+joint upper loss 0.007435751376 interval 0.014737911963 0.029609414720 full scale 0.000096532645 0.000193940364
+PASS pressure residual

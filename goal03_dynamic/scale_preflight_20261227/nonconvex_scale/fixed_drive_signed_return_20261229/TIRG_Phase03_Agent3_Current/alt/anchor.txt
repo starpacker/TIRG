@@ -1,0 +1,7 @@
+trial coefficient (1, 0, 0) (0, 1, 0) -942/29
+trial coefficient (-1, -1, 0) (2, 2, 0) -3054/77
+trial total upper -169.0609475815171
+three squared row terms 116.1970890410959 30.375 62.989823714372136
+mean, row, gradient residual -0.12193909221902402 14.4762534088 6.1869131061
+hessian fee 89.56332194212952
+static upper -286.8025025575503

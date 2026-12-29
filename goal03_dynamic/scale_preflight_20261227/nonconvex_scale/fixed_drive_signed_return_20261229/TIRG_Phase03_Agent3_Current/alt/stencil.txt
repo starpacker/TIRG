@@ -1,0 +1,17 @@
+weights {(0, 1): Fraction(13, 3), (0, 2): Fraction(-7, 2), (0, 3): Fraction(1, 1), (1, 1): Fraction(-5, 3), (1, 2): Fraction(1, 2), (2, 1): Fraction(1, 3)}
+moments 0 [Fraction(1, 1)]
+moments 1 [Fraction(0, 1), Fraction(0, 1)]
+moments 2 [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+moments 3 [Fraction(3, 2), Fraction(2, 3), Fraction(1, 1), Fraction(6, 1)]
+ijk 0 0 3 1/20
+ijk 0 1 2 1/20
+ijk 0 2 1 1/20
+ijk 0 3 0 1/20
+ijk 1 0 2 1/10
+ijk 1 1 1 1/10
+ijk 1 2 0 1/10
+ijk 2 0 1 11/60
+ijk 2 1 0 11/60
+ijk 3 0 0 13/30
+PASS mixed 3rd derivative threshold with margin > 0.49
+PASS separated spectral identity

@@ -1,0 +1,4 @@
+R 12 maximal same-octant pair count 48
+R 16 maximal same-octant pair count 74
+R 20 maximal same-octant pair count 92
+PASS contraction margin and 50 exact nonlinear, trace-dual, tilted-gain checks
