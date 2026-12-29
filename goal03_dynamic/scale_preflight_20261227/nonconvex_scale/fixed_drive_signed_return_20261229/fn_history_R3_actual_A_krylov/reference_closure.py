@@ -1,0 +1,144 @@
+"""Gaussian source-only exact rational Wick algebra for pure J original A closure arrow.
+No actual physical paths/simulation; m=5/2, D=1, R3, h=.004 math reference.
+Only kernel exponentials are evaluated high precision.
+"""
+from itertools import product
+from collections import defaultdict
+from functools import lru_cache
+from fractions import Fraction as F
+import mpmath as mp,json
+from pathlib import Path
+mp.mp.dps=75
+R=3
+W=tuple(p for p in product(range(-R,R+1),repeat=3)if sum(x*x for x in p)<=R*R)
+A=(1,0,0);B=(1,1,0);C=(1,2,0)
+roots=(A,C,tuple(-v for v in B),tuple(-v for v in B))
+subsets={tuple(sum(roots[i][k] for i in range(4) if mask>>i&1) for k in range(3)) for mask in range(16)}
+W=tuple(sorted(subsets & set(W)))
+WS=set(W)
+neg=lambda p:tuple(-x for x in p)
+add=lambda p,q:tuple(x+y for x,y in zip(p,q))
+sub=lambda p,q:tuple(x-y for x,y in zip(p,q))
+K=lambda p:9*sum(x*x for x in p)
+m=F(5,2);h=F(1,250)
+rate=lambda p:F(K(p))+m
+S=lambda p:1/rate(p)
+wr=lambda word:tuple(sorted(word))
+lam=lambda word:sum((rate(p) for p in word),F(0))
+zero=(0,0,0)
+# Wick product cross contractions only (both factors internally normal ordered).
+@lru_cache(None)
+def wickprod(A,B):
+ if not A:return ((B,F(1)),)
+ p=A[0];a=A[1:];out=defaultdict(F)
+ for w,c in wickprod(a,B):out[wr((p,)+w)]+=c
+ for j,q in enumerate(B):
+  if q==neg(p):
+   for w,c in wickprod(a,B[:j]+B[j+1:]):out[w]+=S(p)*c
+ return tuple((w,c) for w,c in out.items()if c)
+# F_J=2φΔφ, symmetric convolution coefficient −(Kp+Kq).
+# Its Gaussian mean-zero field compensation exactly removes the constant term.
+@lru_cache(None)
+def Bmon(I):
+ out=defaultdict(F)
+ for k,p in enumerate(I):
+  J=I[:k]+I[k+1:]
+  for q in W:
+   r=sub(p,q)
+   if r not in WS:continue
+   c=F(-K(q)-K(r))
+   if not c:continue
+   for w,x in wickprod(J,wr((q,r))):out[w]+=c*x
+ return tuple((w,c) for w,c in out.items()if c)
+@lru_cache(None)
+def mu1(I):
+ if len(I)!=3:return F(0) # pure quadratic Wick source no mean field at Gaussian reference
+ return dict(Bmon(I)).get((),F(0))/lam(I)
+@lru_cache(None)
+def mu2(I):
+ if not I:return F(0)
+ return sum((c*mu1(w) for w,c in Bmon(I)),F(0))/lam(I)
+def cv(A,B,mu):return sum((c*mu(w)for w,c in wickprod(A,B)),F(0))
+def cv0(A,B):return dict(wickprod(A,B)).get((),F(0))
+def mf(x):return mp.mpf(x.numerator)/x.denominator
+def exp(x):return mp.exp(-mf(x*h))
+def I1(a,b):
+ return mf(h)*exp(a) if a==b else (exp(a)-exp(b))/mf(b-a)
+def I2(a,b,c):
+ # symmetric divided difference; all rates nonnegative
+ a,b,c=sorted((a,b,c))
+ if a==c:return mf(h)**2*exp(a)/2
+ if a==b:
+  return (mf(h)*exp(a)-I1(a,c))/mf(c-a)
+ if b==c:
+  return (I1(a,c)-mf(h)*exp(c))/mf(c-a)
+ return (I1(a,b)-I1(b,c))/mf(c-a)
+# Exact rational alternating Taylor enclosures of exp(−x).
+class Iv:
+ def __init__(self,l,u=None):self.l=F(l);self.u=self.l if u is None else F(u)
+ def __add__(self,o):
+  o=o if isinstance(o,Iv) else Iv(o);return Iv(self.l+o.l,self.u+o.u)
+ __radd__=__add__
+ def __neg__(self):return Iv(-self.u,-self.l)
+ def __sub__(self,o):return self+-o
+ def __mul__(self,o):
+  if isinstance(o,Iv):
+   vals=[self.l*o.l,self.l*o.u,self.u*o.l,self.u*o.u];return Iv(min(vals),max(vals))
+  return Iv(min(self.l*o,self.u*o),max(self.l*o,self.u*o))
+ __rmul__=__mul__
+ def __truediv__(self,o):return self*F(1,o)
+@lru_cache(None)
+def exp_iv(a):
+ x=a*h;t=F(1);y=t;prev=y
+ for j in range(1,61):
+  t*=(-x)/j;prev=y;y+=t
+ assert x<60
+ # 59th (odd) lower, 60th even upper via alternating tail
+ return Iv(prev,y)
+@lru_cache(None)
+def I1_iv(a,b):
+ return exp_iv(a)*h if a==b else (exp_iv(a)-exp_iv(b))/(b-a)
+@lru_cache(None)
+def I2_iv(a,b,c):
+ a,b,c=sorted((a,b,c))
+ if a==c:return exp_iv(a)*(h*h/2)
+ if a==b:return (exp_iv(a)*h-I1_iv(a,c))/(c-a)
+ if b==c:return (I1_iv(a,c)-exp_iv(c)*h)/(c-a)
+ return (I1_iv(a,b)-I1_iv(b,c))/(c-a)
+def pair():
+ f=wr(roots[:2]);g=wr(roots[2:]);A,B=lam(f),lam(g)
+ cov2=cv(f,g,mu2)
+ term0=mf(cov2)*(exp(B)-exp(A))
+ def term1(f,g):
+  return sum((mf(c*cv(f,w,mu1))*I1(lam(g),lam(w)) for w,c in Bmon(g)if cv(f,w,mu1)),mp.mpf(0))
+ def term2(f,g):
+  res=mp.mpf(0)
+  for u,a in Bmon(g):
+   for w,b in Bmon(u):
+    if len(w)!=len(f):continue
+    d=cv0(f,w)
+    if d:res+=mf(a*b*d)*I2(lam(g),lam(u),lam(w))
+  return res
+ x=term1(f,g)-term1(g,f);y=term2(f,g)-term2(g,f)
+ def term1_iv(f,g):
+  return sum((I1_iv(lam(g),lam(w))*(c*cv(f,w,mu1)) for w,c in Bmon(g)if cv(f,w,mu1)),Iv(0))
+ def term2_iv(f,g):
+  res=Iv(0)
+  for u,a in Bmon(g):
+   for w,b in Bmon(u):
+    if len(w)!=len(f):continue
+    d=cv0(f,w)
+    if d:res+=I2_iv(lam(g),lam(u),lam(w))*(a*b*d)
+  return res
+ interval=(exp_iv(B)-exp_iv(A))*cov2+term1_iv(f,g)-term1_iv(g,f)+term2_iv(f,g)-term2_iv(g,f)
+ # exact F'' coefficient independent of exp, check analytic derivative of semigroup.
+ def second1(f,g):
+  return sum((-c*cv(f,w,mu1)*(lam(g)+lam(w)) for w,c in Bmon(g)),F(0))
+ def second2(f,g):
+  return sum((a*b*cv0(f,w) for u,a in Bmon(g)for w,b in Bmon(u)if len(w)==len(f)),F(0))
+ curv=cov2*(B*B-A*A)+second1(f,g)-second1(g,f)+second2(f,g)-second2(g,f)
+ assert interval.l>F(192940320,10**12) and interval.u<F(192940321,10**12)
+ lo=(interval.l*10**12).numerator//(interval.l*10**12).denominator
+ hi=-((-interval.u*10**12).numerator//(-interval.u*10**12).denominator)
+ return dict(f=f,g=g,mu2_cov=str(cov2),term_mu2=str(term0),term_mu1=str(x),term_mu0=str(y),raw_arrow_coefficient=str(term0+x+y),rigorous_outer=[str(F(lo,10**12)),str(F(hi,10**12))],exact_curvature=str(curv))
+print(json.dumps({'scope':'Gaussian mathematical reference m=2.5, not actual interacting R3','support':W,'out':pair()},indent=2))

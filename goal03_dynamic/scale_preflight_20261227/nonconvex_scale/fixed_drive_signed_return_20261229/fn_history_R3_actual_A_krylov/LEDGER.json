@@ -1,0 +1,80 @@
+{
+  "R3_modes": 123,
+  "actual_r": 1,
+  "gauss_a": "5/2",
+  "sigma2": 3.384532762201229,
+  "d": 0.19226638110061456,
+  "density_upper_cert": 9.664730040898153,
+  "density_chisq_upper": 0.6180344577706457,
+  "gauss_j_L2_upper": 52.099335,
+  "true_score_gradient_error_cap": 164.75256318,
+  "W_L2_upper": 0.19024862,
+  "Zupper": 1.0449880407696275,
+  "D_norm_upper": 1.8771296,
+  "quadratic_charge": [
+    2,
+    2,
+    0
+  ],
+  "basis_pairs": 23,
+  "gram_W_bound": 0.10014034723233571,
+  "gram_lower_factor": 0.8657615209197431,
+  "ritz_lambda_lower": 24.643588736829685,
+  "ritz_lambda_upper": 218.07549227001942,
+  "residual_op_upper": 28.69233235,
+  "ritz_two_sided_relative_error_bound_h": 0.006585999482647705,
+  "closure_rows": [
+    {
+      "pair": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "gaussian_lambda": 59.0,
+      "R_L2_lower": 0.07064949,
+      "R_L2_upper": 0.0706495,
+      "grad_R_L2_upper": 0.70542367,
+      "first_raw_fee": 0.00089365328,
+      "one_OU_correction_fee": 0.00090447805656,
+      "first_raw_rational": "5585333/6250000000",
+      "one_OU_rational": "11305975707/12500000000000"
+    },
+    {
+      "pair": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "gaussian_lambda": 41.0,
+      "R_L2_lower": 0.10314581,
+      "R_L2_upper": 0.10314582,
+      "grad_R_L2_upper": 0.98601593,
+      "first_raw_fee": 0.00130470288,
+      "one_OU_correction_fee": 0.00126424701072,
+      "first_raw_rational": "8154393/6250000000",
+      "one_OU_rational": "7901543817/6250000000000"
+    }
+  ],
+  "closure_ritz_pair_abs_error_upper": 2.2856250184565077e-05,
+  "closure_gram_normalized_upper_ratios": [
+    1.1875,
+    1.1641274238227146
+  ],
+  "loewner_only_permitted_offdiag_both_signs": "\u00b10.1",
+  "exact_guards": "PASS",
+  "exact_gram_lower_factor": "rational from above finite series (large)"
+}
