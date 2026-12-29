@@ -1,0 +1,1 @@
+PASS exact signed trace derivative through full inverse; no numerical dynamics or physical data.
