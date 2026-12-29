@@ -1,0 +1,12 @@
+R 3 J kb [((1, 0), -1/2), ((1, 2), 1)] ke [((0, 1), 1), ((2, 1), -1/2)]
+ybe [((0, 0), -5/4), ((0, 2), -1/2), ((2, 0), 1), ((2, 2), 1)]
+Dterm -1521/56 Gterm -27/4 S mixed unnorm -1899/56 normalized -1899*sqrt(2)/28
+graph first/mixed, Sylvester, adjoints, gradient control PASS
+R 3 beta kb [((1, 0), -1/2), ((1, 2), 1)] ke [((0, 1), 1), ((2, 1), -1/2)]
+ybe [((0, 0), -5/4), ((0, 2), -1/2), ((2, 0), 1), ((2, 2), 1)]
+Dterm 513/56 Gterm 9/2 S mixed unnorm 765/56 normalized 765*sqrt(2)/28
+graph first/mixed, Sylvester, adjoints, gradient control PASS
+R 3 lambda kb [((1, 0), -1/2), ((1, 2), 1)] ke [((0, 1), 1), ((2, 1), -1/2)]
+ybe [((0, 0), -5/4), ((0, 2), -1/2), ((2, 0), 1), ((2, 2), 1)]
+Dterm 18 Gterm 9/4 S mixed unnorm 81/4 normalized 81*sqrt(2)/2
+graph first/mixed, Sylvester, adjoints, gradient control PASS
