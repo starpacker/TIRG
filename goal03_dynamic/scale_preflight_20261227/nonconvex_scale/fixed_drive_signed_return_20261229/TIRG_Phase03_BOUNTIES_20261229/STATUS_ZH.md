@@ -1,14 +1,14 @@
-# 认领状态 · 2026-12-29 12:14 UTC
+# 认领状态 · 2026-12-29 12:49 UTC
 
 本表仅用于协调，不是科学验收。认领方输出独立结果 commit；负责人再更新状态。其他协作方不要同时争同一项，除非明确是独立审核。
 
 | 悬赏 | 状态 | 负责人/说明 |
 |---|---|---|
-| D-B01 | OPEN | sharp physical UV directional gain |
+| D-B01 | CONDITIONAL VERIFIED · 实际质量窗待证 | Agent3 证明中心化锐壳所有创新 O(pJ√log R)（另有 log(1/pJ) 因子）；固定宽度、足够大 R、指定真实收缩窗；[ed10262](https://github.com/starpacker/TIRG/commit/ed10262df24c6ea52a0500a7d024f94d85387eb2)，完整固定最外壳均值属于 B02，仍 OPEN |
 | D-B02 | OPEN | mean-direction anisotropic covariance |
-| D-B03 | OPEN | actual noisy common-movie hidden cut |
+| D-B03 | OPEN · 新充分条件 | [22e90f8](https://github.com/starpacker/TIRG/commit/22e90f8771cd1bb7726fd96238a06b4dd7e83466) 给出真实联合噪电影端点有符号位移消线性、二阶余项；原 M1 coupling / U / 二阶费用未证 |
 | D-B04 | OPEN | even high feedback / J² |
-| D-B05 | OPEN | critical full KL tail |
+| D-B05 | OPEN · 尾项降维 | Agent3 [ed10262](https://github.com/starpacker/TIRG/commit/ed10262df24c6ea52a0500a7d024f94d85387eb2) 中帧配准后闭合代价等价真实镜像预测差稀有尾；M1实际尾未证 |
 | D-B06 | OPEN | independent ξ,p_B,J_B |
 | D-B07 | OPEN | independent clock/continuous detection |
 | D-B08 | VERIFIED oracle / BLOCKED actual center | 9 组核验通过；缺 matching ordinary emitted path ledger，等待 Agent3；[交付 16e7334](https://github.com/starpacker/TIRG/commit/16e7334df63ae76c50bf435282208576241cedd2) |
@@ -16,3 +16,6 @@
 | D-B10 | VERIFIED width / BLOCKED actual mass | δ₀=1/25000，r_R/R²≥−1 时 Λ≥.05R²；固定宽1需 R≥25000 或更锐证明 |
 
 主线保留与 Agent3 的 actual A typed-center 分工，及另外 posterior thread 的 R3 actual KL 证书；未指定他人承担本板 OPEN 项。严禁因认领误读为科学 PASS。初始 bounty board commit: 813cc4a583155d6f5d0238eb9ebed7a07ddd816a。
+
+## 协作吸收（12:49 UTC）
+Agent3 最新原 R3 真实二形式 A=(.0142083,.0267445)，联合一次比较传播 J=(.0147379,.0296095)，原时距乘回处在 (.0000965326,.0001939404)；实际 .004 全响应仍未排除谱抵消（单投影残差费用 .018834 > J 下端）。另一分支 [36a5b11](https://github.com/starpacker/TIRG/commit/36a5b117b97dbc68bcd264a7bdca448e3f92e421) 全部 8/8 score 与 8/8 R1 时间胞完成，2A2 已知费用 7.8712e-5 > 名义中心 6.5371e-5，未能证符号。保持这两条独立，不能把弱中心与有限驱动 KL 或不同计算的余项相加。无新增物理预算、无确认集、Gate D 未过。
