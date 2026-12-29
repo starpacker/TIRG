@@ -1,0 +1,53 @@
+{
+  "scope": "true passive R3 weighted 2form gradient error upper, no physical data",
+  "quartets": 25491,
+  "cubic_orbits": 782,
+  "gauss_Hodge_identity_exact": true,
+  "gauss_j_L2": 52.099335,
+  "constant": 13192.15689782773,
+  "quadratic_plus_constant_interval": [
+    -15098.07882909932,
+    -15040.037824608271
+  ],
+  "quartic_interval": [
+    14686.72158199918,
+    15765.296272707103
+  ],
+  "quartic_parts": {
+    "power": [
+      14728.677153352834,
+      15773.816651646808
+    ],
+    "other": [
+      -41.95557135365387,
+      -8.520378939706097
+    ]
+  },
+  "total_squared_interval": [
+    -411.35724710014046,
+    725.2584480988323
+  ],
+  "true_score_gradient_error_upper": 26.93062287,
+  "source_dependency_SHA256": "9dca576926a4b48711c3036c7ddafa53f0528afcdc4ec72956cd901d99ce1ae1",
+  "exact_Gibbs_control": {
+    "weights_by_cubic_orbit": {
+      "(0, 0, 0)": "0",
+      "(0, 0, 1)": "10984519/500000",
+      "(0, 0, 2)": "833958751/500000",
+      "(0, 0, 3)": "5269830251/1000000",
+      "(0, 1, 1)": "33217743/31250",
+      "(0, 1, 2)": "466919951/200000",
+      "(0, 2, 2)": "586318961/200000",
+      "(1, 1, 1)": "812461607/500000",
+      "(1, 1, 2)": "2700629013/1000000",
+      "(1, 2, 2)": "4390800343/1000000"
+    },
+    "true_controlled_error_squared_interval": [
+      -1435.986145119951,
+      557.0780568737009
+    ],
+    "true_controlled_gradient_error_upper": 23.60250108,
+    "improvement_fraction": 0.2318902891320931,
+    "source_identity": "\u03a3 t_k E[a0_k S_k\u22121+(1/6)X_-k(\u03c6\u00b3)_k]=0; exact rational weights, LP only proposes"
+  }
+}
