@@ -1,0 +1,5 @@
+{
+  "scope": "deterministic algebra/synthetic sanity, not physical model",
+  "feasible_random_checks": 8000,
+  "upper_error": 4.0716354887424685e-14
+}
