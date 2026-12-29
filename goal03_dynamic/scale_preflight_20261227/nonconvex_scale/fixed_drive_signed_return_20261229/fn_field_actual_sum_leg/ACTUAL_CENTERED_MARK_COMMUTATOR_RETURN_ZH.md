@@ -1,0 +1,19 @@
+# Actual centered hidden-mark transport through four-edge current Duhamel: exact local term and feedback
+
+Audit of `tirg_actual_hidden_centered_mark_duhamel/REPORT_ZH.md`: PASS. Original positive-arm stationary law ρ, actual nonreversible P_t and P_t†; original Y common b,c movie, hidden k=b+c. Sign/inversion+translation symmetry reduces hidden mark to positive arm, and conditional direction covariance is (N_+−N_-)/(m_++m_-) after exact subtraction of full mixture mean bar z=E[z|Y]. Duhamel sign +2∫P†TP and W_+ conditional-solenoidal derivative sign verified. No new physical integrations.
+
+Fix y and a real hidden mark z at selected exposure, m=z−bar z(y) as multiplication M. Each unmarked moment term in four-edge Duhamel has form 〈1,L_r W_+ R_r 1〉, with W_+=W_+(X)·∇ acting only b,c quadratures, W_+=−A⁺(X_k)∇_y logρ, true left/right products of detector multipliers and forward/reverse semigroups. The marked term has M at its original exposure on left or right. Exact finite product identity [AB,M]=A[B,M]+[A,M]B moves it towards insertion. Since all detector multipliers commute and [W_+,M]=0, this yields
+
+marked insertion = 〈Φ,M W_+ Ψ〉 + Σ commuting residual insertions,
+
+with Φ=L_r†1, Ψ=R_r1 the actual unmarked messages; residual signs fixed by moving M from left or right. Every residual is exactly [P_s^{±},M]=∫₀ˢ P_{s-u}^{±}[(L^{±}z)M_1+2∇z·∇]P_u^{±}du, where (L^{±}z)M_1 denotes multiplication by that scalar, L^+=L, L^-=L†. No differentiation of bar z(y) in latent state. Thus every residual is a genuine time-ordered insertion on earlier/later original frame intervals, retaining actual low feedback. This identity follows by telescoping on the finite product; if marked frame coincides with insertion boundary, corresponding interval zero. Finiteness at fixed R from confining moments and smoothing, localized polynomial core as in source proof.
+
+The local term is exactly
+
+〈Φ,M W_+ Ψ〉=Eρ[(z−bar z)(∇_y Ψ)^T A⁺(X_k) ∇_y Φ],
+
+because ∂_y m=0 and weighted divergence of W_+ vanishes. It is the same regardless of moving mark left or right. This is **not zero** merely by centering; A⁺ linear in two hidden real components, so for one row contribution it includes (z−bar z) z times an actual gradient cross product, or corresponding cross component. Even in the hypothetical case where bar z were the exact mean under that insertion's local conditional measure and the cross-gradient factor independent of z, its expectation would be proportional to Var(z), not zero. In reality bar z is the full stationary forward/reverse posterior mean, not the local hybrid message midpoint mean; the gradient factor also depends on hidden fields. This is a concrete algebraic obstacle to paired same-leg return cancellation, not a claim that actual integral cannot cancel with residuals.
+
+For radial endpoints the exterior contraction has factor Re(X_k conjugate(X_b X_c)) times antisymmetric product of b,c power derivatives. Reached gradients include tangential response and hidden low dependence. The commuting residuals bring Lz=−(K_k+r)z−u C_k/6+g β_k (or real projection), explicit −54g X_b X_c in β_k and all other terms. More precisely D=1 yields β above with sign convention +gPβ; L†z=Lz−2v_k. Thus actual opposing current plus quartic/active low feedback appears in precisely marked time order. The earlier normal form U_k cancels the bare kinetic difference but adds ∇U_k visible components to contact term, so does not make this local term vanish. No passive substitution or physical high gap for k fixed.
+
+A rigorous useful next requirement is a bound on the sum of this centered local variance-weighted exterior pairing and all signed commutator insertions divided by actual movie density, with the original detector and h=.004; or an actual signed identity canceling that joint sum against the rest of v. Neither the common killing rank split nor [W_+,M]=0 alone gives the required Jp scaling. No data, no Gate D pass.
