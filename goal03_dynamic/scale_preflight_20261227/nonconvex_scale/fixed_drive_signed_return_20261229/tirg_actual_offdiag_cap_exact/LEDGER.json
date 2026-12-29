@@ -1,0 +1,352 @@
+{
+  "B_ac": {
+    "form_indices": [
+      [
+        -2,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "q": [
+      -1,
+      -1
+    ],
+    "diag_lower_conservative_a8": 0.32436970788508185,
+    "offdiag_coefficient": 0.029540210942649966,
+    "rows": {
+      "(-2, -2)": {
+        "A_l_over_pi": "-sqrt(13)/2 - sqrt(5)/2 - 1 + 2*sqrt(2) + sqrt(10)",
+        "A_l": 6.5027674234331885,
+        "relative_fee_coefficient_if_equal_power": 0.5922042556059638
+      },
+      "(-2, -1)": {
+        "A_l_over_pi": "-1/2 + sqrt(5)/2 + sqrt(10)/2",
+        "A_l": 6.908905171623517,
+        "relative_fee_coefficient_if_equal_power": 0.6291910471024299
+      },
+      "(-1, -2)": {
+        "A_l_over_pi": "-3*sqrt(2)/2 - 1/2 + sqrt(5)/2 + sqrt(10)",
+        "A_l": 5.2118748972840185,
+        "relative_fee_coefficient_if_equal_power": 0.47464322385805874
+      },
+      "(-1, 0)": {
+        "A_l_over_pi": "-sqrt(2)/2 + 1/2 + sqrt(5)/2",
+        "A_l": 2.8617622232360764,
+        "relative_fee_coefficient_if_equal_power": 0.2606194650335553
+      },
+      "(0, 0)": {
+        "A_l_over_pi": "0",
+        "A_l": 0.0,
+        "relative_fee_coefficient_if_equal_power": 0.0
+      },
+      "(1, 0)": {
+        "A_l_over_pi": "-sqrt(5)/2 + 1/2 + sqrt(10)/2",
+        "A_l": 3.025683094172584,
+        "relative_fee_coefficient_if_equal_power": 0.27554766883205195
+      },
+      "(1, 1)": {
+        "A_l_over_pi": "-sqrt(13)/2 + sqrt(5)/2 + sqrt(2)",
+        "A_l": 2.2917036041092405,
+        "relative_fee_coefficient_if_equal_power": 0.20870446973859247
+      },
+      "(1, 2)": {
+        "A_l_over_pi": "-3*sqrt(2)/2 - 1/2 + 3*sqrt(5)/2",
+        "A_l": 2.3021013625286435,
+        "relative_fee_coefficient_if_equal_power": 0.20965138916285853
+      },
+      "(2, 1)": {
+        "A_l_over_pi": "-sqrt(2)/2 + 1/2 + sqrt(5)/2",
+        "A_l": 2.8617622232360764,
+        "relative_fee_coefficient_if_equal_power": 0.2606194650335553
+      },
+      "(2, 2)": {
+        "A_l_over_pi": "-2 + 2*sqrt(2)",
+        "A_l": 2.602580569137146,
+        "relative_fee_coefficient_if_equal_power": 0.237015902344342
+      }
+    }
+  },
+  "B_bc": {
+    "form_indices": [
+      [
+        -2,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "q": [
+      -1,
+      0
+    ],
+    "diag_lower_conservative_a8": 0.21204426251878294,
+    "offdiag_coefficient": 0.029540210942649966,
+    "rows": {
+      "(-2, -2)": {
+        "A_l_over_pi": "-1/2 + sqrt(5)/2 + sqrt(2)",
+        "A_l": 6.3844939768838325,
+        "relative_fee_coefficient_if_equal_power": 0.8894336333317219
+      },
+      "(-2, -1)": {
+        "A_l_over_pi": "-sqrt(2)/2 + sqrt(5)/2 + sqrt(13)/2",
+        "A_l": 6.954552596010668,
+        "relative_fee_coefficient_if_equal_power": 0.9688493725677262
+      },
+      "(-1, -2)": {
+        "A_l_over_pi": "-sqrt(13)/2 + 3*sqrt(5)/2",
+        "A_l": 4.873635396991601,
+        "relative_fee_coefficient_if_equal_power": 0.6789536107912599
+      },
+      "(-1, -1)": {
+        "A_l_over_pi": "-1/2 + sqrt(2)/2 + sqrt(5)/2",
+        "A_l": 4.163052507804649,
+        "relative_fee_coefficient_if_equal_power": 0.5799612202899568
+      },
+      "(0, 0)": {
+        "A_l_over_pi": "0",
+        "A_l": 0.0,
+        "relative_fee_coefficient_if_equal_power": 0.0
+      },
+      "(1, 0)": {
+        "A_l_over_pi": "-sqrt(10)/2 + 1/2 + sqrt(2)/2 + sqrt(5)/2",
+        "A_l": 2.3373510284963923,
+        "relative_fee_coefficient_if_equal_power": 0.32561995127166987
+      },
+      "(1, 1)": {
+        "A_l_over_pi": "-sqrt(5)/2 + sqrt(2)/2 + sqrt(13)/2",
+        "A_l": 4.372620803128308,
+        "relative_fee_coefficient_if_equal_power": 0.609156500450881
+      },
+      "(1, 2)": {
+        "A_l_over_pi": "-2*sqrt(2) - 1/2 + sqrt(5)/2 + sqrt(13)",
+        "A_l": 4.383018561547711,
+        "relative_fee_coefficient_if_equal_power": 0.6106050280997376
+      },
+      "(2, 1)": {
+        "A_l_over_pi": "-1/2 + sqrt(2)/2 + sqrt(5)/2",
+        "A_l": 4.163052507804649,
+        "relative_fee_coefficient_if_equal_power": 0.5799612202899568
+      },
+      "(2, 2)": {
+        "A_l_over_pi": "-5/2 - sqrt(5)/2 + sqrt(2) + sqrt(13)",
+        "A_l": 4.4036673378024975,
+        "relative_fee_coefficient_if_equal_power": 0.6134816407419682
+      }
+    }
+  },
+  "A_q_a": {
+    "form_indices": [
+      [
+        -2,
+        -2
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "q": [
+      -1,
+      -2
+    ],
+    "diag_lower_conservative_a8": 0.4710599468942927,
+    "offdiag_coefficient": 0.029540210942649966,
+    "rows": {
+      "(-2, -2)": {
+        "A_l_over_pi": "-1/2 + sqrt(2) + sqrt(13)/2",
+        "A_l": 8.535673310932959,
+        "relative_fee_coefficient_if_equal_power": 0.5352728284476482
+      },
+      "(-2, -1)": {
+        "A_l_over_pi": "-1 + sqrt(2) + sqrt(10)/2",
+        "A_l": 6.268584417466624,
+        "relative_fee_coefficient_if_equal_power": 0.3931034833775127
+      },
+      "(-1, -1)": {
+        "A_l_over_pi": "-1/2 + sqrt(2)/2 + sqrt(5)/2",
+        "A_l": 4.163052507804649,
+        "relative_fee_coefficient_if_equal_power": 0.26106539105408977
+      },
+      "(-1, 0)": {
+        "A_l_over_pi": "-sqrt(5)/2 + 1/2 + sqrt(2)",
+        "A_l": 2.5012718994328997,
+        "relative_fee_coefficient_if_equal_power": 0.1568549820915921
+      },
+      "(0, 0)": {
+        "A_l_over_pi": "0",
+        "A_l": 0.0,
+        "relative_fee_coefficient_if_equal_power": 0.0
+      },
+      "(1, 0)": {
+        "A_l_over_pi": "-sqrt(2) + 1/2 + sqrt(13)/2",
+        "A_l": 2.791500088206019,
+        "relative_fee_coefficient_if_equal_power": 0.17505521748495506
+      },
+      "(1, 1)": {
+        "A_l_over_pi": "sqrt(2)/2",
+        "A_l": 2.221441469079183,
+        "relative_fee_coefficient_if_equal_power": 0.1393067910485606
+      },
+      "(1, 2)": {
+        "A_l_over_pi": "-3 + sqrt(2) + sqrt(5)",
+        "A_l": 2.0429197084297126,
+        "relative_fee_coefficient_if_equal_power": 0.12811167564508094
+      },
+      "(2, 1)": {
+        "A_l_over_pi": "3 - 3*sqrt(2)/2",
+        "A_l": 2.76045355353183,
+        "relative_fee_coefficient_if_equal_power": 0.17310828654896604
+      },
+      "(2, 2)": {
+        "A_l_over_pi": "-sqrt(5)/2 + 1/2 + sqrt(2)",
+        "A_l": 2.5012718994328997,
+        "relative_fee_coefficient_if_equal_power": 0.1568549820915921
+      }
+    }
+  },
+  "A_q_b": {
+    "form_indices": [
+      [
+        -2,
+        -2
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "q": [
+      -1,
+      -1
+    ],
+    "diag_lower_conservative_a8": 0.3835030589692159,
+    "offdiag_coefficient": 0.029540210942649966,
+    "rows": {
+      "(-2, -2)": {
+        "A_l_over_pi": "2*sqrt(2)",
+        "A_l": 8.885765876316732,
+        "relative_fee_coefficient_if_equal_power": 0.6844466875411997
+      },
+      "(-2, -1)": {
+        "A_l_over_pi": "-sqrt(13)/2 - 1/2 + 3*sqrt(2)/2 + sqrt(5)",
+        "A_l": 6.45475611191389,
+        "relative_fee_coefficient_if_equal_power": 0.49719253254926726
+      },
+      "(-1, -2)": {
+        "A_l_over_pi": "-sqrt(13)/2 - 1/2 + 3*sqrt(2)/2 + sqrt(5)",
+        "A_l": 6.45475611191389,
+        "relative_fee_coefficient_if_equal_power": 0.49719253254926726
+      },
+      "(-1, 0)": {
+        "A_l_over_pi": "-sqrt(5) + 1 + 3*sqrt(2)/2",
+        "A_l": 2.7811023297866164,
+        "relative_fee_coefficient_if_equal_power": 0.2142208453194803
+      },
+      "(0, 0)": {
+        "A_l_over_pi": "0",
+        "A_l": 0.0,
+        "relative_fee_coefficient_if_equal_power": 0.0
+      },
+      "(1, 0)": {
+        "A_l_over_pi": "-sqrt(13)/2 + 1/2 + 3*sqrt(2)/2",
+        "A_l": 2.571534034462957,
+        "relative_fee_coefficient_if_equal_power": 0.19807836221284778
+      },
+      "(1, 1)": {
+        "A_l_over_pi": "sqrt(2)",
+        "A_l": 4.442882938158366,
+        "relative_fee_coefficient_if_equal_power": 0.3422233437705999
+      },
+      "(1, 2)": {
+        "A_l_over_pi": "-3 + 3*sqrt(2)/2 + sqrt(5)",
+        "A_l": 4.264361177508896,
+        "relative_fee_coefficient_if_equal_power": 0.3284722918712669
+      },
+      "(2, 1)": {
+        "A_l_over_pi": "-3 + 3*sqrt(2)/2 + sqrt(5)",
+        "A_l": 4.264361177508896,
+        "relative_fee_coefficient_if_equal_power": 0.3284722918712669
+      },
+      "(2, 2)": {
+        "A_l_over_pi": "sqrt(2)",
+        "A_l": 4.442882938158366,
+        "relative_fee_coefficient_if_equal_power": 0.3422233437705999
+      }
+    }
+  },
+  "A_q_c": {
+    "form_indices": [
+      [
+        -2,
+        -2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "q": [
+      -1,
+      0
+    ],
+    "diag_lower_conservative_a8": 0.1358659825049157,
+    "offdiag_coefficient": 0.029540210942649966,
+    "rows": {
+      "(-2, -2)": {
+        "A_l_over_pi": "-sqrt(5)/2 + sqrt(2) + 5/2",
+        "A_l": 8.784457206612485,
+        "relative_fee_coefficient_if_equal_power": 1.9099314936365757
+      },
+      "(-2, -1)": {
+        "A_l_over_pi": "-5*sqrt(2)/2 + sqrt(5)/2 + 9/2",
+        "A_l": 6.542366961278517,
+        "relative_fee_coefficient_if_equal_power": 1.42245245305166
+      },
+      "(-1, -2)": {
+        "A_l_over_pi": "-1/2 + sqrt(5)/2 + sqrt(2)",
+        "A_l": 6.3844939768838325,
+        "relative_fee_coefficient_if_equal_power": 1.3881274426613959
+      },
+      "(-1, -1)": {
+        "A_l_over_pi": "-sqrt(5)/2 + sqrt(2)/2 + sqrt(13)/2",
+        "A_l": 4.372620803128308,
+        "relative_fee_coefficient_if_equal_power": 0.9507025858511446
+      },
+      "(0, 0)": {
+        "A_l_over_pi": "0",
+        "A_l": 0.0,
+        "relative_fee_coefficient_if_equal_power": 0.0
+      },
+      "(1, 0)": {
+        "A_l_over_pi": "-sqrt(13)/2 + sqrt(5)/2 + sqrt(2)",
+        "A_l": 2.2917036041092405,
+        "relative_fee_coefficient_if_equal_power": 0.49826606068203144
+      },
+      "(1, 1)": {
+        "A_l_over_pi": "-1/2 + sqrt(2)/2 + sqrt(5)/2",
+        "A_l": 4.163052507804649,
+        "relative_fee_coefficient_if_equal_power": 0.9051378938170039
+      },
+      "(1, 2)": {
+        "A_l_over_pi": "-sqrt(2) + sqrt(5)/2 + 5/2",
+        "A_l": 6.9235060613364805,
+        "relative_fee_coefficient_if_equal_power": 1.505320358664433
+      },
+      "(2, 1)": {
+        "A_l_over_pi": "-5/2 + sqrt(2)/2 + 3*sqrt(5)/2",
+        "A_l": 4.90468193166579,
+        "relative_fee_coefficient_if_equal_power": 1.0663842133020258
+      },
+      "(2, 2)": {
+        "A_l_over_pi": "-1/2 + sqrt(5)/2 + sqrt(2)",
+        "A_l": 6.3844939768838325,
+        "relative_fee_coefficient_if_equal_power": 1.3881274426613959
+      }
+    }
+  }
+}
