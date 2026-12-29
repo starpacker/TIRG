@@ -1,0 +1,182 @@
+[
+  {
+    "camera": "A",
+    "i": 0,
+    "j": 1,
+    "s": 1,
+    "q": [
+      -2,
+      -1,
+      0
+    ],
+    "coefficient": "-6/25",
+    "visible": false,
+    "retainedR3": true,
+    "parityOdd": true
+  },
+  {
+    "camera": "A",
+    "i": 0,
+    "j": 1,
+    "s": -1,
+    "q": [
+      0,
+      1,
+      0
+    ],
+    "coefficient": "-6/13",
+    "visible": false,
+    "retainedR3": true,
+    "parityOdd": true
+  },
+  {
+    "camera": "A",
+    "i": 0,
+    "j": 2,
+    "s": 1,
+    "q": [
+      -2,
+      -2,
+      0
+    ],
+    "coefficient": "-24/43",
+    "visible": false,
+    "retainedR3": true,
+    "parityOdd": true
+  },
+  {
+    "camera": "A",
+    "i": 0,
+    "j": 2,
+    "s": -1,
+    "q": [
+      0,
+      2,
+      0
+    ],
+    "coefficient": "-24/31",
+    "visible": false,
+    "retainedR3": true,
+    "parityOdd": true
+  },
+  {
+    "camera": "A",
+    "i": 1,
+    "j": 2,
+    "s": 1,
+    "q": [
+      -2,
+      -3,
+      0
+    ],
+    "coefficient": "-18/61",
+    "visible": false,
+    "retainedR3": false,
+    "parityOdd": true
+  },
+  {
+    "camera": "A",
+    "i": 1,
+    "j": 2,
+    "s": -1,
+    "q": [
+      0,
+      1,
+      0
+    ],
+    "coefficient": "-18/25",
+    "visible": false,
+    "retainedR3": true,
+    "parityOdd": true
+  },
+  {
+    "camera": "B",
+    "i": 0,
+    "j": 1,
+    "s": 1,
+    "q": [
+      -2,
+      -1,
+      0
+    ],
+    "coefficient": "-6/25",
+    "visible": true,
+    "retainedR3": true,
+    "parityOdd": true
+  },
+  {
+    "camera": "B",
+    "i": 0,
+    "j": 1,
+    "s": -1,
+    "q": [
+      0,
+      1,
+      0
+    ],
+    "coefficient": "-6/13",
+    "visible": false,
+    "retainedR3": true,
+    "parityOdd": true
+  },
+  {
+    "camera": "B",
+    "i": 0,
+    "j": 2,
+    "s": 1,
+    "q": [
+      -3,
+      -1,
+      0
+    ],
+    "coefficient": "-24/49",
+    "visible": false,
+    "retainedR3": false,
+    "parityOdd": false
+  },
+  {
+    "camera": "B",
+    "i": 0,
+    "j": 2,
+    "s": -1,
+    "q": [
+      1,
+      1,
+      0
+    ],
+    "coefficient": "-24/25",
+    "visible": true,
+    "retainedR3": true,
+    "parityOdd": false
+  },
+  {
+    "camera": "B",
+    "i": 1,
+    "j": 2,
+    "s": 1,
+    "q": [
+      -3,
+      -2,
+      0
+    ],
+    "coefficient": "-18/61",
+    "visible": false,
+    "retainedR3": false,
+    "parityOdd": false
+  },
+  {
+    "camera": "B",
+    "i": 1,
+    "j": 2,
+    "s": -1,
+    "q": [
+      1,
+      0,
+      0
+    ],
+    "coefficient": "-18/25",
+    "visible": true,
+    "retainedR3": true,
+    "parityOdd": false
+  }
+]
