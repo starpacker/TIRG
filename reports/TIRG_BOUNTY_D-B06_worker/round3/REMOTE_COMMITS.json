@@ -1,0 +1,101 @@
+[
+  {
+    "id": "D-B02",
+    "branch": "research/tirg-bounty-D-B02-worker",
+    "claim": "ac4419dc38ea045b919ceea416efb563e253f2f5",
+    "tip": "be81b1afb0eca89e94cfa684cbc8629440463a67",
+    "base": "813cc4a583155d6f5d0238eb9ebed7a07ddd816a",
+    "first": "5946947fa1d3a0ac74b0954bb459b4617ab3a2fc",
+    "commits": [
+      {
+        "local": "ac4419dc38ea045b919ceea416efb563e253f2f5",
+        "sha": "9334fedd046cd2f474909136724f9532ecc56dee",
+        "tree": "1b67f66e9fc77c708bfa213df3b9cc2292971777",
+        "parent": "813cc4a583155d6f5d0238eb9ebed7a07ddd816a",
+        "files": 2
+      },
+      {
+        "local": "5946947fa1d3a0ac74b0954bb459b4617ab3a2fc",
+        "sha": "6979ccc8abde7bf9c68a5018bc372f9be11d85a2",
+        "tree": "d423b812572e0c714aea385a949220aff3adb658",
+        "parent": "9334fedd046cd2f474909136724f9532ecc56dee",
+        "files": 5
+      },
+      {
+        "local": "be81b1afb0eca89e94cfa684cbc8629440463a67",
+        "sha": "6352a3cbe4609d9a0279da88e6df473e10a11847",
+        "tree": "988bf4c06a0b1ce09102eaaab955b3d6133c60a9",
+        "parent": "6979ccc8abde7bf9c68a5018bc372f9be11d85a2",
+        "files": 10
+      }
+    ],
+    "remote": "6352a3cbe4609d9a0279da88e6df473e10a11847",
+    "verified": true
+  },
+  {
+    "id": "D-B04",
+    "branch": "research/tirg-bounty-D-B04-worker",
+    "claim": "61af1ce25c81d56cbfde3ab2905136b56db3fd3e",
+    "tip": "eeb205f24cf6ebea95579622ecf387e5e1c5a0db",
+    "base": "813cc4a583155d6f5d0238eb9ebed7a07ddd816a",
+    "first": "ba6438533e6cd05cd2e8527f854091641f3fbf02",
+    "commits": [
+      {
+        "local": "61af1ce25c81d56cbfde3ab2905136b56db3fd3e",
+        "sha": "7566a00e582318e38ff4fbef7170ad96a9f86d4e",
+        "tree": "5fdf3f453b5a98691ae1858895772e09b6c06c87",
+        "parent": "813cc4a583155d6f5d0238eb9ebed7a07ddd816a",
+        "files": 2
+      },
+      {
+        "local": "ba6438533e6cd05cd2e8527f854091641f3fbf02",
+        "sha": "b1859720a9b01af56f6a5ffbac059b2214fee8f1",
+        "tree": "2cc1b938ba77847d7f1c5dfa31b7608da81e1a95",
+        "parent": "7566a00e582318e38ff4fbef7170ad96a9f86d4e",
+        "files": 5
+      },
+      {
+        "local": "eeb205f24cf6ebea95579622ecf387e5e1c5a0db",
+        "sha": "f6c6492179118655f0382ef18353f1039dac689d",
+        "tree": "b227290bf1ff449faa2b05689cfa9abccc0560de",
+        "parent": "b1859720a9b01af56f6a5ffbac059b2214fee8f1",
+        "files": 10
+      }
+    ],
+    "remote": "f6c6492179118655f0382ef18353f1039dac689d",
+    "verified": true
+  },
+  {
+    "id": "D-B06",
+    "branch": "research/tirg-bounty-D-B06-worker",
+    "claim": "43f916678d5411c170decbc3f3563c0d3039aaec",
+    "tip": "3d93b31da075150220d4dfd9b961f0f598b6a4eb",
+    "base": "813cc4a583155d6f5d0238eb9ebed7a07ddd816a",
+    "first": "8aada2575782edff8d37f9c06d1392f7264d842a",
+    "commits": [
+      {
+        "local": "43f916678d5411c170decbc3f3563c0d3039aaec",
+        "sha": "8df97a754a01ba465429e226ea1ee8370bd38ffe",
+        "tree": "e234191f8013aa1a163084bc39fd94864427e752",
+        "parent": "813cc4a583155d6f5d0238eb9ebed7a07ddd816a",
+        "files": 2
+      },
+      {
+        "local": "8aada2575782edff8d37f9c06d1392f7264d842a",
+        "sha": "52e448a3ca23fdf70535f4ebe55c207069e26a7f",
+        "tree": "3446e79d8abcb72760b99771d61c3d5da369d55a",
+        "parent": "8df97a754a01ba465429e226ea1ee8370bd38ffe",
+        "files": 6
+      },
+      {
+        "local": "3d93b31da075150220d4dfd9b961f0f598b6a4eb",
+        "sha": "af4825a276b2c36bd67735ffb626cfead43b0048",
+        "tree": "728c1364d7839dedb82b379a0959bfb49d0c3526",
+        "parent": "52e448a3ca23fdf70535f4ebe55c207069e26a7f",
+        "files": 13
+      }
+    ],
+    "remote": "af4825a276b2c36bd67735ffb626cfead43b0048",
+    "verified": true
+  }
+]

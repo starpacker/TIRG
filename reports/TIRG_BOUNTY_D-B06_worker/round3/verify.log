@@ -1,0 +1,20 @@
+D-B02 6352a3cbe4609d9a0279da88e6df473e10a11847 receipt chain OK
+D-B04 f6c6492179118655f0382ef18353f1039dac689d receipt chain OK
+D-B06 af4825a276b2c36bd67735ffb626cfead43b0048 receipt chain OK
+surface check.py PASS
+xi feedback.py PASS
+xi sync.py PASS
+mask check_shift.py PASS
+mask joint.py PASS
+D-B02 gain_check.py PASS
+D-B02 verify.py PASS
+D-B02 verify2.py PASS
+D-B04 line.py PASS
+D-B04 verify.py PASS
+D-B04 verify2.py PASS
+D-B06 exclusive.py PASS
+D-B06 projection.py PASS
+D-B06 scale.py PASS
+D-B06 verify.py PASS
+All recorded outputs match. Checks cover algebra and endpoint propagation only.
+Local receipts and algebra only. No GitHub call or dynamics.
