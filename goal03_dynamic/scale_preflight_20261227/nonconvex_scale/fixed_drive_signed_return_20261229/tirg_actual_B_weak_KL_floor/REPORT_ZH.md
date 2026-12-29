@@ -1,0 +1,17 @@
+# Original physical total beta: actual B camera weak KL floor at fixed .004 (including original detector noise)
+
+The independently audited actual fixed-gap Hodge bridge certifies Re J_h < −1.3338e−5 for pure J. This also certifies the total physical original beta response at first order, because the complementary physical V_lambda is exactly gradient: for real projected Galerkin field, B(φ)=∫ φ|grad φ|² and grad B=−P|grad φ|²+2P(φ Kφ)=V_lambda. Thus V_J+V_lambda=−β. At the passive base, the weighted solenoidal projection of V_lambda is zero, so the derivative skew current of +β is −j_J, and the sign reverses without changing its strict magnitude. This is purely the original physical weak amplitude path, not independent calibrated field/mass protocol. Second-order mixed/current terms do not disappear.
+
+For original complex B sensor reads Y_k=X_k+η_k, circular independent Gaussian exposure noise has recorded complex variances ν_9=.0007476619160650642, ν_18=.00043839161449976796, ν_45=.0002236587457687685, recovered original sensor.json. Different charges and exposures are independent in readout noise only (not in latent physical law). Fix the original h=.004 and witness
+    T=Re[bar Y_c(0)Y_a(h)Y_b(h)−bar Y_c(h)Y_a(0)Y_b(0)].
+Its conditional expectations preserve the physical linear/quadratic contrast exactly. Under reversal of adjacent frame pair T→−T, and true derivative |dE_{P_ε}T/dε|>2.6676e−5 at ε=0 (physical +β sign positive). This is demonstrated by the true stationary skew Duhamel derivative 2J_h; gradient part cancels, no finite-g extrapolation.
+
+The following gives a strict positive weak KL coefficient without needing an unbounded witness moment-generating function or assuming a likelihood Taylor expansion. Write P_ε for adjacent pair stationary law, Q_ε its reversal. Reversal is an involution, so KL(P||Q)=KL(Q||P). For positive densities, elementary scalar inequality (a−b)log(a/b)≥2(a−b)²/(a+b) gives
+    KL(P||Q)≥∫(p−q)²/(p+q).
+Cauchy-Schwarz yields
+    KL(P||Q)≥(E_P T−E_Q T)²/(E_P T²+E_Q T²).
+Because T is odd under playback, E_Q T=−E_P T, and E_Q T²=E_P T². The derivative of E_P T is 2 J_h up to the physical sign. Therefore the derivative of the forward-minus-reverse expectation doubles once more: |d(E_P T−E_Q T)/dε| > 5.3352e−5. True stationary quartic tails locally uniform in ε and Gaussian readout give continuous second moments at ε=0; no score expansion is needed.
+
+At ε=0, Hölder across frames and charges plus |Re(z−w)|²≤2(|z|²+|w|²) gives E T²≤4∏_{k=a,b,c}(E|Y_k|⁶)^(1/3). Actual passive density comparator dμ/dγ≤9.665 extends to one-frame observations by the same independent noise, so true E|Y_k|⁶≤9.665×6(s_k+ν_k)³ with γ covariance s_k=1/(K_k+2.5). This is Gaussian only upper comparator, no assumption of Gaussian actual law or independence of physical modes. Hence E T²≤24×9.665∏(s_k+ν_k). Verify.py uses exact rational sensor decimals, certified fixed-h margin, and computes a strict positive weak KL lower:
+    liminf_{ε→0} I_B(ε)/ε² > 6.68e−8 nat
+for actual original +β path, original detector and frame gap. A five-frame movie has at least the adjacent-pair KL by data processing (stationarity maps reverse five-frame marginal to adjacent reverse pair). This is a rigorous weak direction magnitude, not a fixed g=.02 bound, no A upper, no R4+ or critical θ. The old fixed-drive B KL witness remains separate and much stronger numerically; this new result isolates the actual analytic weak mechanism rather than supplying a replacement estimate of its fixed-drive information.

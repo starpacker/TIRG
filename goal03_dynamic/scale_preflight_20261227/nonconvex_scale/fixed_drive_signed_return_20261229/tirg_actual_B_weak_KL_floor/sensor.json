@@ -1,0 +1,9 @@
+{
+  "scope": "Only the original detector noise. No physical input from the alternate arm.",
+  "file": "R3_static_camera_202612270793.json",
+  "noise": {
+    "9": 0.0007476619160650642,
+    "18": 0.00043839161449976796,
+    "45": 0.0002236587457687685
+  }
+}

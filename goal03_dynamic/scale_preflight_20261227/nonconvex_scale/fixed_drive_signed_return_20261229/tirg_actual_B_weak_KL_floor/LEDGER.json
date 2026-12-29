@@ -1,0 +1,9 @@
+{
+  "scope": "actual original B noisy adjacent pair, original physical beta weak KL lower (liminf per amplitude squared), five-frame KL by data processing",
+  "true_bound_witness_second_moment": 0.021303994445986973,
+  "true_bound_contrast_derivative_abs": 5.3352e-05,
+  "KL_weak_coefficient_strict_lower": 6.680521606444989e-08,
+  "exact_rational_lower": "17708191698600000000000000000000000000000000000000000/265071992006075396012683903112890625846513814752041891150301",
+  "sensor_dependency_SHA256": "b9b0af15a729ee0c675adf8024cf416fb5cad9bdd82a7adb6faf4bdba74ae241",
+  "signed_current_dependency_SHA256": "48c6162a53873af538b77c723a8cdba3ac985898d76dad0691e15953f20931bc"
+}
