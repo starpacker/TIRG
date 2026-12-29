@@ -1,0 +1,11 @@
+{
+  "pointGammaVariance": 1.0897138465921496,
+  "gammaCameraVariance": 0.02084462417142619,
+  "actualCameraFourthUpper": 0.0031137410669398046,
+  "actualCameraL1Lower": 0.0508,
+  "directCurlLower": 0.0129314448,
+  "actualYUpper": 12.465379547776,
+  "scoreTestNormUpper": 6,
+  "hiddenDefectThreshold": 0.00646,
+  "projectedVelocitySquareThreshold": 0.00000116
+}
