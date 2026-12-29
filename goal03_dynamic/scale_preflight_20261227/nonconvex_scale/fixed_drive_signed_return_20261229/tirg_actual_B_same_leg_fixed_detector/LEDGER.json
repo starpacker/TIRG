@@ -1,0 +1,8 @@
+{
+  "scope": "same original B c-leg actual fixed g=.02, h=.004; conditional on archived protected original density/moment rows; no new experiment",
+  "witness_mean_lower": 4.985072388e-06,
+  "witness_second_moment_upper": 0.00996245945586046,
+  "KL_lower": 4.988918012405329e-09,
+  "exact_KL_lower": "30700018923431006753798695500000000000000000000000000000000000000000000000000/6153642703105772293505909278843753694419696151669949213610362820339757084188000815289",
+  "fixed_drive_dependency_sha256": "f295d5b01c10b691575664dc7fa67116eb6d4123e56473d26f324a4b5558bc4f"
+}
