@@ -68,3 +68,25 @@ One may equally work in equal original forward/reverse playback mixture with dir
 For forward p-moment bound, positive-arm measure is dominated by twice the equal mixture; use factor 2^(1/p). This is an actual signed whole-film conditional current, the exact original ε label, no conditional independence assumption. It may be decomposed as posterior direction × conditional current plus conditional covariance; the covariance is real and cannot be discarded.
 
 Therefore a concrete sufficient KL-tail gate is subpower moments of this reached signed integrated current for the two endpoint intervals (0,4h),(h,3h), plus whitened Brownian factor, not full stationary field moments or all current directions. This can be targeted by actual high-filter/marked-window propagation. No claim the posterior current is automatically O(H) or that the tail gate is already passed. All physical Q and original readout fixed.
+
+## 6. Exact divergence martingale payment: use directional current primitive, not velocity norm
+
+A further identity (collaborator) can make §5 substantially cheaper. For any real smooth vector field F of adequate actual polynomial integrability, write the Stratonovich integral along the stationary physical path and along its exact reversal. They are negatives of each other as pathwise line integrals. Replace Stratonovich by Ito on each path (diffusion sqrt2), sum, and use b+b^*=2 grad logρ:
+    0 = 2∫₀ᵀ div_ρ F(X_t)dt
+          + sqrt2(M_F^fwd+M_F^rev).
+Here div_ρ F=div F+F·grad logρ, M are the corresponding Ito martingales. Thus for weighted divergence δ_ρ=−div_ρ,
+    ∫₀ᵀ δ_ρ F(X_t)dt = (M_F^fwd+M_F^rev)/sqrt2.
+No independence or reversible spectral gap is needed. Conditional projection onto actual movie contracts Lp (also if the identity is used in the two oriented playback arms, same marginal ρ). BDG and stationarity give ||∫ δ_ρ F||_p≤C_p sqrt(T)||F||_p, with finite-R approximation for form-domain fields if desired.
+
+For a true antisymmetric two-form primitive N with v=δ_ρ N, selected whitened camera row of current is divergence of the row primitive. Sum over the fixed observed dimension yields
+    ||E[ε∫₀ᵀ D_C v dt | Y_C]||_p
+        ≤ C_p sqrt(T) ||D_C N||_{L^p(ρ;HS)}
+with appropriate row convention. If only a trial M exists and v=δ_ρ M + R true residual, pay
+    ≤ C_p sqrt(T)||D_C M||_p + ||E[ε∫ D_C R dt|Y_C]||_p.
+Thus the Hodge-row scale already being investigated for actual signed propagation serves also the KL-tail gate, but here under TRUE ACTIVE stationary density ρ. The passive μ Hodge inverse/covariance is not an active primitive without residual. Negative critical mass or full-measure nonconvexity forbids automatic uniform inverse. No requirement to bound all rows if only camera-visible rows matter. Scalar alternative for p=2: for centered v_i solve A_sym ψ=v_i with A_sym=−Δ−grad logρ·grad; v_i=δ_ρ grad ψ and resulting variance bound ≤2T||v_i||_{H^-1(ρ)}². Higher p needed for the full subpower tail and cannot be inferred from p=2 alone.
+
+This is a new exact finite-drive path identity that matches the directional high-index Hodge program, not a proof that its actual normalized camera row norm is subpower. Keep original detector gain and h physical normalization separate. Independent stationary forward/reverse innovation properties are sufficient; no extra virtual observations in actual protocol.
+
+## 7. Critical normalization check: the Brownian factor is a genuine debt, not bookkeeping
+
+For illustration of why the whitening condition must be proved rather than assumed, suppose independent finite-size matching establishes ξ proportional to R and physical field ψ=φ/√R has a fixed low-mode variance ∝ξ^(−2Δσ). Then the engineering observed power P_q=R E|ψ_q|² scales as R^(1−2Δσ) (in 3D, 1−2Δσ=−η under usual normalization). If detector relative SNR is fixed, ||D_C|| can grow as R^(η/2). With fixed engineering h this is not subpower merely because η is numerically small. These are conditional scaling formulas, not independently established for the actual driven critical family. Even an O(1) unwhitened reference primitive can then leave a positive exponent in the crude martingale tail estimate. To close the exact KL exponent one would need sharper measured-scale cancellation/conditional current projection, or direct normalized increment/low-field moment bounds (or desired true orbit small-ball criterion), not declare small η equal zero. The original noise and time protocol must not be changed to force the proof.
