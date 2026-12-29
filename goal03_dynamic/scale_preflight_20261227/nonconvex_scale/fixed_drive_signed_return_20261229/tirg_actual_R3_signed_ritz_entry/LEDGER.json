@@ -11,5 +11,18 @@
   "Ritz_pair_upper": "-2847451033/5000000000000000",
   "series_tail_upper": "15323/50000000000000000000",
   "strict_guard": "-6.718e-6 < Ritz_pair < -5.69e-7",
-  "PASS": true
+  "PASS": true,
+  "element_fee_upper": "1041894113/200000000000000",
+  "R_fg_interval": [
+    "-10095587749041/1000000000000000",
+    "25409546952407/2500000000000000"
+  ],
+  "R_ff_upper": "1422720487835021/2000000000000000",
+  "R_gg_upper": "7702338349890079/10000000000000000",
+  "element_mix_fee_upper": "614017263/5000000000000000",
+  "leading_signed_residual_fee_upper": "349224049/5000000000000000",
+  "sufficient_shifted_cross_kernel_lower_than_negative_for_sign_abs": "51410672694487117/1250000000000000",
+  "actual_full_pair_upper": "-270252747/5000000000000000",
+  "actual_shifted_residual_cross_abs_upper": "35229459992111891/1000000000000000",
+  "actual_full_pair_strict_negative": true
 }

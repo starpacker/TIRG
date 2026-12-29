@@ -1,0 +1,41 @@
+{
+  "scope": "actual original raw passive semigroup closure pair full P_h, not weak arrow",
+  "spectral_Ritz_upper": 158.56192695159905,
+  "residual_endpoint_norm_caps": [
+    0.219636194,
+    0.3206612549
+  ],
+  "residual_gradient_caps": [
+    4.958720762778412,
+    7.103151599942157
+  ],
+  "tau": 35.22254531979586,
+  "R_fg_upper": 0.010163818780962796,
+  "h_offdiag_B_norm1_upper": 0.060819360378560304,
+  "evolution_lipschitz_caps": [
+    0.5453924328637617,
+    0.5171062957413178
+  ],
+  "leading_fee": 8.131055024770237e-08,
+  "cross_time_fee": 3.7570715007782253e-07,
+  "evolution_fee": 3.0799307358485634e-09,
+  "total_fee": 4.600976310613735e-07,
+  "actual_Ritz_upper": -5.694902066e-07,
+  "actual_full_pair_upper": -1.0939257553862653e-07,
+  "exact_upper_fraction": "-54696287769/500000000000000000",
+  "strict_negative": true,
+  "dependencies": {
+    "fn_history_R3_passive_gram_all/LEDGER.json": "6a898f4745db6918c9214b743648d43f352d4fe06d36781056de32826efd0467",
+    "fn_history_R3_passive_gram_all/BOCHNER.json": "6c0f6f3c922503c899c217303b233865bd452a8a8989298514aeed5974546456",
+    "tirg_actual_R3_signed_ritz_entry/LEDGER.json": "e520dc30eddf5dae3724ba45d3bf8465b7249ed9ff2fdd48460538a45e73e212",
+    "fn_history_R3_actual_A_krylov/verify.py": "9052d81dfc0af476babb392a5359804fcde67878a19144fdba6120a928b30c62",
+    "tirg_actual_passive_charge_schur_moments/refine.py": "1472d750cc424cdf8554a8e7d85a894020707326752b98e3bae38195581add6d"
+  },
+  "optional_charge_floor38": {
+    "exp_upper": "859/1000",
+    "actual_full_pair_upper": -1.742663415182802e-07,
+    "exact_upper_fraction": "-87133170759/500000000000000000",
+    "strict_guard": "full raw passive covariance < -1.7e-7",
+    "dependency": "tirg_actual_passive_charge_parity_gap (root exact true passive gap)"
+  }
+}
