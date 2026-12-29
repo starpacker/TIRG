@@ -1,0 +1,35 @@
+# D-B06 输入
+
+[固定基准](https://github.com/starpacker/TIRG/commit/813cc4a583155d6f5d0238eb9ebed7a07ddd816a)。下表 SHA256 是经 GitHub 连接器读入后保存的本地文本指纹，包括导出时的终止换行。Git 对象以链接中的固定提交为准。
+
+| 来源 | 本地文本 SHA256 |
+|---|---|
+| [TIRG_Phase03_BOUNTIES_20261229/README_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/TIRG_Phase03_BOUNTIES_20261229/README_ZH.md) | bfc008a959ff234b4d82bee1057e4249420fc95a6844630f861b51fd285f6cd7 |
+| [TIRG_Phase03_BOUNTIES_20261229/B06_INDEPENDENT_STATIC.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/TIRG_Phase03_BOUNTIES_20261229/B06_INDEPENDENT_STATIC.md) | 1c7e60d57b0e2089ad76342b6a25d4e8d8effb35a86523647f56d8b9dfe17679 |
+| [tirg_actual_B_same_leg_fixed_detector/REPORT_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/tirg_actual_B_same_leg_fixed_detector/REPORT_ZH.md) | 50ba06f55c55fcc27036bb1a8f7fedeab3f0671ca7af0fc54b8809975620b17c |
+| [tirg_actual_B_R3_direct_source_certificate/REPORT_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/tirg_actual_B_R3_direct_source_certificate/REPORT_ZH.md) | 34bd0feafab8bd924a9fa9d075d3aa2508bdf15315f7c9058b9ccb551900af9a |
+| [fn_history_B_static_parity_replay/REPORT_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/fn_history_B_static_parity_replay/REPORT_ZH.md) | b68dd78ffd186aceb9abd65ce63750f9aeb765a936c35d2922cdceaf5efd0a4a |
+| [fn_history_B_static_parity_R78/REPORT_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/fn_history_B_static_parity_R78/REPORT_ZH.md) | f2b6bd184e567bcab0b0d6cf5703176b35e134d8af6b49201c66204b114c2f60 |
+| [tirg_actual_GateD_frontier_20261229/REPORT_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/tirg_actual_GateD_frontier_20261229/REPORT_ZH.md) | 8484ff1e089f84dc7a25076acf9a9b824ab7b486701a0bd7839c3b07a4b1d6b1 |
+| [matched_scale_dev/active_baseline_xi.json](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/matched_scale_dev/active_baseline_xi.json) | 4776eb53a800cdd120fbad5a4f50e0844777d06b179cd4e4234a6f61a8533b97 |
+| [matched_scale_dev/MATCHED_SCALE_PREFLIGHT.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/matched_scale_dev/MATCHED_SCALE_PREFLIGHT.md) | 9a91f821628b0471f94c8c1cc641f241eca4a8547f5d261601f2282b5032b35f |
+| [matched_scale_dev/passive_scale.py](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/matched_scale_dev/passive_scale.py) | ba153c6fccbd9c0eb380ab408c11fe5cda2fd74d479c36d16ed2fdf61f148a47 |
+| [density_history_filter/joint.json](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/density_history_filter/joint.json) | 7116b0292da68214eb0f98bd5de29c9b5ccb89dd08578545f822f23fde2aad9c |
+| [density_history_filter/joint.py](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/density_history_filter/joint.py) | f9c60ea2541d742a9ba453df7a8f53b84a3b06cd818baaff1ff3b79335f78a87 |
+| [density_history_filter/moments.py](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/density_history_filter/moments.py) | cbc4783a8d2e89f1b68da4a3f955a589e0d70ec84979faf3ab7b4f56bfa33dfa |
+| [nonconvex_scale/active_calibration_original.py](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/active_calibration_original.py) | 2c42004554d0dc43d06a6a085f27903e0f28f7827543cdf34b490f6546178ef1 |
+| [fn_history_ama_sources/ACTUAL_AMA_TRIAD_SOURCE_IDENTIFIABILITY_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/field_calibration_20261227/fn_history_ama_sources/ACTUAL_AMA_TRIAD_SOURCE_IDENTIFIABILITY_ZH.md) | 672f29a91178e7d3f33f45795a24ac7136fcc414e1da16525e7ff3fc81eced04 |
+| [field_calibration_20261227/R3_static_camera_202612270793.json](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/field_calibration_20261227/R3_static_camera_202612270793.json) | 4c328f9b515b95b66b68d8fb24d100b2f878294023ad7243e40578d21cb45d09 |
+
+## 此前联合复算材料
+
+以下本地存档只作列明的上游前提。本分支不重发其余原始归档。独立私有汇总包中附相关文字。
+
+- track/bfilm/proof.md  aa6d800bd75496aab346fa51e507fb79330c476be1a299c0538ba8a546bedb80
+- track/base/bound.md  afbfedbd0449ac04acfbee9e974f73431ecf4e2d2dc4ad21ee79df26c66e0045
+- TIRG_Phase03_joint/prior/prior/prior/prior/TIRG_Phase03_power/pplus/proof.md  5ce82905aa1ee988a419ff031901cbf5b95eaa9aab95d9f78a90eaff88c369fd
+- TIRG_Phase03_joint/prior/prior/prior/prior/TIRG_Phase03_power/refs/parity.md  3943b418899fce732835773a501ded923f9b971eccc0259bed5d6d1f072fe9ed
+- CONFIG_PARITY_LONG_BURN_FOLLOWUP.json  74aec3bae0c9b1fac4cc8a372f878b24426b22e044b4cde58c0680e4a60f6e8e
+- src/posterior_smoothing.py  168b109ee77051870be30b2b9b024e1ea00e52e185ee75def5a9844a35b40ef9
+
+复算环境为 Python 3.12.16。含符号计算的项目使用 SymPy 1.14.0。verify.log 只记录脚本覆盖的代数、几何或端点核验。数学证明、上游前提、跨尺度物理结论三者分别评价。
