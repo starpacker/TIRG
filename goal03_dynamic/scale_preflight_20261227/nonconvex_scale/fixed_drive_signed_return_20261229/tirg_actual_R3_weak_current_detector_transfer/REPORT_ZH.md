@@ -1,0 +1,24 @@
+# Actual R3 weak original A projected current: exact transfer to a genuine original Gaussian two-frame detector at short lag
+
+This follows the independently reproduced actual R3 passive weak second-order A current nonvanishing (ACTUAL_PASSIVE_SCORE_DERIVATIVE_TAIL_CAMERA_ZH.md, a_R3_weak_tail_exact.py). It clarifies what the result means for original camera measurements, as opposed to transformed coordinates. Original A includes all its original real quadratures (not further marginal b,c only). No new data and no change of frame noise.
+
+Let a be the small active amplitude at the original finite R3 passive base, j_A^[2] the coefficient of the actual projected stationary current under the original A physical coordinate map. Exact passive transport and rational recomputation establish j_A^[2] not identically zero, via large-ray curl coefficient 54216/25 in the original measured A b,c cosine slice. This applies to the full original A conditional current on that slice, not its smaller b,c marginal. The finite-R coefficient is integrable under the actual passive measure by polynomial score derivative/moment bounds, and stationary projected divergence vanishes. The actual original A detector has linear calibrated full-rank map D on its six physical real coordinates and independent nondegenerate Gaussian readout noise Σ at each frame.
+
+For any latent tests f,g, one-sided derivative at h=0 of the antisymmetric two-exposure expectation (independent detector noises at the two exposures) is
+  d/dh E[f(x_0)g(x_h)−g(x_0)f(x_h)]|_{h=0+}
+       =∫(f∇g−g∇f)·j_A dx.
+The stationary symmetric Dirichlet part cancels. For the weak a² derivative coefficient, use j_A^[2]; exchanging finite-R local parametric derivative and h→0 is justified by the actual finite-R response domain and Duhamel on smooth bounded Fourier tests (polynomial drift times bounded derivatives, actual confined passive moments), or regard this as the derivative of the weak coefficient at 0 obtained by its generator Taylor. No R-uniform perturbative claim.
+
+## Gaussian detector injectivity without an unbounded inverse
+
+Since j_A^[2] is nonzero integrable, its Fourier transform ˆj(ξ) is nonzero at some ξ. Distributional divergence-free implies ξ·ˆj(ξ)=0. Pick real k,l with k+l=ξ and (l−k)·ˆj(ξ)≠0 (real or imaginary component). For f(x)=e^{ik·x}, g(x)=e^{il·x}, the pairing is i(l−k)·ˆj(k+l)≠0. These latent characteristics are genuinely available from the original noisy camera: bounded observed characteristics exp(i k'·Y), k'=D^{-T}k (or any lift with D^T k'=k), have conditional expectation e^{ik·x} e^{−k'^T Σ k'/2}, a strictly positive constant times the intended f. The same holds for l. Their product at two frames uses the actual independent detector noises; no noise removal or unbounded deconvolution is needed to preserve nonzero sign at a fixed box. Taking real and imaginary parts gives at least one bounded real pair test with nonzero derivative.
+
+Thus the true *weak a²* direction contrast of some original noisy A two-frame statistic has nonzero derivative at h=0+, and is nonzero for all sufficiently small positive h for that test. Taylor continuity alone does not provide an actual interval size containing .004. The original fixed g=.02 is also not asserted to be within a uniform weak perturbation validity bound. In particular this is a rigorous observation-level weak short-time competitor, not a verdict on the original frozen five-frame gate. Its pure J² vs mixed λJ contribution requires the independent physical vertex decomposition; the large-ray rational coefficient for total β is not automatically the pure J² coefficient.
+
+No new experiments, confirmation or Phase04. Gate D remains open.
+
+## Independent physical vertex split (subsequent exact recomputation)
+
+The collaborator's independent rational code a_R3_weak_tail_decomposed.py applies the same actual passive transport derivation to the physical original tangent decomposition V_J=−2P(φ Kφ), V_λ=−Pβ+2P(φ Kφ), so positive physical β=−(V_J+V_λ). Recomputed normalized u=1 coefficients in the same original A slice:
+  pure J²: 105246/25; pure λ²: 0; mixed λJ (both placements at unit amplitudes): −51030/25; total: 54216/25.
+The zero pure gradient control and exact adjoints are independently verified. Therefore the above Gaussian characteristic-test argument applies not only to total weak second response but to the **pure uncalibrated physical J direction**: a genuine original-camera weak J² competitor exists for sufficiently short positive lag at R3. A uniform-field tangent (degree zero) does not change this leading homogeneous tail coefficient, but no conclusion about any separately calibrated finite-drive family or other gradient counterterm is implied. No tuning physical parameters from these arrow coefficients, no .004 or critical exponent lower. The sign of the local curl coefficient is not the sign of KL or the total signed movie contrast.

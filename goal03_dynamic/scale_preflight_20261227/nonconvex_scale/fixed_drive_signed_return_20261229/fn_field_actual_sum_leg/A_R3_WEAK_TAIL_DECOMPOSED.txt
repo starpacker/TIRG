@@ -1,0 +1,12 @@
+vertex beta basis [(0, 0), (0, 1), (0, 2), (0, 3), (2, -2), (2, -1), (2, 0), (2, 1), (2, 2)] alpha 3/4 gammas 3/2 3/2 3/4
+d0 Matrix([[45/4, 0, 0, 0, 0, 0, 0, 0, 0]]) d1 Matrix([[0, 126/5, 0, 0, 0, 0, 0, 0, 0]]) da Matrix([[0, 0, 39/2, 0, 0, 0, 0, 0, 57/2]]) d2 Matrix([[-3/20, 0, -39/35, 0, 0, 0, 0, 0, 249/14]])
+beta_c2 unnormalized u6 4518/25 normalized u6 9036/25 normalized u1 54216/25
+adjoint all odd cos legs and gradient control PASS
+vertex J basis [(0, 0), (0, 1), (0, 2), (0, 3), (2, -2), (2, -1), (2, 0), (2, 1), (2, 2)] alpha 3/4 gammas 3/2 3/2 3/4
+d0 Matrix([[-135/4, 0, 0, 0, 0, 0, 0, 0, 0]]) d1 Matrix([[0, -306/5, 0, 0, 0, 0, 0, 0, 0]]) da Matrix([[0, 0, -129/2, 0, 0, 0, 0, 0, -183/2]]) d2 Matrix([[-177/20, 0, 39/35, 0, 0, 0, 0, 0, -627/14]])
+beta_c2 unnormalized u6 17541/50 normalized u6 17541/25 normalized u1 105246/25
+adjoint all odd cos legs and gradient control PASS
+vertex lambda basis [(0, 0), (0, 1), (0, 2), (0, 3), (2, -2), (2, -1), (2, 0), (2, 1), (2, 2)] alpha 3/4 gammas 3/2 3/2 3/4
+d0 Matrix([[45/2, 0, 0, 0, 0, 0, 0, 0, 0]]) d1 Matrix([[0, 36, 0, 0, 0, 0, 0, 0, 0]]) da Matrix([[0, 0, 45, 0, 0, 0, 0, 0, 63]]) d2 Matrix([[9, 0, 0, 0, 0, 0, 0, 0, 27]])
+beta_c2 unnormalized u6 0 normalized u6 0 normalized u1 0
+adjoint all odd cos legs and gradient control PASS
