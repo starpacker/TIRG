@@ -1,0 +1,12 @@
+{
+  "scope": "actual original R3 inherited density-radius bound, full gamma rank2/rank3 hypercontractivity; no new trajectories",
+  "gaussian_J_center_rank2": "0.000148356666360479",
+  "gaussian_J_center_rank3": "0.000182960439944455",
+  "gaussian_J_minus_aGhalf_rank2": "0.000057695667687360",
+  "actual_V_E_Var_J_upper": "0.080884816842877576",
+  "combined_thermal_active_conditional_variance": [
+    "-0.011259837379029833",
+    "0.069109287948522848"
+  ],
+  "fraction_of_min_Lambda": "0.228092901646283293"
+}
