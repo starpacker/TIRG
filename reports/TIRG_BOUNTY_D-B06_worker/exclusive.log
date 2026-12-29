@@ -1,0 +1,4 @@
+exact test fixture p^2 Jx^2 J+^2 difference 3/16 11/144 5/9 23/48
+linear costs 103/616 31/616 4689/30745
+orthogonal residuals 25/1232 289/11088 111524/276705
+PASS symmetry, positive-arm rank-one bridge, projection residuals, covariance drift
