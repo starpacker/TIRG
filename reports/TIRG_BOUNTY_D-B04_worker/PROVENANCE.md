@@ -22,3 +22,11 @@
 - advance/field/filter.md  150cc6f95d44e59a03b89938d9e781d40b4318c885e2aede0ca0c65ea4e5e32f
 
 复算环境为 Python 3.12.16。含符号计算的项目使用 SymPy 1.14.0。verify.log 只记录脚本覆盖的代数、几何或端点核验。数学证明、上游前提、跨尺度物理结论三者分别评价。
+
+## 第二轮新增的协作参考
+
+- [new0_0.md](https://github.com/starpacker/TIRG/blob/879275ee85f438fcb5c70f27b6cd3cf47d145f04/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/tirg_actual_low_path_KL_tail_unwhitened/ACTUAL_CAMERA_HODGE_ROWS.md)  6111c30d59ae49a9cdfd8571eebd131f82b29146ceba7a920192f323d28059e2
+- [new5_0.md](https://github.com/starpacker/TIRG/blob/879275ee85f438fcb5c70f27b6cd3cf47d145f04/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/TIRG_Phase03_BOUNTIES_20261229/integration/B04_SIGNED_ROUTING_CHECK.md)  813a81440681fb075f186ed880687c3b0413a265384663ff5946ca6bf7137c52
+- [collab0_0.md](https://github.com/starpacker/TIRG/blob/98d0078a3c4df13a6041a1f2adf9dfd2d2172eb9/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/TIRG_Phase03_BOUNTIES_20261229/integration/B03_B04_HODGE_HIDDEN_ROW_HANDOFF.md)  064b5e0fddbf09945552607cec6bf6cb6d400b4a73260d407c2aa0f31f84a603
+
+复算以子目录 *.py 为准。符号推导使用 Python 3.12 和 SymPy 1.14。旧收据沿用旧前提，不作为新样本或独立重复试验。

@@ -9,6 +9,7 @@
 - 冻结模型　零场原 M1、固定物理驱动、连续主动稳态，原相机 5 帧 h=.004。
 - 目标　识别 J² 的非局域竞争项。
 - 新实验　NONE，未申请确认集。涉及新计算需另行授权。
-- 复算　在当前目录执行 python -B verify.py，然后 sha256sum -c SHA256SUMS。
-- 结果提交　按上述分支执行 git log -1 --format=%H -- reports/TIRG_BOUNTY_D-B04_worker/REPORT_ZH.md 取得，汇总清单另列。
-- 主线复核　固定掩码差和跨荷的真实有号修正未证。
+- 第二轮　真实主动协方差在三组全轨道与原相机若干条固定荷线上有正下界。跨线、非中心化与方向核未定。
+- 文稿　ROUND2_ZH.md、LINE_ZH.md
+- 复算　在本目录依次运行 python -B line.py，python -B verify.py，python -B verify2.py，再运行 sha256sum -c SHA256SUMS。
+- 提交　交付包 commits.json 记录本地分支和结果哈希。远端状态仍由主线判定。
