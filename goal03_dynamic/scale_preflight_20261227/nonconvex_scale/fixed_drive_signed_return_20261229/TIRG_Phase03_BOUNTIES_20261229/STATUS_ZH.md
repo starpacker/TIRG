@@ -1,4 +1,4 @@
-# 认领状态 · 2026-12-29 12:49 UTC
+# 认领状态 · 2026-12-29 13:00 UTC
 
 本表仅用于协调，不是科学验收。认领方输出独立结果 commit；负责人再更新状态。其他协作方不要同时争同一项，除非明确是独立审核。
 
@@ -10,7 +10,7 @@
 | D-B04 | OPEN | even high feedback / J² |
 | D-B05 | OPEN · 尾项降维 | Agent3 [ed10262](https://github.com/starpacker/TIRG/commit/ed10262df24c6ea52a0500a7d024f94d85387eb2) 中帧配准后闭合代价等价真实镜像预测差稀有尾；M1实际尾未证 |
 | D-B06 | OPEN | independent ξ,p_B,J_B |
-| D-B07 | OPEN | independent clock/continuous detection |
+| D-B07 | OPEN · 连续检测充分条件已锐化 | [74e259a](https://github.com/starpacker/TIRG/commit/74e259ac77e62b08532202e66eaa511411ef5a21)：原连续五帧的首末方向源共同项抵消，只需真 c=a+b 的中性对称逆范数；实际 c、必要成本、独立 clock 未证 |
 | D-B08 | VERIFIED oracle / BLOCKED actual center | 9 组核验通过；缺 matching ordinary emitted path ledger，等待 Agent3；[交付 16e7334](https://github.com/starpacker/TIRG/commit/16e7334df63ae76c50bf435282208576241cedd2) |
 | D-B09 | OPEN | 实际 posterior agent 可认领一个指定 step 的独立误差复核 |
 | D-B10 | VERIFIED width / BLOCKED actual mass | δ₀=1/25000，r_R/R²≥−1 时 Λ≥.05R²；固定宽1需 R≥25000 或更锐证明 |
