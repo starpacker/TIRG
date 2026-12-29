@@ -1,0 +1,14 @@
+{
+  "old_B_comparison_variance": "0.070702940665499025",
+  "new_orbit_B_variance_upper": "0.054442165124730717",
+  "new_orbit_union_variance_upper": "0.075450305502073000",
+  "new_true_B_drift2_upper": "0.568542735672438756",
+  "new_true_union_drift2_upper": "0.688285584227548983",
+  "new_pB_squared_upper": "0.011574153601259478",
+  "previous_pB_squared_upper": "0.012138028340167896",
+  "new_pUnion_squared_upper": "0.014011828088807034",
+  "previous_pUnion_squared_upper": "0.015040350111898139",
+  "new_static_union_squared_upper": "0.008505543414986642",
+  "new_union_synergy_upper_vs_inherited_B_lower": "0.013924865125531838",
+  "new_static_A_odd_variance_upper": "0.001221490708148558"
+}

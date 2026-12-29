@@ -73,4 +73,4 @@ out={"scope":"conditional true original R3; inherited original Gaussian density 
 "odd_A_Hermite_variance_upper":up(odd_A_var),
 "conditional_static_synergy_odd_only_if_even_shape_zero_NOT_FULL_BOUND":up(od_A_only_bound),
 "sha256_inputs":{n:hashlib.sha256((raw/n).read_bytes()).hexdigest() for n in ('mass_checked.json','joint.json','moments.json')}}
-print(json.dumps(out,indent=2))
+if __name__=='__main__':print(json.dumps(out,indent=2))

@@ -1,0 +1,30 @@
+component a rank 1 words 1 orbits 1 sec 0.1
+component a rank 2 words 62 orbits 10 sec 0.2
+component a rank 3 words 1178 orbits 54 sec 0.2
+component a rank 4 words 25491 orbits 782 sec 0.3
+component a rank 5 words 97689 orbits 5579 sec 0.5
+component a rank 6 words 1189067 orbits 67970 sec 4.2
+component b rank 1 words 1 orbits 1 sec 4.3
+component b rank 2 words 62 orbits 10 sec 4.4
+component b rank 3 words 1178 orbits 54 sec 4.4
+component b rank 4 words 25491 orbits 782 sec 4.5
+component b rank 5 words 78070 orbits 7188 sec 4.7
+component b rank 6 words 1039377 orbits 99909 sec 7.9
+component c rank 1 words 1 orbits 1 sec 8.0
+component c rank 2 words 62 orbits 10 sec 8.1
+component c rank 3 words 1174 orbits 54 sec 8.1
+component c rank 4 words 25467 orbits 782 sec 8.1
+component c rank 5 words 49733 orbits 7919 sec 8.2
+component c rank 6 words 715536 orbits 116991 sec 10.6
+B 1 variance_upper 0.0033408839281444 sec 10.6
+B 2 variance_upper 0.020638836684775466 sec 10.7
+B 3 variance_upper 0.010273080865726083 sec 10.7
+B 4 variance_upper 0.012051150546628234 sec 10.7
+B 5 variance_upper 0.004333767529964892 sec 10.7
+B 6 variance_upper 0.003804445569491642 sec 11.2
+union 1 variance_upper 0.0057140718485904 sec 11.2
+union 2 variance_upper 0.029234143385130567 sec 11.2
+union 3 variance_upper 0.01403515130963215 sec 11.2
+union 4 variance_upper 0.016402060965549484 sec 11.2
+union 5 variance_upper 0.0051698582839342 sec 11.2
+union 6 variance_upper 0.0048950197092362 sec 11.7
