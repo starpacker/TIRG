@@ -1,0 +1,18 @@
+{
+  "scope": "exact stencil algebra and synthetic Gaussian toy numerical sanity only",
+  "stencil": [
+    "29531/5040",
+    "-962/35",
+    "621/10",
+    "-4006/45",
+    "691/8",
+    "-282/5",
+    "2143/90",
+    "-206/35",
+    "363/560"
+  ],
+  "p": 0.0029999865001720766,
+  "shift_norm": 0.0030678674955936995,
+  "shift_bound": 0.021274098193383204,
+  "derivative_norm": 0.007348370026685149
+}
