@@ -1,0 +1,30 @@
+target M_fg interval ['0.0087158267915778', '0.0116414578404014'] parts power/closure ['0.0100612757170210', '0.0115712979831648'] ['-0.0013454489254433', '0.0000701598572366']
+{
+  "scope": "actual passive Bochner Ritz raw A f inner products, not signed residual coupling alone",
+  "Gram_ledger_SHA256": "6a898f4745db6918c9214b743648d43f352d4fe06d36781056de32826efd0467",
+  "refined_dependency_SHA256": "1472d750cc424cdf8554a8e7d85a894020707326752b98e3bae38195581add6d",
+  "unique_quartic_counts": {
+    "power": 1782,
+    "closure_negative": 10901,
+    "closure_unresolved": 61
+  },
+  "offdiag_counts": {
+    "positive": 253
+  },
+  "target_indices": [
+    17,
+    22
+  ],
+  "target_interval": [
+    "0.0087158267915778",
+    "0.0116414578404014"
+  ],
+  "target_power_contribution": [
+    "0.0100612757170210",
+    "0.0115712979831648"
+  ],
+  "target_closure_contribution": [
+    "-0.0013454489254433",
+    "0.0000701598572366"
+  ]
+}

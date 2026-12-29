@@ -1,0 +1,15 @@
+{
+  "source": "actual true passive Gram intervals + refined actual P powers",
+  "h": "1/250",
+  "indices": [
+    17,
+    22
+  ],
+  "Gershgorin_lower": "1668043393913/10000000000000000",
+  "hC_inf_upper": "6342477078063963/10000000000000000",
+  "Ritz_pair_lower": "-33585708533/5000000000000000",
+  "Ritz_pair_upper": "-2847451033/5000000000000000",
+  "series_tail_upper": "15323/50000000000000000000",
+  "strict_guard": "-6.718e-6 < Ritz_pair < -5.69e-7",
+  "PASS": true
+}
