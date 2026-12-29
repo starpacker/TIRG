@@ -1,0 +1,60 @@
+{
+  "scope": "actual original passive R3 pure weak J finite gap B signed generator-current Duhamel kernel; no physical sampling",
+  "gamma_gradient_chaos2_F": {
+    "2": 2.001347436585977,
+    "0": 0.03696636130152675
+  },
+  "gamma_gradient_chaos2_G": {
+    "3": 0.45362669972977215,
+    "1": 0.043995852266340035
+  },
+  "actual_Fgrad_L4_upper": 5.247907045946763,
+  "actual_Ggrad_L4_upper": 6.8112310108642,
+  "actual_Ggrad_L2_upper": 2.1930622347,
+  "actual_Xa_L4_upper": 0.3563646203,
+  "actual_Xb_L4_upper": 0.1730899559,
+  "actual_M_norm_upper": 4.76137287,
+  "actual_N_norm_upper": 9.91196973330289,
+  "A2_neutral_odd_gap": 21,
+  "C_averaged_error_bounds": [
+    0.0019329350353018944,
+    0.001658075995556512,
+    9.531921923596087e-05
+  ],
+  "normalized_current_error_upper": 0.03653879386589424,
+  "normalized_main_negative_margin_lower": 0.023627541147975696,
+  "normalized_full_negative_margin_lower": -0.012911252717918544,
+  "finite_h_integral_upper": 5.164501087167417e-05,
+  "exact_positive_margin_guard": false,
+  "margin_lower_rational": "-2311202847493948558116049139274584862414112571573520537119428385516323739569187/179006863082031250000000000000000000000000000000000000000000000000000000000000000",
+  "source_dependencies_sha256": {
+    "fn_history_R3_passive_gram_all/bochner.py": "9dca576926a4b48711c3036c7ddafa53f0528afcdc4ec72956cd901d99ce1ae1",
+    "fn_history_R3_hodge_score_control/REPORT_ZH.md": "e874c0c98d0e161b34093f2f9ccb6ceec5635ff3793e36f61ba03038a1bf19d4",
+    "fn_field_R3_B_hodge_cross/LEDGER.jsonl": "eee292b2ae355c04a461f698e7ac8971f90052221c5f1f60effc02c478834662"
+  }
+}
+{
+  "scope": "actual hidden q weak current one-insertion; weighted row fees",
+  "true_Fgrad_L2_upper": 1.8136717326,
+  "rowfloors": [
+    21,
+    75,
+    111
+  ],
+  "Mrowcaps": [
+    0.1590517281,
+    0.1654945662,
+    0.4904013777
+  ],
+  "fees": [
+    0.007997878179288653,
+    0.005175898735635511,
+    0.0009448012160689068
+  ],
+  "total": 0.01411857813099307,
+  "main": 0.023627541147975696,
+  "margin": 0.009508963016982624,
+  "margin_rational": "425542410208276869423995317972382135339368542007628964115259441072890907166297/44751715770507812500000000000000000000000000000000000000000000000000000000000000",
+  "strict_negative": true,
+  "finite_h_integral_upper": -3.80358520679305e-05
+}
