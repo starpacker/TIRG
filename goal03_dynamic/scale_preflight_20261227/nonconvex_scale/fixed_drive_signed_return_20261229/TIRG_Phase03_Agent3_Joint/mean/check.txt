@@ -1,0 +1,4 @@
+PASS 256 real matrix cases, seed 20261229
+PASS noncommuting Riccati comparison (6), two-metric identity (12)
+PASS Chebyshev extrapolation, degrees 8, 16, 32, 64
+PASS centering correction (18), one-metric identity in section 6
