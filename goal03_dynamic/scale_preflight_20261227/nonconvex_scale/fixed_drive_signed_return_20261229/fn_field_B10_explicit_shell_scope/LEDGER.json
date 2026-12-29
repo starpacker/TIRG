@@ -1,0 +1,71 @@
+{
+  "scope": "conditional actual original safe outer-shell pointwise contraction, no new critical mass calibration",
+  "delta0_exact": "1/25000",
+  "retained_quartic_fraction": "1/100",
+  "cap_exact": "11479/3125",
+  "penalty_exact": "21346325442/2685546875",
+  "margin_at_rtilde_minus1_exact": "8711424187/171875000000",
+  "margin_at_rtilde_minus1": 0.05068464981527273,
+  "bare_margin": 0.13017060346112,
+  "tail_squared_upper": "8558240000000000000000000000000000000000000000000000000/955004950796825236893190701774414011919935138974343129836853841",
+  "tail_squared_display": 8.961461396466355e-09,
+  "width1_sufficient_R": 25000,
+  "R3_to_R8": [
+    {
+      "R": 3,
+      "full_real_modes": 123,
+      "explicit_shell_modes": 30,
+      "exact_outer_eigenshell_modes": 30,
+      "width1_modes": 96,
+      "width1_in_scope": false,
+      "original_mass_status": "r=1 original actual R3"
+    },
+    {
+      "R": 4,
+      "full_real_modes": 257,
+      "explicit_shell_modes": 6,
+      "exact_outer_eigenshell_modes": 6,
+      "width1_modes": 164,
+      "width1_in_scope": false,
+      "original_mass_status": "not independently calibrated"
+    },
+    {
+      "R": 5,
+      "full_real_modes": 515,
+      "explicit_shell_modes": 30,
+      "exact_outer_eigenshell_modes": 30,
+      "width1_modes": 264,
+      "width1_in_scope": false,
+      "original_mass_status": "not independently calibrated"
+    },
+    {
+      "R": 6,
+      "full_real_modes": 925,
+      "explicit_shell_modes": 30,
+      "exact_outer_eigenshell_modes": 30,
+      "width1_modes": 440,
+      "width1_in_scope": false,
+      "original_mass_status": "not independently calibrated"
+    },
+    {
+      "R": 7,
+      "full_real_modes": 1419,
+      "explicit_shell_modes": 54,
+      "exact_outer_eigenshell_modes": 54,
+      "width1_modes": 524,
+      "width1_in_scope": false,
+      "original_mass_status": "not independently calibrated"
+    },
+    {
+      "R": 8,
+      "full_real_modes": 2109,
+      "explicit_shell_modes": 6,
+      "exact_outer_eigenshell_modes": 6,
+      "width1_modes": 744,
+      "width1_in_scope": false,
+      "original_mass_status": "not independently calibrated"
+    }
+  ],
+  "scalar_certificate_sha256": "e7203af7eaa247348e0abd06d6792dc0995e43e4a71f385e5bee3f1ca903e85c",
+  "all_guards": true
+}
