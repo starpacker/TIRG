@@ -1,0 +1,29 @@
+# Actual stationary control for hidden third Gaussian chaos: rigorous fixed-R domain and concrete R3 reference budgets
+
+Original R3 positive arm, original analytic comparator γ centered in all nonzero modes with zero shift .824 and a_i=K_i+2.974. K is total angular scalar source for frozen direct test f from tirg_actual_B_R3_direct_source_certificate; K3 is its pure hidden centered Gaussian third-chaos component, −u/6 times actual hidden Wick cubic projected onto visible gradient q=∇f. Previous exact residual variance floor >.00362295 came from K3. No physical integrations, no change to actual test or density. Goal use true stationarity Eρ L U=0 to change comparator pricing, not to assert stationary Gaussian.
+
+## 1. Exact OU Poisson control and true stationary domain
+
+Decompose γ=γ_x⊗γ_y into six visible coordinates and centered hidden coordinates. Lγ=Δ−a(X−m)·∇. Write K3=Σ_m H_m(y) c_m(x) in finite hidden Hermite basis, each H_m pure hidden degree3 with eigenrate λ_m>0 equal sum of hidden a_p. Coefficients c_m are exact linear combinations of actual q components. Define
+ U=(−Lγ)^−1 K3=Σ_m H_m(y) r_m(x), r_m=(λ_m−Lγ,x)^−1 c_m=∫₀∞ e^-λ_m t Pγ,x_t c_m dt.
+Then Lγ U=−K3. Actual generator L=Lγ+δb·∇, δb analytic polynomial degree≤3, original physical drift. Therefore
+ **K+LU=K−K3+δb·∇U**, and Eρ[K+LU]=Eρ K provided U true stationary test domain.
+
+Fixed-R domain: f smooth bounded homogeneous degree0 on six visible coordinates away from origin. q,∇q,∇²q have pointwise O_R(|x|^-1), O_R(|x|^-2), O_R(|x|^-3), local distribution derivatives (boundary flux vanishes, six real dimensions); first two in L²γ, third locally integrable. For nondegenerate diagonal OU in six dims, Mehler bound P_t|x|^-p≤C_R (|x|+√t)^-p for 0<t≤1,p<6 follows by Gaussian scaling (split |mean|/√t small vs large and tail), true covariance eigenvalues comparable t for fixed R; t≥1 smoothing bounded. Derivative commutation against gaussian convolution and these estimates then give r_m bounded, |∇r_m(x)|≤C_R(1+|log|x||) and |∇²r_m|≤C_R(1+|x|^-1) near origin. At infinity these functions bounded or polynomial, hidden factors polynomial finite. Actual stationary density has quartic tails and local smooth marginal; actual L U∈L²ρ at fixed R, likewise reference. Approximate by smooth cutoffs near visible x=0 and full state infinity. Near visible radius ε shell, cutoff Hessian O(ε^-2), U bounded in x times hidden polynomial, volume O(ε^6) with locally dominated actual density tail; generator test errors vanish even in L² (ε^6*ε^-4, derivative logarithm weaker). At infinity quartic tail controls polynomial factors. Smooth regularization in visible x also valid by Sobolev domain. Hence true Eρ LU=0 (pass limit stationary compact tests), no assumption passive/reference dynamics is true stationary. Constants not uniform in R.
+
+## 2. Exact R3 reference OU budgets
+
+From previous rational q_i norm integration and sharp-cutoff hidden Wick triples, each real quadrature v_i=u²/6 Σ_{p+q+r=i all H}(a_p a_q a_r)^−1. For rates λ=a_p+a_q+a_r, same weighted sums v_i^{(-j)} with λ^-j. Spectral calculus visible OU A_x≥0 gives ||r_m||²≤||c_m||²/λ_m², full energy 〈U,−Lγ U〉=〈U,K3〉≤Σ||c_m||²/λ_m. Exact rational enumeration `hidden_third_ou_control_budget.py`:
+ v_i^(-1)=(.0003561465615298743,.00028020622195093286,.00017458934141146467),
+ v_i^(-2)=(6.226259263584009e−6,4.158645834637672e−6,2.1209876217933188e−6).
+Sum against exact q_i sector norm upper yields
+ **||∇U||γ²≤4.271733617401249e−5 <.000043, ||U||γ²≤6.084616440053616e−7 <.00000061.**
+Thus gradient and scalar norms ≤.006535851,.000780040. The q_i sector includes both real quadratures, no extra factor2. This is an upper (visible spectral regularization ignored beyond positivity).
+
+Exact actual-vs-reference drift Wick norm, archived e0,e1, quadratic .01(Kp+Kq−Kk)−.824/2 and cubic−1/6, gives rank norm² [2.01387175e−6,1.12912872e−8,2.3398879868,2.9865248455], total5.3264148575. Since ∇_x U pure hidden degree3, ∇_y U pure hidden degree2, mean Eγ δb·∇U only matches corresponding hidden chaos. Exact matching norm² visible-hidden3=.13017135916, outside-hidden2=2.47404476969 (quadratic1.77998290214 plus cubic one visible .69406186754), total2.60421612885. Reproduce `hidden_third_ou_delta_drift.py`; ordered triples with one visible have multiplicity3, factor3/6=.5. Hence **|Eγ δb·∇U|≤sqrt(2.60421613)*.006535851<.01055**. Uncontrolled combined K mean earlier ≈−.01747069418; controlled comparator mean remains <−.00692 before projection onto actual power constraints. This is real reference mean bound, not actual source sign.
+
+## 3. Remaining variance criterion and concrete obstacle
+
+Define K_c=K−K3+δb·∇U. To certify actual negative sign using original power constraints and radius, need exact/upper comparator mean M_c, Cov(K_c,S_i), projection residual variance V_c, then require upper M_c+Σ a_i δP_i+σ√V_c<0. The old irreducible third-chaos floor removed from K explicitly, but δb∇U can generate hidden degree up to6, including new third/higher chaos; cannot claim variance decreases. Small unweighted gradient energy does not bound weighted product L². Conditional hidden Gaussian hypercontractivity yields a rigorous (coarse) criterion
+ ||δb·∇U||γ² ≤ 3^6 E_{γ_x}[(E_{γ_y}||δb(x,y)||²)(E_{γ_y}||∇U(x,y)||²)],
+using Hilbert-valued L4 bound for hidden polynomials degree≤3. The first factor explicit polynomial in visible x, second sum of r_m and derivatives with hidden Hermite orthogonality. Need actual weighted OU resolvent integrals or sharper full Wick contractions for this product and joint sign with K−K3; not supplied by existing unweighted Wick moments. Even reference mean remains bounded rather than exact, and reprojected actual-power correction changes. No rigorous actual sign or p_B lower claimed. Original fixed drive h and Gate D unchanged, no acquisitions.
