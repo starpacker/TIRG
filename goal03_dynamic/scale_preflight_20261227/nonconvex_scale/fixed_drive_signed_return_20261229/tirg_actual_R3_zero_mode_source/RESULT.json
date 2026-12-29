@@ -1,0 +1,31 @@
+{
+  "scope": "true original R3 positive fixed-drive stationary density radius inherited; physical normalized psi=X/sqrt(R); no new trajectories",
+  "nonzero_real_modes": 122,
+  "gaussian_A": "0.977631353877511756",
+  "gaussian_G": "0.466162852101666009",
+  "gaussian_var_C": "0.035474812730442989",
+  "actual_EA": [
+    "0.912314839501770328",
+    "1.042947868253253183"
+  ],
+  "actual_EG": [
+    "0.440746795160683825",
+    "0.491578909042648193"
+  ],
+  "actual_B": [
+    "0.137411251648462252",
+    "0.153259136350406367"
+  ],
+  "actual_abs_cov_q_A_upper": "0.031164860154387753",
+  "actual_abs_EC_upper": "0.080083834088879258",
+  "actual_abs_Fbar_upper": "0.009643245252891251",
+  "actual_B_plus_Fbar": [
+    "0.127768006395571001",
+    "0.162902381603297617"
+  ],
+  "actual_m": [
+    "0.333387860614901575",
+    "0.618085383009601685"
+  ],
+  "actual_lambda_lower": "0.263163584361406165"
+}
