@@ -1,0 +1,83 @@
+{
+  "width": 3,
+  "exact": {
+    "16": {
+      "single": {
+        "exact_count": 7984,
+        "normalized": 31.1875
+      },
+      "pair": {
+        "exact_count": 4548,
+        "normalized": 17.765625
+      },
+      "triangle": {
+        "exact_count": 3995,
+        "normalized": 15.60546875
+      },
+      "parallelogram": {
+        "exact_count": 4812,
+        "normalized": 18.796875
+      }
+    },
+    "32": {
+      "single": {
+        "exact_count": 35296,
+        "normalized": 34.46875
+      },
+      "pair": {
+        "exact_count": 20044,
+        "normalized": 19.57421875
+      },
+      "triangle": {
+        "exact_count": 17613,
+        "normalized": 17.2001953125
+      },
+      "parallelogram": {
+        "exact_count": 21222,
+        "normalized": 20.724609375
+      }
+    },
+    "64": {
+      "single": {
+        "exact_count": 147608,
+        "normalized": 36.037109375
+      },
+      "pair": {
+        "exact_count": 83402,
+        "normalized": 20.36181640625
+      },
+      "triangle": {
+        "exact_count": 73233,
+        "normalized": 17.879150390625
+      },
+      "parallelogram": {
+        "exact_count": 88404,
+        "normalized": 21.5830078125
+      }
+    },
+    "128": {
+      "single": {
+        "exact_count": 602648,
+        "normalized": 36.78271484375
+      },
+      "pair": {
+        "exact_count": 339554,
+        "normalized": 20.7247314453125
+      },
+      "triangle": {
+        "exact_count": 297879,
+        "normalized": 18.18109130859375
+      },
+      "parallelogram": {
+        "exact_count": 360018,
+        "normalized": 21.9737548828125
+      }
+    }
+  },
+  "nominal_integral": {
+    "single": 37.69911184307752,
+    "pair": 21.24959265083557,
+    "triangle": 18.64702850010316,
+    "parallelogram": 22.530256353056718
+  }
+}
