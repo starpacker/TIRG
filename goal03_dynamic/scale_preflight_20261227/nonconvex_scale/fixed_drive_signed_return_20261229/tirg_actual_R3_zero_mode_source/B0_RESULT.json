@@ -1,0 +1,21 @@
+{
+  "scope": "actual original R3 inherited true density and connected variance bracket",
+  "gamma_Z": "1.316039179925483063",
+  "gamma_Z_variance": "0.150191465717332425",
+  "actual_Z": [
+    "1.151258067940670810",
+    "1.480820291910295315"
+  ],
+  "actual_Lambda": [
+    "0.302987455767889579",
+    "0.357914493096160331"
+  ],
+  "actual_inverse_susceptibility": [
+    "0.292605200297188451",
+    "0.367664230135334663"
+  ],
+  "actual_B0": [
+    "-0.064676774367445083",
+    "0.065309292798971880"
+  ]
+}
