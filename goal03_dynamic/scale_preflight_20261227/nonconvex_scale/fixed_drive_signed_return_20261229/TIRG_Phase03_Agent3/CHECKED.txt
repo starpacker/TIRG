@@ -1,0 +1,70 @@
+
+---- bridge/physical_check.py ----
+mixed  direct=-0.0054858865525  dynamic=-0.0079966509962  projection=0.0025107644437  error=3.5e-17
+gradient  direct=5.5511151231e-17  dynamic=-0.0094394306673  projection=0.0094394306673  error=7.3e-17
+solenoidal  direct=-6.1582683397e-16  dynamic=-5.4423957772e-17  projection=3.9859678296e-19  error=5.6e-16
+
+---- bridge/spatial_check.py ----
+mixture n=12 ng=32 signed corner=0.01070568292, T/N/P=[1.13091273e-02 3.30949072e-05 6.36539289e-04], error=2.2e-14
+mixture n=18 ng=48 signed corner=0.01070568292, T/N/P=[1.13091273e-02 3.31022254e-05 6.36546608e-04], error=5.7e-17
+r=0.05 H=0.0049752057 two marginal sum=0.0002380669 feedback lower=0.0047351388
+r=0.01 H=0.00019996001 two marginal sum=1.9801961e-06 feedback lower=0.00019797969
+r=0.002 H=7.999936e-06 two marginal sum=1.5968064e-08 feedback lower=7.9839679e-06
+15-block telescoping, full=0.9913728606 error=2.2e-16
+
+---- current/check.py ----
+PASS 6 nonnormal chains, 24 lag values, 96 joint tests, formulas (1)-(8)
+maximum scaled identity residual 4.593e-14
+near-collinear two-column determinant / product of norms = 9.9999999e-05
+
+---- mass/check.py ----
+PASS two phases, T0 and Tz for arbitrary complex amplitudes
+PASS visible good region, quartic envelope, denominator constants
+PASS localized mixed-moment remainder coefficients
+PASS exact complex Gaussian readout corrections and B imaginary square
+
+---- kl/check.py ----
+rare mass 0.1  H 0.07199795  KL 0.32642461  top 0.36757549  KL/top 0.8880478
+rare mass 0.02  H 0.019947947  KL 0.42224631  top 0.49910168  KL/top 0.8460126
+rare mass 0.005  H 0.005  KL 0.47353348  top 0.50002506  KL/top 0.9470195
+rare mass 0.001  H 0.001  KL 0.49309325  top 0.500001  KL/top 0.9861845
+rare mass 0.0002  H 0.0002  KL 0.4982966  top 0.50000004  KL/top 0.9965931
+phase reductions and joint reflection passed
+continuous diagnostic n=1  affinity 0.985704308  block loss 0.014295692
+continuous diagnostic n=2  affinity 0.95054626  block loss 0.035667946
+continuous diagnostic n=3  affinity 0.916682141  block loss 0.035625956
+500 variance bounds passed  H 0.027907749  B500^2 1.4893104e-06
+
+---- rays/two_rays.py ----
+E [(1, -2), (1, -1), (1, 0), (1, 1), (1, 2), (3, 0)] O [(0, 0), (0, 1), (0, 2), (0, 3), (2, -2), (2, -1), (2, 0), (2, 1), (2, 2)]
+base (1, 2) perturb (1, 1) (normalized A, unnormalized B sign, unnormalized B current) {'beta': (54216/25, 27/20, 9/10), 'J': (105246/25, 63/20, -9/10), 'lambda': (0, -9/2, 0), 'constant': (0, 0, 0), 'Jplus': (105246/25, 63/20, -9/10)}
+base (1, 1) perturb (1, 2) (normalized A, unnormalized B sign, unnormalized B current) {'beta': (1261728/1519, 765/56, 117/28), 'J': (371160/1519, -1899/56, -117/28), 'lambda': (0, 81/4, 0), 'constant': (0, 0, 0), 'Jplus': (371160/1519, -1899/56, -117/28)}
+A matrix Matrix([[105246/25, -10206/5], [371160/1519, 4104/7]]) det 16095573504/5425
+B matrix Matrix([[63/20, -9/2], [-1899/56, 81/4]]) det -24867/280
+lambda over J null ratios [1949/945, -5155/12369]
+dual Matrix([[14725/74516544, 7595/11039488], [-128875/1564847424, 422933/298066176]])
+both gradient controls and two-ray rank PASS
+
+---- rays/graph.py ----
+3 (1, 2) (1, 1) {'beta': (54216/25, 27/20, 9/10), 'J': (105246/25, 63/20, -9/10), 'lambda': (0, -9/2, 0), 'Jplus': (105246/25, 63/20, -9/10)}
+3 (1, 2) (1, 0) {'beta': (5874, None, None), 'J': (11202, None, None), 'lambda': (0, None, None), 'Jplus': (11202, None, None)}
+A 3 Matrix([[105246/25, -10206/5], [11202, -5328]]) det 10887372/25
+4 (1, 2) (1, 1) {'beta': (182622087/19600, -2151/140, 711/140), 'J': (481657887/19600, 5301/140, -711/140), 'lambda': (0, -45/2, 0), 'Jplus': (481657887/19600, 5301/140, -711/140)}
+4 (1, 2) (1, 0) {'beta': (5874, None, None), 'J': (11202, None, None), 'lambda': (0, None, None), 'Jplus': (11202, None, None)}
+A 4 Matrix([[481657887/19600, -213597/14], [11202, -5328]]) det 48970363104/1225
+5 (1, 2) (1, 1) {'beta': (-733805649/13175, -981/40, 153/20), 'J': (-1761495174/13175, 2331/40, -153/20), 'lambda': (0, -135/4, 0), 'Jplus': (-1761495174/13175, 2331/40, -153/20)}
+5 (1, 2) (1, 0) {'beta': (-49108464/289, None, None), 'J': (-107917380/289, None, None), 'lambda': (0, None, None), 'Jplus': (-107917380/289, None, None)}
+A 5 Matrix([[-1761495174/13175, 78003], [-107917380/289, 3459348/17]]) det 430231721721948/223975
+6 (1, 2) (1, 1) {'beta': (-226760023287/3822025, 6093/136, -1719/170), 'J': (-534737061747/3822025, -13437/136, 1719/170), 'lambda': (0, 54, 0), 'Jplus': (-534737061747/3822025, -13437/136, 1719/170)}
+6 (1, 2) (1, 0) {'beta': (-49108464/289, None, None), 'J': (-107917380/289, None, None), 'lambda': (0, None, None), 'Jplus': (-107917380/289, None, None)}
+A 6 Matrix([[-534737061747/3822025, 157533012/1955], [-107917380/289, 3459348/17]]) det 105221655552723444/64974425
+graph rank PASS
+
+---- rays/b_fourth.py ----
+R 3 N Matrix([[63/20, -9/2], [-32631/980, 87/4]]) det -318789/3920
+R 4 N Matrix([[5301/140, -45/2], [-1623423/43120, 765/32]]) det 4007853/68992
+R 5 N Matrix([[2331/40, -135/4], [-48252839647/155823360, 10521/64]]) det -181022389857/207764480
+R 6 N Matrix([[-13437/136, 54], [12847999313997/8546446720, -24273/32]]) det -106574068885581/17092893440
+B one-ray two-order rank PASS
+
+8 deterministic scripts passed. No physical trajectories or confirmation data. Gate D open.

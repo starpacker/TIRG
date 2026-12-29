@@ -1,0 +1,3 @@
+PASS 6 nonnormal chains, 24 lag values, 96 joint tests, formulas (1)-(8)
+maximum scaled identity residual 4.593e-14
+near-collinear two-column determinant / product of norms = 9.9999999e-05
