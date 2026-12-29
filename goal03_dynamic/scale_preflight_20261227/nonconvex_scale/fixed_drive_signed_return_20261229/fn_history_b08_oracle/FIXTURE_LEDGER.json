@@ -1,0 +1,1 @@
+{"scope":"SYNTHETIC arithmetic test only, not actual emitted ordinary path ledger","h":"1/250","rows":[{"rates":["2","3","2"],"amplitude":"1000000000000000000000000000000"},{"rates":["2","2","3"],"amplitude":"-1000000000000000000000000000000"},{"rates":["2","2","3"],"amplitude":["-1001/1000","-999/1000"]}]}

@@ -11,7 +11,7 @@
 | D-B05 | OPEN | critical full KL tail |
 | D-B06 | OPEN | independent ξ,p_B,J_B |
 | D-B07 | OPEN | independent clock/continuous detection |
-| D-B08 | CLAIMED | 内部独立数学复核：scalar repeated-rate oracle |
+| D-B08 | VERIFIED oracle / BLOCKED actual center | 9 组核验通过；缺 matching ordinary emitted path ledger，等待 Agent3 |
 | D-B09 | OPEN | 实际 posterior agent 可认领一个指定 step 的独立误差复核 |
 | D-B10 | CLAIMED | 内部独立适用域复核：shell width/mass |
 
