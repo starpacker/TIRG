@@ -1,0 +1,32 @@
+{
+  "scope": "true passive R3 weighted 2form gradient error upper, no physical data",
+  "quartets": 25491,
+  "cubic_orbits": 782,
+  "gauss_Hodge_identity_exact": true,
+  "gauss_j_L2": 52.099335,
+  "constant": 13192.15689782773,
+  "quadratic_plus_constant_interval": [
+    -15098.07882909932,
+    -15040.037824608271
+  ],
+  "quartic_interval": [
+    14686.72158199918,
+    15765.296272707103
+  ],
+  "quartic_parts": {
+    "power": [
+      14728.677153352834,
+      15773.816651646808
+    ],
+    "other": [
+      -41.95557135365387,
+      -8.520378939706097
+    ]
+  },
+  "total_squared_interval": [
+    -411.35724710014046,
+    725.2584480988323
+  ],
+  "true_score_gradient_error_upper": 26.93062287,
+  "source_dependency_SHA256": "9dca576926a4b48711c3036c7ddafa53f0528afcdc4ec72956cd901d99ce1ae1"
+}
