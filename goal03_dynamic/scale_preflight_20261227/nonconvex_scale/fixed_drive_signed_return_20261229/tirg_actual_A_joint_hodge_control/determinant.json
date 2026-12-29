@@ -1,0 +1,14 @@
+{
+  "J": {
+    "ratio_upper": 0.9825407187715558,
+    "frozen_ratio": 0.983,
+    "strict_joint_negative_margin": 0.01274462829134839,
+    "signed_static_determinant_abs_lower": 0.20257788949023628
+  },
+  "lambda": {
+    "ratio_upper": 1.0547015732578178,
+    "frozen_ratio": 1.055,
+    "strict_joint_negative_margin": 0.008603449729251537,
+    "signed_static_determinant_abs_lower": 0.12465242618764086
+  }
+}

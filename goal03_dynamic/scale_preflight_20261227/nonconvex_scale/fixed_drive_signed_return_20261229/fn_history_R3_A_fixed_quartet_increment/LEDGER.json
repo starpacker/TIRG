@@ -1,0 +1,47 @@
+{
+  "scope": "actual original R3 fixed-drive local third derivative S3; no nonzero-lag error bound",
+  "linear_coefficients": [
+    4904.644056,
+    1884.388056,
+    3663.580056,
+    3663.580056
+  ],
+  "static_linear_part_interval": [
+    -0.02532557578747248,
+    -0.0033755690187576
+  ],
+  "actual_total_current_norm_upper": 1.653181989008,
+  "Gaussian_Hodge_residual_norm2": 2637.102691910501,
+  "actual_row_current_caps": [
+    0.6749087208610829,
+    0.3374543604236532,
+    0.47723253319180614,
+    0.47723253319180614
+  ],
+  "old_D4": [
+    0.7350334342,
+    0.4714596113,
+    0.6133300922,
+    0.6133300922
+  ],
+  "D8_caps_generic": [
+    15.02039675172817,
+    11.290932373113575,
+    13.710768368550083,
+    13.710768368550083
+  ],
+  "residual_test_caps": [
+    35.248985591303885,
+    42.72302729927206,
+    36.53953778203513,
+    36.53953778203513
+  ],
+  "local_S3_upper": 73.10795756025992,
+  "local_S3_upper_exact": "52261733817644293807333638819291968785533541583642726448842966051955673382519233813041875132539/714856980850095095957250378515625000000000000000000000000000000000000000000000000000000000000",
+  "required_uniform_M3": 3.439761878276025,
+  "success_local_proxy_only": false,
+  "source_SHA256": {
+    "fn_field_R3_B_fixed_drive_bridge/check_triple.py": "985eff3a6c34dd18a55d7dc63aea80cf39819537e31cd61855313402c1f9db52",
+    "tirg_original_ca938c0/goal03_dynamic/density_history_filter/moments.json": "7b56b6fecd2d5264d7273095e2f8a70b95a6e17531939e5dd6fbf6b165a3d87f"
+  }
+}
