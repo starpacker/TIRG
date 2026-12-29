@@ -1,0 +1,11 @@
+{
+  "scope": "actual projected two-form error from exact true operator residual and charge-aware form norm; true stationary passive density comparison only",
+  "ordered_P_support": 96,
+  "all_pair_orbits": 241,
+  "nonzero_residual_orbits": 130,
+  "gauss_weighted_residual_sq": "290339893247846478733090196776177731301074711274613/21521351439547312485328436877360480596780980196399550000000",
+  "actual_form_error_unscaled_upper": "7221867423/20000000000000",
+  "actual_form_error_unscaled": 0.00036109337115,
+  "actual_form_error_time_scaled_upper": "295643175021871505933654880717/250000000000000000000000000000000000",
+  "actual_form_error_time_scaled": 1.182572700087486e-06
+}

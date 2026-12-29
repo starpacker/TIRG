@@ -1,0 +1,14 @@
+{
+  "omega": 50,
+  "h": "1/250",
+  "band": [
+    30,
+    70
+  ],
+  "C_abs_Bpp_cubic": 1.5964017024324934e-06,
+  "abs_Bprime_upper": 0.06385606809729974,
+  "abs_Bsecond_upper": 0.012771213619459949,
+  "k_entry_bound": 0.0010642678016216623,
+  "k_one_argument_divdiff_bound": 0.00012416457685586062,
+  "scope": "finite passive spectral entries only; not global operator norm, no physical evaluation"
+}
