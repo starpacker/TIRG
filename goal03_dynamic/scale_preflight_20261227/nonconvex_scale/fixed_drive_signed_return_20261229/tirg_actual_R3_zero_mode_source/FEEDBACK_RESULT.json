@@ -1,0 +1,10 @@
+{
+  "gaussian_cov_A_G": "0.007179920861677338",
+  "gaussian_F0_variance": "0.000323648399013784",
+  "gaussian_W_variance_upper": "0.000044647762657032",
+  "gaussian_W_F0_cov_abs_upper": "0.000007557975928041",
+  "actual_abs_feedback_D_upper": "0.028213065495101002",
+  "S_lower": "0.100736035766666666",
+  "S_upper": "0.126576824333333334",
+  "bins": 4096
+}
