@@ -1,0 +1,14 @@
+{
+  "scope": "strict sufficient actual tensor difference budget, not achieved by true dynamics",
+  "reference_loss_upper": 0.10513124535396046,
+  "required_true_difference_fees": {
+    "E_abs_delta2": 0.25,
+    "sd_mu_delta1": 0.02,
+    "sd_mu_delta0": 0.0002
+  },
+  "total_delta_fee_upper": 0.8432658,
+  "actual_R_lower_if_pass": -0.9483970453539604,
+  "curvature_margin_if_pass": 0.026502954646039543,
+  "conditional_lower_max_lag_coefficient": 1.0537977627262539e-08,
+  "Lr_upper": 40.23991028787066
+}

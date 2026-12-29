@@ -1,0 +1,426 @@
+{
+  "scope": "actual passive R3 charge energy; no physical integration or propagated residual calculation",
+  "mode_count": 123,
+  "rows": [
+    {
+      "charge": [
+        1,
+        2,
+        0
+      ],
+      "p": 2,
+      "scalar_sector_floor": 30,
+      "minimizing_modes": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "rho": "1",
+      "one_form_decay_floor": "30",
+      "value": 30.0,
+      "integrated_two_equal_rate_fee": 0.016666666666666666
+    },
+    {
+      "charge": [
+        1,
+        2,
+        0
+      ],
+      "p": 3,
+      "scalar_sector_floor": 30,
+      "minimizing_modes": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "rho": "8/9",
+      "one_form_decay_floor": "241/9",
+      "value": 26.77777777777778,
+      "integrated_two_equal_rate_fee": 0.01867219917012448
+    },
+    {
+      "charge": [
+        1,
+        2,
+        0
+      ],
+      "p": 4,
+      "scalar_sector_floor": 30,
+      "minimizing_modes": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "rho": "3/4",
+      "one_form_decay_floor": "91/4",
+      "value": 22.75,
+      "integrated_two_equal_rate_fee": 0.02197802197802198
+    },
+    {
+      "charge": [
+        1,
+        2,
+        0
+      ],
+      "p": 6,
+      "scalar_sector_floor": 30,
+      "minimizing_modes": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "rho": "5/9",
+      "one_form_decay_floor": "154/9",
+      "value": 17.11111111111111,
+      "integrated_two_equal_rate_fee": 0.02922077922077922
+    },
+    {
+      "charge": [
+        1,
+        2,
+        0
+      ],
+      "p": 8,
+      "scalar_sector_floor": 30,
+      "minimizing_modes": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "rho": "7/16",
+      "one_form_decay_floor": "219/16",
+      "value": 13.6875,
+      "integrated_two_equal_rate_fee": 0.0365296803652968
+    },
+    {
+      "charge": [
+        1,
+        2,
+        0
+      ],
+      "p": 10,
+      "scalar_sector_floor": 30,
+      "minimizing_modes": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "rho": "9/25",
+      "one_form_decay_floor": "286/25",
+      "value": 11.44,
+      "integrated_two_equal_rate_fee": 0.043706293706293704
+    },
+    {
+      "charge": [
+        -1,
+        -2,
+        0
+      ],
+      "p": 2,
+      "scalar_sector_floor": 30,
+      "minimizing_modes": [
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "rho": "1",
+      "one_form_decay_floor": "30",
+      "value": 30.0,
+      "integrated_two_equal_rate_fee": 0.016666666666666666
+    },
+    {
+      "charge": [
+        -1,
+        -2,
+        0
+      ],
+      "p": 3,
+      "scalar_sector_floor": 30,
+      "minimizing_modes": [
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "rho": "8/9",
+      "one_form_decay_floor": "241/9",
+      "value": 26.77777777777778,
+      "integrated_two_equal_rate_fee": 0.01867219917012448
+    },
+    {
+      "charge": [
+        -1,
+        -2,
+        0
+      ],
+      "p": 4,
+      "scalar_sector_floor": 30,
+      "minimizing_modes": [
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "rho": "3/4",
+      "one_form_decay_floor": "91/4",
+      "value": 22.75,
+      "integrated_two_equal_rate_fee": 0.02197802197802198
+    },
+    {
+      "charge": [
+        -1,
+        -2,
+        0
+      ],
+      "p": 6,
+      "scalar_sector_floor": 30,
+      "minimizing_modes": [
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "rho": "5/9",
+      "one_form_decay_floor": "154/9",
+      "value": 17.11111111111111,
+      "integrated_two_equal_rate_fee": 0.02922077922077922
+    },
+    {
+      "charge": [
+        -1,
+        -2,
+        0
+      ],
+      "p": 8,
+      "scalar_sector_floor": 30,
+      "minimizing_modes": [
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "rho": "7/16",
+      "one_form_decay_floor": "219/16",
+      "value": 13.6875,
+      "integrated_two_equal_rate_fee": 0.0365296803652968
+    },
+    {
+      "charge": [
+        -1,
+        -2,
+        0
+      ],
+      "p": 10,
+      "scalar_sector_floor": 30,
+      "minimizing_modes": [
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "rho": "9/25",
+      "one_form_decay_floor": "286/25",
+      "value": 11.44,
+      "integrated_two_equal_rate_fee": 0.043706293706293704
+    }
+  ]
+}
