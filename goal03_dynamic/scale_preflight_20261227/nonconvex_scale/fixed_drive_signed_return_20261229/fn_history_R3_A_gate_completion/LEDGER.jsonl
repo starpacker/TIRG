@@ -1,0 +1,77 @@
+{
+  "scope": "original actual fixed g,h; absolute correction upper, not lower on true signed fee",
+  "noise_variances": [
+    0.0007476619160650642,
+    0.0002236587457687685,
+    0.00043839161449976796,
+    0.00043839161449976796
+  ],
+  "observed_midpoint_L4_caps": [
+    0.40796608405437,
+    0.20399658462906,
+    0.30828699271715,
+    0.30828699271715
+  ],
+  "observed_increment_L4_caps": [
+    0.1747450586110656,
+    0.17234113460187936,
+    0.1697782376983486,
+    0.1697782376983486
+  ],
+  "P2_upper": 2.4982157371332327e-05,
+  "boundary_pair_guard": {
+    "4": {
+      "one_frame_tail_upper": 0.034926999818521466,
+      "pair_boundary_Eabs_upper": 0.00264204739698,
+      "exact": "132102369849/50000000000000"
+    },
+    "9": {
+      "one_frame_tail_upper": 0.001486953343153304,
+      "pair_boundary_Eabs_upper": 0.00054514073356,
+      "exact": "13628518339/25000000000000"
+    }
+  },
+  "C_c_abs_cap": 0.005179185422498886,
+  "R_c_abs_cap": 0.010222269054648982,
+  "Q4_abs_cap": 0.0008680762894159,
+  "AVF_contact_abs_cap": 0.00694603920433444,
+  "c_anchored_contact_abs_cap": 0.005219644063501478,
+  "archive_full_Wc_lower": 3.66907933682776e-08,
+  "source_sha256": {
+    "recovery_archives/collab/TIRG_Phase03_mixing/base/sensor.json": "b9b0af15a729ee0c675adf8024cf416fb5cad9bdd82a7adb6faf4bdba74ae241",
+    "tirg_original_ca938c0/goal03_dynamic/density_history_filter/moments.json": "7b56b6fecd2d5264d7273095e2f8a70b95a6e17531939e5dd6fbf6b165a3d87f",
+    "recovery_archives/collab/TIRG_Phase03_mixing/local/fields.md": "6fd952dba5ab50367a4cceb5cb9288fe2cf6789a7780e193e29444453b731857"
+  }
+}
+{
+  "scope": "detector effective per-leg gate differences, actual density moment fee (not signed contact or physical dynamics)",
+  "hard_D3": {
+    "shape_difference_uniform_caps": [
+      0.031403714651066394,
+      0.03183035070396152,
+      0.03436040663720248
+    ],
+    "actual_a_effective_gate_contact_abs_bound": 0.0006857936709581964,
+    "actual_b_effective_gate_contact_abs_bound": 0.0004582839551978538
+  },
+  "smooth_D2_D3": {
+    "shape_difference_uniform_caps": [
+      0.04714045207910318,
+      0.04772739599033477,
+      0.05157106231293969
+    ],
+    "actual_a_effective_gate_contact_abs_bound": 0.0010293717987050427,
+    "actual_b_effective_gate_contact_abs_bound": 0.0006875112484620729
+  }
+}
+{
+  "scope": "latent c-effective gate completion contact, physical h, exact detector mean first taken",
+  "latent_Delta4_caps": [
+    0.1287591124585656,
+    0.14718954492606937,
+    0.1345651899216986,
+    0.1345651899216986
+  ],
+  "c_anchored_contact_abs_upper": 0.003403986225178346,
+  "exact": "13296821192102912929742782580423103737632430050578089034090222796601965729/3906250000000000000000000000000000000000000000000000000000000000000000000000"
+}

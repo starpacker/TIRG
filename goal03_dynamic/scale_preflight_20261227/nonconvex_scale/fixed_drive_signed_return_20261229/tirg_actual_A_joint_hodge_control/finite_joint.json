@@ -1,0 +1,17 @@
+{
+  "partially_propagated_static_D_determinant_lower": 9.52365318912769e-06,
+  "ratio": 0.655,
+  "joint_G2_upper": 3.2166602761,
+  "sum_original_G2": 4.5018395600285,
+  "joint_G4_safe": 9.903179080042516,
+  "fees": [
+    0.013845898115728767,
+    0.0077707938925176525,
+    0.001373692306551967
+  ],
+  "normalized_total_fee": 0.022990384314798388,
+  "main_lower": 0.02489610950658461,
+  "margin": 0.0019057251917862228,
+  "finite_h_upper": -7.622900767144891e-06,
+  "exact_guard": true
+}
