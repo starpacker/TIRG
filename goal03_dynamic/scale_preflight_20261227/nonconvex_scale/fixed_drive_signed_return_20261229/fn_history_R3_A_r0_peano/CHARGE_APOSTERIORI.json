@@ -1,0 +1,32 @@
+{
+  "scope": "true a posteriori tensor residual sufficient error budget for chosen first-order comparator curves; actual residuals NOT evaluated",
+  "kappa": 22.75,
+  "curve_caps": {
+    "F": {
+      "bY": 0.6369435537249692,
+      "bZ": 21.755259289816948,
+      "Dgrad4": 4.006477425532066,
+      "lambda_min": 34.5
+    },
+    "G": {
+      "bY": 1.1867176859954238,
+      "bZ": 21.305718907781493,
+      "Dgrad4": 5.961773941429971,
+      "lambda_min": 34.5
+    }
+  },
+  "one_at_a_time_error_caps": {
+    "Y_generator_residual": 0.004807717071590957,
+    "Z_generator_residual": 0.11352163191873368,
+    "Z_filtered_initial": 0.00249498092129085
+  },
+  "joint_trial_sufficient_caps": {
+    "Y_generator_residual": 0.0012019292678977392,
+    "Z_generator_residual": 0.02838040797968342,
+    "Z_filtered_initial": 0.0006237452303227125,
+    "fee": 0.00015000434554849726,
+    "strict_target": true
+  },
+  "exact_fee": "50822690727668572238217505963907306444078671297925008499995674588530560021051221060950312618478354381/338808122803597773254783373092715376293857808652833389999971163923537066807008140406335417456522362540000",
+  "source_sha256": "c35cbf81e44c9320e8fa4ab4c61d9e7e714e3df4fd2b4e8990c02025c1df1980"
+}

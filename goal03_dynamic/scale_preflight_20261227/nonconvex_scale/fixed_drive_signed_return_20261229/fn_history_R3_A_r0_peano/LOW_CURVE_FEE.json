@@ -1,0 +1,32 @@
+{
+  "scope": "lower bound on Gaussian L2 norm of true-generator residual for first-order comparator G curve, NOT actual mu lower; shows comparator-density upper route cannot meet epsilonY target with this curve",
+  "result": {
+    "1/250": {
+      "gamma_gradient_residual_low_rank_lower": 0.03520097181147,
+      "exact_lower": "3520097181147/100000000000000",
+      "coeff_rounding_error_upper": 1e-14,
+      "ranks_sq": {
+        "0": 9.459456119467908e-05,
+        "2": 0.0011445138552783752
+      }
+    },
+    "1/125": {
+      "gamma_gradient_residual_low_rank_lower": 0.05270799336849,
+      "exact_lower": "5270799336849/100000000000000",
+      "coeff_rounding_error_upper": 1e-14,
+      "ranks_sq": {
+        "0": 0.00020938436303133548,
+        "2": 0.002568748201902618
+      }
+    },
+    "2/125": {
+      "gamma_gradient_residual_low_rank_lower": 0.06102444053268,
+      "exact_lower": "1525611013317/25000000000000",
+      "coeff_rounding_error_upper": 1e-14,
+      "ranks_sq": {
+        "0": 0.00027386239774770667,
+        "2": 0.003450119944580807
+      }
+    }
+  }
+}

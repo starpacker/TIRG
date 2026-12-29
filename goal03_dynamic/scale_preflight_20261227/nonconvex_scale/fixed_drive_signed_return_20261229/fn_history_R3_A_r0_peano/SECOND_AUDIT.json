@@ -1,0 +1,6 @@
+{
+  "checks": 18,
+  "contract_before_D_exact": true,
+  "mixed_antisymmetry_interval_guard": true,
+  "physical_runs": 0
+}
