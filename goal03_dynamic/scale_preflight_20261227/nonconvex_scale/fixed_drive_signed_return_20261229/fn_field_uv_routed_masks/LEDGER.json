@@ -1,0 +1,172 @@
+{
+  "pair_surface": {
+    "A_b_c": {
+      "union": 7.3046451613944425,
+      "overlap": 4.163052507804649
+    },
+    "A_b_minus_c": {
+      "union": 11.397435534169034,
+      "overlap": 0.07026213503005771
+    },
+    "B_minus_c_a": {
+      "union": 10.050497825213311,
+      "overlap": 0.11590955941720907
+    },
+    "B_minus_c_b": {
+      "union": 11.397435534169034,
+      "overlap": 0.07026213503005771
+    },
+    "e_d": {
+      "union": 11.677265964522752,
+      "overlap": 2.791500088206019
+    },
+    "cumulative_b_bplusc": {
+      "union": 11.397435534169036,
+      "overlap": 4.372620803128308
+    }
+  },
+  "polygon_surface": {
+    "A_adjacent": 9.526086630473625,
+    "A_interleaved": 7.584475591748159
+  },
+  "exact_counts": {
+    "16": {
+      "A_b_c": {
+        "union": 1836,
+        "overlap": 1072,
+        "union_over_R2": 7.171875,
+        "overlap_over_R2": 4.1875
+      },
+      "A_b_minus_c": {
+        "union": 2871,
+        "overlap": 37,
+        "union_over_R2": 11.21484375,
+        "overlap_over_R2": 0.14453125
+      },
+      "B_minus_c_a": {
+        "union": 2534,
+        "overlap": 46,
+        "union_over_R2": 9.8984375,
+        "overlap_over_R2": 0.1796875
+      },
+      "B_minus_c_b": {
+        "union": 2871,
+        "overlap": 37,
+        "union_over_R2": 11.21484375,
+        "overlap_over_R2": 0.14453125
+      },
+      "e_d": {
+        "union": 2924,
+        "overlap": 740,
+        "union_over_R2": 11.421875,
+        "overlap_over_R2": 2.890625
+      },
+      "cumulative_b_bplusc": {
+        "union": 2871,
+        "overlap": 1121,
+        "union_over_R2": 11.21484375,
+        "overlap_over_R2": 4.37890625
+      },
+      "A_adjacent": {
+        "union": 2382,
+        "union_over_R2": 9.3046875
+      },
+      "A_interleaved": {
+        "union": 1889,
+        "union_over_R2": 7.37890625
+      }
+    },
+    "32": {
+      "A_b_c": {
+        "union": 7429,
+        "overlap": 4285,
+        "union_over_R2": 7.2548828125,
+        "overlap_over_R2": 4.1845703125
+      },
+      "A_b_minus_c": {
+        "union": 11602,
+        "overlap": 112,
+        "union_over_R2": 11.330078125,
+        "overlap_over_R2": 0.109375
+      },
+      "B_minus_c_a": {
+        "union": 10225,
+        "overlap": 155,
+        "union_over_R2": 9.9853515625,
+        "overlap_over_R2": 0.1513671875
+      },
+      "B_minus_c_b": {
+        "union": 11602,
+        "overlap": 112,
+        "union_over_R2": 11.330078125,
+        "overlap_over_R2": 0.109375
+      },
+      "e_d": {
+        "union": 11860,
+        "overlap": 2904,
+        "union_over_R2": 11.58203125,
+        "overlap_over_R2": 2.8359375
+      },
+      "cumulative_b_bplusc": {
+        "union": 11602,
+        "overlap": 4496,
+        "union_over_R2": 11.330078125,
+        "overlap_over_R2": 4.390625
+      },
+      "A_adjacent": {
+        "union": 9668,
+        "union_over_R2": 9.44140625
+      },
+      "A_interleaved": {
+        "union": 7687,
+        "union_over_R2": 7.5068359375
+      }
+    },
+    "64": {
+      "A_b_c": {
+        "union": 29822,
+        "overlap": 17098,
+        "union_over_R2": 7.28076171875,
+        "overlap_over_R2": 4.17431640625
+      },
+      "A_b_minus_c": {
+        "union": 46568,
+        "overlap": 352,
+        "union_over_R2": 11.369140625,
+        "overlap_over_R2": 0.0859375
+      },
+      "B_minus_c_a": {
+        "union": 41064,
+        "overlap": 536,
+        "union_over_R2": 10.025390625,
+        "overlap_over_R2": 0.130859375
+      },
+      "B_minus_c_b": {
+        "union": 46568,
+        "overlap": 352,
+        "union_over_R2": 11.369140625,
+        "overlap_over_R2": 0.0859375
+      },
+      "e_d": {
+        "union": 47643,
+        "overlap": 11555,
+        "union_over_R2": 11.631591796875,
+        "overlap_over_R2": 2.821044921875
+      },
+      "cumulative_b_bplusc": {
+        "union": 46568,
+        "overlap": 17950,
+        "union_over_R2": 11.369140625,
+        "overlap_over_R2": 4.38232421875
+      },
+      "A_adjacent": {
+        "union": 38844,
+        "union_over_R2": 9.4833984375
+      },
+      "A_interleaved": {
+        "union": 30897,
+        "union_over_R2": 7.543212890625
+      }
+    }
+  }
+}
