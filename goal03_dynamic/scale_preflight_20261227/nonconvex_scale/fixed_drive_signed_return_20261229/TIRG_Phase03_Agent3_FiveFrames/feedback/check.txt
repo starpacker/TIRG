@@ -1,0 +1,5 @@
+coarse projection: nonlinear cost R^(-5/8+epsilon), Lyapunov trace R^(15/8)
+width and energy powers: endpoint = U = R^(-1/4) w, N = R^(-1/2) w^2
+at w = R^(1/4) log^(-6), combined with log^3 the fees are log^(-3), log^(-9)
+nested conditional law: 288 quadratic identities and 48 pairs of linear/cubic projections
+signed summation by parts: 28 varying matrix and tensor checks

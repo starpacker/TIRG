@@ -1,0 +1,15 @@
+tau, Lambda, r, margin (micro) -31/100 1/250 83/25 15736
+tau, Lambda, r, margin (micro) -3/10 17/1000 13/4 10603
+tau, Lambda, r, margin (micro) -29/100 3/100 319/100 1661
+tau, Lambda, r, margin (micro) -7/25 21/500 313/100 3907
+tau, Lambda, r, margin (micro) -1/4 19/250 151/50 10333
+tau, Lambda, r, margin (micro) -1/5 1/8 147/50 12617
+tau, Lambda, r, margin (micro) -3/20 161/1000 309/100 1961
+tau, Lambda, r, margin (micro) -1/10 37/200 183/50 11365
+tau, Lambda, r, margin (micro) -3/40 49/250 209/50 3282
+tau, Lambda, r, margin (micro) 0 231/1000 6 3485
+Lambda interval, c upper, force lower (micro) 19/250 77/1000 303841 19010
+Lambda interval, c upper, force lower (micro) 77/1000 41/500 308766 19202
+Lambda interval, c upper, force lower (micro) 41/500 19/200 321365 20923
+Lambda interval, c upper, force lower (micro) 19/200 7/50 363179 24850
+all signed recovery and conditional variance tests passed
