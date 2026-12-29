@@ -1,0 +1,10 @@
+L4 score bound 266510649/2500000
+m = 2 weighted V <= 39.2326242 second density <= 4182.37
+m = 3 weighted V <= 45.1303253 second density <= 2640.01
+m = 4 weighted V <= 53.2712887 second density <= 2308.4
+m = 5 weighted V <= 62.0300217 second density <= 2245.06
+m = 6 weighted V <= 71.0445645 second density <= 2280.49
+m = 7 weighted V <= 80.1934432 second density <= 2362.67
+m = 8 weighted V <= 89.4219827 second density <= 2470.49
+m = 9 weighted V <= 98.7014895 second density <= 2593.83
+m = 10 weighted V <= 108.0154234 second density <= 2727.27

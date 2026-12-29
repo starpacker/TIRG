@@ -1,0 +1,8 @@
+dimension 884
+omega 0 estimated curvature -2.1121414 residual 0.0133109
+omega 50 estimated curvature -2.0990681 residual 0.0002376
+omega 100 estimated curvature -1.7610369 residual -0.3377936
+dimension 20209
+omega 0 estimated curvature -2.3087355 residual 0.0152122
+omega 50 estimated curvature -2.2949068 residual 0.0013834
+omega 100 estimated curvature -1.9408731 residual -0.3526503

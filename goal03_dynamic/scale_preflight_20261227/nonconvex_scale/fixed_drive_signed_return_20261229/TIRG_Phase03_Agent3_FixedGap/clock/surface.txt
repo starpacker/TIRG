@@ -1,0 +1,11 @@
+J^2 K^2 max_d^2 lower_ratio (rounded down in ppm)
+2 1 1 414213
+5 1 4 618033
+8 1 5 817697
+5 2 5 367544
+8 2 10 447213
+8 5 9 197453
+R 20 symmetric difference/R^2 2.9425
+R 40 symmetric difference/R^2 3.040625
+R 80 symmetric difference/R^2 3.08765625
+R 160 symmetric difference/R^2 3.1148828125
