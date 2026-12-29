@@ -1,0 +1,55 @@
+{
+  "toy_exact_ordinary_vs_graph": true,
+  "gauss_m": "5/2",
+  "graphs": 47,
+  "density_upper": 9.664730040898153,
+  "leading": -4.356129959692185e-06,
+  "second_taylor": 9.249573119306189e-07,
+  "first_two": -3.431172647761566e-06,
+  "second_over_lead": 0.21233464577259278,
+  "Gaussian_derivative_moments": {
+    "(1, 0, 0)": {
+      "L2": 0.22956206,
+      "L4_upper": 0.35800079,
+      "true_L4_upper_density": 0.63122094
+    },
+    "(1, 1, 0)": {
+      "L2": 0.21016802,
+      "L4_upper": 0.31276648,
+      "true_L4_upper_density": 0.55146458
+    },
+    "(1, 2, 0)": {
+      "L2": 0.17106953,
+      "L4_upper": 0.24127147,
+      "true_L4_upper_density": 0.42540578
+    }
+  },
+  "true_fourth_IBP_upper": {
+    "first": 0.11585164270948328,
+    "pair": 0.3267925136880151,
+    "triple_abs": 0.5489515878514387,
+    "quartic_abs": 0.08166200351297301,
+    "total_R_upper": 1.07325774776191
+  },
+  "scope": "source-only exact rational and integer Wick graph upper; true sign needs total_R<1",
+  "Schur_dependency_SHA256": "d60bf98950fe606f9a9a3faf99469a3c9eb3b8528e812174e5767a6ce22390f9",
+  "true_Schur_IBP_upper": {
+    "first_exact_upper": "10035040716381/250000000000000",
+    "total_remainder_upper": 0.9975462679179508,
+    "strict_negative_Q_upper": -1.0688775835672527e-08,
+    "exact_negative_guard": "E_mu Q < -1e-8",
+    "PASS": true
+  },
+  "refined_Schur_dependency_SHA256": "1472d750cc424cdf8554a8e7d85a894020707326752b98e3bae38195581add6d",
+  "true_refined_IBP_interval": {
+    "first_upper": 0.03788642572331505,
+    "pair_upper": 0.2409865192280671,
+    "triple_abs": 0.47410361607696594,
+    "quartic_abs": 0.08166200351297301,
+    "total_upper": 0.8346385645413211,
+    "Q_lower": -6.70715575827705e-06,
+    "Q_upper": -7.203359031792568e-07,
+    "exact_interval_guard": "-6.8e-6 < E_mu Q < -7e-7",
+    "PASS": true
+  }
+}
