@@ -1,0 +1,4 @@
+joint Young cost 38151/40000
+R=3 all nonzero modes 122 min pair count 36 Gram residual 87090807/1340000
+PASS Galerkin projection, projected q drift, and joint norm
+PASS drift centering, lag identities, observer rate, and spectral remainder

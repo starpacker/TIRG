@@ -1,0 +1,28 @@
+{
+  "scope": "independent fourfold finite burn on development box, not stationary certificate",
+  "grid": 14,
+  "L_over_2pi": 0.3333333333333333,
+  "normalized_torus_D": 1,
+  "r": 1,
+  "u": 1,
+  "integer_radius": 3,
+  "dt": 0.001,
+  "half_burn_steps": 48,
+  "frame_stride_steps": 4,
+  "frames": 5,
+  "movies": 768,
+  "batch": 32,
+  "g_sweep": [
+    0,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "seed": 612788,
+  "accept_preflight_min": 0.65,
+  "method": "reversible MALA proposal at g=0; g shifts proposal, not accept function; retain accepted/rejected proposals in augmented reversal",
+  "gibbs_initialization": "exact Gaussian rejection with quartic tangent at m=3, no thermalization assumption",
+  "sensor_noise_relative": 0.1,
+  "camera": "A",
+  "confirmation_opened": false
+}

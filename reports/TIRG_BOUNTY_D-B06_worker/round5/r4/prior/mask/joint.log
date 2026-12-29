@@ -1,0 +1,6 @@
+camera (1, 2) plus/minus 1 masks 32 grid 33 lower *1e6 155001 max geom charge 7.15695777656723 max vertex negative 0.9256695813321156 max vertex filter 0.47362470162796666
+camera (1, 2) plus/minus 31/43 masks 32 grid 33 lower *1e6 112865 max geom charge 7.15695777656723 max vertex negative 0.9064484815885283 max vertex filter 0.4524430269135828
+camera (2, 1) plus/minus 1 masks 32 grid 33 lower *1e6 144948 max geom charge 7.599084606274223 max vertex negative 1.1151304160329707 max vertex filter 0.553197718047467
+camera (2, 1) plus/minus 25/49 masks 32 grid 33 lower *1e6 35113 max geom charge 7.599084606274223 max vertex negative 1.1144180798767966 max vertex filter 0.549698417798514
+PASS sharper score constants and full c+a,c-a angular certificate for every low-power ratio
+PASS sufficient clamped negative budget caps

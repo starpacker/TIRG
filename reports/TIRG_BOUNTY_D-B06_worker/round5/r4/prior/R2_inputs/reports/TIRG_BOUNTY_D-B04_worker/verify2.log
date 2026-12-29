@@ -1,0 +1,11 @@
+Per-unit support cost / alpha 13381883093/16790400000 0.7969960866328378
+route (2, 2, 0) (1, 1, 0) orbit 12 cells 187 nonzero patterns 18
+nuclear upper 1.9507362494483689 positive lower 0.4250446126717065 negative upper 0.26826134353763686 net lower 0.15678326913406965
+net lower times 1e6 rounded down 156783
+route (1, 2, 0) (1, 0, 0) orbit 12 cells 311 nonzero patterns 61
+nuclear upper 1.8149794608831442 positive lower 0.36761280894127724 negative upper 0.2894557416916772 net lower 0.0781570672496
+net lower times 1e6 rounded down 78157
+route (1, 2, 0) (-1, 0, 0) orbit 6 cells 160 nonzero patterns 52
+nuclear upper 2.4621404615916576 positive lower 0.6238139682589454 negative upper 0.6130362420459339 net lower 0.010777726213011582
+net lower times 1e6 rounded down 10777
+PASS exact geometry + score constants. Conditional covariance orbit only. No camera KL or Gate conclusion.

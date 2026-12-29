@@ -1,0 +1,10 @@
+cube sandwich verified for R>=10^6
+-1 <= tau <= 1, delta=9, Lambda<4013/500 : EA>521/1000, EG>293/1000, aEG>91/1000
+-1/4 <= tau <= 1, delta=9, Lambda<7037/1000 : EA>119/200, EG>167/500, aEG>13/125
+-1/4 <= tau <= 1, delta=1, Lambda<133/20 : EA>629/1000, EG>177/500, aEG>11/100
+secant > .00249 on E F >= -.010
+three-coefficient bound > .06, two small imply limsup r2 <= -.15
+all checks passed, theory only
+directional: tau >= -1  I/V < K + 53/20  EA > 291/500
+directional: tau >= -1/4  I/V < K + 33/25  EA > 3/4
+improved secant > .0097 on E F >= -.010

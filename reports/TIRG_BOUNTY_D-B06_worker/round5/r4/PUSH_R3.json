@@ -1,0 +1,18 @@
+[
+  {
+    "id": "D-B04",
+    "sha": "dc057f6f987d95a9ef60f6a4f0bbab1b53bb0df0",
+    "branch": "research/tirg-bounty-D-B04-worker",
+    "tree_sha": "5ee3be7acda2b3e776dbab11da6346c83efef394",
+    "parent": "f6c6492179118655f0382ef18353f1039dac689d",
+    "files": 14
+  },
+  {
+    "id": "D-B06",
+    "sha": "082b81ba566886b5daee9e1b5816a83697e78449",
+    "branch": "research/tirg-bounty-D-B06-worker",
+    "tree_sha": "45ff0bdfe4e4abe485739aa35e3e2f3bbbf7c55b",
+    "parent": "af4825a276b2c36bd67735ffb626cfead43b0048",
+    "files": 19
+  }
+]

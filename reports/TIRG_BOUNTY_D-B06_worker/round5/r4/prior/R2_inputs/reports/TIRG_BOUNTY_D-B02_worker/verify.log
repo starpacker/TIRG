@@ -1,0 +1,8 @@
+PASS cubic and active remainders, line segment coercivity
+PASS exponent balance and finite bootstrap samples, conditional on (7)
+PASS analytic sign posterior R=64 pairs=27 E[m*M Sigma M m]=27/256
+PASS analytic sign posterior R=128 pairs=85 E[m*M Sigma M m]=85/512
+PASS analytic sign posterior R=256 pairs=297 E[m*M Sigma M m]=297/1024
+PASS analytic sign posterior R=512 pairs=1105 E[m*M Sigma M m]=1105/2048
+PASS analytic sign posterior R=1024 pairs=4257 E[m*M Sigma M m]=4257/4096
+Algebra and lattice examples only. No physical data. Gate D OPEN.

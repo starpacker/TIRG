@@ -1,0 +1,13 @@
+OU factor 1/6  4*a^2*time/81 1/1250
+R 3 lines 29 weighted/R^2 2.57475995
+R 7 lines 149 weighted/R^2 2.49600932
+R 17 lines 901 weighted/R^2 2.87190052
+R 31 lines 3001 weighted/R^2 2.98309368
+R 63 lines 12453 weighted/R^2 3.07217083
+R 127 lines 50617 weighted/R^2 3.10472217
+R 255 lines 204269 weighted/R^2 3.12505936
+R3 leg (1, 0, 0)  AC sources -260/9 -7084/243 sum -14104/243
+R3 leg (1, 1, 0)  AC sources -536/27 -7192/243 sum -12016/243
+R3 leg (-2, -1, 0)  AC sources 184/81 -7228/243 sum -6676/243
+PASS direct stationary moments vs partitions for each leg
+PASS Volterra difference 32185224293/338444568000

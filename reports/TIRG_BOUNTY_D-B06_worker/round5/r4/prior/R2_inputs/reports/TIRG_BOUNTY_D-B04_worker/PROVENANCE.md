@@ -1,0 +1,32 @@
+# D-B04 输入
+
+[固定基准](https://github.com/starpacker/TIRG/commit/813cc4a583155d6f5d0238eb9ebed7a07ddd816a)。下表 SHA256 是经 GitHub 连接器读入后保存的本地文本指纹，包括导出时的终止换行。Git 对象以链接中的固定提交为准。
+
+| 来源 | 本地文本 SHA256 |
+|---|---|
+| [TIRG_Phase03_BOUNTIES_20261229/README_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/TIRG_Phase03_BOUNTIES_20261229/README_ZH.md) | bfc008a959ff234b4d82bee1057e4249420fc95a6844630f861b51fd285f6cd7 |
+| [TIRG_Phase03_BOUNTIES_20261229/B04_EVEN_HIGH_FEEDBACK.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/TIRG_Phase03_BOUNTIES_20261229/B04_EVEN_HIGH_FEEDBACK.md) | 56def3ce2cb3c0437490390e40ec865edb9f0d5a7c231d306204e56951b95963 |
+| [tirg_actual_sharp_uv_nonlocal_surface/REPORT_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/tirg_actual_sharp_uv_nonlocal_surface/REPORT_ZH.md) | bb3a4e4b4fc335c9a447d8b9e23ad13358ffac8cbe87a6b298292880bee1515a |
+| [tirg_actual_sharp_uv_joint_masks/REPORT_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/tirg_actual_sharp_uv_joint_masks/REPORT_ZH.md) | 1433335e331907679a614ba08830df4b86c42488663c44dc6686b120cfde7343 |
+| [tirg_actual_active_high_stein_current_transfer/REPORT_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/tirg_actual_active_high_stein_current_transfer/REPORT_ZH.md) | a4a9ff47906a324de64bc6986878083fac12e5319a3c948beddebe4513143a4f |
+| [tirg_actual_high_pair_mean_low_response/REPORT_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/tirg_actual_high_pair_mean_low_response/REPORT_ZH.md) | 5c36a43dc7d84deb117e24d161c8bfdc22f33ed90c7098ae557e04d504d61df2 |
+| [dual/orbit.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/TIRG_Phase03_Agent3_Propagation/dual/orbit.md) | 2d51d55514f4f135a01361d802bd052f309650369c8e4815c5f524834c37a5dd |
+| [dual/feedback.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/TIRG_Phase03_Agent3_Propagation/dual/feedback.md) | 4a70c22c0a014540de37250f3fa42c13dc06bcc2149761d15bc11fd407a7fcde |
+| [tirg_actual_low_band_offdiag_bulk/REPORT_ZH.md](https://github.com/starpacker/TIRG/blob/813cc4a583155d6f5d0238eb9ebed7a07ddd816a/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/tirg_actual_low_band_offdiag_bulk/REPORT_ZH.md) | 2c8f41d1688ab485082c4ec2f1027c679073260033a0a6129eb130979f0e0f3a |
+
+## 此前联合复算材料
+
+以下本地存档只作列明的上游前提。本分支不重发其余原始归档。独立私有汇总包中附相关文字。
+
+- advance/field/force.md  0fa53fab9799705f6010e04cf90c721c72ed102c5334f1bcafa09f56403ca8ba
+- advance/field/filter.md  150cc6f95d44e59a03b89938d9e781d40b4318c885e2aede0ca0c65ea4e5e32f
+
+复算环境为 Python 3.12.16。含符号计算的项目使用 SymPy 1.14.0。verify.log 只记录脚本覆盖的代数、几何或端点核验。数学证明、上游前提、跨尺度物理结论三者分别评价。
+
+## 第二轮新增的协作参考
+
+- [new0_0.md](https://github.com/starpacker/TIRG/blob/879275ee85f438fcb5c70f27b6cd3cf47d145f04/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/tirg_actual_low_path_KL_tail_unwhitened/ACTUAL_CAMERA_HODGE_ROWS.md)  6111c30d59ae49a9cdfd8571eebd131f82b29146ceba7a920192f323d28059e2
+- [new5_0.md](https://github.com/starpacker/TIRG/blob/879275ee85f438fcb5c70f27b6cd3cf47d145f04/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/TIRG_Phase03_BOUNTIES_20261229/integration/B04_SIGNED_ROUTING_CHECK.md)  813a81440681fb075f186ed880687c3b0413a265384663ff5946ca6bf7137c52
+- [collab0_0.md](https://github.com/starpacker/TIRG/blob/98d0078a3c4df13a6041a1f2adf9dfd2d2172eb9/goal03_dynamic/scale_preflight_20261227/nonconvex_scale/fixed_drive_signed_return_20261229/TIRG_Phase03_BOUNTIES_20261229/integration/B03_B04_HODGE_HIDDEN_ROW_HANDOFF.md)  064b5e0fddbf09945552607cec6bf6cb6d400b4a73260d407c2aa0f31f84a603
+
+复算以子目录 *.py 为准。符号推导使用 Python 3.12 和 SymPy 1.14。旧收据沿用旧前提，不作为新样本或独立重复试验。

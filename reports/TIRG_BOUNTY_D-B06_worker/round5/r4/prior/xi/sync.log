@@ -1,0 +1,5 @@
+tau -3/40 OU rate 2/25 m lower x 1e6 (floor) 15521
+tau 1/4 OU rate 2/25 m lower x 1e6 (floor) 70912
+tau 1/4 OU rate 3/5 m lower x 1e6 (floor) 19577
+tau 1 OU rate 3/5 m lower x 1e6 (floor) 29150
+PASS asymptotic lower m > 0.015 by affine interpolation on [-.075,1].

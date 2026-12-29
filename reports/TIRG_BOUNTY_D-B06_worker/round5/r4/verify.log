@@ -1,0 +1,7 @@
+conditional/check.py PASS
+moments/signed.py PASS
+root/check.py PASS
+root/window.py PASS
+root/join.py PASS
+Prior 15 checks PASS
+Only algebraic and interval checks. No physical trajectory or confirmation data.

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "D-B02",
+    "branch": "research/tirg-bounty-D-B02-worker",
+    "claim": "ac4419dc38ea045b919ceea416efb563e253f2f5",
+    "tip": "be81b1afb0eca89e94cfa684cbc8629440463a67",
+    "base": "813cc4a583155d6f5d0238eb9ebed7a07ddd816a",
+    "first": "5946947fa1d3a0ac74b0954bb459b4617ab3a2fc"
+  },
+  {
+    "id": "D-B04",
+    "branch": "research/tirg-bounty-D-B04-worker",
+    "claim": "61af1ce25c81d56cbfde3ab2905136b56db3fd3e",
+    "tip": "eeb205f24cf6ebea95579622ecf387e5e1c5a0db",
+    "base": "813cc4a583155d6f5d0238eb9ebed7a07ddd816a",
+    "first": "ba6438533e6cd05cd2e8527f854091641f3fbf02"
+  },
+  {
+    "id": "D-B06",
+    "branch": "research/tirg-bounty-D-B06-worker",
+    "claim": "43f916678d5411c170decbc3f3563c0d3039aaec",
+    "tip": "3d93b31da075150220d4dfd9b961f0f598b6a4eb",
+    "base": "813cc4a583155d6f5d0238eb9ebed7a07ddd816a",
+    "first": "8aada2575782edff8d37f9c06d1392f7264d842a"
+  }
+]

@@ -1,0 +1,16 @@
+R 3 t 1/4 D 1/100 bins 312 tested 119 min gap (floor x1e6) 80765 at 121/100
+R 4 t 1/4 D 3/1000 bins 304 tested 112 min gap (floor x1e6) 3029 at 123/100
+R 5 t 1/4 D 1/125 bins 310 tested 114 min gap (floor x1e6) 49299 at 121/100
+R 6 t 1/4 D 1/100 bins 312 tested 111 min gap (floor x1e6) 184627 at 123/100
+R 7 t 1/4 D 1/100 bins 312 tested 114 min gap (floor x1e6) 44051 at 243/200
+R 8 t 1/4 D 1/100 bins 312 tested 114 min gap (floor x1e6) 37216 at 243/200
+R 10 t 1/4 D 1/100 bins 312 tested 112 min gap (floor x1e6) 106288 at 61/50
+R 12 t 1/4 D 1/100 bins 312 tested 113 min gap (floor x1e6) 79092 at 61/50
+R >=100000 t 13/50 D 1/500 bins 315 tested 114 min gap (floor x1e6) 45391 at 51/40
+R >=100000 t 1/4 D 11/1000 bins 314 tested 114 min gap (floor x1e6) 59854 at 49/40
+R >=100000 t 6/25 D 3/200 bins 306 tested 104 min gap (floor x1e6) 221144 at 243/200
+R >=100000 t 1/5 D 1/25 bins 288 tested 83 min gap (floor x1e6) 183633 at 111/100
+R >=100000 t 3/20 D 13/200 bins 258 tested 44 min gap (floor x1e6) 743471 at 9/8
+R >=100000 t 1/10 D 1/10 bins 240 tested 23 min gap (floor x1e6) 988422 at 221/200
+R >=100000 t 1/20 D 27/200 bins 222 tested 0 min gap (floor x1e6) - at -
+R >=100000 t 0 D 17/100 bins 204 tested 0 min gap (floor x1e6) - at -

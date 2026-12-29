@@ -1,0 +1,3 @@
+camera (1, 2, 0) discrepant mask sites 925
+camera (2, 1, 0) discrepant mask sites 463
+PASS all difference charges and mirror pairs; exact common diagonal for rational cubic weight

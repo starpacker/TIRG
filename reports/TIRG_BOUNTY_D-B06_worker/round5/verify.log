@@ -1,0 +1,8 @@
+PASS power/check.py
+PASS power/deep.py
+PASS main/algebra.py
+PASS main/current.py
+PASS main/variogram.py
+PASS movie/film.py
+PASS scale/verify_scale.py
+Offline checks only. No physical sampling.

@@ -1,0 +1,8 @@
+quadratic dissipation 19757/360000 drift at 21.75 -14037/640000
+self-contained normalized lower margin 14219781/14900000000
+using external orbit F certificate 2732657/14900000
+2 u_R g_R^2 1/1250
+R 9 trace 4188 outside membership 12684 nonzero matrices 2462
+R 19 trace 19020 outside membership 57132 nonzero matrices 10286
+R 37 trace 72732 outside membership 218316 nonzero matrices 38622
+PASS exact checks only; active signed residual remains open
