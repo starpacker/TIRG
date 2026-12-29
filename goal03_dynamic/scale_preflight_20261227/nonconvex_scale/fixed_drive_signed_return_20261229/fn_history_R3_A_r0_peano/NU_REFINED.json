@@ -1,0 +1,29 @@
+{
+  "scope": "true actual shifted physical second density L2 upper via exact weighted trial product and score error L4",
+  "R4_upper": 20.045880829714765,
+  "score_error_L2": 2.256,
+  "score_error_L4_upper": 28.349725,
+  "trial_source_norm_upper": 832.302864717504,
+  "error_source_norm_caps": {
+    "2": 1112.234107098345,
+    "3": 550.3184375448001,
+    "4": 426.02705245042796,
+    "5": 385.1455957117166,
+    "6": 372.62604821350544
+  },
+  "weighted_V_norms": {
+    "2": 39.2326242,
+    "3": 45.1303253,
+    "4": 53.2712887,
+    "5": 62.0300217,
+    "6": 71.0445645
+  },
+  "total_nu_upper": 1204.9289129310096,
+  "exact_total": "24098578258620189/20000000000000",
+  "target_N_sd_gamma_for_old_budget_relative": 9.320051896408427e-05,
+  "source_sha256": {
+    "agent3_score.py": "5eec12d8c32d188a112ef2031a9788e5ebab93e51f4174962b4a763b6d18aed3",
+    "LEDGER_SHIFT.json": "d70bda941ca2af6be27ff35873609ba2cce4d5b68a667e7dace22fc892977626",
+    "NU_TRIAL_PRODUCT.json": "ea19c7eb996d2d777e6754bb57f8caf2b7aab3b0ebc55990b06c7fd892be1a01"
+  }
+}

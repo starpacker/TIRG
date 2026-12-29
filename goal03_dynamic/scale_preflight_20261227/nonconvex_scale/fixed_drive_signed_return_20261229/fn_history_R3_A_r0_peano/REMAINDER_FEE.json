@@ -1,0 +1,28 @@
+{
+  "scope": "rigorous true actual A vs Gaussian two-sided Duhamel higher insertion conservative norm, not actual residual estimate",
+  "D_gamma_vector_L8_upper": 35.0779852526362,
+  "gradD_gamma_Hilbert_L8_upper": 125.05522499206927,
+  "filtered_Mh_coefficient_l1": 99.93356216895538,
+  "endpoint_caps": {
+    "F": {
+      "D_f_gamma_rank_norms_sq": {
+        "3": 0.0006073780681947095,
+        "5": 0.001363306312058404,
+        "1": 2.4843562478652116e-06
+      },
+      "actual_grad_second_insertion_upper": 25374.88466829405,
+      "actual_grad_B_second_remainder_upper": 2535802.614529036,
+      "exact_C": "253748846682940491010873747854757760086403793/10000000000000000000000000000000000000000"
+    },
+    "G": {
+      "D_f_gamma_rank_norms_sq": {
+        "1": 0.0007782391852953001,
+        "3": 0.02848654430226348
+      },
+      "actual_grad_second_insertion_upper": 9828.239600217572,
+      "actual_grad_B_second_remainder_upper": 982170.9930997319,
+      "exact_C": "24570599000543931311094144095193202903943529/2500000000000000000000000000000000000000"
+    }
+  },
+  "target_actual_N_centered_residual": 8.855e-05
+}

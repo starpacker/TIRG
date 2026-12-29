@@ -1,0 +1,13 @@
+{
+  "scope": "actual sufficient corrected Peano residual thresholds, not verified real trial residuals",
+  "total_nu_trial_error_upper": 668.820989,
+  "score_error_L2_upper": 2.256,
+  "center_lower": -0.1,
+  "std_J_c_upper": 0.25,
+  "std_M_upper": 0.015,
+  "std_N_upper": 0.00027,
+  "worst_negative_fee": 0.9631549217880242,
+  "strict_remaining_margin_to_curvature": 0.011745078211975787,
+  "exact_guard": true,
+  "exact_fee": "96315492178802421285257989/100000000000000000000000000"
+}

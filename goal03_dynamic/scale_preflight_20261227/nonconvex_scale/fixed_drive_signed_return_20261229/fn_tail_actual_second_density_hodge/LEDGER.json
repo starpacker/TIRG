@@ -1,0 +1,105 @@
+{
+  "score_trial_chaos": {
+    "3": 75.38667837105471,
+    "1": 0.47267379370712514
+  },
+  "score_trial_L4_upper": 49.13639158841029,
+  "weighted_contract_upper": 150.5750067608,
+  "weighted_R_L4_upper": 6.3632046043,
+  "weighted_score_R_L4_upper": 312.66491319406015,
+  "weighted_score_R_upper": 270.124611308,
+  "remainder_after_gradient_trial_upper": 420.6996180688,
+  "exact_upper": "262937261293/625000000",
+  "orbits": {
+    "(0, 0, 0)": {
+      "contract_chaos_energy": {
+        "3": 220.67510076608016,
+        "1": 4258.69107655709
+      },
+      "residual_row_L4": 8.126988166119284,
+      "odd_charge_floor": 2,
+      "count": 1
+    },
+    "(0, 0, 1)": {
+      "contract_chaos_energy": {
+        "3": 54.68224061203445,
+        "1": 164.13542263426186
+      },
+      "residual_row_L4": 3.780857779973571,
+      "odd_charge_floor": 20,
+      "count": 6
+    },
+    "(0, 0, 2)": {
+      "contract_chaos_energy": {
+        "3": 22.8121037074378,
+        "1": 0.10864644675691496
+      },
+      "residual_row_L4": 0.984848164751378,
+      "odd_charge_floor": 56,
+      "count": 6
+    },
+    "(0, 0, 3)": {
+      "contract_chaos_energy": {
+        "3": 22.56470862509665,
+        "1": 0.3731041141433763
+      },
+      "residual_row_L4": 1.4343107401288493,
+      "odd_charge_floor": 110,
+      "count": 6
+    },
+    "(0, 1, 1)": {
+      "contract_chaos_energy": {
+        "3": 22.932662801073114,
+        "1": 17.85771757477527
+      },
+      "residual_row_L4": 2.047176437177209,
+      "odd_charge_floor": 38,
+      "count": 12
+    },
+    "(0, 1, 2)": {
+      "contract_chaos_energy": {
+        "3": 22.963832282188,
+        "1": 0.48976446026460074
+      },
+      "residual_row_L4": 1.0940907357302674,
+      "odd_charge_floor": 74,
+      "count": 24
+    },
+    "(0, 2, 2)": {
+      "contract_chaos_energy": {
+        "3": 24.59625105652398,
+        "1": 0.5778363300233953
+      },
+      "residual_row_L4": 1.4538096388736963,
+      "odd_charge_floor": 110,
+      "count": 12
+    },
+    "(1, 1, 1)": {
+      "contract_chaos_energy": {
+        "3": 17.11050624164612,
+        "1": 1.8231987557041016
+      },
+      "residual_row_L4": 1.1638591018797952,
+      "odd_charge_floor": 56,
+      "count": 8
+    },
+    "(1, 1, 2)": {
+      "contract_chaos_energy": {
+        "3": 23.604673641308693,
+        "1": 0.5656070421750282
+      },
+      "residual_row_L4": 1.255194844145101,
+      "odd_charge_floor": 92,
+      "count": 24
+    },
+    "(1, 2, 2)": {
+      "contract_chaos_energy": {
+        "3": 23.98152869831913,
+        "1": 0.5009136732283335
+      },
+      "residual_row_L4": 1.4878018685457504,
+      "odd_charge_floor": 128,
+      "count": 24
+    }
+  }
+}

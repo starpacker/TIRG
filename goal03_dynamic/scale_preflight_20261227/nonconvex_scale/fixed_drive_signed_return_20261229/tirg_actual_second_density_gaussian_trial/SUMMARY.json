@@ -1,0 +1,71 @@
+{
+  "scope": "true explicit second density trial = .5 sT\u00b2 + eta centered; actual \u03bd_T residual paid by source weighted L2",
+  "row_norms": {
+    "(0, 0, 3)": {
+      "orbit_count": 6,
+      "gaussian_residual_sq": 1154.8331901991908,
+      "weight": 110,
+      "terms": 26321
+    },
+    "(1, 2, 2)": {
+      "orbit_count": 24,
+      "gaussian_residual_sq": 1147.0579259430772,
+      "weight": 128,
+      "terms": 22862
+    },
+    "(0, 2, 2)": {
+      "orbit_count": 12,
+      "gaussian_residual_sq": 968.9922222375926,
+      "weight": 110,
+      "terms": 25226
+    },
+    "(1, 1, 2)": {
+      "orbit_count": 24,
+      "gaussian_residual_sq": 801.8699468639227,
+      "weight": 92,
+      "terms": 29945
+    },
+    "(0, 1, 2)": {
+      "orbit_count": 24,
+      "gaussian_residual_sq": 888.8507292338231,
+      "weight": 74,
+      "terms": 35759
+    },
+    "(0, 0, 2)": {
+      "orbit_count": 6,
+      "gaussian_residual_sq": 1351.9737074868276,
+      "weight": 56,
+      "terms": 41547
+    },
+    "(1, 1, 1)": {
+      "orbit_count": 8,
+      "gaussian_residual_sq": 2232.7156212337572,
+      "weight": 56,
+      "terms": 40458
+    },
+    "(0, 1, 1)": {
+      "orbit_count": 12,
+      "gaussian_residual_sq": 4081.0412735521295,
+      "weight": 38,
+      "terms": 45096
+    },
+    "(0, 0, 1)": {
+      "orbit_count": 6,
+      "gaussian_residual_sq": 7754.175539037629,
+      "weight": 20,
+      "terms": 55394
+    },
+    "(0, 0, 0)": {
+      "orbit_count": 1,
+      "gaussian_residual_sq": 20994.662276398572,
+      "weight": 2,
+      "terms": 71207
+    }
+  },
+  "weighted_gauss_residual_sq": 15457.379257440332,
+  "actual_nu_trial_error_upper": 386.517231858,
+  "exact_upper": "193258615929/500000000",
+  "combined_actual_nu_error_upper": 759.144231858,
+  "eta_terms_count": 25519,
+  "full_LEDGER_sha256": "071adacaf552f5350dc33dec6b08e1fc8d339f5e55e64939ba4126aa8c2341b9"
+}

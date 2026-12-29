@@ -1,0 +1,6 @@
+{
+  "scope": "actual exact Fr\u00e9chet N1 polynomial coefficient interval vs chosen rational midpoint",
+  "rounding_sd_upper": 2.4955e-20,
+  "rounding_sd_exact": "4991/200000000000000000000000",
+  "constant_error_upper": 4.39797662446212e-20
+}

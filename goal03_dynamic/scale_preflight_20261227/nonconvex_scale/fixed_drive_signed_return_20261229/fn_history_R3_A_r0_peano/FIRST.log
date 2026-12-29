@@ -1,0 +1,33 @@
+{
+  "scope": "analytic Gaussian comparator first Fr\u00e9chet correction to true-generator Peano multiplier; actual remainder NOT bounded",
+  "lambda_F_G": [
+    52.5,
+    47.5
+  ],
+  "B_F_G": [
+    [
+      5.6181795862026045e-06,
+      5.618179586542396e-06
+    ],
+    [
+      -5.800134956280313e-06,
+      -5.800134956110417e-06
+    ]
+  ],
+  "base_scalar": -1.1418314542567864e-05,
+  "base_sd_gamma": 6.879577910588227e-09,
+  "first_order_sd_gamma": 0.005067510713501103,
+  "full_sd_gamma": 0.005067510910657382,
+  "orbits_by_rank": {
+    "4": 79,
+    "6": 1512,
+    "2": 3,
+    "0": 1
+  },
+  "first_order_rank_norms": {
+    "0": 0.0,
+    "2": 1.23258651432508e-05,
+    "4": 0.000742274498437236,
+    "6": 0.005012837666777838
+  }
+}
