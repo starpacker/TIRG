@@ -1,0 +1,7 @@
+{
+  "scope": "only deterministic inequality and synthetic nonphysical sanity",
+  "random_checks": 750,
+  "max_candidate_minus_bound": 1.8189894035458565e-12,
+  "huge_linear_phase_two_mode_candidate": 1.1476930517062557e-14,
+  "huge_linear_phase_total_power": 5.05e+16
+}
