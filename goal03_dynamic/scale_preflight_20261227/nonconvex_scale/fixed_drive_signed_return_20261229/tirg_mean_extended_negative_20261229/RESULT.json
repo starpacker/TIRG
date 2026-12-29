@@ -1,0 +1,24 @@
+{
+  "scope": "actual same-noise asymptotic inequalities; exact fixed-point interval Bernstein on Gaussian comparison only",
+  "rows": [
+    {
+      "tau": "-.102",
+      "cap": 2.097296227183253,
+      "lower": 0.005477745449177
+    },
+    {
+      "tau": "-.100",
+      "cap": 2.060233599214363,
+      "lower": 0.021680586587875
+    },
+    {
+      "tau": "-.075",
+      "cap": 1.689019287048397,
+      "lower": 0.183966070862901
+    }
+  ],
+  "minimum_claims": {
+    "[-.102,-.1]": 0.005,
+    "[-.1,-.075]": 0.021
+  }
+}
