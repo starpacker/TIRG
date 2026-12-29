@@ -1,0 +1,27 @@
+vertices 0.4945746166666667 0.9636363 1.9810792 5.126194616666667 42.4822037 147.2996946 396.3996861
+depth 8 tail units of 1e-14 15879957191
+depth 10 tail units of 1e-14 1491730318
+depth 12 tail units of 1e-14 186320160
+depth 16 tail units of 1e-14 6034728
+depth 20 tail units of 1e-14 443983
+depth 24 tail units of 1e-14 64851
+depth 28 tail units of 1e-14 17050
+depth 32 tail units of 1e-14 7490
+cap 4 depth 25 tail units of 1e-14 171994358399396
+cap 6 depth 25 tail units of 1e-14 7165972527198
+cap 8 depth 25 tail units of 1e-14 369138226549
+cap 10 depth 25 tail units of 1e-14 23293684716
+cap 12 depth 25 tail units of 1e-14 1786020692
+cap 14 depth 25 tail units of 1e-14 164784218
+cap 16 depth 25 tail units of 1e-14 18049348
+cap 18 depth 25 tail units of 1e-14 2322769
+cap 20 depth 25 tail units of 1e-14 348766
+cap 22 depth 25 tail units of 1e-14 62661
+cap 24 depth 25 tail units of 1e-14 19565
+cap 26 depth 25 tail units of 1e-14 19949
+cap 28 depth 25 tail units of 1e-14 29195
+cap 30 depth 25 tail units of 1e-14 37398
+cap 32 depth 25 tail units of 1e-14 41864
+cap 36 depth 25 tail units of 1e-14 43988
+cap 40 depth 25 tail units of 1e-14 44089
+PASS original h=1/250 propagation remainder (not sign)

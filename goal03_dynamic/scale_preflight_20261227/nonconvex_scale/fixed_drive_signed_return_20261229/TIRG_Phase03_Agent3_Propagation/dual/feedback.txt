@@ -1,0 +1,5 @@
+lower coefficient 1.2297235316124204e-05
+R 400 outer rows 10201 bulk beat frequencies 20 -17
+R 800 outer rows 40401 bulk beat frequencies 40 -37
+R 1600 outer rows 160801 bulk beat frequencies 80 -77
+PASS

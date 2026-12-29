@@ -1,0 +1,9 @@
+vertices 0.4945746166666667 0.9636363 1.9810792 5.126194616666667 42.4822037 147.2996946 396.3996861
+V6 188.65059
+p, rate, input L2 time constant 6 149/9 0.06040268456375839
+p, rate, input L2 time constant 3 233/9 0.03862660944206009
+preceding L2 time error factor 74.153491093188
+p, rate, input L2 time constant 2 29 0.034482758620689655
+preceding L2 time error factor 35.031546770286
+reference price, combined loss 0.07117282896533456 1.9533328289653347
+conditional lower bound in units of 1e-12 18157

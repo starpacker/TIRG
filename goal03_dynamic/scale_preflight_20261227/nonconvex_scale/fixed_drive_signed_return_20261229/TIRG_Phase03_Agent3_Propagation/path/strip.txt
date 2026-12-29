@@ -1,0 +1,4 @@
+PASS five exponential pairs, omega 30
+PASS five exponential pairs, omega 50
+PASS five exponential pairs, omega 70
+PASS five exponential pairs, omega 100

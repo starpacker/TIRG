@@ -1,0 +1,11 @@
+OU h=0.004 omega=0 gain=3 L=0 upper=0 max_abs_error=5.33e-15
+OU h=0.004 omega=0 gain=3 L=0 upper=0 max_abs_error=3.55e-15
+OU h=0.004 omega=12 gain=4 L=0.097899125 upper=0.89103877 max_abs_error=7.99e-15
+OU h=0.004 omega=12 gain=4 L=-0.097899125 upper=0.024876881 max_abs_error=1.07e-14
+OU h=0.11 omega=5 gain=2 L=0.51670996 upper=5.152685 max_abs_error=1.78e-15
+OU h=0.11 omega=5 gain=2 L=-0.51670996 upper=1.5293749 max_abs_error=9.99e-16
+OU h=0.004 omega=3 gain=28 L=0.010537689 upper=0.019721729 max_abs_error=1.83e-13
+OU h=0.004 omega=3 gain=28 L=-0.010537689 upper=0 max_abs_error=2.17e-13
+sharp ball R=3 n=123 selected=12873 heat_max_abs_error=9.39e-17
+sharp ball R=4 n=257 selected=47273 heat_max_abs_error=1.01e-16
+PASS

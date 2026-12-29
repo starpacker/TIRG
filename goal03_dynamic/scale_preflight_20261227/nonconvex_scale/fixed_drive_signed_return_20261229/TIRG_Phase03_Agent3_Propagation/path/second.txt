@@ -1,0 +1,11 @@
+exact physical gradient passed
+Wick L2 squared 75.38667837105471 0.47267379370712514
+p4 gamma 19.0236548
+E 18.2269075890913 5.66214212740935 34.94695694635892
+error L4 22.8451256
+ev,pe 346.7539693976904 189.92196370162216
+M grad p rank one and three 145.3197981 39.4333482
+linear correction norm 93.287212
+nu trial residual 576.1092812993126 nu total 1231.9435533294184
+PASS signed second trial, residual < 577, full L2 < 1232, score L4 < 57
+PASS score-density product norm < 42.3, Peano rectangular budget

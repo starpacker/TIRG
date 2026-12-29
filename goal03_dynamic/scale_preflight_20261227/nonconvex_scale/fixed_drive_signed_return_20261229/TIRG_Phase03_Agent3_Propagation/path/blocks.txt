@@ -1,0 +1,28 @@
+vertices 0.4945746166666667 0.9636363 1.9810792 5.126194616666667 42.4822037 147.2996946 396.3996861
+pair cost 0.02695322793446782 all through rank 19 contractive
+cap 12 depth 10 tail units of 1e-14 1089823426
+cap 12 depth 12 tail units of 1e-14 1070702457
+cap 12 depth 16 tail units of 1e-14 1070510661
+cap 12 depth 20 tail units of 1e-14 1070510654
+cap 12 depth 25 tail units of 1e-14 1070510654
+cap 14 depth 10 tail units of 1e-14 133827731
+cap 14 depth 12 tail units of 1e-14 80901105
+cap 14 depth 16 tail units of 1e-14 79725701
+cap 14 depth 20 tail units of 1e-14 79725513
+cap 14 depth 25 tail units of 1e-14 79725513
+cap 16 depth 10 tail units of 1e-14 88133051
+cap 16 depth 12 tail units of 1e-14 10007575
+cap 16 depth 16 tail units of 1e-14 6780984
+cap 16 depth 20 tail units of 1e-14 6779027
+cap 16 depth 25 tail units of 1e-14 6779027
+cap 18 depth 10 tail units of 1e-14 90254052
+cap 18 depth 12 tail units of 1e-14 5763260
+cap 18 depth 16 tail units of 1e-14 659304
+cap 18 depth 20 tail units of 1e-14 650001
+cap 18 depth 25 tail units of 1e-14 649996
+cap 19 depth 10 tail units of 1e-14 90715041
+cap 19 depth 12 tail units of 1e-14 5819585
+cap 19 depth 16 tail units of 1e-14 138418
+cap 19 depth 20 tail units of 1e-14 121450
+cap 19 depth 25 tail units of 1e-14 121431
+PASS original h=1/250 after equal-degree resummation (not sign)
