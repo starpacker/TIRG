@@ -1,4 +1,4 @@
-# 认领状态 · 2026-12-29 13:10 UTC
+# 认领状态 · 2026-12-29 13:30 UTC
 
 本表仅用于协调，不是科学验收。认领方输出独立结果 commit；负责人再更新状态。其他协作方不要同时争同一项，除非明确是独立审核。
 
@@ -8,7 +8,7 @@
 | D-B02 | OPEN | mean-direction anisotropic covariance |
 | D-B03 | OPEN · 新充分条件 | [22e90f8](https://github.com/starpacker/TIRG/commit/22e90f8771cd1bb7726fd96238a06b4dd7e83466) 给出真实联合噪电影端点有符号位移消线性、二阶余项；原 M1 coupling / U / 二阶费用未证 |
 | D-B04 | OPEN | even high feedback / J² |
-| D-B05 | OPEN · 尾项降维 | Agent3 [ed10262](https://github.com/starpacker/TIRG/commit/ed10262df24c6ea52a0500a7d024f94d85387eb2) 中帧配准后闭合代价等价真实镜像预测差稀有尾；M1实际尾未证 |
+| D-B05 | OPEN · 真低历史有符号判据 | Agent3 [ed10262](https://github.com/starpacker/TIRG/commit/ed10262df24c6ea52a0500a7d024f94d85387eb2) 闭合预测差稀有尾；[d50b0d3](https://github.com/starpacker/TIRG/commit/d50b0d3f0c8cf7bf79aca6db5b8b598a333f0e0d) 无白化因子的真实双滤波到达方向配对，全部低已知漂移精确抵消；实际隐藏差与电流未证 |
 | D-B06 | OPEN | independent ξ,p_B,J_B |
 | D-B07 | OPEN · 连续检测双侧判据 | [74e259a](https://github.com/starpacker/TIRG/commit/74e259ac77e62b08532202e66eaa511411ef5a21) 单中性逆范数充分检测；[f24e1a9](https://github.com/starpacker/TIRG/commit/f24e1a963379eef2de02aa5f0e019df28e217cfb) 检测前真后验预测差必要成本；[d6bd974](https://github.com/starpacker/TIRG/commit/d6bd974faceb28507379295a028d67fb8f366826) 原 M1 真电流/滤波记忆/探测阻尼的精确递推。实际临界界与独立 clock 未证 |
 | D-B08 | VERIFIED oracle / BLOCKED actual center | 9 组核验通过；缺 matching ordinary emitted path ledger，等待 Agent3；[交付 16e7334](https://github.com/starpacker/TIRG/commit/16e7334df63ae76c50bf435282208576241cedd2) |
