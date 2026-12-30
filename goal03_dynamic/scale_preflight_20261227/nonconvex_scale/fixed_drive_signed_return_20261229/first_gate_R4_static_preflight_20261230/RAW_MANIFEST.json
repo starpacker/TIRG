@@ -1,0 +1,11 @@
+{
+  "raw_file": "TIRG_R4_zero_field_static_preflight_20261230.npz",
+  "bytes": 31692510,
+  "sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641",
+  "library_checkpoint": "TIRG_R4_zero_field_static_preflight_20261230.npz",
+  "raw_npz_saved_in_owner_library": true,
+  "git_raw_archive": "pending",
+  "user_approval": "2026-12-30 14:28:23 UTC+8: 192000 original zero-field static preflight only",
+  "protocol_commit": "3a1eaf300ed25f72c2bcc8137938a117be74a752",
+  "analysis_commit": "e63a09769a23d1a1d47ff4c6bc725c017df8d667"
+}
