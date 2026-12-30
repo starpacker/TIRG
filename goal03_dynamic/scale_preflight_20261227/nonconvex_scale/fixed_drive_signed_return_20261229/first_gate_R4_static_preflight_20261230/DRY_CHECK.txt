@@ -1,0 +1,1 @@
+PASS deterministic constants, cosine, paired OU variance. Zero physical integration.

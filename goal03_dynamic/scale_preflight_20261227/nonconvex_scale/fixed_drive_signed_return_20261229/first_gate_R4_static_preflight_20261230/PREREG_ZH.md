@@ -1,0 +1,19 @@
+# 第一关 R4 原零场静态预检（预注册，等待明确授权；当前零新增步进）
+2026-12-30 13:51 Shanghai. User assigned this Dot solely to actual zero-field fixed-drive criticality. Existing original negative-mass development records provide only R3/R4 finite-burn summary and first shell, no archived raw hidden-source scalar histories found. Independent compensated-field raw records and R3 512 direction pilot are separate and cannot answer this original zero-field question.
+
+## Frozen budget and plan
+- R=4, original full Fourier sphere, a=.18√3 fixed in physical s, u_eff=4/3,g_eff=.02/sqrt(4/3), zero external field. Four τ=r_eng/R² rows −.234,−.20,−.175,−.15625, the last is original R4 engineering −2.5 anchor. No tuning on direction or outcome.
+- Four independent standard-normal initial chains per row, deterministic initial mean choices +Hartree, −Hartree, zero, and half positive Hartree, paired across coarse/fine. Common normals across masses only induce shared-noise diagnostics; not independent mass replicates.
+- Use same original finite-burn exponential Euler drift as 813cc4a original active_calibration.py. Engineering coarse h=.003 and fine h=.0015, each end time12; first retained common endpoint t=4.002 after nominal burn4. Each chain consumes 4000 coarse+8000 fine steps. Total 4 rows ×4 chains ×12000 = **192,000 step updates**. Stop on nonfinite/norm≥20 or completion, preserve partial receipt, zero retries or automatic extension. Per arm exact nested OU kernel innovation coarse=af cf z1+cf z2, correct marginal; does not imply distinct mass noise kernels share exact physical Brownian paths.
+- Save actual q,A,G,C,D4,B,E5,R2,Z,b_q,f,Lf at each common retained endpoint, original low Fourier modes every fourth endpoint and all retained spectral sums, seeds and receipt. Compute conditional-reaction binning lower bounds, actual filtered-drift diagnostic, q variogram, full low spectral width/first shell, paired step and initial-state sensitivity. Exact projection terms retained, no full-density inversion.
+- No A/B direction movies, no R5/R6, no confirmation, no changes to frozen physical protocol, no new trajectory until user approves precisely this budget. No claim exact stationary continuum: finite burn/Euler, four chains, one scale, shared mass noise. May locate candidate mass region and diagnostic source mechanism, **cannot by itself prove true critical fixed point or Gate D**. Require separate population/systematic bounds and scale evidence. Any additional acquisitions need separate authorization.
+
+## Verification already performed, zero physical steps
+static_preflight.py is frozen; check_algebra.py verified deterministic uniform field and cosine moments, and exact nested OU innovation variance; no diffusion draws or simulation. Run only after explicit approval, with a fresh output path:
+```
+python static_preflight.py --authorized-original-static --out <fresh-path>
+```
+The command-line flag is a guard, not permission. The user question was sent 13:51:30 Shanghai. Do not invoke unless their answer clearly approves the stated scope.
+
+## Parallel analytic status
+An independently expanded same-noise OU mean-certificate search explored noise amplitude b as well as the old parameters (comparison test w=ψ−b y, actual noise fee 18n(1−b)²). Deterministic quadrature/optimization only, no physical path simulation: best nominal numerator at τ=−.11,−.12,−.14,−.18,−.234 remained −.106,−.298,−.724,−1.747,−3.512. This is **not** an exhaustive or rigorous negative proof; the existing rigorous m>0 coverage to −.103 is not extended. Stop investing in this envelope as a deep-mass first-gate solution. Positive mean alone would not exclude shifted criticality anyway. Continue actual hidden response / independent spectral proof.
