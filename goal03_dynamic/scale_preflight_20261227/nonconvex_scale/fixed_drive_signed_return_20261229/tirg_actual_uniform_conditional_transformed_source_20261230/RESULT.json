@@ -1,0 +1,20 @@
+[
+  {
+    "tau_min": -0.234,
+    "G_tail_threshold": 0.244,
+    "conditional_source_lower": 0.07037919648,
+    "claimed": 0.07
+  },
+  {
+    "tau_min": -0.3,
+    "G_tail_threshold": 0.244,
+    "conditional_source_lower": 0.06671664,
+    "claimed": 0.066
+  },
+  {
+    "tau_min": -0.21,
+    "G_tail_threshold": 0.34,
+    "conditional_source_lower": 0.101415528,
+    "claimed": 0.101
+  }
+]

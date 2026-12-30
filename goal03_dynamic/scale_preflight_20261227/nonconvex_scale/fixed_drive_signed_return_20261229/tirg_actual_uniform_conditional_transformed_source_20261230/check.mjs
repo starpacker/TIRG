@@ -1,0 +1,3 @@
+const aLo=31176n,ad=100000n;
+if(aLo*aLo*10000n>=972n*ad*ad)throw Error("amplitude");
+let rows=[];for(let[tn,td,gn,gd,hn,hd]of [[234n,1000n,244n,1000n,70n,1000n],[30n,100n,244n,1000n,66n,1000n],[21n,100n,34n,100n,101n,1000n]]){let n=3n*gn*td*td-tn*tn*gd,d=3n*gd*td*td;if(aLo*n*hd<=hn*d*ad)throw Error("bad bound");rows.push({tau_min:-Number(tn)/Number(td),G_tail_threshold:Number(gn)/Number(gd),conditional_source_lower:Number(aLo*n)/Number(ad*d),claimed:Number(hn)/Number(hd)})}console.log(JSON.stringify(rows,null,2));
