@@ -1,5 +1,5 @@
 # Actual hidden-history reconstruction of the zero mode and probability-current spectrum
-2026-12-30; original stationary continuous zero-field M1, fixed physical drive, −.234≤τ≤0. New theorem from the inherited actual pathwise long-window lower bound; no conditional Gibbs replacement, no new sampling. It reduces the current-growth question to the evolution of a deterministic scalar filter driven by only three actual nonzero-mode scalar histories. It does NOT establish bounded current power or exclude criticality yet.
+2026-12-30; original stationary continuous zero-field M1, fixed physical drive, −.21≤τ≤0. New theorem from the inherited actual pathwise long-window lower bound; no conditional Gibbs replacement, no new sampling. It reduces the current-growth question to the evolution of a deterministic scalar filter driven by only three actual nonzero-mode scalar histories. It does NOT establish bounded current power or exclude criticality yet.
 
 ## 1. Three hidden scalar observables suffice to reconstruct q
 Use original physical s=9 t_phys, V=R³, a=.18√3, q=∫ψ, η=ψ−q, A=∫η², G=∫|D_sp η|², C=∫η³. Exact original zero-mode equation:
@@ -29,7 +29,7 @@ For every u,
 $$
  k\ge J_0:=\tau+A/6+q^2/24\ge-.234.
 $$
-This is the crucial actual restoring inequality, independent of the approximate copy. By the worker round-5 deepest time-window proof there is a fixed T and d>0 (d=.0002 can be used) with P(T^{-1}∫_0^T J_0<d)≤V^{-p} for any prescribed fixed p by choosing T first. Use p=8. On each good window the exact homogeneous error multiplier is ≤ρ=e^{-dT}<1.
+This is the crucial actual restoring inequality, independent of the approximate copy. By the worker round-5 POWER (not deeper secant-only) time-window proof there is a fixed T and d>0 (d=.001 can be used) with P(T^{-1}∫_0^T J_0<d)≤V^{-p} for any prescribed fixed p by choosing T first. Use p=8. On each good window the exact homogeneous error multiplier is ≤ρ=e^{-dT}<1.
 
 For a single length T interval reset its Brownian increment to B(0)=0. Variation of constants, followed by integration by parts of the adapted integrating factor, gives
 $$
@@ -76,6 +76,6 @@ $$
 This is a new causal reduction of the true current-power condition, not a claim that q_hat is reversible or that its increments are O(1/V). It removes the unknown high-dimensional stationary density/score from the *growth test*: a uniform bound on the actual filter increment variogram suffices to bound the original current power, with the proven reconstruction error already at the 1/V scale. It also gives an independent route to localize growth if actual scalar histories are available.
 
 ## 5. Limits and reproducibility
-Pinned premises: worker a27605f168881a6725614e34f54bdbd9035225f5 round5/power/POWER_ZH.md and AUDIT_DEEP_ZH.md (J_0 time-window restoration, uniform radial moments, −.234≤τ≤0), root 974a00d5657749ea82280967ef84a613ca8df5ed (actual current/variogram comparison). No external stochastic closure or independent hidden samples. Neither the conditional variance at a single time nor the current spectrum is controlled by a local conditional variance theorem. This proof uses a past window, not paired camera movies and not a new physical protocol.
+Pinned premises: worker a27605f168881a6725614e34f54bdbd9035225f5 round5/power/POWER_ZH.md (J_0 time-window restoration, uniform radial moments, −.21≤τ≤0); the deeper AUDIT_DEEP_ZH.md proves only the fixed-m secant K_m, not J_0, and cannot extend this reconstruction by itself, root 974a00d5657749ea82280967ef84a613ca8df5ed (actual current/variogram comparison). No external stochastic closure or independent hidden samples. Neither the conditional variance at a single time nor the current spectrum is controlled by a local conditional variance theorem. This proof uses a past window, not paired camera movies and not a new physical protocol.
 
 Next: seek a true bound on D_L(q_hat) from actual hidden-history joint time series and/or nonlinear hidden-source propagation. If there are no previously authorized actual negative-mass scalar histories, this is an analytic target only; do not silently replace them by Gaussian or use new acquisitions. It does not relax Gate D, which remains OPEN.
