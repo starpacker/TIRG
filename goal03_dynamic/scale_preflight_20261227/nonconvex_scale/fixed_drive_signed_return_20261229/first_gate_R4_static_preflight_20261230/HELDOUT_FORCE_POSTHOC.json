@@ -1,0 +1,1109 @@
+{
+  "scope": "whole-chain held-out finite-burn descriptive risk only; arbitrary fixed q predictor is population upper risk, finite empirical estimate not strict confidence; moment form discrepancy is a stationarity audit; no physical integrations",
+  "rows": [
+    {
+      "R": 4,
+      "rate": "coarse",
+      "tau": -0.234,
+      "Lambda": 0.36845652232432113,
+      "K": 1.225,
+      "threshold": 0.11082466028027178,
+      "chi": 3.081798294143493,
+      "V_Eb2_minus_1_over_chi": 0.049068973876854216,
+      "fits": [
+        {
+          "degree": 1,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.6053158128717304,
+              "training_scale": 0.2283744084855829,
+              "frozen_coef": [
+                0.006888108908786287,
+                -0.0729634951873177
+              ],
+              "direct_risk": 0.041798826481277127,
+              "moment_form": -0.08714843874040124,
+              "stationary_moment_discrepancy": -0.12894726522167838,
+              "risk_over_nominal_threshold": 0.3771617830866282
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.625351603761603,
+              "training_scale": 0.21055309479283488,
+              "frozen_coef": [
+                0.003014257960793091,
+                -0.07031043035142565
+              ],
+              "direct_risk": 0.048583434709085625,
+              "moment_form": 0.1744705302369055,
+              "stationary_moment_discrepancy": 0.12588709552781988,
+              "risk_over_nominal_threshold": 0.4383810840134297
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.6200320405729636,
+              "training_scale": 0.21003552426406777,
+              "frozen_coef": [
+                0.004955467207262337,
+                -0.06911442027938233
+              ],
+              "direct_risk": 0.05530391993371142,
+              "moment_form": 0.21033464271459124,
+              "stationary_moment_discrepancy": 0.15503072278087981,
+              "risk_over_nominal_threshold": 0.49902178625090926
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.6049077698589087,
+              "training_scale": 0.22734710498332503,
+              "frozen_coef": [
+                0.006160503230383219,
+                -0.0730181078126413
+              ],
+              "direct_risk": 0.04568553700237298,
+              "moment_form": -0.07489421668280627,
+              "stationary_moment_discrepancy": -0.12057975368517926,
+              "risk_over_nominal_threshold": 0.4122325923385266
+            }
+          ],
+          "pooled_direct_risk": 0.04784292953161179,
+          "pooled_ratio": 0.43169931142237344
+        },
+        {
+          "degree": 3,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.6053158128717304,
+              "training_scale": 0.2283744084855829,
+              "frozen_coef": [
+                0.019465317212528695,
+                -0.07217143422963362,
+                -0.01280618670580537,
+                -0.001110219468932185
+              ],
+              "direct_risk": 0.02993358221392462,
+              "moment_form": -0.07678436808677758,
+              "stationary_moment_discrepancy": -0.10671795030070219,
+              "risk_over_nominal_threshold": 0.2700985695622582
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.625351603761603,
+              "training_scale": 0.21055309479283488,
+              "frozen_coef": [
+                0.014182025529992589,
+                -0.06904008982363374,
+                -0.01126653128966186,
+                -0.0008071994292541805
+              ],
+              "direct_risk": 0.027825770708925862,
+              "moment_form": 0.15436582618018257,
+              "stationary_moment_discrepancy": 0.1265400554712567,
+              "risk_over_nominal_threshold": 0.25107923307461927
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.6200320405729636,
+              "training_scale": 0.21003552426406777,
+              "frozen_coef": [
+                0.015670334864271888,
+                -0.06858880972258935,
+                -0.010777541618251207,
+                -0.0005599689751525999
+              ],
+              "direct_risk": 0.027006422214264775,
+              "moment_form": 0.19647896657633168,
+              "stationary_moment_discrepancy": 0.1694725443620669,
+              "risk_over_nominal_threshold": 0.2436860365370528
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.6049077698589087,
+              "training_scale": 0.22734710498332503,
+              "frozen_coef": [
+                0.01842629924466259,
+                -0.07239389274380373,
+                -0.012450070418277809,
+                -0.000979198289301524
+              ],
+              "direct_risk": 0.027979529841475597,
+              "moment_form": -0.06643443102599988,
+              "stationary_moment_discrepancy": -0.09441396086747549,
+              "risk_over_nominal_threshold": 0.2524666420877476
+            }
+          ],
+          "pooled_direct_risk": 0.028186326244647713,
+          "pooled_ratio": 0.2543326203154195
+        }
+      ]
+    },
+    {
+      "R": 4,
+      "rate": "coarse",
+      "tau": -0.2,
+      "Lambda": 0.32251532969597935,
+      "K": 1.148,
+      "threshold": 0.09060639188929118,
+      "chi": 3.5200888233591288,
+      "V_Eb2_minus_1_over_chi": 0.04353513225826161,
+      "fits": [
+        {
+          "degree": 1,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.440585445188821,
+              "training_scale": 0.24459060311216685,
+              "frozen_coef": [
+                0.00651041521477278,
+                -0.06823068168039212
+              ],
+              "direct_risk": 0.03750480568559762,
+              "moment_form": -0.08260153986299301,
+              "stationary_moment_discrepancy": -0.12010634554859063,
+              "risk_over_nominal_threshold": 0.4139311245438782
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.4621325049173062,
+              "training_scale": 0.2254329848779895,
+              "frozen_coef": [
+                0.002905779609796102,
+                -0.06559381747412109
+              ],
+              "direct_risk": 0.04251625910766064,
+              "moment_form": 0.1495999583086547,
+              "stationary_moment_discrepancy": 0.10708369920099406,
+              "risk_over_nominal_threshold": 0.46924127780752806
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.4574681284431046,
+              "training_scale": 0.22253400256496098,
+              "frozen_coef": [
+                0.004670068804578754,
+                -0.06430858808447659
+              ],
+              "direct_risk": 0.05418105520250314,
+              "moment_form": 0.20934593434961513,
+              "stationary_moment_discrepancy": 0.155164879147112,
+              "risk_over_nominal_threshold": 0.5979827037887692
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.4389657014001687,
+              "training_scale": 0.24377529617254,
+              "frozen_coef": [
+                0.006095878149242145,
+                -0.06832935497981718
+              ],
+              "direct_risk": 0.04099645465476072,
+              "moment_form": -0.07652697039421424,
+              "stationary_moment_discrepancy": -0.11752342504897496,
+              "risk_over_nominal_threshold": 0.4524675776169619
+            }
+          ],
+          "pooled_direct_risk": 0.04379964366263053,
+          "pooled_ratio": 0.4834056709392843
+        },
+        {
+          "degree": 3,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.440585445188821,
+              "training_scale": 0.24459060311216685,
+              "frozen_coef": [
+                0.019320448757373085,
+                -0.06743768182768074,
+                -0.01309225769556467,
+                -0.0012297196567055146
+              ],
+              "direct_risk": 0.025457823392854503,
+              "moment_form": -0.07520623250365888,
+              "stationary_moment_discrepancy": -0.10066405589651338,
+              "risk_over_nominal_threshold": 0.2809716054465621
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.4621325049173062,
+              "training_scale": 0.2254329848779895,
+              "frozen_coef": [
+                0.014293506683393624,
+                -0.06457519233696594,
+                -0.01154812084777762,
+                -0.0009103566536399031
+              ],
+              "direct_risk": 0.02314156881928515,
+              "moment_form": 0.13450607964565675,
+              "stationary_moment_discrepancy": 0.1113645108263716,
+              "risk_over_nominal_threshold": 0.2554076852277821
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.4574681284431046,
+              "training_scale": 0.22253400256496098,
+              "frozen_coef": [
+                0.0153768129710161,
+                -0.0636445826317253,
+                -0.01078513684070771,
+                -0.000646793656012446
+              ],
+              "direct_risk": 0.022739279310826258,
+              "moment_form": 0.19197311167421993,
+              "stationary_moment_discrepancy": 0.16923383236339368,
+              "risk_over_nominal_threshold": 0.250967716920133
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.4389657014001687,
+              "training_scale": 0.24377529617254,
+              "frozen_coef": [
+                0.01871160035560896,
+                -0.06743218301434478,
+                -0.012853590026587895,
+                -0.001166029735954621
+              ],
+              "direct_risk": 0.02361473994318275,
+              "moment_form": -0.07212785320921489,
+              "stationary_moment_discrepancy": -0.09574259315239764,
+              "risk_over_nominal_threshold": 0.26062995612977047
+            }
+          ],
+          "pooled_direct_risk": 0.023738352866537166,
+          "pooled_ratio": 0.26199424093106194
+        }
+      ]
+    },
+    {
+      "R": 4,
+      "rate": "coarse",
+      "tau": -0.175,
+      "Lambda": 0.2936749441546227,
+      "K": 1.093,
+      "threshold": 0.07890665400203181,
+      "chi": 3.853045913008429,
+      "V_Eb2_minus_1_over_chi": 0.03947721902648921,
+      "fits": [
+        {
+          "degree": 1,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.3183684414099361,
+              "training_scale": 0.2561472093832564,
+              "frozen_coef": [
+                0.006231545282644451,
+                -0.06523948481240902
+              ],
+              "direct_risk": 0.0339468891629087,
+              "moment_form": -0.07984628323884463,
+              "stationary_moment_discrepancy": -0.11379317240175332,
+              "risk_over_nominal_threshold": 0.4302157985565398
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.3406581438945457,
+              "training_scale": 0.2362954185433935,
+              "frozen_coef": [
+                0.002834655978821036,
+                -0.06256675657440473
+              ],
+              "direct_risk": 0.03766144252348403,
+              "moment_form": 0.13333458532659148,
+              "stationary_moment_discrepancy": 0.09567314280310746,
+              "risk_over_nominal_threshold": 0.47729108526784403
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.3366736861833672,
+              "training_scale": 0.2314538023978092,
+              "frozen_coef": [
+                0.004459641062106105,
+                -0.06122881795407066
+              ],
+              "direct_risk": 0.05232986875451493,
+              "moment_form": 0.20702802505555695,
+              "stationary_moment_discrepancy": 0.15469815630104203,
+              "risk_over_nominal_threshold": 0.663187020364182
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.3156595647988938,
+              "training_scale": 0.2555722539144287,
+              "frozen_coef": [
+                0.006052821583160444,
+                -0.06537194243905123
+              ],
+              "direct_risk": 0.03719520281820936,
+              "moment_form": -0.07807057799333189,
+              "stationary_moment_discrepancy": -0.11526578081154125,
+              "risk_over_nominal_threshold": 0.47138233509751404
+            }
+          ],
+          "pooled_direct_risk": 0.040283350814779254,
+          "pooled_ratio": 0.5105190598215199
+        },
+        {
+          "degree": 3,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.3183684414099361,
+              "training_scale": 0.2561472093832564,
+              "frozen_coef": [
+                0.018999097124695243,
+                -0.06433643754322127,
+                -0.013081065180689523,
+                -0.0013100129090975019
+              ],
+              "direct_risk": 0.022209080400341634,
+              "moment_form": -0.07431631804382727,
+              "stationary_moment_discrepancy": -0.09652539844416891,
+              "risk_over_nominal_threshold": 0.28146017191110095
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.3406581438945457,
+              "training_scale": 0.2362954185433935,
+              "frozen_coef": [
+                0.014209857565959057,
+                -0.061655232684446434,
+                -0.011579420066509579,
+                -0.0009793710475751029
+              ],
+              "direct_risk": 0.019964821700460805,
+              "moment_form": 0.12173931128230442,
+              "stationary_moment_discrepancy": 0.10177448958184361,
+              "risk_over_nominal_threshold": 0.2530182270806556
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.3366736861833672,
+              "training_scale": 0.2314538023978092,
+              "frozen_coef": [
+                0.01500067250164668,
+                -0.060420795616477216,
+                -0.010628328123340908,
+                -0.000706376281358715
+              ],
+              "direct_risk": 0.019818666533420785,
+              "moment_form": 0.1885435535040315,
+              "stationary_moment_discrepancy": 0.16872488697061072,
+              "risk_over_nominal_threshold": 0.2511659730611624
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.3156595647988938,
+              "training_scale": 0.2555722539144287,
+              "frozen_coef": [
+                0.018707500158454286,
+                -0.06419974913858463,
+                -0.012922300238057646,
+                -0.0012864502367448307
+              ],
+              "direct_risk": 0.02052719849787602,
+              "moment_form": -0.07631388939391631,
+              "stationary_moment_discrepancy": -0.09684108789179233,
+              "risk_over_nominal_threshold": 0.2601453420816381
+            }
+          ],
+          "pooled_direct_risk": 0.02062994178302481,
+          "pooled_ratio": 0.2614474285336392
+        }
+      ]
+    },
+    {
+      "R": 4,
+      "rate": "coarse",
+      "tau": -0.15625,
+      "Lambda": 0.2753614835958476,
+      "K": 1.053,
+      "threshold": 0.07200754667436492,
+      "chi": 4.0872542012387445,
+      "V_Eb2_minus_1_over_chi": 0.036275135528471725,
+      "fits": [
+        {
+          "degree": 1,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.227583093879399,
+              "training_scale": 0.2639046287992742,
+              "frozen_coef": [
+                0.006034657865674545,
+                -0.06338186846814961
+              ],
+              "direct_risk": 0.031071946223491777,
+              "moment_form": -0.07864163584016748,
+              "stationary_moment_discrepancy": -0.10971358206365925,
+              "risk_over_nominal_threshold": 0.43150958001675066
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.250138024501097,
+              "training_scale": 0.24370869612955562,
+              "frozen_coef": [
+                0.002786282084506159,
+                -0.0606582001518971
+              ],
+              "direct_risk": 0.03400945792239189,
+              "moment_form": 0.12286677666683427,
+              "stationary_moment_discrepancy": 0.08885731874444237,
+              "risk_over_nominal_threshold": 0.4723040777404995
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.246669926775015,
+              "training_scale": 0.23756239333708512,
+              "frozen_coef": [
+                0.004309904114616783,
+                -0.059264796586705214
+              ],
+              "direct_risk": 0.04992726922148539,
+              "moment_form": 0.20386903219380526,
+              "stationary_moment_discrepancy": 0.15394176297231987,
+              "risk_over_nominal_threshold": 0.6933616200989079
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.2240228917827507,
+              "training_scale": 0.2635427088429541,
+              "frozen_coef": [
+                0.006022544536856516,
+                -0.06353783260949121
+              ],
+              "direct_risk": 0.03416064200522944,
+              "moment_form": -0.07973660501535251,
+              "stationary_moment_discrepancy": -0.11389724702058196,
+              "risk_over_nominal_threshold": 0.47440363660370083
+            }
+          ],
+          "pooled_direct_risk": 0.037292328843149626,
+          "pooled_ratio": 0.5178947286149648
+        },
+        {
+          "degree": 3,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.227583093879399,
+              "training_scale": 0.2639046287992742,
+              "frozen_coef": [
+                0.01859897257308226,
+                -0.06229939889729662,
+                -0.012890858500716508,
+                -0.0013613051419408722
+              ],
+              "direct_risk": 0.019892826568332238,
+              "moment_form": -0.07411134192624752,
+              "stationary_moment_discrepancy": -0.09400416849457977,
+              "risk_over_nominal_threshold": 0.27626030169160304
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.250138024501097,
+              "training_scale": 0.24370869612955562,
+              "frozen_coef": [
+                0.014001654767015316,
+                -0.059718048579193654,
+                -0.0114433143612081,
+                -0.0010228867619799231
+              ],
+              "direct_risk": 0.01781401158398204,
+              "moment_form": 0.11332713518111726,
+              "stationary_moment_discrepancy": 0.09551312359713521,
+              "risk_over_nominal_threshold": 0.24739089729776792
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.246669926775015,
+              "training_scale": 0.23756239333708512,
+              "frozen_coef": [
+                0.014609877988888999,
+                -0.05832991874022513,
+                -0.01039095318707564,
+                -0.0007432943146671887
+              ],
+              "direct_risk": 0.017820655601381456,
+              "moment_form": 0.18587892145054302,
+              "stationary_moment_discrepancy": 0.16805826584916156,
+              "risk_over_nominal_threshold": 0.24748316564610454
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.2240228917827507,
+              "training_scale": 0.2635427088429541,
+              "frozen_coef": [
+                0.018526369552216277,
+                -0.0620993579498407,
+                -0.012781932224838784,
+                -0.0013594693142097711
+              ],
+              "direct_risk": 0.01834667412131518,
+              "moment_form": -0.07937659531080471,
+              "stationary_moment_discrepancy": -0.0977232694321199,
+              "risk_over_nominal_threshold": 0.2547882127450219
+            }
+          ],
+          "pooled_direct_risk": 0.01846854196875273,
+          "pooled_ratio": 0.25648064434512435
+        }
+      ]
+    },
+    {
+      "R": 4,
+      "rate": "fine",
+      "tau": -0.234,
+      "Lambda": 0.36893938310542373,
+      "K": 1.225,
+      "threshold": 0.11111532114792703,
+      "chi": 3.090264938718745,
+      "V_Eb2_minus_1_over_chi": 0.04947000727722034,
+      "fits": [
+        {
+          "degree": 1,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.606043597097904,
+              "training_scale": 0.2287018485705108,
+              "frozen_coef": [
+                0.006835118959076536,
+                -0.07295371655429776
+              ],
+              "direct_risk": 0.04146831530317976,
+              "moment_form": -0.08707921083025116,
+              "stationary_moment_discrepancy": -0.12854752613343093,
+              "risk_over_nominal_threshold": 0.37320069703054976
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.626097064817719,
+              "training_scale": 0.2108436038256389,
+              "frozen_coef": [
+                0.00297053242869344,
+                -0.0702737255564654
+              ],
+              "direct_risk": 0.04825353776525627,
+              "moment_form": 0.17505532358263598,
+              "stationary_moment_discrepancy": 0.12680178581737972,
+              "risk_over_nominal_threshold": 0.4342653854279616
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.6207999752941993,
+              "training_scale": 0.21024986494812314,
+              "frozen_coef": [
+                0.004905961045505482,
+                -0.06907148192889899
+              ],
+              "direct_risk": 0.05514385160650597,
+              "moment_form": 0.2120107233480777,
+              "stationary_moment_discrepancy": 0.1568668717415717,
+              "risk_over_nominal_threshold": 0.4962758604017654
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.605682410803714,
+              "training_scale": 0.22771395864615232,
+              "frozen_coef": [
+                0.006104938510965763,
+                -0.07303046254046965
+              ],
+              "direct_risk": 0.045315224342449834,
+              "moment_form": -0.0758298002012131,
+              "stationary_moment_discrepancy": -0.12114502454366294,
+              "risk_over_nominal_threshold": 0.40782156658776153
+            }
+          ],
+          "pooled_direct_risk": 0.04754523225434796,
+          "pooled_ratio": 0.4278908773620096
+        },
+        {
+          "degree": 3,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.606043597097904,
+              "training_scale": 0.2287018485705108,
+              "frozen_coef": [
+                0.01940534901185058,
+                -0.07218016254207994,
+                -0.012802810602665068,
+                -0.0011141835750722363
+              ],
+              "direct_risk": 0.029618602577808163,
+              "moment_form": -0.07698490866211938,
+              "stationary_moment_discrepancy": -0.10660351123992753,
+              "risk_over_nominal_threshold": 0.26655732325497333
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.626097064817719,
+              "training_scale": 0.2108436038256389,
+              "frozen_coef": [
+                0.014135138973279901,
+                -0.06903224729769546,
+                -0.011267214892731017,
+                -0.0008116728193528791
+              ],
+              "direct_risk": 0.02760912785311797,
+              "moment_form": 0.1550297511446841,
+              "stationary_moment_discrepancy": 0.12742062329156612,
+              "risk_over_nominal_threshold": 0.2484727359637663
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.6207999752941993,
+              "training_scale": 0.21024986494812314,
+              "frozen_coef": [
+                0.01560309187200879,
+                -0.06855372380427861,
+                -0.010761552806145231,
+                -0.0005647232467298195
+              ],
+              "direct_risk": 0.026760985137965022,
+              "moment_form": 0.1978165110403023,
+              "stationary_moment_discrepancy": 0.17105552590233727,
+              "risk_over_nominal_threshold": 0.24083974074410777
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.605682410803714,
+              "training_scale": 0.22771395864615232,
+              "frozen_coef": [
+                0.01836927106886367,
+                -0.07242435594864198,
+                -0.012450714857299323,
+                -0.0009805374290182238
+              ],
+              "direct_risk": 0.02774364784229762,
+              "moment_form": -0.06794039587476797,
+              "stationary_moment_discrepancy": -0.09568404371706558,
+              "risk_over_nominal_threshold": 0.24968336999505855
+            }
+          ],
+          "pooled_direct_risk": 0.02793309085279719,
+          "pooled_ratio": 0.2513882924894765
+        }
+      ]
+    },
+    {
+      "R": 4,
+      "rate": "fine",
+      "tau": -0.2,
+      "Lambda": 0.3229782802913173,
+      "K": 1.148,
+      "threshold": 0.0908666982055198,
+      "chi": 3.5288525741101306,
+      "V_Eb2_minus_1_over_chi": 0.04398460287195982,
+      "fits": [
+        {
+          "degree": 1,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.4413827083286606,
+              "training_scale": 0.24490654154096808,
+              "frozen_coef": [
+                0.006466967478889061,
+                -0.06823949782524862
+              ],
+              "direct_risk": 0.03722053981004277,
+              "moment_form": -0.08246386289338214,
+              "stationary_moment_discrepancy": -0.11968440270342492,
+              "risk_over_nominal_threshold": 0.40961695037997725
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.4629413485116631,
+              "training_scale": 0.22572129246126785,
+              "frozen_coef": [
+                0.0028700679360497295,
+                -0.06557870297536628
+              ],
+              "direct_risk": 0.04223528594136751,
+              "moment_form": 0.15021189221423936,
+              "stationary_moment_discrepancy": 0.10797660627287185,
+              "risk_over_nominal_threshold": 0.46480489305158745
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.4582985421854568,
+              "training_scale": 0.2227224453110158,
+              "frozen_coef": [
+                0.00463181365645617,
+                -0.06428439439872073
+              ],
+              "direct_risk": 0.05408477222723735,
+              "moment_form": 0.21113529222328453,
+              "stationary_moment_discrepancy": 0.1570505199960472,
+              "risk_over_nominal_threshold": 0.5952100526962023
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.4398028679410508,
+              "training_scale": 0.2441425187824577,
+              "frozen_coef": [
+                0.006051320315239332,
+                -0.06836185212734122
+              ],
+              "direct_risk": 0.04065616466651133,
+              "moment_form": -0.07742731932311275,
+              "stationary_moment_discrepancy": -0.11808348398962408,
+              "risk_over_nominal_threshold": 0.4474264551195239
+            }
+          ],
+          "pooled_direct_risk": 0.04354919066128973,
+          "pooled_ratio": 0.47926458781182274
+        },
+        {
+          "degree": 3,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.4413827083286606,
+              "training_scale": 0.24490654154096808,
+              "frozen_coef": [
+                0.019268900802502244,
+                -0.06746844812781819,
+                -0.013087935038076653,
+                -0.0012324696735174026
+              ],
+              "direct_risk": 0.025192223585589757,
+              "moment_form": -0.07529414153483815,
+              "stationary_moment_discrepancy": -0.10048636512042791,
+              "risk_over_nominal_threshold": 0.2772437436717539
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.4629413485116631,
+              "training_scale": 0.22572129246126785,
+              "frozen_coef": [
+                0.014252527881499971,
+                -0.06459324743364736,
+                -0.011547100876628972,
+                -0.0009132305423344668
+              ],
+              "direct_risk": 0.022964863714790482,
+              "moment_form": 0.1351742964084095,
+              "stationary_moment_discrepancy": 0.11220943269361902,
+              "risk_over_nominal_threshold": 0.25273135448202577
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.4582985421854568,
+              "training_scale": 0.2227224453110158,
+              "frozen_coef": [
+                0.01531855573312498,
+                -0.0636304263639639,
+                -0.010766820726816116,
+                -0.0006501456492794292
+              ],
+              "direct_risk": 0.022540641994173095,
+              "moment_form": 0.19342145497444507,
+              "stationary_moment_discrepancy": 0.17088081298027197,
+              "risk_over_nominal_threshold": 0.24806273848744112
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.4398028679410508,
+              "training_scale": 0.2441425187824577,
+              "frozen_coef": [
+                0.018664894641663404,
+                -0.06748677994574002,
+                -0.012853745578447406,
+                -0.0011661309361022637
+              ],
+              "direct_risk": 0.023415596492385907,
+              "moment_form": -0.07354942207833903,
+              "stationary_moment_discrepancy": -0.09696501857072494,
+              "risk_over_nominal_threshold": 0.2576917281557337
+            }
+          ],
+          "pooled_direct_risk": 0.02352833144673481,
+          "pooled_ratio": 0.2589323911992386
+        }
+      ]
+    },
+    {
+      "R": 4,
+      "rate": "fine",
+      "tau": -0.175,
+      "Lambda": 0.29410946888558887,
+      "K": 1.093,
+      "threshold": 0.07914032908340637,
+      "chi": 3.861939886534225,
+      "V_Eb2_minus_1_over_chi": 0.03995671000561757,
+      "fits": [
+        {
+          "degree": 1,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.319195808299027,
+              "training_scale": 0.25645168459956347,
+              "frozen_coef": [
+                0.006195750547670451,
+                -0.06525939299784417
+              ],
+              "direct_risk": 0.03369951963585299,
+              "moment_form": -0.07965691653300055,
+              "stationary_moment_discrepancy": -0.11335643616885355,
+              "risk_over_nominal_threshold": 0.42581980674274056
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.341493252065534,
+              "training_scale": 0.23657900836369042,
+              "frozen_coef": [
+                0.0028053854625462184,
+                -0.06256553436794184
+              ],
+              "direct_risk": 0.037422595805252264,
+              "moment_form": 0.13396914070659094,
+              "stationary_moment_discrepancy": 0.09654654490133868,
+              "risk_over_nominal_threshold": 0.4728637881428622
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.337526924957404,
+              "training_scale": 0.23162408123174313,
+              "frozen_coef": [
+                0.0044300149176060505,
+                -0.061215995359093535
+              ],
+              "direct_risk": 0.05227180712555865,
+              "moment_form": 0.20886550158451256,
+              "stationary_moment_discrepancy": 0.1565936944589539,
+              "risk_over_nominal_threshold": 0.6604951954454111
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.3165204620474458,
+              "training_scale": 0.2559378488464154,
+              "frozen_coef": [
+                0.006016785908346856,
+                -0.06541636203734759
+              ],
+              "direct_risk": 0.03688553709510733,
+              "moment_form": -0.07893501996260888,
+              "stationary_moment_discrepancy": -0.11582055705771621,
+              "risk_over_nominal_threshold": 0.4660776309918232
+            }
+          ],
+          "pooled_direct_risk": 0.04006986491544281,
+          "pooled_ratio": 0.5063141053307092
+        },
+        {
+          "degree": 3,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.319195808299027,
+              "training_scale": 0.25645168459956347,
+              "frozen_coef": [
+                0.01895480017463675,
+                -0.06438037365314134,
+                -0.013076317326617083,
+                -0.0013116797437228679
+              ],
+              "direct_risk": 0.021980988786053698,
+              "moment_form": -0.07431898812843052,
+              "stationary_moment_discrepancy": -0.09629997691448422,
+              "risk_over_nominal_threshold": 0.2777469975249639
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.341493252065534,
+              "training_scale": 0.23657900836369042,
+              "frozen_coef": [
+                0.014174111490932612,
+                -0.061688009317302096,
+                -0.0115772750769795,
+                -0.000981235179926559
+              ],
+              "direct_risk": 0.019816707431132254,
+              "moment_form": 0.12240593508455322,
+              "stationary_moment_discrepancy": 0.10258922765342096,
+              "risk_over_nominal_threshold": 0.25039960865271776
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.337526924957404,
+              "training_scale": 0.23162408123174313,
+              "frozen_coef": [
+                0.014950326616674251,
+                -0.060419987398744573,
+                -0.010609183617053547,
+                -0.0007085335919065724
+              ],
+              "direct_risk": 0.019653411119317878,
+              "moment_form": 0.19005668775965667,
+              "stationary_moment_discrepancy": 0.1704032766403388,
+              "risk_over_nominal_threshold": 0.24833623194319868
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.3165204620474458,
+              "training_scale": 0.2559378488464154,
+              "frozen_coef": [
+                0.0186690231462553,
+                -0.0642688450576161,
+                -0.01292220310681784,
+                -0.001285481176273163
+              ],
+              "direct_risk": 0.020355891172487834,
+              "moment_form": -0.07765103542038815,
+              "stationary_moment_discrepancy": -0.09800692659287598,
+              "risk_over_nominal_threshold": 0.2572126172363355
+            }
+          ],
+          "pooled_direct_risk": 0.020451749627247915,
+          "pooled_ratio": 0.25842386383930394
+        }
+      ]
+    },
+    {
+      "R": 4,
+      "rate": "fine",
+      "tau": -0.15625,
+      "Lambda": 0.27576650929864216,
+      "K": 1.053,
+      "threshold": 0.07221953243186904,
+      "chi": 4.09621552284849,
+      "V_Eb2_minus_1_over_chi": 0.03677612763004451,
+      "fits": [
+        {
+          "degree": 1,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.2284142044526465,
+              "training_scale": 0.2642004305998338,
+              "frozen_coef": [
+                0.006004804240486219,
+                -0.06340836389599688
+              ],
+              "direct_risk": 0.03085246094201582,
+              "moment_form": -0.07841257863499373,
+              "stationary_moment_discrepancy": -0.10926503957700956,
+              "risk_over_nominal_threshold": 0.42720383119513583
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.2509749581837157,
+              "training_scale": 0.24398819339379746,
+              "frozen_coef": [
+                0.0027620543833658108,
+                -0.06066592210198657
+              ],
+              "direct_risk": 0.03380250577317789,
+              "moment_form": 0.12351660916830393,
+              "stationary_moment_discrepancy": 0.08971410339512603,
+              "risk_over_nominal_threshold": 0.46805212710379607
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.2475208311427255,
+              "training_scale": 0.2377215074815237,
+              "frozen_coef": [
+                0.004286784218425734,
+                -0.05925871741670553
+              ],
+              "direct_risk": 0.04989087575489106,
+              "moment_form": 0.20572813168268506,
+              "stationary_moment_discrepancy": 0.155837255927794,
+              "risk_over_nominal_threshold": 0.6908224696962343
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.2248821738672442,
+              "training_scale": 0.2639069896921362,
+              "frozen_coef": [
+                0.005992992557565767,
+                -0.06358918397373178
+              ],
+              "direct_risk": 0.03387820223505469,
+              "moment_form": -0.08056634776689986,
+              "stationary_moment_discrepancy": -0.11444455000195455,
+              "risk_over_nominal_threshold": 0.4691002709968378
+            }
+          ],
+          "pooled_direct_risk": 0.03710601117628487,
+          "pooled_ratio": 0.513794674748001
+        },
+        {
+          "degree": 3,
+          "heldout": [
+            {
+              "held_chain": 0,
+              "training_mean": 1.2284142044526465,
+              "training_scale": 0.2642004305998338,
+              "frozen_coef": [
+                0.018560744242634503,
+                -0.062350554636883826,
+                -0.012886144603168979,
+                -0.0013622314630818621
+              ],
+              "direct_risk": 0.0196921011196914,
+              "moment_form": -0.07405034314597359,
+              "stationary_moment_discrepancy": -0.09374244426566498,
+              "risk_over_nominal_threshold": 0.27267001677515246
+            },
+            {
+              "held_chain": 1,
+              "training_mean": 1.2509749581837157,
+              "training_scale": 0.24398819339379746,
+              "frozen_coef": [
+                0.01397051092098315,
+                -0.059758878354835655,
+                -0.011440669427669126,
+                -0.0010241548539238815
+              ],
+              "direct_risk": 0.017685581014018216,
+              "moment_form": 0.11399057406197988,
+              "stationary_moment_discrepancy": 0.09630499304796167,
+              "risk_over_nominal_threshold": 0.24488639594423517
+            },
+            {
+              "held_chain": 2,
+              "training_mean": 1.2475208311427255,
+              "training_scale": 0.2377215074815237,
+              "frozen_coef": [
+                0.014566232941681013,
+                -0.058337317063268314,
+                -0.010371896677046117,
+                -0.0007445486624072417
+              ],
+              "direct_risk": 0.017678571037518787,
+              "moment_form": 0.18743770977290308,
+              "stationary_moment_discrepancy": 0.16975913873538429,
+              "risk_over_nominal_threshold": 0.2447893311161564
+            },
+            {
+              "held_chain": 3,
+              "training_mean": 1.2248821738672442,
+              "training_scale": 0.2639069896921362,
+              "frozen_coef": [
+                0.01849446558377579,
+                -0.06217631182703205,
+                -0.012781912868732793,
+                -0.001357826512654531
+              ],
+              "direct_risk": 0.018195764271942052,
+              "moment_form": -0.08063747435296253,
+              "stationary_moment_discrepancy": -0.09883323862490459,
+              "risk_over_nominal_threshold": 0.2519507349221306
+            }
+          ],
+          "pooled_direct_risk": 0.018313004360792615,
+          "pooled_ratio": 0.2535741196894187
+        }
+      ]
+    }
+  ]
+}
