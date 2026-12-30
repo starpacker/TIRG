@@ -1,0 +1,7 @@
+# R6 final development disposition — 2026-12-30 16:23 Shanghai
+
+The initial matched R5/R6 static development protocol authorized a combined maximum 192,000 integration steps. R5 was completed (96,000 with valid full receipt, zero reruns) and retained in 9b1f26ca2cf9d725995486cecde53d60725654f2. R6 stopped after the last verifiable 72,000/96,000 logged steps due to execution transport failure; no recoverable completed raw NPZ or valid receipt exists. Neither the final result nor the number of steps after the last log is inferred. The combined consumed budget is at least 168,000; no complete R6 observations enter the scientific record.
+
+The separate proposal for a replacement R6, maximum 96,000 steps, was explicitly declined by the owner at 16:23:13: 不再积分，仅继续解析. Replacement is CANCELLED. No new physical integration, physical acquisition, confirmation-set access, or protocol change is authorized. The reproducible checkpoint protection in 252f0cb9d376aeb40f224249feda88bc67d6f271 remains archived but will not be exercised on additional physical trajectories. No new integration occurred in this decision.
+
+First gate remains INCONCLUSIVE; proceed strictly with analytic work and already authorized archived data as auxiliary checks. In particular the actual zero-field fixed-drive criticality condition is neither established nor ruled out uniformly by the two matched R4/R5 boxes. No inference about missing R6 is made.
