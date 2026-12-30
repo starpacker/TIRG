@@ -44,7 +44,7 @@
 ## 3. 真正数学第一关：明确的剩余总体证明目标
 
 * 原高子空间共用 metric 的实际点态收缩，[826822c](https://github.com/starpacker/TIRG/commit/826822c) 适用于全高 union 而不需平均场。后续 [R17–19](ROUND_19/REPORT_ZH.md) 真实背景上的高 direct return 和确定性 mean Schur 存严格正余量，包括所测最深 τ 窗口；内生随机历史响应不等于 prescribed trajectory。
-* [R20](ROUND_20/REPORT_ZH.md) 把真正 χ divergence 同实际随机 low-tangent covariance-work 联系：在已证的 regular candidate 下 (mathcal C_T≥.0023χ−.502)，随 χ 发散；真正 no-go 可通过统一 (mathcal C_T/S_T<.010−ε) 封闭。不能将确定性 Schur 恢复当真实人口响应。
+* [R20](ROUND_20/REPORT_ZH.md) 把真正 χ divergence 同实际随机 low-tangent covariance-work 联系：在已证的 regular candidate 下 (C_T≥.0023χ−.502)，随 χ 发散；真正 no-go 可通过统一 (C_T/S_T<.010−ε) 封闭。不能将确定性 Schur 恢复当真实总体响应。
 * [R42–44](ROUND_44/REPORT_ZH.md) 显示固定物理 cube 的真实低场热涨落不消失，实际因果高/低 cut entropy 具有体积代价；不能直接把高模式替换成 homogeneous clamped 或独立噪声。高带源/隐藏谱与实际低历史介导仍欠。
 * [R63](ROUND_63/REPORT_ZH.md) 针对真正 semigroup gradient 而非外加切线：取 G=I−.0648K，保留74.08% quartic；对真正 χ=2H₀，D（状态 Hessian）、H（场×灵敏度）及空间项满足 D+γH+.5832K₂≤1/2+|τ|B。若 regular slow critical candidate 真成立，则实际 susceptibility 权重的局域 X² 凹陷须 ≥.09675+正的传播项，真实随机灵敏度必须选择低局域势。不能从无条件正 mass 直接排除它。
 * [R64](ROUND_64/REPORT_ZH.md) 给出新的明确 sufficient no-go：actual conditional p(ξ_x|Z_x) 的 local killing form ground λ_R(x,Z)=inf[D_R E_p|g'|²+γ E_p ξ²g²], D_R=.9352N/V。若能真实统一证 λ_R>|τ|+ε（或全态形式的等价充分界），则 **χ_e≤1/ε** uniform；原目标临界易感发散被严格排除。没有支付实际 conditional p 的罕见区域与局部谱隙下界。一个数学 Gaussian centered variance=2 的例子能满足无条件热方差量级，却有 local λ≈.222<.234；这说明无条件正恢复、热方差或名义 q m>0 不够，不是 M1 的反例。真实总体条件谱界或正向临界构造仍是不可跳过的下一步。
