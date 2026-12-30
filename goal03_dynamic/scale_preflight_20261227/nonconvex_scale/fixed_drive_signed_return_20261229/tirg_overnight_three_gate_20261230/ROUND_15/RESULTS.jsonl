@@ -1,0 +1,4 @@
+{"D":".0348","ok":true,"nbox":680,"maxdepth":27,"stats":{"radial":42,"mean":167,"D":80,"separate-affine-opt":40,"affine":2,"radial2":5,"spectral":2,"J0":3},"cache":348}
+{"D":".035","ok":true,"nbox":746,"maxdepth":28,"stats":{"radial":43,"mean":192,"D":79,"separate-affine-opt":50,"affine":1,"radial2":4,"spectral":2,"J0":3},"cache":408}
+{"D":".03553","ok":true,"nbox":1842,"maxdepth":38,"stats":{"radial":91,"mean":568,"D":70,"separate-affine-opt":179,"radial2":8,"spectral":3,"J0":3},"cache":772}
+{"D":".0356","ok":true,"nbox":1976,"maxdepth":42,"stats":{"radial":117,"mean":612,"D":71,"separate-affine-opt":175,"radial2":8,"spectral":3,"J0":3},"cache":691}
