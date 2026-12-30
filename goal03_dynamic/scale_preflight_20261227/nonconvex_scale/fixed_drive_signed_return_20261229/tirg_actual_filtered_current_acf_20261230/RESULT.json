@@ -1,0 +1,70 @@
+{
+  "scope": "nominal finite-burn diagnostics; conditional on exact population covariance, no certified current sign",
+  "rows": [
+    {
+      "R": 3,
+      "r_engineering": 1,
+      "tau": 0.1111111111111111,
+      "delta_physical_s": 0.10800000000000001,
+      "chi": 2.6887378385237652,
+      "bandpassScaledLower": 0.6776825558820242,
+      "OU_threshold_scaled": 0.7289045620004808,
+      "margin_scaled": -0.05122200611845662,
+      "conditional_VPj_lower": 0,
+      "uniformACFErrorTolerance_fixedChi": -0.020208637913685733,
+      "minimumChi_fixedACF": 2.9675476595738726
+    },
+    {
+      "R": 4,
+      "r_engineering": -2.5,
+      "tau": -0.15625,
+      "delta_physical_s": 0.192,
+      "chi": 3.1329610001192396,
+      "bandpassScaledLower": 0.7928020558787654,
+      "OU_threshold_scaled": 0.7580427204681706,
+      "margin_scaled": 0.03475933541059484,
+      "conditional_VPj_lower": 0.00016901931680365123,
+      "uniformACFErrorTolerance_fixedChi": 0.012232212934842217,
+      "minimumChi_fixedACF": 2.951756906894713
+    },
+    {
+      "R": 4,
+      "r_engineering": -1.5,
+      "tau": -0.09375,
+      "delta_physical_s": 0.192,
+      "chi": 3.4947440389867808,
+      "bandpassScaledLower": 0.809943429067213,
+      "OU_threshold_scaled": 0.7775179206366057,
+      "margin_scaled": 0.03242550843060721,
+      "conditional_VPj_lower": 0.00012516426949080867,
+      "uniformACFErrorTolerance_fixedChi": 0.01022963124690276,
+      "minimumChi_fixedACF": 3.314800162045355
+    },
+    {
+      "R": 4,
+      "r_engineering": -0.5,
+      "tau": -0.03125,
+      "delta_physical_s": 0.192,
+      "chi": 3.46996292696838,
+      "bandpassScaledLower": 0.8104222585592432,
+      "OU_threshold_scaled": 0.7762844980286625,
+      "margin_scaled": 0.03413776053058071,
+      "conditional_VPj_lower": 0.00014021954149226684,
+      "uniformACFErrorTolerance_fixedChi": 0.010846728003266557,
+      "minimumChi_fixedACF": 3.281672782701242
+    },
+    {
+      "R": 4,
+      "r_engineering": 0.5,
+      "tau": 0.03125,
+      "delta_physical_s": 0.192,
+      "chi": 3.166076877323363,
+      "bandpassScaledLower": 0.7983073223690517,
+      "OU_threshold_scaled": 0.7599660233244463,
+      "margin_scaled": 0.03834129904460537,
+      "conditional_VPj_lower": 0.00020260256664331996,
+      "uniformACFErrorTolerance_fixedChi": 0.013351618792929528,
+      "minimumChi_fixedACF": 2.9659875196030194
+    }
+  ]
+}
