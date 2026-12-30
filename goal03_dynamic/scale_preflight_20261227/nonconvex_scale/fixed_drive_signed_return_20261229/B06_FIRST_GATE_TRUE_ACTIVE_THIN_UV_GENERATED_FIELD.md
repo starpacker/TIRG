@@ -35,7 +35,7 @@ Pay its second term with Y4/288 plus a constant times ||DY||₄⁴. The self ter
 $$
  (a/2)\sqrt{Y4}\sqrt X \le(c/2)X+a^2Y4/(8c).
 $$
-Since 1/72−1/288−a²/(8c)>0.00439 (strict rational arithmetic), the genuine quartic budget absorbs all terms. We obtain
+Since 1/72−1/288−a²/(8c)>0.00438 (strict rational arithmetic), the genuine quartic budget absorbs all terms. We obtain
 $$
  E\|w\|_2^2+E\|w\|_4^4\le C_M n^2,\quad E\|\eta\|_4^4\le C_M n^2
 $$
