@@ -2,12 +2,12 @@
 2026-12-30 original fixed-drive zero-field stationary M1. Complements 215b258 (actual current filtered-force equivalence). This pays the unknown instantaneous mixed term in the polynomial static-source ledger in terms of actual current power and a directly testable one-time variance. No new data.
 
 ## 1. General identity without a time-spectrum derivative
-Write j=v_q for the actual stationary probability current in the zero-mode direction. E j=0. Define its adapted unit filter U_j(t)=∫_0^∞e^{-u}j(t−u)du, so dU_j=(j−U_j)dt, EU_j²=P(j). Let f be a smooth real observable of the full original state with f and L_gen f square integrable, and its martingale variation integrable against U_j after ordinary localization. The original generator equation has df=L_gen f dt+dM_f. Since U_j is adapted and finite variation, the mixed quadratic variation is exactly zero. Stationarity and product rule give the exact identity
+Write j=v_q for the actual stationary probability current in the zero-mode direction. E j=0. Define its adapted unit filter U_j(t)=∫_0^∞e^{-u}j(t−u)du, so dU_j=(j−U_j)dt, EU_j²=P(j). Let f be a smooth real observable of the full original state with f and L_gen f square integrable, and E||∇f||² finite. The original generator equation has df=L_gen f dt+dM_f. Since U_j is adapted and finite variation, the mixed quadratic variation is exactly zero. Stationarity and product rule give the exact identity
 $$
  0=E[U_j L_{\rm gen}f+f(j-U_j)],\qquad
  \boxed{E[fj]=E[U_j(f-L_{\rm gen} f)].}
 $$
-This is not Itô isometry with a future kernel. All terms can first be localized in the original finite-dimensional process and integrated on a finite interval, then recovered by actual finite-volume moments. Thus
+This is not Itô isometry with a future kernel. A precise localization needs no high score moments: use bounded smooth θ_M(U_j) with |θ_M'|≤1, θ_M→identity in L² and θ_M'→1 pointwise. The product θ_M(U_j)f has integrable martingale because θ_M is bounded and E||∇f||² finite. Stationarity gives 0=E[θ_M(U_j)Lf+f θ_M'(U_j)(j−U_j)]. Let M→∞ by Cauchy–Schwarz and dominated convergence using f,Lf,j,U_j∈L². Thus
 $$
  |E[fj]|\le\sqrt{P(j)\,\mathrm{Var}(f-L_{\rm gen} f)}.
 $$
