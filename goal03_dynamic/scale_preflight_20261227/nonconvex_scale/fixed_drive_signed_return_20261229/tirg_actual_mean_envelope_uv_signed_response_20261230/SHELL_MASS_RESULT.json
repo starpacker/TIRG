@@ -1,0 +1,90 @@
+[
+  {
+    "R": 4,
+    "tau": -0.234,
+    "mask": "outer_width1",
+    "modes": 164,
+    "density": 2.5625,
+    "mean_power": 0.37503538123695196,
+    "chain_min": 0.37341145446158935,
+    "chain_max": 0.3768626591988007,
+    "mean_power_per_density": 0.1463552707266154
+  },
+  {
+    "R": 4,
+    "tau": -0.234,
+    "mask": "exact_outer",
+    "modes": 6,
+    "density": 0.09375,
+    "mean_power": 0.010026340991564202,
+    "chain_min": 0.00996010654996587,
+    "chain_max": 0.01015648836751195,
+    "mean_power_per_density": 0.10694763724335149
+  },
+  {
+    "R": 4,
+    "tau": -0.15625,
+    "mask": "outer_width1",
+    "modes": 164,
+    "density": 2.5625,
+    "mean_power": 0.3800958188416417,
+    "chain_min": 0.3784568918558069,
+    "chain_max": 0.3819400994014152,
+    "mean_power_per_density": 0.1483300756455187
+  },
+  {
+    "R": 4,
+    "tau": -0.15625,
+    "mask": "exact_outer",
+    "modes": 6,
+    "density": 0.09375,
+    "mean_power": 0.010124437325989326,
+    "chain_min": 0.01005693568226182,
+    "chain_max": 0.010255374680054746,
+    "mean_power_per_density": 0.10799399814388615
+  },
+  {
+    "R": 5,
+    "tau": -0.234,
+    "mask": "outer_width1",
+    "modes": 264,
+    "density": 2.112,
+    "mean_power": 0.27959165046274714,
+    "chain_min": 0.27886108332737225,
+    "chain_max": 0.28033113466582593,
+    "mean_power_per_density": 0.13238241025698255
+  },
+  {
+    "R": 5,
+    "tau": -0.234,
+    "mask": "exact_outer",
+    "modes": 30,
+    "density": 0.24,
+    "mean_power": 0.025470613857631923,
+    "chain_min": 0.025318818547781143,
+    "chain_max": 0.02574605400479377,
+    "mean_power_per_density": 0.10612755774013302
+  },
+  {
+    "R": 5,
+    "tau": -0.15625,
+    "mask": "outer_width1",
+    "modes": 264,
+    "density": 2.112,
+    "mean_power": 0.2829531553351815,
+    "chain_min": 0.28220711941926374,
+    "chain_max": 0.28375042207820356,
+    "mean_power_per_density": 0.1339740318821882
+  },
+  {
+    "R": 5,
+    "tau": -0.15625,
+    "mask": "exact_outer",
+    "modes": 30,
+    "density": 0.24,
+    "mean_power": 0.02571304659496513,
+    "chain_min": 0.025557363921184982,
+    "chain_max": 0.025990817536715137,
+    "mean_power_per_density": 0.10713769414568804
+  }
+]
