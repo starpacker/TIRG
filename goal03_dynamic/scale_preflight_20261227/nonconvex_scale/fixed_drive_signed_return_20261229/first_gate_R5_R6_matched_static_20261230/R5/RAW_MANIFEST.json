@@ -1,0 +1,10 @@
+{
+  "file": "TIRG_R5_zero_field_matched_20261230.npz",
+  "bytes": 15943887,
+  "sha256": "a6c82184c0733c334f4ff448313ca2f6168a9c4cd7aa1bbea1d5ab8bcc3b424c",
+  "owner_private_library_checkpoint": true,
+  "raw_git_export": "not authorized; previously rejected",
+  "protocol": "dced1754c0526f039373cd53895156a93934f402",
+  "completed_steps": 96000,
+  "remaining_authorized_R6": 96000
+}

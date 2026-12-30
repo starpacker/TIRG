@@ -1,0 +1,28 @@
+{
+  "scope": "original zero-field development only, not exact stationarity/continuum or Gate D",
+  "completed_step_updates": 96000,
+  "cap": 96000,
+  "coarse_complete": true,
+  "size_R": 5,
+  "physical_step_coarse": 0.048,
+  "physical_step_fine": 0.024,
+  "seed": 202612300951,
+  "first_coarse_retained_step": 1334,
+  "scalar_columns": [
+    "q",
+    "A",
+    "G",
+    "C",
+    "D4",
+    "B",
+    "E5",
+    "R2",
+    "Z",
+    "b_q",
+    "f",
+    "Lf"
+  ],
+  "step_coarse": 0.00192,
+  "step_fine": 0.00096,
+  "elapsed_s": 258.8786723613739
+}
