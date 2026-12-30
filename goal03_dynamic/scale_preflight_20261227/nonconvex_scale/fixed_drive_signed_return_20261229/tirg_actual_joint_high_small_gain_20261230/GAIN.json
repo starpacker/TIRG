@@ -1,0 +1,38 @@
+[
+  {
+    "beta": "19/100",
+    "effective_t": "117/500",
+    "rho_squared": "1159083999/1262500000",
+    "strict_rho_upper": "1"
+  },
+  {
+    "beta": "1/5",
+    "effective_t": "117/500",
+    "rho_squared": "16038/21875",
+    "strict_rho_upper": "43/50"
+  },
+  {
+    "beta": "1/4",
+    "effective_t": "117/500",
+    "rho_squared": "5103/11680",
+    "strict_rho_upper": "331/500"
+  },
+  {
+    "beta": "3/5",
+    "effective_t": "117/500",
+    "rho_squared": "132678/521875",
+    "strict_rho_upper": "101/200"
+  },
+  {
+    "beta": "1/4",
+    "effective_t": "167/500",
+    "rho_squared": "45927/73120",
+    "strict_rho_upper": "4/5"
+  },
+  {
+    "beta": "1/5",
+    "effective_t": "61/250",
+    "rho_squared": "72171/90625",
+    "strict_rho_upper": "93/100"
+  }
+]
