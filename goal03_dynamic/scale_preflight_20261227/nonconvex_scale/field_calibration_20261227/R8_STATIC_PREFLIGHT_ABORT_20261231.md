@@ -1,0 +1,9 @@
+# R8 static precheck execution abort, 2026-12-31 11:19 Shanghai
+
+Owner specifically approved two-root R8 static-only budget of 72,000 chain updates. Frozen manifest and driver committed/pushed before start in 77c331c33c3a1d28db1134ea14ca696e2d7f328c. Deterministic constructor passed (zero physics steps), true physical candidate fixed.
+
+Both roots 202612310811 and 202612310812 entered STARTED marker and were observed briefly in the launching shell. The background shell then exited; its per-command sandbox process namespace was torn down. Subsequent checks showed neither physical worker persisting, both logs empty, neither PROGRESS, terminal receipt nor static snapshot exists. The attempted update count is not known, so no valid result and no successful root. Do not attribute this to physical dynamics or mark any gate PASS/FAIL.
+
+The first checkpoint/log is after 100 paired stencils with four chains and three updates per stencil. With no checkpoint, conservatively reserve at most 1,200 attempted updates/root before that checkpoint (including interruption at the checkpoint), 2,400 combined. This is a bound for budget accounting, not measured step count. Do not run either started root again, and do not automatically change sample duration or root seeds. No actual time-odd or confirmation data were accessed.
+
+A replacement option requiring user authorization is two fresh roots, same frozen physical parameters and kernel, 2,900 paired stencils each (engineering burn 6/sample 5.6, paired .004/.002, 4 chains each): max 69,600 additional updates, combined conservative cap 72,000. Execute using a live foreground command-session, durable initial progress and checked session ID rather than detached shell children. Preserve all outcomes, no retry. Owner approval is required before the replacement.
