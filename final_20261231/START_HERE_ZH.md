@@ -45,7 +45,7 @@ verify_release.py **不从 mutable branch 读输入**；它从固定 main source
 
 ## 4. 深负质量最新解析缩减
 
-[R150](ROUND_150_DEEP_MASS_UV_MEMORY_TRUNCATION/REPORT.md) 真实原模型对全部 β≤.234：固定同一低频历史及高频噪声时，|k|≥1/4 的高频初态差在物理时间中至少以 0.0855 速率收缩，且对低频漂移的远史高频初态误差有体积一致指数上界。[R151](ROUND_151_DEEP_MASS_UV_TANGENT_MEMORY/REPORT.md) 进一步严格消元真实高频切向动力学，固定低频输入/输出的平均记忆核在物理频率半平面解析、时间矩一致有界；低频切向与随机记忆核的相关性仍未支付。[R152](ROUND_152_ADAPTIVE_TANGENT_HIGH_RESOLVENT/REPORT.md) 把高频消元提升到真实全场依赖的 lifted tangent 算子：深负质量下真正高频 resolvent 统一解析，低频 Schur 有界在明确的二次加权范数中；未证明这些低频范数或反馈符号足以关闭临界性。[R153](ROUND_153_SIGN_CONTROLLED_LOW_SCHUR/REPORT.md) 进一步用精确平方完成消除高块反馈的最坏负向影响，得到低 Schur 实部的有界饱和势下界和明确充分验收式；该真实低态加权下界仍未证明。[R154](ROUND_154_DEEP_HIGH_INNOVATION_GIVEN_LOW_HISTORY/REPORT.md) 证明即便已知完整初态及连续低频历史、仅 0.1 物理时间后，真实高频仍有 >0.322 的条件均方涨落，点位条件方差倒数的空间历史平均 <3.1；但自适应低频权重仍可能集中在低涨落区域。D 仍未通过。
+[R150](ROUND_150_DEEP_MASS_UV_MEMORY_TRUNCATION/REPORT.md) 真实原模型对全部 β≤.234：固定同一低频历史及高频噪声时，|k|≥1/4 的高频初态差在物理时间中至少以 0.0855 速率收缩，且对低频漂移的远史高频初态误差有体积一致指数上界。[R151](ROUND_151_DEEP_MASS_UV_TANGENT_MEMORY/REPORT.md) 进一步严格消元真实高频切向动力学，固定低频输入/输出的平均记忆核在物理频率半平面解析、时间矩一致有界；低频切向与随机记忆核的相关性仍未支付。[R152](ROUND_152_ADAPTIVE_TANGENT_HIGH_RESOLVENT/REPORT.md) 把高频消元提升到真实全场依赖的 lifted tangent 算子：深负质量下真正高频 resolvent 统一解析，低频 Schur 有界在明确的二次加权范数中；未证明这些低频范数或反馈符号足以关闭临界性。[R153](ROUND_153_SIGN_CONTROLLED_LOW_SCHUR/REPORT.md) 进一步用精确平方完成消除高块反馈的最坏负向影响，得到低 Schur 实部的有界饱和势下界和明确充分验收式；该真实低态加权下界仍未证明。[R154](ROUND_154_DEEP_HIGH_INNOVATION_GIVEN_LOW_HISTORY/REPORT.md) 证明即便已知完整初态及连续低频历史、仅 0.1 物理时间后，真实高频仍有 >0.322 的条件均方涨落，点位条件方差倒数的空间历史平均 <3.1；但自适应低频权重仍可能集中在低涨落区域。[R156](ROUND_156_DEL0CALIZED_ADAPTIVE_LOW_FORM/REPORT.md) 已证明任意状态依赖、空间不局域低 profile 的正下界，并用旧静态原始矩得到 12/12 名义非自适应恢复余量；该下界未达到深质量 β，旧数据也不认证总体。D 仍未通过。
 
 ## 5. 若未来研究者想重新开启原 D（不属于本轮继续工作）
 
