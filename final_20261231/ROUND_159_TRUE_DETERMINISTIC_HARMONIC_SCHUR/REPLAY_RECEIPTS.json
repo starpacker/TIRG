@@ -1,0 +1,72 @@
+{
+  "source_commit": "ffb67b3765ca251b156e8258134a3bb58499cbb0",
+  "blob_sha_verified": true,
+  "sources": [
+    {
+      "p": "fixed_bias/check_clockgap.py",
+      "sha": "4d7cb4aad7cf817c478e8d4a38ec78784a304131"
+    },
+    {
+      "p": "fixed_bias/check_angles.py",
+      "sha": "bef53e532cc3545cddf58fc15dbdd02d7571c053"
+    },
+    {
+      "p": "fixed_bias/check_bias.py",
+      "sha": "01025ee8cf26f6a96465ba41edf2229e0574cf9f"
+    },
+    {
+      "p": "fixed_bias/check_energy.py",
+      "sha": "a8c6416b56e3329672f8ec256f444b7fd6ea3e56"
+    },
+    {
+      "p": "stationary/check_occupation.py",
+      "sha": "4e6ff43cc8c2f93755da93a9224af1a4e1205545"
+    },
+    {
+      "p": "stationary/check_pair.py",
+      "sha": "248da0dfa51a6265e10ba03b2937ea58bd082831"
+    },
+    {
+      "p": "new_invariant/check_filter.py",
+      "sha": "5f3f97681c1abf8d0d48334cf89b669af16ff304"
+    },
+    {
+      "p": "new_normal/check_wick_return.py",
+      "sha": "4b63afc12254ec0ecd5af17c12fa9d4960622744"
+    },
+    {
+      "p": "new_normal/check_wick_three.py",
+      "sha": "9b609775858f2a8b051f1b91bf11a3de85da0ec6"
+    }
+  ],
+  "logs": {
+    "check_filter.log": {
+      "sha256": "258535d74934bd4511e86c189ff5c7bd16e7dc3f0f03683c3c51d5d69cf5b275",
+      "text": "PASS: high contraction, stationary moments, and rank-normalized filter residual bound\n"
+    },
+    "check_occupation.log": {
+      "sha256": "e7ac3a27d3a1eabc5cbef843473fafc348cdec388d4c52ff4b83449536c61145",
+      "text": "PASS: three strict trajectory exclusions throughout beta <= .234\n"
+    },
+    "check_pair.log": {
+      "sha256": "41d64e0d0fe2bd32ec156030e4cbf2a686c9ef0e4dd982fdd7a1f6c0b5c62d99",
+      "text": "r,H,mean-square guard above 6 beta: 1.04 0.0 0.042699060124\nr,H,mean-square guard above 6 beta: 1.04 2.8 0.0440007330857284\nr,H,mean-square guard above 6 beta: 12.0 0.0 3.211677322472\nr,H,mean-square guard above 6 beta: 12.0 2.8 3.2129789451697284\nPASS: common-noise secant gap > .04 on the full mass range\n"
+    },
+    "check_wick_return.log": {
+      "sha256": "7b6227d5f8f60fb1032461ac7fccc81bbeaa317bd98603d2662ce098b1903c05",
+      "text": "radial enclosures (display only) 0.9737765080217 1.08821741831042 0.6284153956764729 0.4166455778845 0.43887031919586295\nPASS: positive normal form, uniform weighted return norm < .70\n"
+    },
+    "check_wick_three.log": {
+      "sha256": "29af7eaf29032c15e5c0efde1fa0c2b4c4fc027cfabec2da5460e0fa7df8f1e1",
+      "text": "PASS: all 110 shift cells have weighted kernel spectral radius < 0.99\nPASS: zero-mode L4 multiplier self-coupling spectral radius < 0.90\n"
+    },
+    "clockgap.log": {
+      "sha256": "d63de8ebcfba35d7f1c37e4ae142e6c057bf2468da8b23195cc40fce5c517ffd",
+      "text": "20 1215822 6128559 1336413\n33 1310801 6296434 1352097\n63 1049887 6817049 1806864\n96 1046371 7541222 2114128\n130 1062064 8464825 2414602\n160 1056998 9423820 2635416\n185 1079759 10341595 2793597\n206 1068419 11196646 2931892\n215 1082180 11576306 2882426\n222 1083599 11890870 2919783\n228 1043127 12168316 2966181\n232 1040533 12356302 2979129\n233 1050970 12403824 2954992\n234 1044261 12451652 2964342\nPASS: surplus >1.04 and clock separation >8.65 percent.\n"
+    },
+    "harmonic.log": {
+      "sha256": "4e379b3126a0ef7036713f98ff8f4bdc5031815f3c710cc75adf38646b1e6c0f",
+      "text": "625/625 deterministic harmonic threshold intervals through beta=.15625: lowest certified gap 0.0023359185856654035\nbeta 0.15625 A 2.57138028 bound 0.15873007478161252 margin 0.0024800747816125283 extra projection fluctuation threshold 0.0\nbeta 0.234 A 2.50140528 bound 0.2029112083470331 margin -0.03108879165296689 extra projection fluctuation threshold 0.0016994357421617862\nDeep beta scalar harmonic X^2-only moment bound even optimized <= 0.20698362557806066\n"
+    }
+  }
+}
