@@ -1,0 +1,35 @@
+{
+  "scope": "independent calibrated static precheck only; finite burn and numerical step, no arrow or confirmation",
+  "seed": 202612310813,
+  "R": 8,
+  "r_eff": -9.999687197681784,
+  "H_eff": -25.38146681265667,
+  "tau": -0.15624511246377787,
+  "physical_F": -0.14021411952883464,
+  "coarse": 0.004,
+  "fine": 0.002,
+  "burn": 6,
+  "sample": 5.6,
+  "stride": 0.04,
+  "chains": 4,
+  "attempted_updates": 34800,
+  "completed_updates": 34800,
+  "cap": 34800,
+  "shape": [
+    2,
+    140,
+    4,
+    2109
+  ],
+  "maxres": [
+    2.5595830596923126e-10,
+    1.5997040907402702e-11
+  ],
+  "maxit": [
+    15,
+    13
+  ],
+  "sha256": "d350fdbcc2e2a0892761f09a48994bc4e167465bfc2a395e99a2b949d2ddadf2",
+  "elapsed_s": 2708.3344881534576,
+  "raw_file": "R8_202612310813_unordered_static.npz"
+}
