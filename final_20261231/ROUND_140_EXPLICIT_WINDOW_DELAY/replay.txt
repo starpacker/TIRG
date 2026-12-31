@@ -1,0 +1,7 @@
+6d24d1dbec438c872d86bd5a5953db700eeb11d7a501c16aed963fd7d783fad0  check_delay.py
+retained fraction > 0.7443381
+overlap upper bound below 0.828502
+PASS; C < 1200 for 0 <= beta <= 1/1000
+6066675e05306d1c76d39e152950628000575bb550cfe86fb469fb8acfed42cd  check_volume.py
+PASS; inequalities (8) and (9) of EXPLICIT_ZH hold for R >= 1000000
+PASS; additional grid bounds in DELAY_ZH hold for R >= 1000000
