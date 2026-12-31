@@ -2,7 +2,7 @@
 
 原 M1 保持零外场、固定物理驱动 $a=.18\sqrt3$、尖球、原噪声和三维。$\beta=-\tau,\ V=R^3$。本轮目标是围绕**真均值**的长波临界性。没有新增物理积分、打开确认集或更改路线图。
 
-**结论为部分排除。** 在 $0\le \beta\le1/1800$，已排除非平凡的临界长波涨落。充分大盒内 $V\operatorname{Var}(X_i)<3600$，中心化二范数弛豫率至少 $1/3600$。[显式定量证明](FEEDBACK_ZH.md) 给出了全区间的有理数核验。这个端点是保守保证值，没有定位相变。该窗中，任意低波数带的归一化线性观测有空间白噪声极限，中心化弛豫时间有统一上界。两个深负质量 $\beta=.15625,.234$ 仍未判断。原项目 Gate D 不得据此记为通过。
+**结论为部分排除。** 在 $0\le \beta\le1/1800$，已排除非平凡的临界长波涨落。[盒长条件](../moving_static/VOLUME_ZH.md) 可取 $R\ge10^6$，在这些盒内 $V\operatorname{Var}(X_i)<3600$，中心化二范数弛豫率至少 $1/3600$。[显式定量证明](FEEDBACK_ZH.md) 给出了全区间的有理数核验。这个端点是保守保证值，没有定位相变。该窗中，任意低波数带的归一化线性观测有空间白噪声极限，中心化弛豫时间有统一上界。两个深负质量 $\beta=.15625,.234$ 仍未判断。原项目 Gate D 不得据此记为通过。
 
 | 核心问题 | 已证范围与复核入口 |
 |---|---|
@@ -26,4 +26,5 @@ python moving/check_uniform.py
 python moving_static/check_ir.py
 python moving_static/check_explicit.py
 python moving/check_feedback.py
+python moving_static/check_volume.py
 ```
