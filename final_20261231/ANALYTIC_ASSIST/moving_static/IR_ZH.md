@@ -47,7 +47,7 @@ $$
 $$
 我们将证明 $Z\le C e^{Ct}$，初值 $Z(0)=0$。先列两个工具。
 
-若 $d_y$ 是点值再生向量，则 $\|d_y\|^2=N$ 且 $\int d_y d_y^Tdy=I$。对任意实向量族 $g_y$ 满足 $\|g_y\|^2\le CN$，$\int g_y g_y^Tdy\le CI$，有
+若 $d_y$ 是点值再生向量，则 $\|d_y\|^2=N$ 且 $\int d_y d_y^Tdy=I$。对任意不依赖场的实向量族 $g_y$ 满足 $\|g_y\|^2\le CN$，$\int g_y g_y^Tdy\le CI$，有
 $$
  D^2 E\int |Ag_y|^4dy\le C Z,\qquad
  D E\int X(y)^2|A^2g_y|^2dy\le C(Z+B).                                 \tag{4}
@@ -125,7 +125,27 @@ $$
 $$
 取 $T$ 为足够小的固定正数乘 $\log(1/r)$ 即得 (1)。较大 $r$ 直接用上界。
 
-## 4. 对临界判定的意义
+## 4. 任意时间滞后和任意趋零波数尺度
+
+设 $C_R(k,t)=V E_\mu[(P_t f_k-E_\mu f_k)\overline{(f_k-E_\mu f_k)}]$，$t\ge0$。对两个因素同时作用 $P_s$，以不变性和平方恒等式的极化求导，再对 $s$ 积分，得
+$$
+ C_R(k,t)=2\int_0^\infty E_\mu\langle u_s^k,u_{s+t}^k\rangle\,ds
+$$
+其中内积对首项取共轭。由 (2)–(3)，$|C_R(k,t)|\le C e^{-ct}$，并且上式 $s\ge T$ 的余项由 Cauchy 至多 $C e^{-cT}$，一致于 $t$。当 $t\le T$ 且 $s\le T$ 时，对两项梯度同时用 (8) 之后的频率平移估计，$M_q$ 保持内积，故两个波数的积分差至多 $Ce^{CT}r^{1/8}$。当 $t>T$ 直接用时间衰减。照前选择 $T$，并以 (1) 的正下界归一，缩小 $\alpha$ 后有
+$$
+ \sup_{t\ge0}\left|
+ \frac{C_R(k,t)}{S_R(k)}-\frac{C_R(k',t)}{S_R(k')}\right|
+ \le C |k-k'|^\alpha,\qquad |k|,|k'|\le1/2.
+$$
+
+因此任取 $L_R\to\infty$ 及固定 $b>0$，均有
+$$
+ \sup_{|k|\le b/L_R}\left|\frac{S_R(k)}{S_R(0)}-1\right|
+ \le C (b/L_R)^\alpha\to0 .
+$$
+即使 $R/L_R\to\infty$，也排除了在 $kL_R=O(1)$ 上出现非恒定的归一化两点结构因子极限。任取发散的时间尺度，在其固定正倍数处，归一化两点时间相关一致趋于零。这些是两点函数的结论，没有假定存在缩放极限。
+
+## 5. 对临界判定的意义
 
 若 $\bar S_R$ 为第一 Fourier 壳上结构因子的平均，则 $|S_R(0)/\bar S_R-1|\le C R^{-\alpha}$。故二阶矩比值为实数时，
 $$
