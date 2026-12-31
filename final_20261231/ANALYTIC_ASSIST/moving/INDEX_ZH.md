@@ -2,7 +2,7 @@
 
 原 M1 保持零外场、固定物理驱动 $a=.18\sqrt3$、尖球、原噪声和三维。$\beta=-\tau,\ V=R^3$。本轮目标是围绕**真均值**的长波临界性。没有新增物理积分、打开确认集或更改路线图。
 
-**结论为部分排除。** 在 $0\le \beta\le1/1000$，已排除非平凡的临界长波涨落。[盒长条件](../moving_static/VOLUME_ZH.md) 可取 $R\ge10^6$，在这些盒内 $V\operatorname{Var}(X_i)<2400$，中心化二范数弛豫率至少 $1/2400$。[显式定量证明](../moving_coercivity/DELAY_ZH.md) 给出了全区间的有理数核验。这个端点是保守保证值，没有定位相变。该窗中，任意低波数带的归一化线性观测有空间白噪声极限，中心化弛豫时间有统一上界。两个深负质量 $\beta=.15625,.234$ 仍未判断。原项目 Gate D 不得据此记为通过。
+**结论为部分排除。** 在 $0\le \beta\le1/800$，已排除非平凡的临界长波涨落。[盒长条件](../moving_static/VOLUME_ZH.md) 可取 $R\ge10^6$，在这些盒内 $V\operatorname{Var}(X_i)<2000$，中心化二范数弛豫率至少 $1/2000$。[显式定量证明](JOINT_WINDOW_ZH.md) 给出了全区间的有理数核验。这个端点是保守保证值，没有定位相变。该窗中，任意低波数带的归一化线性观测有空间白噪声极限，中心化弛豫时间有统一上界。两个深负质量 $\beta=.15625,.234$ 仍未判断。原项目 Gate D 不得据此记为通过。
 
 | 核心问题 | 已证范围与复核入口 |
 |---|---|
@@ -13,7 +13,7 @@
 
 ## 显式界的复核顺序
 
-按[显式定量版](../moving_static/EXPLICIT_ZH.md)、[参考轨道反馈](FEEDBACK_ZH.md)、[延迟选点](../moving_coercivity/DELAY_ZH.md)顺序复核，区间上端依次为 $1/6000,1/1800,1/1000$。最后一步在条件分部积分之外使用未来标记，将局部四次耗散摊开到较长区间。[格点估计](../moving_static/VOLUME_ZH.md)核验了三版使用的盒长条件。
+按[显式定量版](../moving_static/EXPLICIT_ZH.md)、[参考轨道反馈](FEEDBACK_ZH.md)、[延迟选点](../moving_coercivity/DELAY_ZH.md)、[联合耗散与连续权重](JOINT_WINDOW_ZH.md)顺序复核，区间上端依次为 $1/6000,1/1800,1/1000,1/800$。第三步在条件分部积分之外使用未来标记，将局部四次耗散摊开到较长区间。[格点估计](../moving_static/VOLUME_ZH.md)核验了四版使用的盒长条件。
 
 ## 判定边界
 
@@ -31,5 +31,6 @@ python moving_static/check_ir.py
 python moving_static/check_explicit.py
 python moving/check_feedback.py
 python moving_coercivity/check_delay.py
+python moving/check_joint_window.py
 python moving_static/check_volume.py
 ```
