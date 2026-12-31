@@ -4,6 +4,8 @@
 
 ## 1. 阅读顺序
 
+[年末最终研究交接候选](FINAL_HANDOFF_ZH.md) 汇总所有原 Gate 的真实裁决、已证物理结果、剩余缺口以及可复现的备选研究稿。
+
 1. [Gate D 冻结裁决](GATE_D_DECISION_1845_ZH.md)，[E/F/Q/G 全闸门账本](EFQG_GATE_LEDGER_ZH.md)。
 2. [最新非临界显式窗口和旧方法障碍](ROUND_142_WINDOW_AND_PROBE_LIMIT/REPORT_ZH.md)，[同盒阈值的真 EPR 上下界](ROUND_143_EXPLICIT_EPR_VOLUME/REPORT_ZH.md)。
 3. [精简科学主稿（推荐阅读）](G_MANUSCRIPT/CONCISE_MAIN_EN.md)，[完整备选英文稿](G_MANUSCRIPT/MANUSCRIPT_DRAFT_EN.md)，[精简证明补充](G_MANUSCRIPT/SUPPLEMENT_PROOF_MAP.md)，[可复现四联图](G_MANUSCRIPT/figures/overview.svg)，[真正最近文献对照](G_NOVELTY_AUDIT_ZH.md)。
