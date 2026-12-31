@@ -110,3 +110,12 @@ for i in range(N):
         assert rhs<F('.836'),(i,j,float(rhs))
 print('overlap upper bound below',(worst.numerator*10**6//worst.denominator+1)/1e6)
 print('PASS; C <',C,'for 0 <= beta <=',b/C)
+
+# PROBE_LIMIT_ZH: obstruction for the separated-cost point test only.
+assert F('.763')**2 < F('.5832')
+assert (3+F('.763'))**2 > 15*F('.9352')
+assert (1-F(1,4)*F(3,5))/2==F('.425')
+for d,upper in [(15,F('.091511')),(9,F('.152518'))]:
+    bound=F(3,2)**2*F('4.2')*F('.7408')/(12*F('.425')*d)
+    assert bound<upper<F('.15625')<F('.234')
+print("PASS; the separated-cost point test cannot cover either deep candidate")
