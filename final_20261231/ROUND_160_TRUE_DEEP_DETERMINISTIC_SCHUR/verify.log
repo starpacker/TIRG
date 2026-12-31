@@ -1,0 +1,3 @@
+ds, lam, denominator lower: 6.57 4.512825 3.930670575
+deterministic Schur lower at worst mass: 0.018453907956913942 + 0.1325991406129927 *(r-1.04) + 8.98021711600698 *k_squared
+PASS: every fixed deterministic low Fourier row has real Schur margin > .018 for beta<=.234 and Re z>=0.

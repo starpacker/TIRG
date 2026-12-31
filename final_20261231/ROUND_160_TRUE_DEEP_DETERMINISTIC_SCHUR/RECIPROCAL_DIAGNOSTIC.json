@@ -1,0 +1,821 @@
+{
+  "scope": "retrospective original F=0 finite-burn partial full-field projection, FFT quadrature check only, unknown high error explicitly charged, NOT a population or critical gate",
+  "rows": [
+    {
+      "R": 4,
+      "beta": 0.234,
+      "level": "coarse",
+      "A": 2.50140528,
+      "alpha": 0.09999999999999999,
+      "lip": 0.05191774269670193,
+      "required_at_population_worst_moments": 0.0016994357421617901,
+      "results": [
+        {
+          "grid": 32,
+          "pooled": {
+            "truncated_projected_var": 0.0010429895154618896,
+            "unknown_high_lipschitz_rms": 0.02793320465546779,
+            "triangle_lower": 1.9028296316968526e-05,
+            "triangle_upper": 0.0036274785792553056,
+            "truncated_mean": 0.3561447253859827,
+            "high_power": 0.2894742404534403
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0010430112753583576,
+              "unknown_high_lipschitz_rms": 0.027917801753357206,
+              "triangle_lower": 1.9165862499211165e-05,
+              "triangle_upper": 0.0036256639976970126,
+              "truncated_mean": 0.3564107997099587,
+              "high_power": 0.28915508523110733
+            },
+            {
+              "truncated_projected_var": 0.0010413566137737473,
+              "unknown_high_lipschitz_rms": 0.027950956229298097,
+              "triangle_lower": 1.865463615068913e-05,
+              "triangle_upper": 0.0036265704996610824,
+              "truncated_mean": 0.3557984846283563,
+              "high_power": 0.28984227958209746
+            },
+            {
+              "truncated_projected_var": 0.0010383669700616271,
+              "unknown_high_lipschitz_rms": 0.02792440974267823,
+              "triangle_lower": 1.848391384406458e-05,
+              "triangle_upper": 0.0036177953452331555,
+              "truncated_mean": 0.3559745171547392,
+              "high_power": 0.2892919842507553
+            },
+            {
+              "truncated_projected_var": 0.0010489408661308874,
+              "unknown_high_lipschitz_rms": 0.027939638883638315,
+              "triangle_lower": 1.9782192691535083e-05,
+              "triangle_upper": 0.0036393463814664677,
+              "truncated_mean": 0.3563951000508766,
+              "high_power": 0.2896076127498011
+            }
+          ]
+        },
+        {
+          "grid": 48,
+          "pooled": {
+            "truncated_projected_var": 0.001042989515461834,
+            "unknown_high_lipschitz_rms": 0.02793320465546779,
+            "triangle_lower": 1.902829631696102e-05,
+            "triangle_upper": 0.003627478579255202,
+            "truncated_mean": 0.35614472538598263,
+            "high_power": 0.2894742404534403
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0010430112753583298,
+              "unknown_high_lipschitz_rms": 0.027917801753357206,
+              "triangle_lower": 1.91658624992074e-05,
+              "triangle_upper": 0.003625663997696961,
+              "truncated_mean": 0.3564107997099586,
+              "high_power": 0.28915508523110733
+            },
+            {
+              "truncated_projected_var": 0.0010413566137737196,
+              "unknown_high_lipschitz_rms": 0.027950956229298097,
+              "triangle_lower": 1.8654636150685414e-05,
+              "triangle_upper": 0.003626570499661031,
+              "truncated_mean": 0.3557984846283561,
+              "high_power": 0.28984227958209746
+            },
+            {
+              "truncated_projected_var": 0.0010383669700616271,
+              "unknown_high_lipschitz_rms": 0.02792440974267823,
+              "triangle_lower": 1.848391384406458e-05,
+              "triangle_upper": 0.0036177953452331555,
+              "truncated_mean": 0.3559745171547392,
+              "high_power": 0.2892919842507553
+            },
+            {
+              "truncated_projected_var": 0.0010489408661308597,
+              "unknown_high_lipschitz_rms": 0.027939638883638315,
+              "triangle_lower": 1.9782192691531254e-05,
+              "triangle_upper": 0.0036393463814664156,
+              "truncated_mean": 0.3563951000508765,
+              "high_power": 0.2896076127498011
+            }
+          ]
+        }
+      ],
+      "source_sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641"
+    },
+    {
+      "R": 4,
+      "beta": 0.234,
+      "level": "fine",
+      "A": 2.50140528,
+      "alpha": 0.09999999999999999,
+      "lip": 0.05191774269670193,
+      "required_at_population_worst_moments": 0.0016994357421617901,
+      "results": [
+        {
+          "grid": 32,
+          "pooled": {
+            "truncated_projected_var": 0.0010426662201962478,
+            "unknown_high_lipschitz_rms": 0.02793421602177761,
+            "triangle_lower": 1.8975838087041468e-05,
+            "triangle_upper": 0.0036269974518081272,
+            "truncated_mean": 0.3561067553480165,
+            "high_power": 0.2894952025877868
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0010427501599848954,
+              "unknown_high_lipschitz_rms": 0.0279193329590312,
+              "triangle_lower": 1.9117088641898668e-05,
+              "triangle_upper": 0.003625361537082384,
+              "truncated_mean": 0.35637323462288306,
+              "high_power": 0.2891868046374548
+            },
+            {
+              "truncated_projected_var": 0.0010409878288205332,
+              "unknown_high_lipschitz_rms": 0.02795117565690644,
+              "triangle_lower": 1.8603412475906747e-05,
+              "triangle_upper": 0.0036259086863716385,
+              "truncated_mean": 0.35576127770074656,
+              "high_power": 0.28984683038510584
+            },
+            {
+              "truncated_projected_var": 0.001038015037758716,
+              "unknown_high_lipschitz_rms": 0.027925207107237813,
+              "triangle_lower": 1.8430137955659823e-05,
+              "triangle_upper": 0.0036172343215260224,
+              "truncated_mean": 0.35593644119408346,
+              "high_power": 0.28930850560043303
+            },
+            {
+              "truncated_projected_var": 0.0010486303245656192,
+              "unknown_high_lipschitz_rms": 0.027941136940767768,
+              "triangle_lower": 1.9726256952025436e-05,
+              "triangle_upper": 0.003638948659264687,
+              "truncated_mean": 0.3563560678743526,
+              "high_power": 0.2896386697281536
+            }
+          ]
+        },
+        {
+          "grid": 48,
+          "pooled": {
+            "truncated_projected_var": 0.0010426662201962478,
+            "unknown_high_lipschitz_rms": 0.02793421602177761,
+            "triangle_lower": 1.8975838087041468e-05,
+            "triangle_upper": 0.0036269974518081272,
+            "truncated_mean": 0.3561067553480164,
+            "high_power": 0.2894952025877868
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0010427501599848121,
+              "unknown_high_lipschitz_rms": 0.0279193329590312,
+              "triangle_lower": 1.9117088641887382e-05,
+              "triangle_upper": 0.0036253615370822286,
+              "truncated_mean": 0.35637323462288306,
+              "high_power": 0.2891868046374548
+            },
+            {
+              "truncated_projected_var": 0.0010409878288204777,
+              "unknown_high_lipschitz_rms": 0.02795117565690644,
+              "triangle_lower": 1.8603412475899324e-05,
+              "triangle_upper": 0.003625908686371535,
+              "truncated_mean": 0.35576127770074645,
+              "high_power": 0.28984683038510584
+            },
+            {
+              "truncated_projected_var": 0.001038015037758716,
+              "unknown_high_lipschitz_rms": 0.027925207107237813,
+              "triangle_lower": 1.8430137955659823e-05,
+              "triangle_upper": 0.0036172343215260224,
+              "truncated_mean": 0.35593644119408346,
+              "high_power": 0.28930850560043303
+            },
+            {
+              "truncated_projected_var": 0.001048630324565536,
+              "unknown_high_lipschitz_rms": 0.027941136940767768,
+              "triangle_lower": 1.9726256952014032e-05,
+              "triangle_upper": 0.003638948659264532,
+              "truncated_mean": 0.35635606787435253,
+              "high_power": 0.2896386697281536
+            }
+          ]
+        }
+      ],
+      "source_sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641"
+    },
+    {
+      "R": 4,
+      "beta": 0.15625,
+      "level": "coarse",
+      "A": 2.5713802800000005,
+      "alpha": 0.09999999999999999,
+      "lip": 0.049812969448175856,
+      "required_at_population_worst_moments": 0,
+      "results": [
+        {
+          "grid": 32,
+          "pooled": {
+            "truncated_projected_var": 0.0007142794595638713,
+            "unknown_high_lipschitz_rms": 0.02697034366404833,
+            "triangle_lower": 0.0,
+            "triangle_upper": 0.0028832980935220246,
+            "truncated_mean": 0.35929798833691196,
+            "high_power": 0.29314878431070013
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0007125597040123777,
+              "unknown_high_lipschitz_rms": 0.026954138314544726,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0028781027838171453,
+              "truncated_mean": 0.3594905548704041,
+              "high_power": 0.29279660850206557
+            },
+            {
+              "truncated_projected_var": 0.0007160669731751113,
+              "unknown_high_lipschitz_rms": 0.026989016494518236,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.002888895258038517,
+              "truncated_mean": 0.3590231377791096,
+              "high_power": 0.29355484606094584
+            },
+            {
+              "truncated_projected_var": 0.0007121198819366736,
+              "unknown_high_lipschitz_rms": 0.026961691476572257,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.002878029137798203,
+              "truncated_mean": 0.35912920548549193,
+              "high_power": 0.2929607280195384
+            },
+            {
+              "truncated_projected_var": 0.0007161671322055141,
+              "unknown_high_lipschitz_rms": 0.026976514944088557,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0028877526636303477,
+              "truncated_mean": 0.359549055212642,
+              "high_power": 0.2932829546602508
+            }
+          ]
+        },
+        {
+          "grid": 48,
+          "pooled": {
+            "truncated_projected_var": 0.0007142794595639268,
+            "unknown_high_lipschitz_rms": 0.02697034366404833,
+            "triangle_lower": 0.0,
+            "triangle_upper": 0.0028832980935221356,
+            "truncated_mean": 0.359297988336912,
+            "high_power": 0.29314878431070013
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0007125597040123499,
+              "unknown_high_lipschitz_rms": 0.026954138314544726,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.00287810278381709,
+              "truncated_mean": 0.3594905548704043,
+              "high_power": 0.29279660850206557
+            },
+            {
+              "truncated_projected_var": 0.0007160669731750835,
+              "unknown_high_lipschitz_rms": 0.026989016494518236,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0028888952580384602,
+              "truncated_mean": 0.3590231377791097,
+              "high_power": 0.29355484606094584
+            },
+            {
+              "truncated_projected_var": 0.0007121198819367014,
+              "unknown_high_lipschitz_rms": 0.026961691476572257,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.002878029137798259,
+              "truncated_mean": 0.35912920548549193,
+              "high_power": 0.2929607280195384
+            },
+            {
+              "truncated_projected_var": 0.0007161671322055141,
+              "unknown_high_lipschitz_rms": 0.026976514944088557,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0028877526636303477,
+              "truncated_mean": 0.3595490552126422,
+              "high_power": 0.2932829546602508
+            }
+          ]
+        }
+      ],
+      "source_sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641"
+    },
+    {
+      "R": 4,
+      "beta": 0.15625,
+      "level": "fine",
+      "A": 2.5713802800000005,
+      "alpha": 0.09999999999999999,
+      "lip": 0.049812969448175856,
+      "required_at_population_worst_moments": 0,
+      "results": [
+        {
+          "grid": 32,
+          "pooled": {
+            "truncated_projected_var": 0.0007140938623355075,
+            "unknown_high_lipschitz_rms": 0.026970682706246057,
+            "triangle_lower": 0.0,
+            "triangle_upper": 0.002882961598534338,
+            "truncated_mean": 0.3592658325679321,
+            "high_power": 0.2931561546604474
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0007124190445039202,
+              "unknown_high_lipschitz_rms": 0.026954844697423402,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0028778958748122262,
+              "truncated_mean": 0.3594582798762674,
+              "high_power": 0.2928119552528244
+            },
+            {
+              "truncated_projected_var": 0.0007158463064994014,
+              "unknown_high_lipschitz_rms": 0.026988730221967253,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0028884212433113025,
+              "truncated_mean": 0.35899145517284375,
+              "high_power": 0.2935486186203154
+            },
+            {
+              "truncated_projected_var": 0.0007118980621788062,
+              "unknown_high_lipschitz_rms": 0.026961809223338483,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.002877595818265574,
+              "truncated_mean": 0.35909748689888654,
+              "high_power": 0.29296328685407663
+            },
+            {
+              "truncated_projected_var": 0.0007160087390201963,
+              "unknown_high_lipschitz_rms": 0.02697733371391541,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0028875225882495073,
+              "truncated_mean": 0.35951610832373093,
+              "high_power": 0.2933007579145733
+            }
+          ]
+        },
+        {
+          "grid": 48,
+          "pooled": {
+            "truncated_projected_var": 0.0007140938623355075,
+            "unknown_high_lipschitz_rms": 0.026970682706246057,
+            "triangle_lower": 0.0,
+            "triangle_upper": 0.002882961598534338,
+            "truncated_mean": 0.3592658325679322,
+            "high_power": 0.2931561546604474
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0007124190445038925,
+              "unknown_high_lipschitz_rms": 0.026954844697423402,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0028778958748121703,
+              "truncated_mean": 0.35945827987626755,
+              "high_power": 0.2928119552528244
+            },
+            {
+              "truncated_projected_var": 0.0007158463064993459,
+              "unknown_high_lipschitz_rms": 0.026988730221967253,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0028884212433111906,
+              "truncated_mean": 0.35899145517284387,
+              "high_power": 0.2935486186203154
+            },
+            {
+              "truncated_projected_var": 0.0007118980621787785,
+              "unknown_high_lipschitz_rms": 0.026961809223338483,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.002877595818265519,
+              "truncated_mean": 0.3590974868988866,
+              "high_power": 0.29296328685407663
+            },
+            {
+              "truncated_projected_var": 0.0007160087390201963,
+              "unknown_high_lipschitz_rms": 0.02697733371391541,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0028875225882495073,
+              "truncated_mean": 0.35951610832373104,
+              "high_power": 0.2933007579145733
+            }
+          ]
+        }
+      ],
+      "source_sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641"
+    },
+    {
+      "R": 5,
+      "beta": 0.234,
+      "level": "coarse",
+      "A": 2.50140528,
+      "alpha": 0.09999999999999999,
+      "lip": 0.05191774269670193,
+      "required_at_population_worst_moments": 0.0016994357421617901,
+      "results": [
+        {
+          "grid": 32,
+          "pooled": {
+            "truncated_projected_var": 0.0008066407904249173,
+            "unknown_high_lipschitz_rms": 0.036542447058116385,
+            "triangle_lower": 0.0,
+            "triangle_upper": 0.004217706171233104,
+            "truncated_mean": 0.35696782964455176,
+            "high_power": 0.4954087231624318
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0008052681956839391,
+              "unknown_high_lipschitz_rms": 0.03654855830761446,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0042153603055446985,
+              "truncated_mean": 0.3573724462176506,
+              "high_power": 0.49557443836297754
+            },
+            {
+              "truncated_projected_var": 0.0008109472737176937,
+              "unknown_high_lipschitz_rms": 0.03657022013546738,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.004231158537827792,
+              "truncated_mean": 0.3564956150936634,
+              "high_power": 0.49616205275473846
+            },
+            {
+              "truncated_projected_var": 0.000806385348998323,
+              "unknown_high_lipschitz_rms": 0.03652174776573964,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.00421443407261974,
+              "truncated_mean": 0.3565116339612254,
+              "high_power": 0.494847638369544
+            },
+            {
+              "truncated_projected_var": 0.0008030931678453257,
+              "unknown_high_lipschitz_rms": 0.03652924271039586,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.004207875743295334,
+              "truncated_mean": 0.35749162330566786,
+              "high_power": 0.4950507631624674
+            }
+          ]
+        },
+        {
+          "grid": 48,
+          "pooled": {
+            "truncated_projected_var": 0.0008066407904248896,
+            "unknown_high_lipschitz_rms": 0.036542447058116385,
+            "triangle_lower": 0.0,
+            "triangle_upper": 0.004217706171233041,
+            "truncated_mean": 0.3569678296445517,
+            "high_power": 0.4954087231624318
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0008052681956839669,
+              "unknown_high_lipschitz_rms": 0.03654855830761446,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0042153603055447636,
+              "truncated_mean": 0.35737244621765046,
+              "high_power": 0.49557443836297754
+            },
+            {
+              "truncated_projected_var": 0.000810947273717666,
+              "unknown_high_lipschitz_rms": 0.03657022013546738,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.00423115853782773,
+              "truncated_mean": 0.35649561509366334,
+              "high_power": 0.49616205275473846
+            },
+            {
+              "truncated_projected_var": 0.000806385348998323,
+              "unknown_high_lipschitz_rms": 0.03652174776573964,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.00421443407261974,
+              "truncated_mean": 0.35651163396122537,
+              "high_power": 0.494847638369544
+            },
+            {
+              "truncated_projected_var": 0.0008030931678453257,
+              "unknown_high_lipschitz_rms": 0.03652924271039586,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.004207875743295334,
+              "truncated_mean": 0.3574916233056678,
+              "high_power": 0.4950507631624674
+            }
+          ]
+        }
+      ],
+      "source_sha256": "a6c82184c0733c334f4ff448313ca2f6168a9c4cd7aa1bbea1d5ab8bcc3b424c"
+    },
+    {
+      "R": 5,
+      "beta": 0.234,
+      "level": "fine",
+      "A": 2.50140528,
+      "alpha": 0.09999999999999999,
+      "lip": 0.05191774269670193,
+      "required_at_population_worst_moments": 0.0016994357421617901,
+      "results": [
+        {
+          "grid": 32,
+          "pooled": {
+            "truncated_projected_var": 0.0008066109603567517,
+            "unknown_high_lipschitz_rms": 0.03654284193842642,
+            "triangle_lower": 0.0,
+            "triangle_upper": 0.00421768925005984,
+            "truncated_mean": 0.3569309207424349,
+            "high_power": 0.49541943006483846
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.000805296793231991,
+              "unknown_high_lipschitz_rms": 0.03654993681716272,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.004215604740037264,
+              "truncated_mean": 0.3573341898661135,
+              "high_power": 0.49561182243557167
+            },
+            {
+              "truncated_projected_var": 0.0008108783047679202,
+              "unknown_high_lipschitz_rms": 0.03656927052881897,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.004230877461753007,
+              "truncated_mean": 0.35645726577439757,
+              "high_power": 0.4961362857418503
+            },
+            {
+              "truncated_projected_var": 0.0008063364114954397,
+              "unknown_high_lipschitz_rms": 0.03652091720715441,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0042142143594415425,
+              "truncated_mean": 0.35647474151655545,
+              "high_power": 0.49482513149042684
+            },
+            {
+              "truncated_projected_var": 0.0008030599866575283,
+              "unknown_high_lipschitz_rms": 0.03653122453117203,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.004208056906310365,
+              "truncated_mean": 0.35745748581267295,
+              "high_power": 0.49510448059150547
+            }
+          ]
+        },
+        {
+          "grid": 48,
+          "pooled": {
+            "truncated_projected_var": 0.0008066109603566962,
+            "unknown_high_lipschitz_rms": 0.03654284193842642,
+            "triangle_lower": 0.0,
+            "triangle_upper": 0.0042176892500597135,
+            "truncated_mean": 0.3569309207424349,
+            "high_power": 0.49541943006483846
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0008052967932320187,
+              "unknown_high_lipschitz_rms": 0.03654993681716272,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.004215604740037327,
+              "truncated_mean": 0.3573341898661134,
+              "high_power": 0.49561182243557167
+            },
+            {
+              "truncated_projected_var": 0.0008108783047678925,
+              "unknown_high_lipschitz_rms": 0.03656927052881897,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.004230877461752947,
+              "truncated_mean": 0.35645726577439757,
+              "high_power": 0.4961362857418503
+            },
+            {
+              "truncated_projected_var": 0.0008063364114954397,
+              "unknown_high_lipschitz_rms": 0.03652091720715441,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0042142143594415425,
+              "truncated_mean": 0.3564747415165554,
+              "high_power": 0.49482513149042684
+            },
+            {
+              "truncated_projected_var": 0.0008030599866575838,
+              "unknown_high_lipschitz_rms": 0.03653122453117203,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.004208056906310492,
+              "truncated_mean": 0.35745748581267284,
+              "high_power": 0.49510448059150547
+            }
+          ]
+        }
+      ],
+      "source_sha256": "a6c82184c0733c334f4ff448313ca2f6168a9c4cd7aa1bbea1d5ab8bcc3b424c"
+    },
+    {
+      "R": 5,
+      "beta": 0.15625,
+      "level": "coarse",
+      "A": 2.5713802800000005,
+      "alpha": 0.09999999999999999,
+      "lip": 0.049812969448175856,
+      "required_at_population_worst_moments": 0,
+      "results": [
+        {
+          "grid": 32,
+          "pooled": {
+            "truncated_projected_var": 0.0005620620471915305,
+            "unknown_high_lipschitz_rms": 0.03532367655649179,
+            "triangle_lower": 0.0,
+            "triangle_upper": 0.0034847208675611663,
+            "truncated_mean": 0.3604034036084717,
+            "high_power": 0.502859820072035
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0005577454034034757,
+              "unknown_high_lipschitz_rms": 0.03532863221541288,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0034745444139818904,
+              "truncated_mean": 0.3607649557141779,
+              "high_power": 0.5030009252344276
+            },
+            {
+              "truncated_projected_var": 0.0005692534047731512,
+              "unknown_high_lipschitz_rms": 0.03534953950485928,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0035056549316953033,
+              "truncated_mean": 0.35992077359171454,
+              "high_power": 0.5035964477353329
+            },
+            {
+              "truncated_projected_var": 0.0005657909185277366,
+              "unknown_high_lipschitz_rms": 0.03530507616361417,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0034917978191292736,
+              "truncated_mean": 0.3599944321925555,
+              "high_power": 0.5023303775836341
+            },
+            {
+              "truncated_projected_var": 0.0005546466004955619,
+              "unknown_high_lipschitz_rms": 0.03531144151028779,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0034647795212033915,
+              "truncated_mean": 0.36093345293543866,
+              "high_power": 0.5025115297347452
+            }
+          ]
+        },
+        {
+          "grid": 48,
+          "pooled": {
+            "truncated_projected_var": 0.0005620620471915305,
+            "unknown_high_lipschitz_rms": 0.03532367655649179,
+            "triangle_lower": 0.0,
+            "triangle_upper": 0.0034847208675611663,
+            "truncated_mean": 0.3604034036084717,
+            "high_power": 0.502859820072035
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0005577454034035034,
+              "unknown_high_lipschitz_rms": 0.03532863221541288,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.003474544413981959,
+              "truncated_mean": 0.3607649557141778,
+              "high_power": 0.5030009252344276
+            },
+            {
+              "truncated_projected_var": 0.0005692534047732067,
+              "unknown_high_lipschitz_rms": 0.03534953950485928,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0035056549316954413,
+              "truncated_mean": 0.3599207735917145,
+              "high_power": 0.5035964477353329
+            },
+            {
+              "truncated_projected_var": 0.0005657909185277643,
+              "unknown_high_lipschitz_rms": 0.03530507616361417,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0034917978191293425,
+              "truncated_mean": 0.35999443219255545,
+              "high_power": 0.5023303775836341
+            },
+            {
+              "truncated_projected_var": 0.0005546466004955897,
+              "unknown_high_lipschitz_rms": 0.03531144151028779,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.003464779521203461,
+              "truncated_mean": 0.36093345293543866,
+              "high_power": 0.5025115297347452
+            }
+          ]
+        }
+      ],
+      "source_sha256": "a6c82184c0733c334f4ff448313ca2f6168a9c4cd7aa1bbea1d5ab8bcc3b424c"
+    },
+    {
+      "R": 5,
+      "beta": 0.15625,
+      "level": "fine",
+      "A": 2.5713802800000005,
+      "alpha": 0.09999999999999999,
+      "lip": 0.049812969448175856,
+      "required_at_population_worst_moments": 0,
+      "results": [
+        {
+          "grid": 32,
+          "pooled": {
+            "truncated_projected_var": 0.000562047724022241,
+            "unknown_high_lipschitz_rms": 0.035322908167435677,
+            "triangle_lower": 0.0,
+            "triangle_upper": 0.003484594486047985,
+            "truncated_mean": 0.360370854742202,
+            "high_power": 0.5028379430865333
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.0005577932925765194,
+              "unknown_high_lipschitz_rms": 0.035328688510077214,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.0034746705767893294,
+              "truncated_mean": 0.3607310750994115,
+              "high_power": 0.503002528256624
+            },
+            {
+              "truncated_projected_var": 0.0005692029627407669,
+              "unknown_high_lipschitz_rms": 0.03534751524215619,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.003505290054068389,
+              "truncated_mean": 0.3598880385362347,
+              "high_power": 0.5035387733026272
+            },
+            {
+              "truncated_projected_var": 0.000565749158400769,
+              "unknown_high_lipschitz_rms": 0.03530326506503125,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.003491480040716541,
+              "truncated_mean": 0.35996206539277176,
+              "high_power": 0.5022788412835365
+            },
+            {
+              "truncated_projected_var": 0.0005546331332150489,
+              "unknown_high_lipschitz_rms": 0.035312147707722244,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.003464828998451157,
+              "truncated_mean": 0.3609022399403902,
+              "high_power": 0.5025316295033454
+            }
+          ]
+        },
+        {
+          "grid": 48,
+          "pooled": {
+            "truncated_projected_var": 0.000562047724022241,
+            "unknown_high_lipschitz_rms": 0.035322908167435677,
+            "triangle_lower": 0.0,
+            "triangle_upper": 0.003484594486047985,
+            "truncated_mean": 0.360370854742202,
+            "high_power": 0.5028379430865333
+          },
+          "leave_one": [
+            {
+              "truncated_projected_var": 0.000557793292576575,
+              "unknown_high_lipschitz_rms": 0.035328688510077214,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.003474670576789468,
+              "truncated_mean": 0.36073107509941144,
+              "high_power": 0.503002528256624
+            },
+            {
+              "truncated_projected_var": 0.0005692029627408224,
+              "unknown_high_lipschitz_rms": 0.03534751524215619,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.003505290054068527,
+              "truncated_mean": 0.35988803853623463,
+              "high_power": 0.5035387733026272
+            },
+            {
+              "truncated_projected_var": 0.000565749158400769,
+              "unknown_high_lipschitz_rms": 0.03530326506503125,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.003491480040716541,
+              "truncated_mean": 0.35996206539277176,
+              "high_power": 0.5022788412835365
+            },
+            {
+              "truncated_projected_var": 0.0005546331332149934,
+              "unknown_high_lipschitz_rms": 0.035312147707722244,
+              "triangle_lower": 0.0,
+              "triangle_upper": 0.003464828998451018,
+              "truncated_mean": 0.36090223994039033,
+              "high_power": 0.5025316295033454
+            }
+          ]
+        }
+      ],
+      "source_sha256": "a6c82184c0733c334f4ff448313ca2f6168a9c4cd7aa1bbea1d5ab8bcc3b424c"
+    }
+  ]
+}
