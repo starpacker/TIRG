@@ -1,0 +1,30 @@
+# R81 — 备选精确 Gibbs 非平衡参考：局域二次读出真实解禁的可证明有限盒机制
+
+2026-12-31 11:12 Shanghai. Mathematical backup, for route discussion only. No physical acquisition, no original-model change, no Phase04 execution. R80 introduced a translation-covariant scalar Gibbs-stationary nonreversible drive; the original zero-field M1 remains completely separate and Gate D OPEN. This round closes the *generic finite-box* restoration coefficient in that reference, not true critical scaling.
+
+## 1. Same-budget observable modification and exact selection
+
+In R80 use the full interacting Gibbs potential \(U\), skew operator \(Q_X v=P[\nabla X\cdot\nabla v+\tfrac12\Delta X\,v]\), current \(j=D\lambda\rho^{-1}\operatorname{div}(\rho Q_X)\), and fixed \(\lambda\ne0\). The real parity combined with spatial half-translation proves original A's entire history time-reversal invariance; B's neutral triangle has true nonzero infinitesimal-lag contrast.
+
+For the mathematical reference camera A, keep raw shared \(X_a,X_b\) and replace the third measurement by \(\psi_c=X_c+\epsilon(PX^2)_c\) with \(a=(1,0,0), b=(1,1,0), c=2b-a=(1,2,0)\); same three complex slots and independent detector noise. This is one local quadratic physical-field readout in a proposed experiment, not an additional hidden-mode measurement. Sensor gain/units would have to be independently normalized in a future physical implementation. Global field sign and half-period translation imply exactly \(P_\epsilon^{\rm rev}=P_{-\epsilon}\), not equality with \(P_\epsilon\) for nonzero ε.
+
+## 2. Compute the previously missing signed restoration test
+
+Use the neutral quartic time-contrast with \(f=\psi_c,\ g=X_a X_{-b}^2\). The actual Gibbs-weighted generator identity from R80 yields
+$$\partial_h \{E[f(X_0)g(X_h)]-E[g(X_0)f(X_h)]\}_{h=0}=2D\lambda\epsilon\, E_\rho\langle\nabla (PX^2)_c,Q_X\nabla g\rangle.$$
+The term from the raw \(X_c\) vanishes exactly by parity; no weak-drive truncation or Gaussian replacement of actual expectation has been made. In real Fourier bilinear notation \(Q_{r,p}=-(|r|^2-|p|^2)X_{r-p}/2\), \(\nabla X_k=e_{-k}\); complex polynomials are linear continuations of real tests. Here \(|n|^2/R^2\) is physical wave-number squared for integer labels n. Write \(F_c=(PX^2)_c\) and take \(R\ge3\) so that both e=b−a and 2b are retained. Since \(\nabla F_c=2\sum_{u;\ u,c-u\text{ retained}}X_{c-u}e_{-u}\), the coefficient is a finite quartic expectation with exact polynomial combinatorics.
+
+We can prove that the actual finite-volume coefficient is not identically zero as a function of mass. At fixed R, \(\tau\to+\infty\), rescaled Gibbs field \(Z=\sqrt{\tau/D}\,X\) tends in all fixed moments to a standard real Gaussian (quadratic mass dominates the kinetic and quartic terms; dominated convergence with polynomial weights). Evaluate the resulting quartic expectation using its limiting circular mode covariances. The derivative from \(X_a\) can pair both remaining legs with \(X_{-b}^2\) only at \(u=e\); it has coefficient \(|a|^2-|e|^2=0\). The derivative from \(X_{-b}^2\) has two nonzero surviving pairings:
+- \(u=e\), \(u-b=-a,\ c-u=b\), coefficient \(+2/R^2\) times \(E|X_a|^2 E|X_b|^2\).
+- \(u=2b\), \(u-b=b,\ c-u=-a\), coefficient \(-12/R^2\) times the same product.
+
+All other Gaussian pairings vanish by charge and covariance diagonality. Thus in the actual Gibbs candidate
+$$E_\rho\langle\nabla F_c,Q_X\nabla g\rangle
+=-\frac{10}{R^2}(D/\tau)^2+o(\tau^{-2}),$$
+which excludes an identically zero coefficient. This uses the Gaussian only as a proved high-positive-mass asymptotic of the actual interacting measure. At each fixed R, all these finite polynomial expectations are real analytic in τ on the entire real axis by quartic domination of the partition integrals. The coefficient's zeros are therefore isolated. Hence **for generic finite mass and every nonzero ε and λ**, this concrete restored camera has a nonzero signed quartic short-time arrow in the actual interacting reference; the proof uses the genuine local quadratic readout, not a hidden measure supplied for free.
+
+For the raw B neutral cubic R80 proved actual nonzero at sufficiently short lag for every finite mass. Translation invariance and the equal shell geometry exclude lower odd degree in the restored A (its charge set still has no neutral triangle), and time-even quadratic contrasts vanish by inversion/stationarity (the quadratic readout transforms as a real scalar Fourier component). Independent circular noise preserves the quartic signed test, including the repeated same-conjugation b factors; conditional Gaussian moments introduce no trace terms in that analytic complex square. Thus for generic mass, sufficiently short positive lag the restored A has true first differing Hermite degree 4 and B degree 3 in this reference. R69's fixed-error high-noise theorem then rigorously distinguishes their detector-resource orders. This is still a fixed-box detector law, not physical critical θ.
+
+## 3. Physical relevance and critical limits
+
+This provides an explicit *operational* pair of strictly different finite-box measurement outcomes from the same interacting, nonreversible, **exact-Gibbs** dynamics: raw A rigorously invisible, local nonlinear readout restores A and B already visible. It avoids the original unknown active static critical shift without assuming original M1 has the same invariant law. It is a genuine mathematical contingency beyond simply proposing new simulations. It does not prove the coefficient stays nonzero at a chosen critical mass sequence, original frozen physical time gap, or two distinct nonzero critical information powers. Independent genuine passive static criticality, active clock scaling, controlled relevant/irrelevant operator projection and singular EPR would still be required, and its general skew-drift construction is known. It is not automatically a replacement Nature headline or a reason to open a new model without the user's explicit choice. Gate D on the original zero-field M1 remains NOT PASSED. 
