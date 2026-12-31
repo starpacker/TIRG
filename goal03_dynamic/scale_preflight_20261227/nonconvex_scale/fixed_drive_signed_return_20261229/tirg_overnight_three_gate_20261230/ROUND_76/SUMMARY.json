@@ -1,0 +1,1835 @@
+{
+ "scope": "separately calibrated previously authorized unordered R3/4/5 roots, static signed overlap proxies with exact symmetry orbit, no actual KL or dynamic coefficient, no new data or R6",
+ "rows": [
+  {
+   "R": 3,
+   "rate": "coarse",
+   "all": {
+    "M": 0.000007315852746133244,
+    "G": 0.00380716498724916,
+    "W2": 0.0003608674474544121,
+    "signed_hidden_overlap": 0.006241518363949052,
+    "single_orientation_signed_hidden_overlap": 0.01751252657449464,
+    "spin_energy_shell": [
+     {
+      "n2": 1,
+      "spin_energy_signed": 0.03905346478427657,
+      "nonGaussian_G4_relative": -0.004023334482168224,
+      "P": 0.08121550085161622
+     },
+     {
+      "n2": 2,
+      "spin_energy_signed": 0.01858385099258866,
+      "nonGaussian_G4_relative": -0.0214989416552263,
+      "P": 0.047276817930324046
+     },
+     {
+      "n2": 5,
+      "spin_energy_signed": 0.007918365539655898,
+      "nonGaussian_G4_relative": 0.015296435533506014,
+      "P": 0.020726612611906108
+     }
+    ]
+   },
+   "loo": [
+    {
+     "M": 0.000010109061841688321,
+     "G": 0.0038045943523381536,
+     "W2": 0.00036604353413944365,
+     "signed_hidden_overlap": 0.008566241304593238,
+     "single_orientation_signed_hidden_overlap": 0.02057101080261892,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.03622379230047468,
+       "nonGaussian_G4_relative": 0.037764173034549604,
+       "P": 0.08024837160880917
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.02196129009189633,
+       "nonGaussian_G4_relative": -0.031083756671259632,
+       "P": 0.04752112893645102
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.011047442330521589,
+       "nonGaussian_G4_relative": 0.01999325261528095,
+       "P": 0.020715096822947077
+      }
+     ]
+    },
+    {
+     "M": 0.000021698703865605477,
+     "G": 0.003885600219869202,
+     "W2": 0.0003717236014334353,
+     "signed_hidden_overlap": 0.01805488253287977,
+     "single_orientation_signed_hidden_overlap": 0.01271523567783192,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.05369913468025881,
+       "nonGaussian_G4_relative": 0.011204220544124337,
+       "P": 0.08237316018041128
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.01831983408075161,
+       "nonGaussian_G4_relative": -0.021546792286928473,
+       "P": 0.047523387778018115
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.011683326218368505,
+       "nonGaussian_G4_relative": 0.018442380154038502,
+       "P": 0.020695627552734176
+      }
+     ]
+    },
+    {
+     "M": 0.00001257394615420469,
+     "G": 0.003797769397142279,
+     "W2": 0.0003598651414290373,
+     "signed_hidden_overlap": 0.01075566855732057,
+     "single_orientation_signed_hidden_overlap": 0.038567632995106196,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.048778814751870285,
+       "nonGaussian_G4_relative": -0.029062331950673002,
+       "P": 0.08119833739603076
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.020734709061551095,
+       "nonGaussian_G4_relative": -0.019820521490248075,
+       "P": 0.04747527905082245
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.006647067148571215,
+       "nonGaussian_G4_relative": 0.01944841195417985,
+       "P": 0.02062501663769801
+      }
+     ]
+    },
+    {
+     "M": -0.0000027066193971239938,
+     "G": 0.0037977842628010737,
+     "W2": 0.0003584559982242321,
+     "signed_hidden_overlap": -0.002319765678173564,
+     "single_orientation_signed_hidden_overlap": 0.007673843893075836,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.03427973186852531,
+       "nonGaussian_G4_relative": -0.010552069065767873,
+       "P": 0.08084789448984926
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.017787464014259104,
+       "nonGaussian_G4_relative": -0.006390692012847854,
+       "P": 0.04721501210665085
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.0074019345570817035,
+       "nonGaussian_G4_relative": 0.007949721834296467,
+       "P": 0.020766561356386482
+      }
+     ]
+    },
+    {
+     "M": 0.000003979918846883537,
+     "G": 0.003779424008372676,
+     "W2": 0.0003557132298709295,
+     "signed_hidden_overlap": 0.003432506741317445,
+     "single_orientation_signed_hidden_overlap": 0.016672182497479857,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.038642915672425907,
+       "nonGaussian_G4_relative": -0.0012848160671500004,
+       "P": 0.08134725538458636
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.016855645295194736,
+       "nonGaussian_G4_relative": -0.025875371251581368,
+       "P": 0.04704203601707023
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.006395292656345726,
+       "nonGaussian_G4_relative": 0.013837498116288347,
+       "P": 0.020772297786971216
+      }
+     ]
+    },
+    {
+     "M": 0.00000564057307033991,
+     "G": 0.0038062218236901138,
+     "W2": 0.0003597329068541476,
+     "signed_hidden_overlap": 0.00482043352908633,
+     "single_orientation_signed_hidden_overlap": 0.012164389242031776,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.03663623828529542,
+       "nonGaussian_G4_relative": 0.004079230829993419,
+       "P": 0.08124459116817605
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.01739671606276685,
+       "nonGaussian_G4_relative": -0.025664806901357473,
+       "P": 0.04730527856638211
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.003342040018448313,
+       "nonGaussian_G4_relative": 0.011136136469237575,
+       "P": 0.020796081974170166
+      }
+     ]
+    },
+    {
+     "M": -5.0078265250251135e-8,
+     "G": 0.0037644110032979566,
+     "W2": 0.0003537023081363392,
+     "signed_hidden_overlap": -0.00004339920880662754,
+     "single_orientation_signed_hidden_overlap": 0.0056994300871805684,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.02545403265077671,
+       "nonGaussian_G4_relative": -0.028847040573728795,
+       "P": 0.08047276785445853
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.018608239269410166,
+       "nonGaussian_G4_relative": -0.010015850675136684,
+       "P": 0.04710642703816415
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.009050956630972887,
+       "nonGaussian_G4_relative": 0.009921412357241447,
+       "P": 0.02076175753300679
+      }
+     ]
+    },
+    {
+     "M": 0.000007281315852718268,
+     "G": 0.003821514830481826,
+     "W2": 0.000361702859547732,
+     "signed_hidden_overlap": 0.006193214540211594,
+     "single_orientation_signed_hidden_overlap": 0.02700074091664612,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.0383878585020602,
+       "nonGaussian_G4_relative": -0.015263869751066642,
+       "P": 0.08199162873060832
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.017008512252979967,
+       "nonGaussian_G4_relative": -0.031529837708936886,
+       "P": 0.04702599394903343
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.007768367913433644,
+       "nonGaussian_G4_relative": 0.021807772847748534,
+       "P": 0.020680461231334945
+      }
+     ]
+    }
+   ],
+   "rootwise": [
+    {
+     "M": -0.000014404589843589415,
+     "G": 0.0037072604917295416,
+     "W2": 0.0003387850979895372,
+     "signed_hidden_overlap": -0.012853227535711192,
+     "single_orientation_signed_hidden_overlap": 0.0010434487122958937,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.00925834431509681,
+       "nonGaussian_G4_relative": -0.04861972719568824,
+       "P": 0.08155542038150394
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.010719287375166631,
+       "nonGaussian_G4_relative": -0.033210463200990976,
+       "P": 0.04617862966669308
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": -0.0011681403089569265,
+       "nonGaussian_G4_relative": 0.007524585368741269,
+       "P": 0.02090887174815882
+      }
+     ]
+    },
+    {
+     "M": 0.000029036295335855894,
+     "G": 0.003907069482768779,
+     "W2": 0.00038294979691928696,
+     "signed_hidden_overlap": 0.023738032272471794,
+     "single_orientation_signed_hidden_overlap": 0.03245197376932362,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.0687138815505825,
+       "nonGaussian_G4_relative": 0.03882300080241163,
+       "P": 0.08087558132172848
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.02635297547344744,
+       "nonGaussian_G4_relative": -0.00867685177984194,
+       "P": 0.048375006193955
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.016742654131127323,
+       "nonGaussian_G4_relative": 0.023507368880164414,
+       "P": 0.020544353475653393
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "R": 3,
+   "rate": "fine",
+   "all": {
+    "M": 0.000007247178789311188,
+    "G": 0.003807601414197963,
+    "W2": 0.0003608602974234301,
+    "signed_hidden_overlap": 0.006182636087321013,
+    "single_orientation_signed_hidden_overlap": 0.01692820778438863,
+    "spin_energy_shell": [
+     {
+      "n2": 1,
+      "spin_energy_signed": 0.03885923258703508,
+      "nonGaussian_G4_relative": -0.004157622410087122,
+      "P": 0.08122506044916272
+     },
+     {
+      "n2": 2,
+      "spin_energy_signed": 0.01846919194678414,
+      "nonGaussian_G4_relative": -0.021339416243011725,
+      "P": 0.047276128537932914
+     },
+     {
+      "n2": 5,
+      "spin_energy_signed": 0.007702010069633867,
+      "nonGaussian_G4_relative": 0.015400446083022771,
+      "P": 0.020726223576902212
+     }
+    ]
+   },
+   "loo": [
+    {
+     "M": 0.00001012567755640653,
+     "G": 0.003805005223987453,
+     "W2": 0.000366044912805058,
+     "signed_hidden_overlap": 0.008579841739487741,
+     "single_orientation_signed_hidden_overlap": 0.02006277569268486,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.036111710293312727,
+       "nonGaussian_G4_relative": 0.037680336393773425,
+       "P": 0.08025675332992062
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.021888583301219976,
+       "nonGaussian_G4_relative": -0.030988247081832388,
+       "P": 0.04752079250739606
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.010858406230669184,
+       "nonGaussian_G4_relative": 0.020129746661231712,
+       "P": 0.02071441563243828
+      }
+     ]
+    },
+    {
+     "M": 0.000021630814153744162,
+     "G": 0.0038861276214437177,
+     "W2": 0.000371707869121957,
+     "signed_hidden_overlap": 0.017997552906987343,
+     "single_orientation_signed_hidden_overlap": 0.012094841846882866,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.05348984104093701,
+       "nonGaussian_G4_relative": 0.011165640063975102,
+       "P": 0.08238476855048923
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.01819339991065967,
+       "nonGaussian_G4_relative": -0.0213252416850293,
+       "P": 0.047522708658624464
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.011455803967438068,
+       "nonGaussian_G4_relative": 0.018500245001661874,
+       "P": 0.020695073180294787
+      }
+     ]
+    },
+    {
+     "M": 0.00001251062905218039,
+     "G": 0.0037986650652219755,
+     "W2": 0.00035992098692776283,
+     "signed_hidden_overlap": 0.010699415674933013,
+     "single_orientation_signed_hidden_overlap": 0.038015870125905966,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.04857515377187965,
+       "nonGaussian_G4_relative": -0.029260796905638937,
+       "P": 0.08121339692686676
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.020606578777242666,
+       "nonGaussian_G4_relative": -0.01966360172939045,
+       "P": 0.047475386855626286
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.006444867128032796,
+       "nonGaussian_G4_relative": 0.01951199139419421,
+       "P": 0.02062502358601917
+      }
+     ]
+    },
+    {
+     "M": -0.000002792945634224724,
+     "G": 0.003797912838424943,
+     "W2": 0.00035843419478915814,
+     "signed_hidden_overlap": -0.0023937856979067405,
+     "single_orientation_signed_hidden_overlap": 0.00701899296801527,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.034051809903590004,
+       "nonGaussian_G4_relative": -0.010570097433292402,
+       "P": 0.08084883472269884
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.01765854043286359,
+       "nonGaussian_G4_relative": -0.006220565705494983,
+       "P": 0.04721536322021787
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.007176113373064986,
+       "nonGaussian_G4_relative": 0.008059243612423089,
+       "P": 0.020766278807917322
+      }
+     ]
+    },
+    {
+     "M": 0.000003883984262055993,
+     "G": 0.003779769212769949,
+     "W2": 0.000355700420955146,
+     "signed_hidden_overlap": 0.00334967467855087,
+     "single_orientation_signed_hidden_overlap": 0.01619880218944224,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.03849308888881169,
+       "nonGaussian_G4_relative": -0.0015268727654639224,
+       "P": 0.0813539573645419
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.016749024574379958,
+       "nonGaussian_G4_relative": -0.025662938646003716,
+       "P": 0.047041651423749616
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.006197480188517473,
+       "nonGaussian_G4_relative": 0.013974410522128344,
+       "P": 0.020772027486821578
+      }
+     ]
+    },
+    {
+     "M": 0.000005543278832369104,
+     "G": 0.0038067512207341156,
+     "W2": 0.0003596964772638415,
+     "signed_hidden_overlap": 0.0047371963336276905,
+     "single_orientation_signed_hidden_overlap": 0.011541370867399656,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.03639729515264891,
+       "nonGaussian_G4_relative": 0.003909490326983306,
+       "P": 0.08125991146724042
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.017276737400367843,
+       "nonGaussian_G4_relative": -0.02544395450077734,
+       "P": 0.047303158967826484
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.0031132115633375505,
+       "nonGaussian_G4_relative": 0.011264963101890723,
+       "P": 0.02079564413823199
+      }
+     ]
+    },
+    {
+     "M": -1.0819405867717396e-7,
+     "G": 0.0037645259842468324,
+     "W2": 0.0003536667653988522,
+     "signed_hidden_overlap": -0.00009376724109106414,
+     "single_orientation_signed_hidden_overlap": 0.005117652880939368,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.025254064721575133,
+       "nonGaussian_G4_relative": -0.028986694633095566,
+       "P": 0.08047971582090482
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.01848811137967461,
+       "nonGaussian_G4_relative": -0.009932749697439368,
+       "P": 0.04710467710959034
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.008835043501299841,
+       "nonGaussian_G4_relative": 0.01002578926020143,
+       "P": 0.020761468474138935
+      }
+     ]
+    },
+    {
+     "M": 0.000007184186150635228,
+     "G": 0.003822054146754717,
+     "W2": 0.000361710752125665,
+     "signed_hidden_overlap": 0.00611010185337995,
+     "single_orientation_signed_hidden_overlap": 0.02634363138978775,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.038174867298290234,
+       "nonGaussian_G4_relative": -0.015446720101443242,
+       "P": 0.0820031454106391
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.016894092014189028,
+       "nonGaussian_G4_relative": -0.03141489885263513,
+       "P": 0.04702528956043216
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.007524529934455944,
+       "nonGaussian_G4_relative": 0.02190169455776168,
+       "P": 0.020679857309355617
+      }
+     ]
+    }
+   ],
+   "rootwise": [
+    {
+     "M": -0.000014602376159696607,
+     "G": 0.0037073175026970467,
+     "W2": 0.0003386934430105527,
+     "signed_hidden_overlap": -0.013031375119512079,
+     "single_orientation_signed_hidden_overlap": 0.0004617222446830482,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.009020648363710282,
+       "nonGaussian_G4_relative": -0.04909678470828137,
+       "P": 0.0815689149158447
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.010599604574905505,
+       "nonGaussian_G4_relative": -0.03305475187816838,
+       "P": 0.04617408863020009
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": -0.0014218597371305052,
+       "nonGaussian_G4_relative": 0.007711330581931422,
+       "P": 0.020908404003545957
+      }
+     ]
+    },
+    {
+     "M": 0.00002909673373831898,
+     "G": 0.003907885325698879,
+     "W2": 0.00038302715183630745,
+     "signed_hidden_overlap": 0.02378255740788661,
+     "single_orientation_signed_hidden_overlap": 0.03187072254793474,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.06856284703435529,
+       "nonGaussian_G4_relative": 0.03903378078494963,
+       "P": 0.08088120598248072
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.02624176273396843,
+       "nonGaussian_G4_relative": -0.008499320790405777,
+       "P": 0.04837816844566575
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.01656169845390015,
+       "nonGaussian_G4_relative": 0.02352547223767539,
+       "P": 0.020544043150258463
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "R": 4,
+   "rate": "coarse",
+   "all": {
+    "M": -0.0000165027556154066,
+    "G": 0.004195473051743295,
+    "W2": 0.0003965897993628591,
+    "signed_hidden_overlap": -0.012793672542564628,
+    "single_orientation_signed_hidden_overlap": -0.035545153414339815,
+    "spin_energy_shell": [
+     {
+      "n2": 1,
+      "spin_energy_signed": -0.014980110347713297,
+      "nonGaussian_G4_relative": 0.05231766676953484,
+      "P": 0.08889558154441844
+     },
+     {
+      "n2": 2,
+      "spin_energy_signed": 0.009874562918519259,
+      "nonGaussian_G4_relative": 0.022813843824053257,
+      "P": 0.04748865889908507
+     },
+     {
+      "n2": 5,
+      "spin_energy_signed": 0.014207804894049878,
+      "nonGaussian_G4_relative": -0.028560712732828432,
+      "P": 0.020899476670819428
+     }
+    ]
+   },
+   "loo": [
+    {
+     "M": -0.000009891501196006747,
+     "G": 0.004189668356913886,
+     "W2": 0.0003931733480682818,
+     "signed_hidden_overlap": -0.007706911094990094,
+     "single_orientation_signed_hidden_overlap": -0.016809877654709683,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.012052220442594875,
+       "nonGaussian_G4_relative": 0.06098437873152303,
+       "P": 0.0887689819197722
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.015858759844359402,
+       "nonGaussian_G4_relative": 0.032460375051792154,
+       "P": 0.047211654214468705
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.017842810965738278,
+       "nonGaussian_G4_relative": -0.03501599630386827,
+       "P": 0.020956035758201506
+      }
+     ]
+    },
+    {
+     "M": -0.000016041421604752748,
+     "G": 0.004167368571683963,
+     "W2": 0.0003880902681248076,
+     "signed_hidden_overlap": -0.01261378780872451,
+     "single_orientation_signed_hidden_overlap": -0.03205303485725503,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.01664988342251476,
+       "nonGaussian_G4_relative": 0.0660962629699191,
+       "P": 0.08908523105104864
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.004980829044891725,
+       "nonGaussian_G4_relative": 0.03182239648231896,
+       "P": 0.047272296303245954
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.01219750241166717,
+       "nonGaussian_G4_relative": -0.03774412259906311,
+       "P": 0.020851669405852306
+      }
+     ]
+    },
+    {
+     "M": -0.000011917859850452536,
+     "G": 0.004187478576240135,
+     "W2": 0.000398182016608581,
+     "signed_hidden_overlap": -0.009229563327827544,
+     "single_orientation_signed_hidden_overlap": -0.03171148365259207,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.01815056891720845,
+       "nonGaussian_G4_relative": 0.03857657502434311,
+       "P": 0.08887470426868113
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.004443208559943136,
+       "nonGaussian_G4_relative": 0.009987192689200544,
+       "P": 0.04732438517681097
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.012999084484554172,
+       "nonGaussian_G4_relative": -0.03155059410467383,
+       "P": 0.020909292873563846
+      }
+     ]
+    },
+    {
+     "M": -0.000018973036802121676,
+     "G": 0.0041701445863235945,
+     "W2": 0.0003957251012546875,
+     "signed_hidden_overlap": -0.014769455790501434,
+     "single_orientation_signed_hidden_overlap": -0.03640782034402847,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.017440479779310316,
+       "nonGaussian_G4_relative": 0.030549443349453823,
+       "P": 0.08839350055063386
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.01600536699210582,
+       "nonGaussian_G4_relative": 0.022712405252646103,
+       "P": 0.04743667199154416
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.012991644517589511,
+       "nonGaussian_G4_relative": -0.017651202752641097,
+       "P": 0.020927578049181727
+      }
+     ]
+    },
+    {
+     "M": -0.000007458351486034917,
+     "G": 0.004169642213853439,
+     "W2": 0.00039180848242198084,
+     "signed_hidden_overlap": -0.005835210586033301,
+     "single_orientation_signed_hidden_overlap": -0.04278410702501,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.009222568527186645,
+       "nonGaussian_G4_relative": 0.06371904858276443,
+       "P": 0.0884621695803565
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.0081882588498727,
+       "nonGaussian_G4_relative": 0.03191845950493266,
+       "P": 0.047756571488184775
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.015516675885812745,
+       "nonGaussian_G4_relative": -0.02256106861354201,
+       "P": 0.02087893509871828
+      }
+     ]
+    },
+    {
+     "M": -0.000025980610899935417,
+     "G": 0.00420431630188358,
+     "W2": 0.0003965862468447505,
+     "signed_hidden_overlap": -0.02012022547193956,
+     "single_orientation_signed_hidden_overlap": -0.040033159572992735,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.02036966138912981,
+       "nonGaussian_G4_relative": 0.058214161047243966,
+       "P": 0.08940990165902332
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.006519835260598928,
+       "nonGaussian_G4_relative": 0.024694029892070223,
+       "P": 0.04745808713188122
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.014186323131787762,
+       "nonGaussian_G4_relative": -0.022730093187246628,
+       "P": 0.02080565942525838
+      }
+     ]
+    },
+    {
+     "M": -0.000023143394983104375,
+     "G": 0.004267353991131608,
+     "W2": 0.00040814096881444076,
+     "signed_hidden_overlap": -0.017536488575570164,
+     "single_orientation_signed_hidden_overlap": -0.030605845459773184,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.008732694218298588,
+       "nonGaussian_G4_relative": 0.04388064409562811,
+       "P": 0.08945077738850292
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.010892586396073146,
+       "nonGaussian_G4_relative": 0.020575179339875887,
+       "P": 0.04795742108598864
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.01495407107916367,
+       "nonGaussian_G4_relative": -0.0341856047632006,
+       "P": 0.020962025588564342
+      }
+     ]
+    },
+    {
+     "M": -0.000018615868100844424,
+     "G": 0.004207811815916154,
+     "W2": 0.00040101196276534276,
+     "signed_hidden_overlap": -0.014330999291959395,
+     "single_orientation_signed_hidden_overlap": -0.053588651625924175,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.017300615352974363,
+       "nonGaussian_G4_relative": 0.056399934412776354,
+       "P": 0.08871938593732895
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.012101065633925072,
+       "nonGaussian_G4_relative": 0.008391402626225071,
+       "P": 0.04749218380055622
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.012947993398901765,
+       "nonGaussian_G4_relative": -0.02698357862955926,
+       "P": 0.02090461716721506
+      }
+     ]
+    }
+   ],
+   "rootwise": [
+    {
+     "M": -0.00003258036087991887,
+     "G": 0.004313129254413597,
+     "W2": 0.00041616961030424646,
+     "signed_hidden_overlap": -0.02431781062306562,
+     "single_orientation_signed_hidden_overlap": -0.07425673534124172,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.007499128834315402,
+       "nonGaussian_G4_relative": 0.07418004657174149,
+       "P": 0.08970042122260985
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.00673675809159414,
+       "nonGaussian_G4_relative": 0.01475105666818275,
+       "P": 0.04873050774205851
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.015570038727667318,
+       "nonGaussian_G4_relative": -0.01507011403392521,
+       "P": 0.02081780521465653
+      }
+     ]
+    },
+    {
+     "M": -4.251503508943426e-7,
+     "G": 0.004077816849072993,
+     "W2": 0.0003770099884214717,
+     "signed_hidden_overlap": -0.00034288797567027726,
+     "single_orientation_signed_hidden_overlap": 0.013493196790185754,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.022733739723354143,
+       "nonGaussian_G4_relative": 0.029434592153358016,
+       "P": 0.08809074186622703
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.013159545662190632,
+       "nonGaussian_G4_relative": 0.03460966532394031,
+       "P": 0.046246810056111635
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.012830269538436806,
+       "nonGaussian_G4_relative": -0.04197097436305587,
+       "P": 0.02098114812698233
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "R": 4,
+   "rate": "fine",
+   "all": {
+    "M": -0.00001662512113057552,
+    "G": 0.004196170510894278,
+    "W2": 0.0003966958244614083,
+    "signed_hidden_overlap": -0.012885742248146051,
+    "single_orientation_signed_hidden_overlap": -0.035871357948774135,
+    "spin_energy_shell": [
+     {
+      "n2": 1,
+      "spin_energy_signed": -0.015133599426592453,
+      "nonGaussian_G4_relative": 0.0522712885153569,
+      "P": 0.08890749079161386
+     },
+     {
+      "n2": 2,
+      "spin_energy_signed": 0.009589647307163022,
+      "nonGaussian_G4_relative": 0.022566716621935306,
+      "P": 0.04748507593366557
+     },
+     {
+      "n2": 5,
+      "spin_energy_signed": 0.013811428742281556,
+      "nonGaussian_G4_relative": -0.028364731733057626,
+      "P": 0.02090018879145268
+     }
+    ]
+   },
+   "loo": [
+    {
+     "M": -0.000010019844120621268,
+     "G": 0.004190661203228329,
+     "W2": 0.0003933168327199301,
+     "signed_hidden_overlap": -0.00780455998492401,
+     "single_orientation_signed_hidden_overlap": -0.01719303285620525,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.012193523377780374,
+       "nonGaussian_G4_relative": 0.06067099916203594,
+       "P": 0.08878494828872481
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.015533752055448609,
+       "nonGaussian_G4_relative": 0.032188824133893235,
+       "P": 0.047210694187758806
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.01745385244845328,
+       "nonGaussian_G4_relative": -0.03482207802495431,
+       "P": 0.020956293369974892
+      }
+     ]
+    },
+    {
+     "M": -0.000015977016040596358,
+     "G": 0.004167430281791809,
+     "W2": 0.000388072455067963,
+     "signed_hidden_overlap": -0.01256333934662954,
+     "single_orientation_signed_hidden_overlap": -0.032381549155450676,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.016721361820489177,
+       "nonGaussian_G4_relative": 0.06617759166465181,
+       "P": 0.08908623146606502
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.004810305678789545,
+       "nonGaussian_G4_relative": 0.031757762005115375,
+       "P": 0.04726794407680256
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.011782038486449974,
+       "nonGaussian_G4_relative": -0.03746220814964909,
+       "P": 0.020852884258798682
+      }
+     ]
+    },
+    {
+     "M": -0.000011958825181116638,
+     "G": 0.004188056735880904,
+     "W2": 0.0003982695241768858,
+     "signed_hidden_overlap": -0.009259631451802886,
+     "single_orientation_signed_hidden_overlap": -0.032134436860223756,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.01820493204165649,
+       "nonGaussian_G4_relative": 0.0384812932601615,
+       "P": 0.08889160201841474
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.004206203164652511,
+       "nonGaussian_G4_relative": 0.0097151240011829,
+       "P": 0.047318919237912614
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.012596532039828577,
+       "nonGaussian_G4_relative": -0.0313501648983502,
+       "P": 0.02091069528309946
+      }
+     ]
+    },
+    {
+     "M": -0.000019103589627390116,
+     "G": 0.004171344220650078,
+     "W2": 0.0003958714314061556,
+     "signed_hidden_overlap": -0.01486619704321355,
+     "single_orientation_signed_hidden_overlap": -0.03642782934003328,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.017703752631669914,
+       "nonGaussian_G4_relative": 0.030539335042625213,
+       "P": 0.08840926003628603
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.01565148865812291,
+       "nonGaussian_G4_relative": 0.022544760787181074,
+       "P": 0.04743462152472793
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.012564321325424782,
+       "nonGaussian_G4_relative": -0.01749457121071938,
+       "P": 0.020928189004836277
+      }
+     ]
+    },
+    {
+     "M": -0.000007781644340307781,
+     "G": 0.0041708697964292505,
+     "W2": 0.00039200660988826405,
+     "signed_hidden_overlap": -0.006085711583368837,
+     "single_orientation_signed_hidden_overlap": -0.04309265672129272,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.009486698261730517,
+       "nonGaussian_G4_relative": 0.06372615652638107,
+       "P": 0.088484660791294
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.007897579962660104,
+       "nonGaussian_G4_relative": 0.03161290906696581,
+       "P": 0.04775285683322017
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.015121464363800878,
+       "nonGaussian_G4_relative": -0.02237757689553969,
+       "P": 0.02087980994537502
+      }
+     ]
+    },
+    {
+     "M": -0.00002604420669531361,
+     "G": 0.004204811843251007,
+     "W2": 0.00039665475167411805,
+     "signed_hidden_overlap": -0.020166545909553423,
+     "single_orientation_signed_hidden_overlap": -0.040484104220313996,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.020551606563861114,
+       "nonGaussian_G4_relative": 0.058430247449877716,
+       "P": 0.08942104092402024
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.006297225932888749,
+       "nonGaussian_G4_relative": 0.024453396546456063,
+       "P": 0.047451500171840744
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.013810480789454203,
+       "nonGaussian_G4_relative": -0.022615675206472636,
+       "P": 0.020806009954846223
+      }
+     ]
+    },
+    {
+     "M": -0.00002328943251357793,
+     "G": 0.004268131800476065,
+     "W2": 0.00040826796402674333,
+     "signed_hidden_overlap": -0.017642793209784968,
+     "single_orientation_signed_hidden_overlap": -0.030973133197003493,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.00886773925445283,
+       "nonGaussian_G4_relative": 0.04371395144123101,
+       "P": 0.08946351369067858
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.010538978284495891,
+       "nonGaussian_G4_relative": 0.020266578756969363,
+       "P": 0.04795508372623579
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.014558801892292273,
+       "nonGaussian_G4_relative": -0.03402394059713715,
+       "P": 0.02096199534639026
+      }
+     ]
+    },
+    {
+     "M": -0.000018826410525680493,
+     "G": 0.0042080582054467765,
+     "W2": 0.00040110702673120616,
+     "signed_hidden_overlap": -0.014490938736178224,
+     "single_orientation_signed_hidden_overlap": -0.05390608199564866,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.017416574444300326,
+       "nonGaussian_G4_relative": 0.056312540880494574,
+       "P": 0.08871866911742754
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.011775805704871816,
+       "nonGaussian_G4_relative": 0.008047245084897792,
+       "P": 0.04748898771082596
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.012577546352564056,
+       "nonGaussian_G4_relative": -0.0267081744472351,
+       "P": 0.020905633168300623
+      }
+     ]
+    }
+   ],
+   "rootwise": [
+    {
+     "M": -0.00003314723784758652,
+     "G": 0.004313752314439759,
+     "W2": 0.0004163886697921307,
+     "signed_hidden_overlap": -0.024732629410210198,
+     "single_orientation_signed_hidden_overlap": -0.07477003569535415,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.0077959045114298475,
+       "nonGaussian_G4_relative": 0.07440741850092646,
+       "P": 0.08970885316630237
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.006362520103353149,
+       "nonGaussian_G4_relative": 0.014141616903097134,
+       "P": 0.048724294171721236
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.015258369065449164,
+       "nonGaussian_G4_relative": -0.01495558053870474,
+       "P": 0.020817401977380134
+      }
+     ]
+    },
+    {
+     "M": -1.0300441356452859e-7,
+     "G": 0.004078588707348796,
+     "W2": 0.0003770029791306859,
+     "signed_hidden_overlap": -0.00008306699246562546,
+     "single_orientation_signed_hidden_overlap": 0.01351706850715688,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.02274056506626234,
+       "nonGaussian_G4_relative": 0.029112117236047556,
+       "P": 0.08810612841692538
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.012968675859810434,
+       "nonGaussian_G4_relative": 0.03474594349128468,
+       "P": 0.046245857695609904
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.012348116351893488,
+       "nonGaussian_G4_relative": -0.04168843896323828,
+       "P": 0.020982975605525225
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "R": 5,
+   "rate": "coarse",
+   "all": {
+    "M": -0.000009494572908841223,
+    "G": 0.004142917373587621,
+    "W2": 0.00041152997054865674,
+    "signed_hidden_overlap": -0.007271459060691136,
+    "single_orientation_signed_hidden_overlap": 0.021200931450311614,
+    "spin_energy_shell": [
+     {
+      "n2": 1,
+      "spin_energy_signed": 0.013202670348571031,
+      "nonGaussian_G4_relative": -0.00944557666258825,
+      "P": 0.08647198656982166
+     },
+     {
+      "n2": 2,
+      "spin_energy_signed": 0.01102588431548647,
+      "nonGaussian_G4_relative": -0.052016166474884815,
+      "P": 0.04769889253160982
+     },
+     {
+      "n2": 5,
+      "spin_energy_signed": 0.028178981554638913,
+      "nonGaussian_G4_relative": -0.005690829889519385,
+      "P": 0.020953607067169904
+     }
+    ]
+   },
+   "loo": [
+    {
+     "M": -0.0000157558375581801,
+     "G": 0.004161148141256301,
+     "W2": 0.00041271504581047506,
+     "signed_hidden_overlap": -0.01202291440034637,
+     "single_orientation_signed_hidden_overlap": 0.017757072054622,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.014473729928515732,
+       "nonGaussian_G4_relative": 0.0005038888794963147,
+       "P": 0.08670566165712222
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.009811950125263726,
+       "nonGaussian_G4_relative": -0.04255745414748244,
+       "P": 0.04766617554912179
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.026293968707631458,
+       "nonGaussian_G4_relative": -0.012555261532841361,
+       "P": 0.021046652859488507
+      }
+     ]
+    },
+    {
+     "M": -0.000005709576762733163,
+     "G": 0.004171605569937526,
+     "W2": 0.00041751656888619677,
+     "signed_hidden_overlap": -0.004326288124674306,
+     "single_orientation_signed_hidden_overlap": 0.013628047321836603,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.014608134780338577,
+       "nonGaussian_G4_relative": -0.02886498370362166,
+       "P": 0.08691793780870337
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.012458636267370237,
+       "nonGaussian_G4_relative": -0.06370905545577021,
+       "P": 0.04790291441732114
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.025693601895431482,
+       "nonGaussian_G4_relative": 0.009740140402072855,
+       "P": 0.020880724462757228
+      }
+     ]
+    },
+    {
+     "M": -0.0000051809058850027426,
+     "G": 0.0039962397643831795,
+     "W2": 0.00038198787646772216,
+     "signed_hidden_overlap": -0.00419329237954317,
+     "single_orientation_signed_hidden_overlap": 0.009416371755991403,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.01358575472190892,
+       "nonGaussian_G4_relative": -0.005525167820982109,
+       "P": 0.08565614833693995
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.008253027039748766,
+       "nonGaussian_G4_relative": -0.03292183732339431,
+       "P": 0.04712036209261296
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.02556148846437491,
+       "nonGaussian_G4_relative": -0.013699426642113197,
+       "P": 0.02102661914295617
+      }
+     ]
+    },
+    {
+     "M": -0.0000032470963392479614,
+     "G": 0.004149063220702544,
+     "W2": 0.0004152000203411786,
+     "signed_hidden_overlap": -0.0024739531147004615,
+     "single_orientation_signed_hidden_overlap": 0.048132655071394186,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.019394408564646075,
+       "nonGaussian_G4_relative": -0.011364247367263276,
+       "P": 0.08664177104089113
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.016686022329122766,
+       "nonGaussian_G4_relative": -0.06413128888379695,
+       "P": 0.04753214317857575
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.0307700295707393,
+       "nonGaussian_G4_relative": -0.007145323320597606,
+       "P": 0.021029947936257797
+      }
+     ]
+    },
+    {
+     "M": -0.000011337582363538617,
+     "G": 0.004182646292711491,
+     "W2": 0.00041877854587658267,
+     "signed_hidden_overlap": -0.00856648527828157,
+     "single_orientation_signed_hidden_overlap": 0.024427121782533017,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.0028266087119043627,
+       "nonGaussian_G4_relative": -0.016929597952163918,
+       "P": 0.08646954825459081
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.008847973329649978,
+       "nonGaussian_G4_relative": -0.04997405737489478,
+       "P": 0.047906512969949376
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.029597743760912638,
+       "nonGaussian_G4_relative": -0.00864745969164968,
+       "P": 0.021043786025427842
+      }
+     ]
+    },
+    {
+     "M": -0.000013337482300247674,
+     "G": 0.004135234074330515,
+     "W2": 0.00040707591600554227,
+     "signed_hidden_overlap": -0.010279834026903483,
+     "single_orientation_signed_hidden_overlap": 0.011330736246959381,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.014804338492628006,
+       "nonGaussian_G4_relative": -0.011091408589174916,
+       "P": 0.08629909567219428
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.01708935566674107,
+       "nonGaussian_G4_relative": -0.039662721050617064,
+       "P": 0.04764744520133559
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.03295637096758375,
+       "nonGaussian_G4_relative": -0.006562601303406038,
+       "P": 0.020885689294185297
+      }
+     ]
+    },
+    {
+     "M": -0.000006234318273751857,
+     "G": 0.004188851207656383,
+     "W2": 0.0004198328409169404,
+     "signed_hidden_overlap": -0.004701141239401848,
+     "single_orientation_signed_hidden_overlap": 0.021133729155410733,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.015392525813337096,
+       "nonGaussian_G4_relative": -0.019218269200982283,
+       "P": 0.08711408478108859
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.007069634982476456,
+       "nonGaussian_G4_relative": -0.05587216520836563,
+       "P": 0.04797509760935576
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.027497322107894046,
+       "nonGaussian_G4_relative": -0.006067654617999436,
+       "P": 0.020899756544126284
+      }
+     ]
+    },
+    {
+     "M": -0.000015153783788027698,
+     "G": 0.004158550717723028,
+     "W2": 0.00041913295008461614,
+     "signed_hidden_overlap": -0.011478210450009872,
+     "single_orientation_signed_hidden_overlap": 0.023896363275835875,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.010514101667926904,
+       "nonGaussian_G4_relative": 0.017603937113110694,
+       "P": 0.08597164500704298
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.00802385779448004,
+       "nonGaussian_G4_relative": -0.06667378506945103,
+       "P": 0.047840489234606175
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.02705731143630273,
+       "nonGaussian_G4_relative": -0.00026523350664691607,
+       "P": 0.020815680272160093
+      }
+     ]
+    }
+   ],
+   "rootwise": [
+    {
+     "M": -0.000023643104316692874,
+     "G": 0.004306739770211753,
+     "W2": 0.000444255619254502,
+     "signed_hidden_overlap": -0.01709281995655228,
+     "single_orientation_signed_hidden_overlap": 0.013888152338049086,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.0028985860025606833,
+       "nonGaussian_G4_relative": 0.003531179759446915,
+       "P": 0.08641323458217415
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.005569433746278318,
+       "nonGaussian_G4_relative": -0.058555613598894336,
+       "P": 0.04870334858702319
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.035942170788116054,
+       "nonGaussian_G4_relative": -0.003429811268031745,
+       "P": 0.020656953834804738
+      }
+     ]
+    },
+    {
+     "M": 0.000004653958499010417,
+     "G": 0.003979094976963488,
+     "W2": 0.0003788043218428114,
+     "signed_hidden_overlap": 0.0037907303363993376,
+     "single_orientation_signed_hidden_overlap": 0.02807400595240187,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.02953903859776186,
+       "nonGaussian_G4_relative": -0.02341044082364163,
+       "P": 0.08653073855746919
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.01649879571172839,
+       "nonGaussian_G4_relative": -0.04357467132242431,
+       "P": 0.046694436476196456
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.020528343531219666,
+       "nonGaussian_G4_relative": -0.007404804652317811,
+       "P": 0.021250260299535074
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "R": 5,
+   "rate": "fine",
+   "all": {
+    "M": -0.000009619862529101743,
+    "G": 0.004140948812713684,
+    "W2": 0.00041128743830267804,
+    "signed_hidden_overlap": -0.007371336076516881,
+    "single_orientation_signed_hidden_overlap": 0.021017790022037394,
+    "spin_energy_shell": [
+     {
+      "n2": 1,
+      "spin_energy_signed": 0.012798638035449544,
+      "nonGaussian_G4_relative": -0.009814418816772778,
+      "P": 0.08645027115044474
+     },
+     {
+      "n2": 2,
+      "spin_energy_signed": 0.010161806007440611,
+      "nonGaussian_G4_relative": -0.05162123781798077,
+      "P": 0.04768989494780794
+     },
+     {
+      "n2": 5,
+      "spin_energy_signed": 0.02728727493476275,
+      "nonGaussian_G4_relative": -0.0053694704086085275,
+      "P": 0.02095282598670493
+     }
+    ]
+   },
+   "loo": [
+    {
+     "M": -0.00001583945712795374,
+     "G": 0.004159377205940765,
+     "W2": 0.0004125634047162239,
+     "signed_hidden_overlap": -0.012091516915957848,
+     "single_orientation_signed_hidden_overlap": 0.017544273243134897,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.01405557695948709,
+       "nonGaussian_G4_relative": 0.00018149436072990228,
+       "P": 0.08668898263031126
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.008977948070022054,
+       "nonGaussian_G4_relative": -0.042344336469637894,
+       "P": 0.04766082251511887
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.02544816318685682,
+       "nonGaussian_G4_relative": -0.012104869327032003,
+       "P": 0.021045487493139618
+      }
+     ]
+    },
+    {
+     "M": -0.000005863838102570195,
+     "G": 0.004170068920887893,
+     "W2": 0.0004173288238934302,
+     "signed_hidden_overlap": -0.004444993845948537,
+     "single_orientation_signed_hidden_overlap": 0.013175436946024752,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.014220267752948707,
+       "nonGaussian_G4_relative": -0.028886333690248803,
+       "P": 0.08690211888669962
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.0116031375574045,
+       "nonGaussian_G4_relative": -0.06333328168862185,
+       "P": 0.04789392725915801
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.024791535443255127,
+       "nonGaussian_G4_relative": 0.010143269785732115,
+       "P": 0.020880150983872147
+      }
+     ]
+    },
+    {
+     "M": -0.000005191659096637092,
+     "G": 0.003994226750923481,
+     "W2": 0.0003816625647016945,
+     "signed_hidden_overlap": -0.004204845346916527,
+     "single_orientation_signed_hidden_overlap": 0.009675515491691416,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.013121893164660144,
+       "nonGaussian_G4_relative": -0.006282486890683087,
+       "P": 0.08563427948422057
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.007370051589714508,
+       "nonGaussian_G4_relative": -0.032469251623415296,
+       "P": 0.04711012437588152
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.024651106872973116,
+       "nonGaussian_G4_relative": -0.013480415193997638,
+       "P": 0.021024973802107605
+      }
+     ]
+    },
+    {
+     "M": -0.0000031838270769504352,
+     "G": 0.004146280989031174,
+     "W2": 0.0004148233804347191,
+     "signed_hidden_overlap": -0.0024276635268292886,
+     "single_orientation_signed_hidden_overlap": 0.04838411418254498,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.019142267940718424,
+       "nonGaussian_G4_relative": -0.01191961343551315,
+       "P": 0.08660798682642731
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.01596914951095416,
+       "nonGaussian_G4_relative": -0.063549079094376,
+       "P": 0.04751913415531229
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.029905199419294308,
+       "nonGaussian_G4_relative": -0.006961772728052627,
+       "P": 0.021028557526498504
+      }
+     ]
+    },
+    {
+     "M": -0.000011509572761640985,
+     "G": 0.004181315531793285,
+     "W2": 0.0004185964153823784,
+     "signed_hidden_overlap": -0.008699714078362966,
+     "single_orientation_signed_hidden_overlap": 0.02460818771726283,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.002414288374919573,
+       "nonGaussian_G4_relative": -0.017273116412520925,
+       "P": 0.08645532702721993
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.007988990773536894,
+       "nonGaussian_G4_relative": -0.04944484799696012,
+       "P": 0.047898867398731025
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.028642855837713203,
+       "nonGaussian_G4_relative": -0.008278025011929719,
+       "P": 0.021043209862075647
+      }
+     ]
+    },
+    {
+     "M": -0.000013356682628925664,
+     "G": 0.004132980072327777,
+     "W2": 0.00040682611147384117,
+     "signed_hidden_overlap": -0.010300600441043884,
+     "single_orientation_signed_hidden_overlap": 0.010850293740233902,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.014422744158654972,
+       "nonGaussian_G4_relative": -0.011245766954772052,
+       "P": 0.08628049006694684
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.01620062394954023,
+       "nonGaussian_G4_relative": -0.03961005345454041,
+       "P": 0.04763662052036777
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.032075561708156564,
+       "nonGaussian_G4_relative": -0.006322458738841405,
+       "P": 0.02088493568613383
+      }
+     ]
+    },
+    {
+     "M": -0.00000650291370491869,
+     "G": 0.004186871798009301,
+     "W2": 0.0004196172203709795,
+     "signed_hidden_overlap": -0.0049061012649658465,
+     "single_orientation_signed_hidden_overlap": 0.02080635374264359,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.014959004676211429,
+       "nonGaussian_G4_relative": -0.01952710305670489,
+       "P": 0.0870860154734524
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.0060869638194234795,
+       "nonGaussian_G4_relative": -0.05540923189851256,
+       "P": 0.04796832567958501
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.026573087370406964,
+       "nonGaussian_G4_relative": -0.005675306923074184,
+       "P": 0.020901059782069402
+      }
+     ]
+    },
+    {
+     "M": -0.00001551094973321714,
+     "G": 0.004156469232795798,
+     "W2": 0.00041888158544815774,
+     "signed_hidden_overlap": -0.011755212140758574,
+     "single_orientation_signed_hidden_overlap": 0.02323810241816822,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.01003144502934931,
+       "nonGaussian_G4_relative": 0.017107266324244266,
+       "P": 0.08594696880827993
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.007133098676893902,
+       "nonGaussian_G4_relative": -0.06618477804357042,
+       "P": 0.047831337678309056
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.026207231019308063,
+       "nonGaussian_G4_relative": 0.00004722914653257513,
+       "P": 0.020814232757742673
+      }
+     ]
+    }
+   ],
+   "rootwise": [
+    {
+     "M": -0.000024321032775618882,
+     "G": 0.004305171234838675,
+     "W2": 0.000444137702365806,
+     "signed_hidden_overlap": -0.017588466556360875,
+     "single_orientation_signed_hidden_overlap": 0.012716064840278464,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": -0.003465622213821743,
+       "nonGaussian_G4_relative": 0.0034627645498421238,
+       "P": 0.08639377550515506
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.004415167175026291,
+       "nonGaussian_G4_relative": -0.05823123877907591,
+       "P": 0.04869714504788984
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.03497338405743928,
+       "nonGaussian_G4_relative": -0.0030654924571016408,
+       "P": 0.02065906073380815
+      }
+     ]
+    },
+    {
+     "M": 0.000005081307717415391,
+     "G": 0.003976726390588692,
+     "W2": 0.00037843717423955006,
+     "signed_hidden_overlap": 0.004142053888754449,
+     "single_orientation_signed_hidden_overlap": 0.02880443843653472,
+     "spin_energy_shell": [
+      {
+       "n2": 1,
+       "spin_energy_signed": 0.029302807452028828,
+       "nonGaussian_G4_relative": -0.02407969778218135,
+       "P": 0.08650676679573441
+      },
+      {
+       "n2": 2,
+       "spin_energy_signed": 0.01592619080180221,
+       "nonGaussian_G4_relative": -0.04309661494943185,
+       "P": 0.046682644847726044
+      },
+      {
+       "n2": 5,
+       "spin_energy_signed": 0.01971141524849928,
+       "nonGaussian_G4_relative": -0.007142029466391145,
+       "P": 0.02124659123960171
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
