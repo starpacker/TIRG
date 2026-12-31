@@ -1,0 +1,1581 @@
+{
+  "scope": "static exact trial Poisson decomposition in true stationary law; finite-burn point estimates, no physical integration and no time order",
+  "rows": [
+    {
+      "R": 3,
+      "level": "coarse",
+      "reference_quad_maxdiff": 1.1102230246251565e-16,
+      "stats": {
+        "raw": {
+          "pooled": {
+            "T_direct": -0.06063925758787688,
+            "T_cavity": 0.05394386947908767,
+            "T_interaction_residual": -0.011398330488699319,
+            "T_q_current_generator": -0.10092145477738743,
+            "T_sum": -0.05837591578699908,
+            "stationarity_closure": -0.0022633418008778106,
+            "prior_R84_direct": -0.06063925758786902
+          },
+          "roots": [
+            {
+              "T_direct": -0.1265659899284815,
+              "T_cavity": 0.05376277336407597,
+              "T_interaction_residual": -0.008122583032381489,
+              "T_q_current_generator": -0.08543496852065227,
+              "T_sum": -0.03979477818895779,
+              "stationarity_closure": -0.08677121173952371
+            },
+            {
+              "T_direct": 0.06126224248310541,
+              "T_cavity": 0.05436821707599385,
+              "T_interaction_residual": -0.014093919909120902,
+              "T_q_current_generator": -0.32024547849328744,
+              "T_sum": -0.2799711813264145,
+              "stationarity_closure": 0.34123342380951993
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": -0.03365221659920992,
+              "T_cavity": 0.05411236323998805,
+              "T_interaction_residual": -0.010436192667074635,
+              "T_q_current_generator": -0.178036769067443,
+              "T_sum": -0.13436059849452958,
+              "stationarity_closure": 0.10070838189531967
+            },
+            {
+              "T_direct": -0.05277579146558236,
+              "T_cavity": 0.05391516864975294,
+              "T_interaction_residual": -0.01186264345334889,
+              "T_q_current_generator": -0.09122997219906614,
+              "T_sum": -0.0491774470026621,
+              "stationarity_closure": -0.003598344462920261
+            },
+            {
+              "T_direct": -0.051474199826043246,
+              "T_cavity": 0.05401065577375381,
+              "T_interaction_residual": -0.012984916123932789,
+              "T_q_current_generator": -0.12099439410283094,
+              "T_sum": -0.07996865445300992,
+              "stationarity_closure": 0.028494454626966675
+            },
+            {
+              "T_direct": -0.06418359610113225,
+              "T_cavity": 0.05391169302536975,
+              "T_interaction_residual": -0.011634030423690407,
+              "T_q_current_generator": -0.08909987369908413,
+              "T_sum": -0.04682221109740479,
+              "stationarity_closure": -0.017361385003727456
+            },
+            {
+              "T_direct": -0.04460062223637939,
+              "T_cavity": 0.05393864414228371,
+              "T_interaction_residual": -0.011322628928372743,
+              "T_q_current_generator": -0.14397790353997397,
+              "T_sum": -0.101361888326063,
+              "stationarity_closure": 0.05676126608968361
+            },
+            {
+              "T_direct": -0.06691204787856753,
+              "T_cavity": 0.05391358840552003,
+              "T_interaction_residual": -0.01114431384528211,
+              "T_q_current_generator": -0.05921320111674362,
+              "T_sum": -0.0164439265565057,
+              "stationarity_closure": -0.050468121322061826
+            },
+            {
+              "T_direct": -0.11684833528671067,
+              "T_cavity": 0.053898124033483534,
+              "T_interaction_residual": -0.010733027246661794,
+              "T_q_current_generator": -0.11691608578675013,
+              "T_sum": -0.07375098899992838,
+              "stationarity_closure": -0.04309734628678229
+            },
+            {
+              "T_direct": -0.05230328377340217,
+              "T_cavity": 0.053914465595569325,
+              "T_interaction_residual": -0.01104612296551154,
+              "T_q_current_generator": -0.07032349485040827,
+              "T_sum": -0.027455152220350484,
+              "stationarity_closure": -0.024848131553051683
+            }
+          ]
+        },
+        "cv": {
+          "pooled": {
+            "T_direct": 0.05874247262397672,
+            "T_cavity": 0.05397356392748403,
+            "T_interaction_residual": 0.00024371298464203703,
+            "T_q_current_generator": 0.011725791996855273,
+            "T_sum": 0.06594306890898134,
+            "stationarity_closure": -0.007200596285004618,
+            "prior_R84_direct": 0.0587424726239902
+          },
+          "roots": [
+            {
+              "T_direct": 0.1958618159887096,
+              "T_cavity": 0.054560242540175496,
+              "T_interaction_residual": -0.0015081777568157373,
+              "T_q_current_generator": -0.08499669840429597,
+              "T_sum": -0.031944633620936205,
+              "stationarity_closure": 0.22780644960964583
+            },
+            {
+              "T_direct": 0.007349947479045481,
+              "T_cavity": 0.05372175812650903,
+              "T_interaction_residual": 0.0003717298452083269,
+              "T_q_current_generator": 0.052333818209436146,
+              "T_sum": 0.10642730618115351,
+              "stationarity_closure": -0.09907735870210801
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.012315651355604015,
+              "T_cavity": 0.053762428527183784,
+              "T_interaction_residual": 0.0007148289606347234,
+              "T_q_current_generator": 0.04859291515654207,
+              "T_sum": 0.10307017264436058,
+              "stationarity_closure": -0.09075452128875656
+            },
+            {
+              "T_direct": 0.07070622497659032,
+              "T_cavity": 0.054029827415810604,
+              "T_interaction_residual": 1.3582819600977442e-05,
+              "T_q_current_generator": 0.000241990789699225,
+              "T_sum": 0.054285401025110806,
+              "stationarity_closure": 0.016420823951479514
+            },
+            {
+              "T_direct": 0.05133366136712143,
+              "T_cavity": 0.053944469526828014,
+              "T_interaction_residual": 0.00041197610762174717,
+              "T_q_current_generator": 0.02017349003787082,
+              "T_sum": 0.07452993567232058,
+              "stationarity_closure": -0.023196274305199147
+            },
+            {
+              "T_direct": 0.074753066119975,
+              "T_cavity": 0.05402762099691339,
+              "T_interaction_residual": -0.00021683251701032062,
+              "T_q_current_generator": -0.002395685287351003,
+              "T_sum": 0.05141510319255206,
+              "stationarity_closure": 0.023337962927422927
+            },
+            {
+              "T_direct": 0.0656018155026879,
+              "T_cavity": 0.0540180672821815,
+              "T_interaction_residual": 0.0006823865005801782,
+              "T_q_current_generator": 0.00834302480413151,
+              "T_sum": 0.0630434785868932,
+              "stationarity_closure": 0.002558336915794707
+            },
+            {
+              "T_direct": 0.07439148330791727,
+              "T_cavity": 0.054028426819797644,
+              "T_interaction_residual": -0.00024963965208455016,
+              "T_q_current_generator": -0.0008016264857178927,
+              "T_sum": 0.052977160681995206,
+              "stationarity_closure": 0.021414322625922067
+            },
+            {
+              "T_direct": 0.07037718685530615,
+              "T_cavity": 0.05402996566519626,
+              "T_interaction_residual": 4.520694951104724e-05,
+              "T_q_current_generator": -0.0026647334601699636,
+              "T_sum": 0.051410439154537343,
+              "stationarity_closure": 0.01896674770076881
+            },
+            {
+              "T_direct": 0.07176549840788496,
+              "T_cavity": 0.0540306203696258,
+              "T_interaction_residual": 6.326739919696557e-05,
+              "T_q_current_generator": 0.007017085779454412,
+              "T_sum": 0.06111097354827717,
+              "stationarity_closure": 0.010654524859607785
+            }
+          ]
+        }
+      }
+    },
+    {
+      "R": 3,
+      "level": "fine",
+      "reference_quad_maxdiff": 1.1102230246251565e-16,
+      "stats": {
+        "raw": {
+          "pooled": {
+            "T_direct": -0.060809255848997046,
+            "T_cavity": 0.05394647873378006,
+            "T_interaction_residual": -0.011449851581319248,
+            "T_q_current_generator": -0.10137417644094683,
+            "T_sum": -0.05887754928848602,
+            "stationarity_closure": -0.0019317065605110179,
+            "prior_R84_direct": -0.060809255848998864
+          },
+          "roots": [
+            {
+              "T_direct": -0.12770131818299227,
+              "T_cavity": 0.05376671280139723,
+              "T_interaction_residual": -0.008084965310051914,
+              "T_q_current_generator": -0.08601556934414255,
+              "T_sum": -0.040333821852797234,
+              "stationarity_closure": -0.08736749633019504
+            },
+            {
+              "T_direct": 0.06154719302120655,
+              "T_cavity": 0.054366871316961815,
+              "T_interaction_residual": -0.014177352197112258,
+              "T_q_current_generator": -0.3184545154660615,
+              "T_sum": -0.27826499634621193,
+              "stationarity_closure": 0.3398121893674185
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": -0.033980765614460305,
+              "T_cavity": 0.05411348256668299,
+              "T_interaction_residual": -0.010458615540086598,
+              "T_q_current_generator": -0.17764043279392364,
+              "T_sum": -0.13398556576732723,
+              "stationarity_closure": 0.10000480015286695
+            },
+            {
+              "T_direct": -0.052939586698798724,
+              "T_cavity": 0.05391769333217616,
+              "T_interaction_residual": -0.01191191627974604,
+              "T_q_current_generator": -0.09179015249724903,
+              "T_sum": -0.04978437544481892,
+              "stationarity_closure": -0.0031552112539798144
+            },
+            {
+              "T_direct": -0.05140278043000265,
+              "T_cavity": 0.054013490947247444,
+              "T_interaction_residual": -0.013080028499516824,
+              "T_q_current_generator": -0.12168881345269457,
+              "T_sum": -0.08075535100496395,
+              "stationarity_closure": 0.029352570574961295
+            },
+            {
+              "T_direct": -0.06413458878879598,
+              "T_cavity": 0.05391432439687575,
+              "T_interaction_residual": -0.01169745983295789,
+              "T_q_current_generator": -0.08940728253169024,
+              "T_sum": -0.04719041796777238,
+              "stationarity_closure": -0.016944170821023605
+            },
+            {
+              "T_direct": -0.04488669327935309,
+              "T_cavity": 0.05394162920987345,
+              "T_interaction_residual": -0.011324682170576457,
+              "T_q_current_generator": -0.14541573201619815,
+              "T_sum": -0.10279878497690115,
+              "stationarity_closure": 0.05791209169754806
+            },
+            {
+              "T_direct": -0.06712315319810294,
+              "T_cavity": 0.05391625175010273,
+              "T_interaction_residual": -0.011199707862749373,
+              "T_q_current_generator": -0.059715347408913155,
+              "T_sum": -0.016998803521559802,
+              "stationarity_closure": -0.05012434967654314
+            },
+            {
+              "T_direct": -0.11696721521905867,
+              "T_cavity": 0.05390118391817253,
+              "T_interaction_residual": -0.010787798651982969,
+              "T_q_current_generator": -0.11682588070532123,
+              "T_sum": -0.07371249543913166,
+              "stationarity_closure": -0.04325471977992702
+            },
+            {
+              "T_direct": -0.05268316213683814,
+              "T_cavity": 0.053917037700437605,
+              "T_interaction_residual": -0.011096317350267252,
+              "T_q_current_generator": -0.07073354252750168,
+              "T_sum": -0.027912822177331327,
+              "stationarity_closure": -0.02477033995950681
+            }
+          ]
+        },
+        "cv": {
+          "pooled": {
+            "T_direct": 0.058915949934868934,
+            "T_cavity": 0.05397706213852485,
+            "T_interaction_residual": 0.00020510642396713872,
+            "T_q_current_generator": 0.011595419326718596,
+            "T_sum": 0.06577758788921058,
+            "stationarity_closure": -0.00686163795434165,
+            "prior_R84_direct": 0.058915949934880425
+          },
+          "roots": [
+            {
+              "T_direct": 0.19787217047323657,
+              "T_cavity": 0.05457951094364481,
+              "T_interaction_residual": -0.0015629409880504347,
+              "T_q_current_generator": -0.08733628664791251,
+              "T_sum": -0.034319716692318133,
+              "stationarity_closure": 0.2321918871655547
+            },
+            {
+              "T_direct": 0.007595207408918074,
+              "T_cavity": 0.05372162007043791,
+              "T_interaction_residual": 0.00031374756002617877,
+              "T_q_current_generator": 0.05264475099551198,
+              "T_sum": 0.10668011862597607,
+              "stationarity_closure": -0.09908491121705801
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.012172782386311545,
+              "T_cavity": 0.053763084741280345,
+              "T_interaction_residual": 0.0006887204279620546,
+              "T_q_current_generator": 0.04889235846492122,
+              "T_sum": 0.10334416363416363,
+              "stationarity_closure": -0.09117138124785207
+            },
+            {
+              "T_direct": 0.07105446379179269,
+              "T_cavity": 0.05403423111158902,
+              "T_interaction_residual": -2.7906298037431848e-05,
+              "T_q_current_generator": -0.00014116663413473387,
+              "T_sum": 0.05386515817941685,
+              "stationarity_closure": 0.017189305612375833
+            },
+            {
+              "T_direct": 0.05163086357892296,
+              "T_cavity": 0.05394720145296212,
+              "T_interaction_residual": 0.00035204383231534584,
+              "T_q_current_generator": 0.019942470376613564,
+              "T_sum": 0.07424171566189103,
+              "stationarity_closure": -0.02261085208296807
+            },
+            {
+              "T_direct": 0.07513322576917855,
+              "T_cavity": 0.05403216678996041,
+              "T_interaction_residual": -0.00026036365402348993,
+              "T_q_current_generator": -0.002433182857505796,
+              "T_sum": 0.05133862027843113,
+              "stationarity_closure": 0.02379460549074743
+            },
+            {
+              "T_direct": 0.06592740997092335,
+              "T_cavity": 0.0540225084900053,
+              "T_interaction_residual": 0.0006669392307820611,
+              "T_q_current_generator": 0.007983864350594744,
+              "T_sum": 0.0626733120713821,
+              "stationarity_closure": 0.0032540978995412445
+            },
+            {
+              "T_direct": 0.07462329330692104,
+              "T_cavity": 0.05403289574759252,
+              "T_interaction_residual": -0.00029135934282402615,
+              "T_q_current_generator": -0.00114882408085386,
+              "T_sum": 0.05259271232391464,
+              "stationarity_closure": 0.022030580983006406
+            },
+            {
+              "T_direct": 0.07058806992885777,
+              "T_cavity": 0.05403467933018402,
+              "T_interaction_residual": -2.789699221474521e-06,
+              "T_q_current_generator": -0.002729848820942216,
+              "T_sum": 0.05130204081002033,
+              "stationarity_closure": 0.019286029118837443
+            },
+            {
+              "T_direct": 0.07189915131038174,
+              "T_cavity": 0.05403501076681869,
+              "T_interaction_residual": 2.033250038435603e-05,
+              "T_q_current_generator": 0.00675424119483248,
+              "T_sum": 0.06080958446203553,
+              "stationarity_closure": 0.011089566848346211
+            }
+          ]
+        }
+      }
+    },
+    {
+      "R": 4,
+      "level": "coarse",
+      "reference_quad_maxdiff": 1.1102230246251565e-16,
+      "stats": {
+        "raw": {
+          "pooled": {
+            "T_direct": -0.016751237973131404,
+            "T_cavity": 0.06817064853617666,
+            "T_interaction_residual": -0.0072364807906634,
+            "T_q_current_generator": -0.2977230618784446,
+            "T_sum": -0.23678889413293136,
+            "stationarity_closure": 0.22003765615979992,
+            "prior_R84_direct": -0.016751237973127775
+          },
+          "roots": [
+            {
+              "T_direct": -0.08189362269064722,
+              "T_cavity": 0.06810435810272843,
+              "T_interaction_residual": -0.011381075033541556,
+              "T_q_current_generator": -0.28178096011303566,
+              "T_sum": -0.2250576770438488,
+              "stationarity_closure": 0.14316405435320156
+            },
+            {
+              "T_direct": 0.2788663549321933,
+              "T_cavity": 0.06825860632712843,
+              "T_interaction_residual": -0.004561289241270832,
+              "T_q_current_generator": -0.7124214413341512,
+              "T_sum": -0.6487241242482936,
+              "stationarity_closure": 0.9275904791804869
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.0049801617378805755,
+              "T_cavity": 0.06827048418409476,
+              "T_interaction_residual": -0.007250243627950155,
+              "T_q_current_generator": -0.47466219509516566,
+              "T_sum": -0.4136419545390211,
+              "stationarity_closure": 0.4186221162769016
+            },
+            {
+              "T_direct": 0.038407518334028154,
+              "T_cavity": 0.06818022274748405,
+              "T_interaction_residual": -0.008994997938187154,
+              "T_q_current_generator": -0.354523494655298,
+              "T_sum": -0.2953382698460011,
+              "stationarity_closure": 0.33374578818002926
+            },
+            {
+              "T_direct": 0.0028417166022346963,
+              "T_cavity": 0.06815614372364626,
+              "T_interaction_residual": -0.005328610180868273,
+              "T_q_current_generator": -0.24945939670342038,
+              "T_sum": -0.1866318631606424,
+              "stationarity_closure": 0.1894735797628771
+            },
+            {
+              "T_direct": -0.039534295385175174,
+              "T_cavity": 0.06814790819224358,
+              "T_interaction_residual": -0.0054878182421643365,
+              "T_q_current_generator": -0.26804695222744995,
+              "T_sum": -0.2053868622773707,
+              "stationarity_closure": 0.16585256689219552
+            },
+            {
+              "T_direct": -0.025258012588033892,
+              "T_cavity": 0.06814537459438222,
+              "T_interaction_residual": -0.0075431680126739585,
+              "T_q_current_generator": -0.29357461032310517,
+              "T_sum": -0.2329724037413969,
+              "stationarity_closure": 0.20771439115336301
+            },
+            {
+              "T_direct": -0.019120382529432368,
+              "T_cavity": 0.06814752739420424,
+              "T_interaction_residual": -0.008262159484892393,
+              "T_q_current_generator": -0.28836217425656363,
+              "T_sum": -0.2284768063472518,
+              "stationarity_closure": 0.20935642381781944
+            },
+            {
+              "T_direct": -0.039047967885520035,
+              "T_cavity": 0.06821208607482275,
+              "T_interaction_residual": -0.007421720409983924,
+              "T_q_current_generator": -0.32912523309852154,
+              "T_sum": -0.26833486743368273,
+              "stationarity_closure": 0.22928689954816267
+            },
+            {
+              "T_direct": -0.032381932461316446,
+              "T_cavity": 0.06814452944117907,
+              "T_interaction_residual": -0.008067861122663918,
+              "T_q_current_generator": -0.26055043553149854,
+              "T_sum": -0.20047376721298338,
+              "stationarity_closure": 0.16809183475166695
+            }
+          ]
+        },
+        "cv": {
+          "pooled": {
+            "T_direct": 0.024494522634798486,
+            "T_cavity": 0.06737137905364111,
+            "T_interaction_residual": -0.002650249767593862,
+            "T_q_current_generator": 0.011610180753108799,
+            "T_sum": 0.07633131003915605,
+            "stationarity_closure": -0.05183678740435757,
+            "prior_R84_direct": 0.024494522634810972
+          },
+          "roots": [
+            {
+              "T_direct": 0.023635498318313717,
+              "T_cavity": 0.06736884618614392,
+              "T_interaction_residual": -0.004298733793935866,
+              "T_q_current_generator": -0.0030785909791039906,
+              "T_sum": 0.059991521413104064,
+              "stationarity_closure": -0.03635602309479034
+            },
+            {
+              "T_direct": 0.025522440384362334,
+              "T_cavity": 0.06737032364880757,
+              "T_interaction_residual": -0.0008519602950276957,
+              "T_q_current_generator": 0.02326583613994263,
+              "T_sum": 0.0897841994937225,
+              "stationarity_closure": -0.06426175910936018
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.028000747305078823,
+              "T_cavity": 0.0673668172347971,
+              "T_interaction_residual": -0.0029082366529819765,
+              "T_q_current_generator": 0.0022835996639390815,
+              "T_sum": 0.06674218024575419,
+              "stationarity_closure": -0.03874143294067538
+            },
+            {
+              "T_direct": 0.01433437591655156,
+              "T_cavity": 0.06737888180806499,
+              "T_interaction_residual": -0.0006859455930439794,
+              "T_q_current_generator": 0.028103516182856336,
+              "T_sum": 0.09479645239787735,
+              "stationarity_closure": -0.08046207648132578
+            },
+            {
+              "T_direct": 0.022946934689134963,
+              "T_cavity": 0.06737238397720245,
+              "T_interaction_residual": -0.003014809003110211,
+              "T_q_current_generator": 0.012971843233092195,
+              "T_sum": 0.07732941820718443,
+              "stationarity_closure": -0.054382483518049474
+            },
+            {
+              "T_direct": 0.033904640633310015,
+              "T_cavity": 0.067366716710769,
+              "T_interaction_residual": -0.0031508396603411736,
+              "T_q_current_generator": 0.009180852417993738,
+              "T_sum": 0.07339672946842157,
+              "stationarity_closure": -0.03949208883511156
+            },
+            {
+              "T_direct": 0.02889130899020386,
+              "T_cavity": 0.06736871366253602,
+              "T_interaction_residual": -0.003481623751211095,
+              "T_q_current_generator": 0.005066205997263353,
+              "T_sum": 0.06895329590858829,
+              "stationarity_closure": -0.04006198691838442
+            },
+            {
+              "T_direct": 0.0270707369774301,
+              "T_cavity": 0.06737043830287773,
+              "T_interaction_residual": -0.003266717856572741,
+              "T_q_current_generator": 0.005531867229960563,
+              "T_sum": 0.06963558767626554,
+              "stationarity_closure": -0.04256485069883545
+            },
+            {
+              "T_direct": 0.019499329478222034,
+              "T_cavity": 0.06737184801643484,
+              "T_interaction_residual": -0.0023337179169641434,
+              "T_q_current_generator": 0.014248760008931795,
+              "T_sum": 0.0792868901084025,
+              "stationarity_closure": -0.05978756063018045
+            },
+            {
+              "T_direct": 0.022136483986289115,
+              "T_cavity": 0.06737374781130057,
+              "T_interaction_residual": -0.0025221756970288216,
+              "T_q_current_generator": 0.013808261607244462,
+              "T_sum": 0.0786598337215162,
+              "stationarity_closure": -0.05652334973522709
+            }
+          ]
+        }
+      }
+    },
+    {
+      "R": 4,
+      "level": "fine",
+      "reference_quad_maxdiff": 1.1102230246251565e-16,
+      "stats": {
+        "raw": {
+          "pooled": {
+            "T_direct": -0.014635697407633914,
+            "T_cavity": 0.06816990619339686,
+            "T_interaction_residual": -0.007476364741886999,
+            "T_q_current_generator": -0.29527436890099423,
+            "T_sum": -0.23458082744948439,
+            "stationarity_closure": 0.21994513004185046,
+            "prior_R84_direct": -0.014635697407634568
+          },
+          "roots": [
+            {
+              "T_direct": -0.07936741657931413,
+              "T_cavity": 0.06810382008619656,
+              "T_interaction_residual": -0.011757160143111843,
+              "T_q_current_generator": -0.28042207693195287,
+              "T_sum": -0.22407541698886815,
+              "stationarity_closure": 0.144708000409554
+            },
+            {
+              "T_direct": 0.27872141813707596,
+              "T_cavity": 0.06825872096406517,
+              "T_interaction_residual": -0.004644280353687816,
+              "T_q_current_generator": -0.6992447030445371,
+              "T_sum": -0.6356302624341598,
+              "stationarity_closure": 0.9143516805712357
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.009137803931867559,
+              "T_cavity": 0.06827044752336618,
+              "T_interaction_residual": -0.007587485063149147,
+              "T_q_current_generator": -0.47166062774234857,
+              "T_sum": -0.41097766528213153,
+              "stationarity_closure": 0.4201154692139991
+            },
+            {
+              "T_direct": 0.03923534275495897,
+              "T_cavity": 0.06817878136004503,
+              "T_interaction_residual": -0.009084467953971326,
+              "T_q_current_generator": -0.35098312410712534,
+              "T_sum": -0.29188881070105166,
+              "stationarity_closure": 0.3311241534560106
+            },
+            {
+              "T_direct": 0.004929367039600261,
+              "T_cavity": 0.06815526081348824,
+              "T_interaction_residual": -0.005582220686422764,
+              "T_q_current_generator": -0.24761322594312443,
+              "T_sum": -0.18504018581605897,
+              "stationarity_closure": 0.1899695528556592
+            },
+            {
+              "T_direct": -0.037592978884549155,
+              "T_cavity": 0.06814741858579741,
+              "T_interaction_residual": -0.005713123375536149,
+              "T_q_current_generator": -0.2653059617805269,
+              "T_sum": -0.20287166657026565,
+              "stationarity_closure": 0.16527868768571646
+            },
+            {
+              "T_direct": -0.023345997448571517,
+              "T_cavity": 0.06814462932819244,
+              "T_interaction_residual": -0.007791840962012578,
+              "T_q_current_generator": -0.2917071164947144,
+              "T_sum": -0.23135432812853457,
+              "stationarity_closure": 0.20800833067996305
+            },
+            {
+              "T_direct": -0.016987409732334383,
+              "T_cavity": 0.06814684234995476,
+              "T_interaction_residual": -0.008503331201582979,
+              "T_q_current_generator": -0.28637763348919165,
+              "T_sum": -0.22673412234081985,
+              "stationarity_closure": 0.20974671260848549
+            },
+            {
+              "T_direct": -0.03647466341445325,
+              "T_cavity": 0.06821132248411181,
+              "T_interaction_residual": -0.007689218414323587,
+              "T_q_current_generator": -0.325805876728472,
+              "T_sum": -0.26528377265868375,
+              "stationarity_closure": 0.22880910924423054
+            },
+            {
+              "T_direct": -0.030258620022486592,
+              "T_cavity": 0.0681437222912131,
+              "T_interaction_residual": -0.008354089746845565,
+              "T_q_current_generator": -0.25855415987898317,
+              "T_sum": -0.19876452733461564,
+              "stationarity_closure": 0.16850590731212906
+            }
+          ]
+        },
+        "cv": {
+          "pooled": {
+            "T_direct": 0.025306200526655283,
+            "T_cavity": 0.0673717254953676,
+            "T_interaction_residual": -0.0027851612249323336,
+            "T_q_current_generator": 0.012344659859255671,
+            "T_sum": 0.07693122412969094,
+            "stationarity_closure": -0.051625023603035655,
+            "prior_R84_direct": 0.025306200526668113
+          },
+          "roots": [
+            {
+              "T_direct": 0.02483741421231054,
+              "T_cavity": 0.06736975221162486,
+              "T_interaction_residual": -0.004540149720242386,
+              "T_q_current_generator": -0.0026971541942900066,
+              "T_sum": 0.06013244829709247,
+              "stationarity_closure": -0.03529503408478193
+            },
+            {
+              "T_direct": 0.026014697059983192,
+              "T_cavity": 0.06737016500053379,
+              "T_interaction_residual": -0.0008896178060846939,
+              "T_q_current_generator": 0.024329197795113694,
+              "T_sum": 0.09080974498956279,
+              "stationarity_closure": -0.0647950479295796
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.02926404266311654,
+              "T_cavity": 0.06736705767394051,
+              "T_interaction_residual": -0.0030448066622063385,
+              "T_q_current_generator": 0.0030504627012012987,
+              "T_sum": 0.06737271371293546,
+              "stationarity_closure": -0.03810867104981894
+            },
+            {
+              "T_direct": 0.014589286582725226,
+              "T_cavity": 0.06737940470578391,
+              "T_interaction_residual": -0.0007582459428994501,
+              "T_q_current_generator": 0.028999708992038496,
+              "T_sum": 0.09562086775492296,
+              "stationarity_closure": -0.08103158117219773
+            },
+            {
+              "T_direct": 0.023796662707263157,
+              "T_cavity": 0.06737234240300156,
+              "T_interaction_residual": -0.0031675193753948304,
+              "T_q_current_generator": 0.013476184512791584,
+              "T_sum": 0.07768100754039832,
+              "stationarity_closure": -0.05388434483313515
+            },
+            {
+              "T_direct": 0.0346440477932723,
+              "T_cavity": 0.06736701909385023,
+              "T_interaction_residual": -0.0032774820131444616,
+              "T_q_current_generator": 0.010101137859845765,
+              "T_sum": 0.07419067494055154,
+              "stationarity_closure": -0.03954662714727924
+            },
+            {
+              "T_direct": 0.029697450238000453,
+              "T_cavity": 0.06736904003304534,
+              "T_interaction_residual": -0.003630213598984914,
+              "T_q_current_generator": 0.005564928258302913,
+              "T_sum": 0.06930375469236334,
+              "stationarity_closure": -0.03960630445436288
+            },
+            {
+              "T_direct": 0.027923859413751757,
+              "T_cavity": 0.06737074120447017,
+              "T_interaction_residual": -0.003404416008878706,
+              "T_q_current_generator": 0.006134931623626815,
+              "T_sum": 0.07010125681921828,
+              "stationarity_closure": -0.04217739740546653
+            },
+            {
+              "T_direct": 0.0203766832891794,
+              "T_cavity": 0.06737267519126287,
+              "T_interaction_residual": -0.0024725195177155938,
+              "T_q_current_generator": 0.015248163721971868,
+              "T_sum": 0.08014831939551914,
+              "stationarity_closure": -0.05977163610633975
+            },
+            {
+              "T_direct": 0.02305784938108202,
+              "T_cavity": 0.06737398262087996,
+              "T_interaction_residual": -0.002695328429531144,
+              "T_q_current_generator": 0.014445480419031837,
+              "T_sum": 0.07912413461038065,
+              "stationarity_closure": -0.05606628522929863
+            }
+          ]
+        }
+      }
+    },
+    {
+      "R": 5,
+      "level": "coarse",
+      "reference_quad_maxdiff": 8.326672684688674e-17,
+      "stats": {
+        "raw": {
+          "pooled": {
+            "T_direct": 0.02902501076486645,
+            "T_cavity": 0.060546505127710426,
+            "T_interaction_residual": -0.008215992546549089,
+            "T_q_current_generator": -0.0006449586873096439,
+            "T_sum": 0.051685553893851696,
+            "stationarity_closure": -0.02266054312898524,
+            "prior_R84_direct": 0.029025010764872128
+          },
+          "roots": [
+            {
+              "T_direct": 0.06826166662928758,
+              "T_cavity": 0.060617627239182854,
+              "T_interaction_residual": -0.003236601553505954,
+              "T_q_current_generator": -0.01010564746266382,
+              "T_sum": 0.04727537822301308,
+              "stationarity_closure": 0.0209862884062745
+            },
+            {
+              "T_direct": 0.016436532886372344,
+              "T_cavity": 0.06048458884495008,
+              "T_interaction_residual": -0.011630775099622806,
+              "T_q_current_generator": -0.0009715791755591891,
+              "T_sum": 0.04788223456976808,
+              "stationarity_closure": -0.031445701683395735
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.004688354080752177,
+              "T_cavity": 0.06052939514973343,
+              "T_interaction_residual": -0.010328599807797127,
+              "T_q_current_generator": 0.00516289062172204,
+              "T_sum": 0.055363685963658336,
+              "stationarity_closure": -0.05067533188290616
+            },
+            {
+              "T_direct": 0.05853839572601875,
+              "T_cavity": 0.060562309834352124,
+              "T_interaction_residual": -0.007354204343317139,
+              "T_q_current_generator": -0.03522397920721522,
+              "T_sum": 0.017984126283819762,
+              "stationarity_closure": 0.04055426944219899
+            },
+            {
+              "T_direct": 0.03937272270225195,
+              "T_cavity": 0.06053411358619784,
+              "T_interaction_residual": -0.00814634263996127,
+              "T_q_current_generator": 0.007822729926972109,
+              "T_sum": 0.06021050087320868,
+              "stationarity_closure": -0.02083777817095673
+            },
+            {
+              "T_direct": 0.006754412249878611,
+              "T_cavity": 0.06052609766064706,
+              "T_interaction_residual": -0.009146085036878792,
+              "T_q_current_generator": 0.014357429606049417,
+              "T_sum": 0.06573744222981769,
+              "stationarity_closure": -0.058983029979939074
+            },
+            {
+              "T_direct": -0.020948480559417348,
+              "T_cavity": 0.060686357270420904,
+              "T_interaction_residual": -0.0039033434203175573,
+              "T_q_current_generator": -0.036848507403805485,
+              "T_sum": 0.019934506446297864,
+              "stationarity_closure": -0.04088298700571521
+            },
+            {
+              "T_direct": 0.06851595884640353,
+              "T_cavity": 0.06052029752658242,
+              "T_interaction_residual": -0.008268620492187987,
+              "T_q_current_generator": -0.0026253266541595662,
+              "T_sum": 0.049626350380234864,
+              "stationarity_closure": 0.018889608466168672
+            },
+            {
+              "T_direct": 0.0431987297232912,
+              "T_cavity": 0.06053181418753653,
+              "T_interaction_residual": -0.00837884640429544,
+              "T_q_current_generator": 0.0037516180826433904,
+              "T_sum": 0.05590458586588448,
+              "stationarity_closure": -0.012705856142593279
+            },
+            {
+              "T_direct": 0.02801246424860606,
+              "T_cavity": 0.06052225596981084,
+              "T_interaction_residual": -0.009060400456638314,
+              "T_q_current_generator": 0.020209710292999082,
+              "T_sum": 0.07167156580617161,
+              "stationarity_closure": -0.04365910155756555
+            }
+          ]
+        },
+        "cv": {
+          "pooled": {
+            "T_direct": 0.057240102953099635,
+            "T_cavity": 0.06036127999123241,
+            "T_interaction_residual": -0.009724317822871096,
+            "T_q_current_generator": 0.015248427745394496,
+            "T_sum": 0.06588538991375581,
+            "stationarity_closure": -0.008645286960656178,
+            "prior_R84_direct": 0.05724010295311108
+          },
+          "roots": [
+            {
+              "T_direct": 0.0598268852515406,
+              "T_cavity": 0.06037702520779147,
+              "T_interaction_residual": -0.011079245551661532,
+              "T_q_current_generator": 0.005645760602648814,
+              "T_sum": 0.054943540258778754,
+              "stationarity_closure": 0.004883344992761843
+            },
+            {
+              "T_direct": 0.05500906755562149,
+              "T_cavity": 0.06034623454240207,
+              "T_interaction_residual": -0.008493543469526866,
+              "T_q_current_generator": 0.024399960545806926,
+              "T_sum": 0.07625265161868214,
+              "stationarity_closure": -0.021243584063060643
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.05951723806957273,
+              "T_cavity": 0.06035827326454893,
+              "T_interaction_residual": -0.01063641856145985,
+              "T_q_current_generator": 0.014096179475096175,
+              "T_sum": 0.06381803417818525,
+              "stationarity_closure": -0.004300796108612523
+            },
+            {
+              "T_direct": 0.04702631017053327,
+              "T_cavity": 0.060368262985897515,
+              "T_interaction_residual": -0.006550502104305625,
+              "T_q_current_generator": 0.022456897629473508,
+              "T_sum": 0.0762746585110654,
+              "stationarity_closure": -0.02924834834053213
+            },
+            {
+              "T_direct": 0.06241467576532436,
+              "T_cavity": 0.06035615144828711,
+              "T_interaction_residual": -0.011016307729039445,
+              "T_q_current_generator": 0.015359196913080743,
+              "T_sum": 0.06469904063232841,
+              "stationarity_closure": -0.002284364867004049
+            },
+            {
+              "T_direct": 0.05809287526608084,
+              "T_cavity": 0.060353937743007756,
+              "T_interaction_residual": -0.009815962771674513,
+              "T_q_current_generator": 0.014589851123985777,
+              "T_sum": 0.06512782609531902,
+              "stationarity_closure": -0.00703495082923818
+            },
+            {
+              "T_direct": 0.04370555175618044,
+              "T_cavity": 0.06038144709204439,
+              "T_interaction_residual": -0.007540753141854685,
+              "T_q_current_generator": 0.018625037147342073,
+              "T_sum": 0.07146573109753178,
+              "stationarity_closure": -0.02776017934135134
+            },
+            {
+              "T_direct": 0.06379677370083327,
+              "T_cavity": 0.06035848600849035,
+              "T_interaction_residual": -0.010658004054593025,
+              "T_q_current_generator": 0.012390828107918066,
+              "T_sum": 0.0620913100618154,
+              "stationarity_closure": 0.0017054636390178759
+            },
+            {
+              "T_direct": 0.060803318183960044,
+              "T_cavity": 0.06035842867238952,
+              "T_interaction_residual": -0.010042163861386696,
+              "T_q_current_generator": 0.013209949320625549,
+              "T_sum": 0.06352621413162837,
+              "stationarity_closure": -0.002722895947668327
+            },
+            {
+              "T_direct": 0.06121160134612905,
+              "T_cavity": 0.060356444144405545,
+              "T_interaction_residual": -0.011211147394833502,
+              "T_q_current_generator": 0.011554137177775207,
+              "T_sum": 0.06069943392734725,
+              "stationarity_closure": 0.0005121674187818035
+            }
+          ]
+        }
+      }
+    },
+    {
+      "R": 5,
+      "level": "fine",
+      "reference_quad_maxdiff": 8.326672684688674e-17,
+      "stats": {
+        "raw": {
+          "pooled": {
+            "T_direct": 0.02971200538038094,
+            "T_cavity": 0.06054732720311401,
+            "T_interaction_residual": -0.008358381349176618,
+            "T_q_current_generator": -0.0016576066488201585,
+            "T_sum": 0.05053133920511724,
+            "stationarity_closure": -0.020819333824736292,
+            "prior_R84_direct": 0.02971200538039301
+          },
+          "roots": [
+            {
+              "T_direct": 0.0714220666163537,
+              "T_cavity": 0.06062085714466824,
+              "T_interaction_residual": -0.003604376691771355,
+              "T_q_current_generator": -0.012268954925689617,
+              "T_sum": 0.044747525527207274,
+              "stationarity_closure": 0.026674541089146426
+            },
+            {
+              "T_direct": 0.01517991010749097,
+              "T_cavity": 0.06048446161118596,
+              "T_interaction_residual": -0.011610928810202356,
+              "T_q_current_generator": -0.0009163034925227876,
+              "T_sum": 0.047957229308460816,
+              "stationarity_closure": -0.032777319200969844
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.005094361032750702,
+              "T_cavity": 0.06053044579445666,
+              "T_interaction_residual": -0.010542708517411743,
+              "T_q_current_generator": 0.0043126200413319965,
+              "T_sum": 0.054300357318376916,
+              "stationarity_closure": -0.04920599628562621
+            },
+            {
+              "T_direct": 0.05755755297198947,
+              "T_cavity": 0.06056206641601656,
+              "T_interaction_residual": -0.007267472835998369,
+              "T_q_current_generator": -0.03539986012325535,
+              "T_sum": 0.01789473345676284,
+              "stationarity_closure": 0.039662819515226634
+            },
+            {
+              "T_direct": 0.03997990383163934,
+              "T_cavity": 0.06053497055640961,
+              "T_interaction_residual": -0.008298538392236363,
+              "T_q_current_generator": 0.006965916928846485,
+              "T_sum": 0.05920234909301973,
+              "stationarity_closure": -0.019222445261380398
+            },
+            {
+              "T_direct": 0.007962766833974467,
+              "T_cavity": 0.06052666141066359,
+              "T_interaction_residual": -0.009307405176968661,
+              "T_q_current_generator": 0.012972212464781181,
+              "T_sum": 0.06419146869847611,
+              "stationarity_closure": -0.05622870186450164
+            },
+            {
+              "T_direct": -0.019904159567790503,
+              "T_cavity": 0.0606879836808103,
+              "T_interaction_residual": -0.004165208701036429,
+              "T_q_current_generator": -0.03789947131662823,
+              "T_sum": 0.018623303663145643,
+              "stationarity_closure": -0.03852746323093614
+            },
+            {
+              "T_direct": 0.06992117521617923,
+              "T_cavity": 0.06052124981702592,
+              "T_interaction_residual": -0.008425385257239437,
+              "T_q_current_generator": -0.003915374379036499,
+              "T_sum": 0.04818049018074998,
+              "stationarity_closure": 0.02174068503542925
+            },
+            {
+              "T_direct": 0.044262114119097945,
+              "T_cavity": 0.06053276453369924,
+              "T_interaction_residual": -0.00852023796653023,
+              "T_q_current_generator": 0.0026336422934968707,
+              "T_sum": 0.05464616886066588,
+              "stationarity_closure": -0.010384054741567936
+            },
+            {
+              "T_direct": 0.02867460934963666,
+              "T_cavity": 0.06052302974421247,
+              "T_interaction_residual": -0.009210802492050512,
+              "T_q_current_generator": 0.019090321961825654,
+              "T_sum": 0.07040254921398761,
+              "stationarity_closure": -0.041727939864350944
+            }
+          ]
+        },
+        "cv": {
+          "pooled": {
+            "T_direct": 0.05874371829481147,
+            "T_cavity": 0.06036099232534955,
+            "T_interaction_residual": -0.009847597560738946,
+            "T_q_current_generator": 0.014022579111198636,
+            "T_sum": 0.06453597387580924,
+            "stationarity_closure": -0.00579225558099777,
+            "prior_R84_direct": 0.05874371829482561
+          },
+          "roots": [
+            {
+              "T_direct": 0.06416130216928732,
+              "T_cavity": 0.06037728865021952,
+              "T_interaction_residual": -0.011559808948279475,
+              "T_q_current_generator": 0.002487994968237539,
+              "T_sum": 0.051305474670177584,
+              "stationarity_closure": 0.012855827499109742
+            },
+            {
+              "T_direct": 0.053987051649150124,
+              "T_cavity": 0.060345641172535026,
+              "T_interaction_residual": -0.008335626083734553,
+              "T_q_current_generator": 0.02481488521588254,
+              "T_sum": 0.07682490030468302,
+              "stationarity_closure": -0.02283784865553289
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.06074856838979687,
+              "T_cavity": 0.06035802197205932,
+              "T_interaction_residual": -0.01078212829666733,
+              "T_q_current_generator": 0.013070259803097561,
+              "T_sum": 0.06264615347848955,
+              "stationarity_closure": -0.0018975850886926802
+            },
+            {
+              "T_direct": 0.046613948692803026,
+              "T_cavity": 0.06036744772548118,
+              "T_interaction_residual": -0.006464407218464176,
+              "T_q_current_generator": 0.022166343765900254,
+              "T_sum": 0.07606938427291726,
+              "stationarity_closure": -0.029455435580114233
+            },
+            {
+              "T_direct": 0.06384773339190916,
+              "T_cavity": 0.06035623084445628,
+              "T_interaction_residual": -0.011124615468952943,
+              "T_q_current_generator": 0.014276817240942766,
+              "T_sum": 0.0635084326164461,
+              "stationarity_closure": 0.00033930077546305906
+            },
+            {
+              "T_direct": 0.060358625126986754,
+              "T_cavity": 0.0603534841749493,
+              "T_interaction_residual": -0.009971314860038978,
+              "T_q_current_generator": 0.013085066241438981,
+              "T_sum": 0.0634672355563493,
+              "stationarity_closure": -0.0031086104293625468
+            },
+            {
+              "T_direct": 0.045157419930421286,
+              "T_cavity": 0.06038182997849812,
+              "T_interaction_residual": -0.007759476391764204,
+              "T_q_current_generator": 0.017145980688884965,
+              "T_sum": 0.06976833427561888,
+              "stationarity_closure": -0.024610914345197597
+            },
+            {
+              "T_direct": 0.0661145690161149,
+              "T_cavity": 0.0603578558213994,
+              "T_interaction_residual": -0.010826668631541744,
+              "T_q_current_generator": 0.010655700189717173,
+              "T_sum": 0.06018688737957484,
+              "stationarity_closure": 0.005927681636540068
+            },
+            {
+              "T_direct": 0.06277151303814431,
+              "T_cavity": 0.06035828034790066,
+              "T_interaction_residual": -0.010177800837056876,
+              "T_q_current_generator": 0.011790757486807692,
+              "T_sum": 0.061971236997651474,
+              "stationarity_closure": 0.0008002760404928321
+            },
+            {
+              "T_direct": 0.06302443060450538,
+              "T_cavity": 0.060355945744741644,
+              "T_interaction_residual": -0.011372283761538104,
+              "T_q_current_generator": 0.01025853014192118,
+              "T_sum": 0.05924219212512472,
+              "stationarity_closure": 0.003782238479380662
+            }
+          ]
+        }
+      }
+    },
+    {
+      "R": 8,
+      "level": "coarse",
+      "reference_quad_maxdiff": 5.551115123125783e-17,
+      "stats": {
+        "raw": {
+          "pooled": {
+            "T_direct": 0.025010794575965778,
+            "T_cavity": 0.07592216239851828,
+            "T_interaction_residual": -0.010713942784132955,
+            "T_q_current_generator": -0.037087975155938785,
+            "T_sum": 0.028120244458446533,
+            "stationarity_closure": -0.0031094498824807554,
+            "prior_R84_direct": 0.02501079457594535
+          },
+          "roots": [
+            {
+              "T_direct": -0.027103011569019595,
+              "T_cavity": 0.07604728519479143,
+              "T_interaction_residual": -0.01554460123249922,
+              "T_q_current_generator": -0.042708839194976846,
+              "T_sum": 0.01779384476731536,
+              "stationarity_closure": -0.04489685633633495
+            },
+            {
+              "T_direct": 0.037714299217087,
+              "T_cavity": 0.07570013382108885,
+              "T_interaction_residual": -0.006729735002299168,
+              "T_q_current_generator": -0.06725560735409461,
+              "T_sum": 0.0017147914646950813,
+              "stationarity_closure": 0.03599950775239193
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.012466011729729708,
+              "T_cavity": 0.07588195103396306,
+              "T_interaction_residual": -0.010713554827315574,
+              "T_q_current_generator": -0.035776818505409994,
+              "T_sum": 0.029391577701237487,
+              "stationarity_closure": -0.01692556597150778
+            },
+            {
+              "T_direct": 0.06365008427159084,
+              "T_cavity": 0.07593418746304152,
+              "T_interaction_residual": -0.009051391807999342,
+              "T_q_current_generator": -0.0697754629643225,
+              "T_sum": -0.0028926673092803112,
+              "stationarity_closure": 0.06654275158087115
+            },
+            {
+              "T_direct": 0.018756835102061054,
+              "T_cavity": 0.07589595426385293,
+              "T_interaction_residual": -0.01047869707213117,
+              "T_q_current_generator": -0.04509773929251358,
+              "T_sum": 0.020319517899208175,
+              "stationarity_closure": -0.0015626827971471219
+            },
+            {
+              "T_direct": 0.03128916565431251,
+              "T_cavity": 0.07589255336446239,
+              "T_interaction_residual": -0.0098646975256217,
+              "T_q_current_generator": -0.00863146186408724,
+              "T_sum": 0.05739639397475345,
+              "stationarity_closure": -0.026107228320440948
+            },
+            {
+              "T_direct": -0.007100869317366899,
+              "T_cavity": 0.07609282251312208,
+              "T_interaction_residual": -0.01403288933164159,
+              "T_q_current_generator": -0.0758742538715541,
+              "T_sum": -0.013814320690073607,
+              "stationarity_closure": 0.006713451372706722
+            },
+            {
+              "T_direct": 0.03655608413821162,
+              "T_cavity": 0.07590346893243524,
+              "T_interaction_residual": -0.011906907622354506,
+              "T_q_current_generator": -0.0465212592013509,
+              "T_sum": 0.017475302108729836,
+              "stationarity_closure": 0.01908078202948178
+            },
+            {
+              "T_direct": 0.018004236678219983,
+              "T_cavity": 0.07591122506417218,
+              "T_interaction_residual": -0.010692635033844905,
+              "T_q_current_generator": -0.025160377697311734,
+              "T_sum": 0.04005821233301554,
+              "stationarity_closure": -0.022053975654795555
+            },
+            {
+              "T_direct": 0.021142483910034957,
+              "T_cavity": 0.07590070892234013,
+              "T_interaction_residual": -0.00967805118386719,
+              "T_q_current_generator": -0.01586004908243413,
+              "T_sum": 0.05036260865603881,
+              "stationarity_closure": -0.029220124746003856
+            }
+          ]
+        },
+        "cv": {
+          "pooled": {
+            "T_direct": 0.03492434688549631,
+            "T_cavity": 0.07571813696859729,
+            "T_interaction_residual": -0.010471953704811337,
+            "T_q_current_generator": 0.022758699784890177,
+            "T_sum": 0.08800488304867612,
+            "stationarity_closure": -0.05308053616317982,
+            "prior_R84_direct": 0.03492434688548332
+          },
+          "roots": [
+            {
+              "T_direct": 0.009467606333845892,
+              "T_cavity": 0.07573048895347712,
+              "T_interaction_residual": -0.010174924530485388,
+              "T_q_current_generator": 0.02569093364166104,
+              "T_sum": 0.09124649806465276,
+              "stationarity_closure": -0.08177889173080688
+            },
+            {
+              "T_direct": 0.05905062382810933,
+              "T_cavity": 0.07570658245126777,
+              "T_interaction_residual": -0.011526151432800818,
+              "T_q_current_generator": 0.01904305399042484,
+              "T_sum": 0.08322348500889179,
+              "stationarity_closure": -0.024172861180782462
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.03669878578942751,
+              "T_cavity": 0.07571478313283699,
+              "T_interaction_residual": -0.010918948786100483,
+              "T_q_current_generator": 0.021739111271825543,
+              "T_sum": 0.08653494561856204,
+              "stationarity_closure": -0.049836159829134544
+            },
+            {
+              "T_direct": 0.04367709121486813,
+              "T_cavity": 0.07572261394980695,
+              "T_interaction_residual": -0.007791122969631022,
+              "T_q_current_generator": 0.019975747339518773,
+              "T_sum": 0.0879072383196947,
+              "stationarity_closure": -0.04423014710482657
+            },
+            {
+              "T_direct": 0.03419961071264853,
+              "T_cavity": 0.07571431011444063,
+              "T_interaction_residual": -0.01084075213475663,
+              "T_q_current_generator": 0.02720781520631563,
+              "T_sum": 0.09208137318599963,
+              "stationarity_closure": -0.0578817624733511
+            },
+            {
+              "T_direct": 0.03938510353392659,
+              "T_cavity": 0.07571509637378494,
+              "T_interaction_residual": -0.01202222592824315,
+              "T_q_current_generator": 0.0203824118984972,
+              "T_sum": 0.08407528234403899,
+              "stationarity_closure": -0.044690178810112405
+            },
+            {
+              "T_direct": 0.010872188208557561,
+              "T_cavity": 0.075747554456714,
+              "T_interaction_residual": -0.005309458170873705,
+              "T_q_current_generator": 0.03209115481693122,
+              "T_sum": 0.1025292511027715,
+              "stationarity_closure": -0.09165706289421394
+            },
+            {
+              "T_direct": 0.03803296171396294,
+              "T_cavity": 0.075709405463922,
+              "T_interaction_residual": -0.011563433620262333,
+              "T_q_current_generator": 0.02008026769609544,
+              "T_sum": 0.08422623953975511,
+              "stationarity_closure": -0.046193277825792176
+            },
+            {
+              "T_direct": 0.04173185700020839,
+              "T_cavity": 0.07571301873517675,
+              "T_interaction_residual": -0.012433436829993543,
+              "T_q_current_generator": 0.018281072027296327,
+              "T_sum": 0.08156065393247953,
+              "stationarity_closure": -0.039828796932271135
+            },
+            {
+              "T_direct": 0.03256528949383989,
+              "T_cavity": 0.07571186251057772,
+              "T_interaction_residual": -0.01145054398995841,
+              "T_q_current_generator": 0.0233774923259494,
+              "T_sum": 0.08763881084656872,
+              "stationarity_closure": -0.055073521352728826
+            }
+          ]
+        }
+      }
+    },
+    {
+      "R": 8,
+      "level": "fine",
+      "reference_quad_maxdiff": 5.551115123125783e-17,
+      "stats": {
+        "raw": {
+          "pooled": {
+            "T_direct": 0.023758499244496186,
+            "T_cavity": 0.0759860698234535,
+            "T_interaction_residual": -0.010393295457048063,
+            "T_q_current_generator": -0.03871446203516571,
+            "T_sum": 0.02687831233123973,
+            "stationarity_closure": -0.003119813086743542,
+            "prior_R84_direct": 0.023758499244520004
+          },
+          "roots": [
+            {
+              "T_direct": -0.02311009853741685,
+              "T_cavity": 0.07608393713298577,
+              "T_interaction_residual": -0.015833599310238488,
+              "T_q_current_generator": -0.04452091682236861,
+              "T_sum": 0.015729421000378663,
+              "stationarity_closure": -0.038839519537795505
+            },
+            {
+              "T_direct": 0.032753726463049956,
+              "T_cavity": 0.07581190930716125,
+              "T_interaction_residual": -0.005517428278128924,
+              "T_q_current_generator": -0.07374177716630066,
+              "T_sum": -0.003447296137268338,
+              "stationarity_closure": 0.036201022600318294
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.01248605549712356,
+              "T_cavity": 0.07595369846359594,
+              "T_interaction_residual": -0.010447581004178032,
+              "T_q_current_generator": -0.038267541687618686,
+              "T_sum": 0.027238575771799223,
+              "stationarity_closure": -0.014752520274675662
+            },
+            {
+              "T_direct": 0.05941060359010947,
+              "T_cavity": 0.07599054803192339,
+              "T_interaction_residual": -0.008518612077204,
+              "T_q_current_generator": -0.06839829996476027,
+              "T_sum": -0.0009263640100408838,
+              "stationarity_closure": 0.06033696760015035
+            },
+            {
+              "T_direct": 0.016839843610810378,
+              "T_cavity": 0.07597331893334358,
+              "T_interaction_residual": -0.009974484060788392,
+              "T_q_current_generator": -0.04848621701238981,
+              "T_sum": 0.017512617860165378,
+              "stationarity_closure": -0.000672774249354996
+            },
+            {
+              "T_direct": 0.028861688951117622,
+              "T_cavity": 0.07596084988730095,
+              "T_interaction_residual": -0.009484089480100386,
+              "T_q_current_generator": -0.011109126820774312,
+              "T_sum": 0.05536763358642625,
+              "stationarity_closure": -0.02650594463530863
+            },
+            {
+              "T_direct": -0.0036258669992889707,
+              "T_cavity": 0.07613494398215984,
+              "T_interaction_residual": -0.01427546170321487,
+              "T_q_current_generator": -0.07795567781974116,
+              "T_sum": -0.0160961955407962,
+              "stationarity_closure": 0.012470328541507217
+            },
+            {
+              "T_direct": 0.035702187274825055,
+              "T_cavity": 0.07596700073744783,
+              "T_interaction_residual": -0.011577948612147806,
+              "T_q_current_generator": -0.047555216633054696,
+              "T_sum": 0.016833835492245326,
+              "stationarity_closure": 0.018868351782579725
+            },
+            {
+              "T_direct": 0.017382465361349162,
+              "T_cavity": 0.07597453788015168,
+              "T_interaction_residual": -0.010331990580851729,
+              "T_q_current_generator": -0.02619159051675526,
+              "T_sum": 0.03945095678254469,
+              "stationarity_closure": -0.022068491421195536
+            },
+            {
+              "T_direct": 0.01787170567623493,
+              "T_cavity": 0.07596510079095874,
+              "T_interaction_residual": -0.009329242197438215,
+              "T_q_current_generator": -0.017815865439863805,
+              "T_sum": 0.04881999315365671,
+              "stationarity_closure": -0.030948287477421788
+            }
+          ]
+        },
+        "cv": {
+          "pooled": {
+            "T_direct": 0.03867843427252536,
+            "T_cavity": 0.0757561918501338,
+            "T_interaction_residual": -0.010934419488670931,
+            "T_q_current_generator": 0.01610013501261559,
+            "T_sum": 0.08092190737407845,
+            "stationarity_closure": -0.042243473101553096,
+            "prior_R84_direct": 0.0386784342725594
+          },
+          "roots": [
+            {
+              "T_direct": 0.024108630687852385,
+              "T_cavity": 0.07576120655886937,
+              "T_interaction_residual": -0.009143636222501684,
+              "T_q_current_generator": 0.022936517479931445,
+              "T_sum": 0.08955408781629913,
+              "stationarity_closure": -0.06544545712844674
+            },
+            {
+              "T_direct": 0.05310431655726456,
+              "T_cavity": 0.0757515592298228,
+              "T_interaction_residual": -0.012855445609135454,
+              "T_q_current_generator": 0.009345750658979303,
+              "T_sum": 0.07224186427966664,
+              "stationarity_closure": -0.019137547722402087
+            }
+          ],
+          "leave_one": [
+            {
+              "T_direct": 0.04115151618330181,
+              "T_cavity": 0.07575295349902532,
+              "T_interaction_residual": -0.01197691598641196,
+              "T_q_current_generator": 0.012574669272196297,
+              "T_sum": 0.07635070678480965,
+              "stationarity_closure": -0.03519919060150785
+            },
+            {
+              "T_direct": 0.039759486965349235,
+              "T_cavity": 0.07576035715574891,
+              "T_interaction_residual": -0.0076398966461198635,
+              "T_q_current_generator": 0.020189829023914065,
+              "T_sum": 0.08831028953354311,
+              "stationarity_closure": -0.048550802568193885
+            },
+            {
+              "T_direct": 0.03745357136055664,
+              "T_cavity": 0.0757538823001827,
+              "T_interaction_residual": -0.011646233524581013,
+              "T_q_current_generator": 0.017504058765512708,
+              "T_sum": 0.08161170754111441,
+              "stationarity_closure": -0.044158136180557764
+            },
+            {
+              "T_direct": 0.044159632876284174,
+              "T_cavity": 0.07575517420380205,
+              "T_interaction_residual": -0.01302246136393856,
+              "T_q_current_generator": 0.010878859836906181,
+              "T_sum": 0.07361157267676968,
+              "stationarity_closure": -0.0294519398004855
+            },
+            {
+              "T_direct": 0.018124054120313208,
+              "T_cavity": 0.07576488723040128,
+              "T_interaction_residual": -0.005169562120539737,
+              "T_q_current_generator": 0.030462549077093778,
+              "T_sum": 0.10105787418695533,
+              "stationarity_closure": -0.08293382006664213
+            },
+            {
+              "T_direct": 0.04167391075220414,
+              "T_cavity": 0.07575350960004178,
+              "T_interaction_residual": -0.011755191856918612,
+              "T_q_current_generator": 0.013342878214180051,
+              "T_sum": 0.07734119595730321,
+              "stationarity_closure": -0.03566728520509908
+            },
+            {
+              "T_direct": 0.04624893875886521,
+              "T_cavity": 0.07575468207691637,
+              "T_interaction_residual": -0.013200023797663208,
+              "T_q_current_generator": 0.009976018261283063,
+              "T_sum": 0.07253067654053623,
+              "stationarity_closure": -0.026281737781671012
+            },
+            {
+              "T_direct": 0.039472723594226385,
+              "T_cavity": 0.07575474357463251,
+              "T_interaction_residual": -0.012230333071638658,
+              "T_q_current_generator": 0.015086303537338202,
+              "T_sum": 0.07861071404033204,
+              "stationarity_closure": -0.03913799044610567
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
