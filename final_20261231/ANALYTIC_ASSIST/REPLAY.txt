@@ -58,4 +58,110 @@ Conditional iid threshold: N_B <= 28200 < 28231 <= N_A at equal-prior error 0.2.
 For a single stationary trajectory with 20 engineering-time gaps, n <= 28230: TV < 3e-6.
 Gap protocol only: e_A(28230) > .200017, e_B(28200) < .199953.
 N_B <= 28200 < 28231 <= N_A. No conclusion for unrestricted intermediate frames.
+Running fixed/check_time.py
+PASS conditional window: C2 < 10, bad space-time measure exponent 4, exponents 6/11 4/11
+Running fixed_bias/check_angles.py
+cap 0 70 /1000, lambda 9 minimum surplus x1e-6 (floor) 862178
+cap 70 160 /1000, lambda 9 minimum surplus x1e-6 (floor) 386296
+cap 160 200 /1000, lambda 9 minimum surplus x1e-6 (floor) 414446
+cap 200 225 /1000, lambda 9 minimum surplus x1e-6 (floor) 398387
+cap 225 234 /1000, lambda 9 minimum surplus x1e-6 (floor) 350741
+reciprocal 0 70 /1000, lambda 16 minimum surplus x1e-6 (floor) 719391
+reciprocal 70 160 /1000, lambda 16 minimum surplus x1e-6 (floor) 238346
+reciprocal 160 200 /1000, lambda 16 minimum surplus x1e-6 (floor) 164362
+reciprocal 200 225 /1000, lambda 16 minimum surplus x1e-6 (floor) 118923
+reciprocal 225 234 /1000, lambda 24 minimum surplus x1e-6 (floor) 176024
+PASS: TV and reciprocal certificates on full mass window.
+Running fixed_bias/check_bias.py
+beta in [.215, .234] m > .04    lower -1.222, upper at endpoints -1282743 -1228081 x 1e-6
+beta in [.200, .215] m > .19    lower -1.199, upper at endpoints -1245847 -1211273 x 1e-6
+beta in [.175, .200] m > .29    lower -1.209, upper at endpoints -1252816 -1221776 x 1e-6
+beta in [.15625, .175] m > .41    lower -1.122, upper at endpoints -1149493 -1137218 x 1e-6
+beta in [.14, .15625] m > .47    lower -.887, upper at endpoints -913861 -904797 x 1e-6
+beta in [0, .15625] m > .06    lower -.887, upper at endpoints -928678 -1494754 x 1e-6
+Running fixed_bias/check_clockgap.py
+20 1215822 6128559 1336413
+33 1310801 6296434 1352097
+63 1049887 6817049 1806864
+96 1046371 7541222 2114128
+130 1062064 8464825 2414602
+160 1056998 9423820 2635416
+185 1079759 10341595 2793597
+206 1068419 11196646 2931892
+215 1082180 11576306 2882426
+222 1083599 11890870 2919783
+228 1043127 12168316 2966181
+232 1040533 12356302 2979129
+233 1050970 12403824 2954992
+234 1044261 12451652 2964342
+PASS: surplus >1.04 and clock separation >8.65 percent.
+Running fixed_bias/check_conditional_taylor.py
+pass: exact Appell centering, derivatives and residual through degree 12
+Running fixed_bias/check_current_memory.py
+pass: L2 flux exponent 1/50 deformation exponent 1/150
+pass: integrated time exponents 1/25 1/75
+Running fixed_bias/check_energy.py
+beta 0 123 /1000 lower 2.045 upper x1e-6 1893141
+beta 123 191 /1000 lower 1.21 upper x1e-6 816225
+beta 191 217 /1000 lower -.065 upper x1e-6 -522562
+beta 217 234 /1000 lower -.27 upper x1e-6 -433247
+PASS: for all sufficiently large R,T, mean square > 6 beta + 0.8.
+Running fixed_bias/check_feedback.py
+diagonal, G deficit, gradient lower coefficients: 33/250 5487/18500 5049/24050
+Running fixed_bias/check_leakage.py
+integrated L1 exponent 1/48 entropy coefficient 1/24
+adjoint product check: 1089 Fourier pairs
+absolute quadratic coefficient at least 1/2531250000000 for this shell, R >= 50
+Running fixed_bias/check_local_response.py
+pass: separated K averages by 4/25 RMS exponent 13/24
+pass: frequency exponents at p=2,3,4 13/24 13/48 0
+Running fixed_bias/check_orthogonal.py
+PASS: radial gauge, projected Ward floor 5.9913792 and unweighted floor > 6.098
+Running fixed_bias/check_path.py
+path lower, lambda 9 47311/1332000
+path lower, lambda 16 926211/148000000
+path lower, lambda 24 474793/74000000
+Running fixed_bias/check_projected_ward.py
+pass: three real packets, shell plateau, cross products excluded
+pass: projection exponent 1/25 rms frequency lower exponent 75/76
+Running fixed_bias/check_tensor.py
+pass: tensor HS square factorial exponent 3/2 Taylor denominator 1/4
+Running fixed_bias/check_thermal.py
+[0,234]/12000: [31846, 35637, 36467, 36677, 36732] x1e-5
+[234,468]/12000: [31777, 35509, 36306, 36501, 36551] x1e-5
+[468,702]/12000: [31705, 35376, 36140, 36321, 36365] x1e-5
+[702,936]/12000: [31632, 35238, 35969, 36136, 36176] x1e-5
+[936,1170]/12000: [31556, 35097, 35794, 35948, 35983] x1e-5
+[1170,1404]/12000: [31478, 34951, 35615, 35757, 35788] x1e-5
+[1404,1638]/12000: [31398, 34802, 35433, 35563, 35590] x1e-5
+[1638,1872]/12000: [31316, 34650, 35249, 35367, 35391] x1e-5
+[1872,2106]/12000: [31233, 34496, 35062, 35170, 35191] x1e-5
+[2106,2340]/12000: [31148, 34338, 34874, 34973, 34991] x1e-5
+[2340,2574]/12000: [31061, 34179, 34686, 34775, 34791] x1e-5
+[2574,2808]/12000: [30972, 34018, 34496, 34577, 34591] x1e-5
+Worst lower gradient floor 34591/100000 0.34591
+Running fixed_bias/check_two_band_ward.py
+pass: separated K averages by 4/25 RMS exponent 13/24
+Running fixed_test/check_active.py
+PASS: global Cauchy bounds 27 and 4.9, response distortion > .184, and > .190 for active cancellation in the R112 window.
+Running fixed_test/check_bochner.py
+PASS: 1482 rational rectangles, minimum margin 0.1252279, cross > 0.0179525, full Bochner correction > 2.18e-8.
+Running fixed_test/check_conditional.py
+PASS: Fokker-Planck residual, auxiliary generator, degree descent 5->4->2->0, Fourier retention and point examples.
+Running fixed_test/check_response_ward.py
+PASS: discounted Ward signs, 3 interior bands, quintic determinant geometry, gradient probe constants.
+Running fixed_local/check_dilation.py
+Certified normalized radial margin > 1/60.
+Conditional pointwise RMS exponent: 13/24, moving exponent: 13/48.
+Running fixed_local/check_hardy.py
+Verified 2900 exact rational intervals, both tails and y=0.
+Phi(3)/9 = 22048696312399/9000000000000 Hardy C = 29/4 alpha = 7/10
+Running fixed_local/check_subpower.py
+OK: product, shell and conditional-variance exponents.
+Running fixed_test/check_clock.py
+PASS: metric factor, two-sided Stein cut, discounted energy, anti-concentration and slow-subspace scales.
+Running fixed_local/check_polylog.py
+OK: 168 derivatives, margin 1794, logarithmic power 2206.
+Running fixed/check_reflection.py
+PASS reflection: 1/(16c) = 902250/190699 < 4.732, switch radius squared in (90,100).
 All replay checks passed. This checks the receipts and selected algebra, not Gate D.

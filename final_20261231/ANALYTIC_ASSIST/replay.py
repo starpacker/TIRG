@@ -20,6 +20,34 @@ def main():
              'response/check_response.py','response/check_weighted_score.py',
              'response/check_adaptive.py','response/check_full.py','audit/test_decide_b.py',
              'audit/gapped_r3.py']
+    tests.extend([
+        'fixed/check_time.py',
+        'fixed_bias/check_angles.py',
+        'fixed_bias/check_bias.py',
+        'fixed_bias/check_clockgap.py',
+        'fixed_bias/check_conditional_taylor.py',
+        'fixed_bias/check_current_memory.py',
+        'fixed_bias/check_energy.py',
+        'fixed_bias/check_feedback.py',
+        'fixed_bias/check_leakage.py',
+        'fixed_bias/check_local_response.py',
+        'fixed_bias/check_orthogonal.py',
+        'fixed_bias/check_path.py',
+        'fixed_bias/check_projected_ward.py',
+        'fixed_bias/check_tensor.py',
+        'fixed_bias/check_thermal.py',
+        'fixed_bias/check_two_band_ward.py',
+        'fixed_test/check_active.py',
+        'fixed_test/check_bochner.py',
+        'fixed_test/check_conditional.py',
+        'fixed_test/check_response_ward.py',
+        'fixed_local/check_dilation.py',
+        'fixed_local/check_hardy.py',
+        'fixed_local/check_subpower.py',
+        'fixed_test/check_clock.py',
+        'fixed_local/check_polylog.py',
+        'fixed/check_reflection.py',
+    ])
     for test in tests:
         path=HERE/test
         print('Running '+test,flush=True)
