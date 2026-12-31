@@ -73,6 +73,10 @@ The extensive entropy production follows from a solenoidal curl test and a true 
 
 **Sampling-time effect.** If instead an engineering frame interval is held constant so that the physical interval grows as $\Delta=.004(R/3)^2$, entropy contraction of the true filtering posteriors gives a stronger movie upper bound $I_C\le A(1+\Delta)e^{-\Delta/C}$. For a single arbitrarily long but equally sparse record, the required number of observed frames to reach a fixed direction error is at least exponential in $\Delta$. This second effect is distinguished from the spatial bound in Theorem 1.
 
+### Slowly growing spatial measurements
+
+The fixed-dimension restriction can be relaxed in a controlled way. Let $d_R$ be the total number of scalar noisy movie entries, keep the number of physical frames fixed and require the whitened spatial row operator (after extracting the $\sqrt V$ normalization) to have bounded operator norm. Grouping all spatial rows at each time into one scalar-direction source leaves the transition-martingale slice bound uniform in $d_R$. There are $c_0,\eta>0$ such that $d_R\le c_0\log(V/m_R)$ still implies $I_C\le A(m_R/V)^\eta$. In particular a sufficiently slowly growing logarithmic number of individual normalized infrared Fourier modes, read at the same physical times and calibrated noise, cannot recover the arrow. The proof retains the exact Gaussian Fourier-inversion prefactor, dimension-dependent Jensen lower density, and a directional sub-Gaussian net tail bound. It does not apply to arbitrary power-law growth of readout dimension or arbitrary physical feedback/adaptive sensor gain. This is a noncritical, fixed-drive upper bound.
+
 ### A finite-volume observation benchmark
 
 An independently archived, much smaller reference box uses the original R3 continuous active steady-state protocol at $h=.004$ in engineering units: the predefined cameras each read three complex Fourier modes with matched wavevector magnitudes and Gaussian noise. Under the historical moment, density, numerical and statistical certificates, directed outward bounds give

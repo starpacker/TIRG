@@ -35,7 +35,7 @@ verify_release.py **不从 mutable branch 读输入**；它从固定 main source
 
 ## 3. 真正可交接的科研贡献
 
-- 原 M1：显式真非临界区间、真 EPR 的双侧体积广延性、实际 noisy long-wave movie 的正幂体积上界；正确 physical clock 与 engineering-clock stretch 区分。真实深固定负质量 still open。
+- 原 M1：[R147 增长型红外测量预算](ROUND_147_GROWING_IR_CAMERA_BUDGET/REPORT.md)：在显式非临界窗内，固定物理时钟且相机读数总数可对数增长，真实 noisy KL 仍趋零；显式真非临界区间、真 EPR 的双侧体积广延性、实际 noisy long-wave movie 的正幂体积上界；正确 physical clock 与 engineering-clock stretch 区分。真实深固定负质量 still open。
 - 原 R3：同一连续主动稳态下严格 IA<IB、20% finite sample 和 high-confidence optimal detection 次序。与 deep mass family 不混用。
 - M2：[新增 R145 真正相互作用 IR 高斯化](ROUND_145_ROTATIONAL_IR_GAUSSIAN_ARROW/REPORT.md)：高斯化本身并不导致箭头消失；真实 covariance 的时反结构决定可辨识性。[R144 体积一致性定理](ROUND_144_M2_VOLUME_UNIFORM_SELECTION/REPORT.md)：固定物理时滞、相同低波数空间分辨率及 SNR 的两相机在任意体积仍分别严格零与统一正 KL，真实相互作用晶格 EPR=Θ(N)。此前全史 reflection no-go、任意线性相机精确 Gibbs Fisher selection、等资源观测最优保证、固定时滞 weak-sensor 恢复和可达到检测样本量；真非 Gaussian coupled two-site deterministic numerical cross-check。
 - M3：原冻结 adaptive vision cone 的正确 inverse scan、实际两站局部观测严格正协议 KL、全 sweep extensive 下界。未执行真正 critical independent replication。
