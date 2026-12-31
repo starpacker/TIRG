@@ -42,6 +42,17 @@ def upper(poly, val, mesh=40):
 # Spatial autocorrelation and its two dilations.
 p = [1,0,F(-7,4),F(35,32),0,F(-7,64),0,F(3,512)]
 p = list(map(F,p))
+# Derive the polynomial from the overlap integral rather than trusting its
+# listed coefficients. Put u=z+r/2 and integrate t first. The result is
+# (1-u^2)^3/3 + (u-r/2)*r*(1-u^2)^2 on r/2 <= u <= 1.
+derived = [F(0)]*8
+for coef,powr,powu,powball in [(F(1,3),0,0,3),(F(1),1,1,2),(-F(1,2),2,0,2)]:
+    for j0 in range(powball+1):
+        degree = powu+2*j0+1
+        coeff = F(105,16)*coef*comb(powball,j0)*(-1)**j0/degree
+        derived[powr] += coeff
+        derived[powr+degree] -= coeff/2**degree
+assert derived == p
 j = [a*2**i for i,a in enumerate(p)]
 dj = [0]+j[1:]
 upper([0]+j,F('.180'))
@@ -70,6 +81,12 @@ for a in (1,2):
     if a==1:
         assert (al-da)**2 > F('.836')**2*vol*(bh+db)
         assert bh/3+6*e*vol < F('.334')*(bl-db)
+        # The extra finite-box bounds used in DELAY_ZH, sections 3 and 5.
+        assert (ah+da)**2 < F('.837')**2*nl*(1-e)**3*(bl-db)
+        assert F(5,33)*bh+8*e*vol < F('.39')**2*(bl-db)
+        assert bl/3-6*e*vol > F('.33')*(bh+db)
+        assert F(3,5)*nl*(1-e)**5-2*e*nh > F('.59')*vol
+assert 2*(7+F('.00125')) < F('14.1')
 assert F('1.001')*(1+6*corr(1)+12*corr(2)+8*corr(3)+26*F('.00003')) < 3
 assert F('2.317')+2*F('.00125') < F('2.32')
 assert F('.180')+F('.00006') < F('.181')
@@ -77,3 +94,4 @@ assert F('3.546')+2*F('.00125')+F('3.5')*F('.00006')+2*F('.00016') < F('3.55')
 assert F('.836')**2 < F(7,10)
 assert F('.334') > F(1,3)
 print("PASS; inequalities (8) and (9) of EXPLICIT_ZH hold for R >= 1000000")
+print("PASS; additional grid bounds in DELAY_ZH hold for R >= 1000000")
