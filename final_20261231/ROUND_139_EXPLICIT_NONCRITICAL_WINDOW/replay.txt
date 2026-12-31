@@ -1,0 +1,20 @@
+moving/check_uniform.py
+595c38e6e3d706eed741e40f317b0f2b6dd60052cad137011b76adb618b59b7d  moving/check_uniform.py
+PASS; orders relative to B or as specified in proof
+terminal / hB -2/3 motion / B -1/2 spatial / B -1/6 large speed / CH -1/3
+moving_static/check_ir.py
+154ddfef23750e3fc090014b3914d781408e1c92b0059bd00efe896f3727d6c1  moving_static/check_ir.py
+PASS: quartic trace Hessian, derivative bound and shell signs
+moving_static/check_explicit.py
+7020c5ab2b70bced82d5f1a8c3b520f27dbf403508f5be19dd2a8a29eac0c365  moving_static/check_explicit.py
+mask lower bound exceeds 0.479329
+overlap upper bound below 0.818867
+PASS; C < 1800 for 0 <= beta <= 1/6000
+moving/check_feedback.py
+1fd7220d13e2caf8f1b8b58ed3e0925f3a06a036577f3a2c685b47ec9642fee3  moving/check_feedback.py
+retained fraction > 0.7742684
+overlap upper bound below 0.818634
+PASS; C < 1800 for 0 <= beta <= 1/1800
+moving_static/check_volume.py
+ec013426e3b7f65a3f763086ac179dad2916c44575731e9db65ce48c016c6086  moving_static/check_volume.py
+PASS; inequalities (8) and (9) of EXPLICIT_ZH hold for R >= 1000000
