@@ -164,4 +164,183 @@ Running fixed_local/check_polylog.py
 OK: 168 derivatives, margin 1794, logarithmic power 2206.
 Running fixed/check_reflection.py
 PASS reflection: 1/(16c) = 902250/190699 < 4.732, switch radius squared in (90,100).
+Running joint/check_angle_clock.py
+PASS: 14 angle thresholds and 254 simultaneous planar equalities
+Running joint/check_backward.py
+PASS: 108 backward resolvent, terminal coarse bound and Jensen checks
+Running joint/check_dilation_lag.py
+PASS: homogeneous weights, Fourier trace, 96 exact nonlinear lag identities
+Running joint/check_drift_clock.py
+PASS: beta 117/500 mixed slope -3/100 cancellation variance floor > .3169
+PASS: beta 5/32 mixed slope -2/25 cancellation variance floor > .5136
+Running joint/check_interval.py
+PASS: exact projected Gram support, redundant columns, signed channels and rejections
+Running joint/check_joint.py
+beta <= .234 B <= 1.45 ratio floor millionths 9631 slope ceiling millionths 358989
+beta <= .20 B <= 1.60 ratio floor millionths 19585 slope ceiling millionths 276980
+beta <= .15625 B <= 2 ratio floor millionths 13027 slope ceiling millionths 177344
+beta <= .10 B <= 3 ratio floor millionths 15883 slope ceiling millionths 91806
+beta <= .05 B <= 6 ratio floor millionths 12683 slope ceiling millionths 38301
+Running joint/check_lag_current.py
+PASS: 10 necessary lower bounds and 260 exact directed current tests
+Running joint/check_levels.py
+PASS: tail exponents, optimal reweighting, mixed signs and log bound
+Running joint/check_polarized.py
+PASS: 50 polarized identities per source, manufactured current and nested Gram signs
+Running joint/check_power_pair.py
+PASS: 105 power polarizations and 39 triangular derivative identities
+Running joint/check_sign_interval.py
+PASS: lag and power intervals, shift, unresolved boundary and input checks
+Running joint/check_tilt.py
+PASS: quotient squares and dimension-free stopped martingale exponent
+Running joint/check_truncated.py
+PASS: radial energy, rational thresholds and escaping second-moment example
+Running joint_ward/check_band.py
+PASS: entropy, Schwarz disks, imaginary-axis amplitudes and measures
+Running joint_ward/check_crossing.py
+PASS: oriented flux, variance subtraction and first-passage factors
+Running joint_ward/check_cusp.py
+PASS: linear and quadratic cusp thresholds and finite-entropy example
+Running joint_ward/check_drift_spectrum.py
+PASS: all-frequency drift floor and exponential dip thresholds
+Running joint_ward/check_dynamic.py
+1/50 B* 38 margin-, W+, |h|+ (1e-6) 1558 5662 256755
+1/25 B* 17 margin-, W+, |h|+ (1e-6) 9776 12298 260570
+3/50 B* 11 margin-, W+, |h|+ (1e-6) 1107 20102 267675
+2/25 B* 5.8 margin-, W+, |h|+ (1e-6) 57350 29270 278086
+1/10 B* 5.8 margin-, W+, |h|+ (1e-6) 1804 39976 290256
+3/25 B* 3.25 margin-, W+, |h|+ (1e-6) 71772 52447 304180
+7/50 B* 3.25 margin-, W+, |h|+ (1e-6) 35607 66849 318593
+5/32 B* 3.25 margin-, W+, |h|+ (1e-6) 2768 80153 330752
+4/25 B* 2.4 margin-, W+, |h|+ (1e-6) 65642 83439 333431
+17/100 B* 2.4 margin-, W+, |h|+ (1e-6) 51031 92625 340795
+9/50 B* 2.4 margin-, W+, |h|+ (1e-6) 35566 102465 347989
+19/100 B* 2.4 margin-, W+, |h|+ (1e-6) 19209 112954 355330
+1/5 B* 2.4 margin-, W+, |h|+ (1e-6) 1844 124165 362178
+21/100 B* 2 margin-, W+, |h|+ (1e-6) 37907 136109 368806
+11/50 B* 2 margin-, W+, |h|+ (1e-6) 23520 148858 375377
+57/250 B* 2 margin-, W+, |h|+ (1e-6) 11412 159659 380388
+29/125 B* 2 margin-, W+, |h|+ (1e-6) 5174 165261 382945
+117/500 B* 2 margin-, W+, |h|+ (1e-6) 1989 168111 384155
+PASS: dynamic Ward margins
+Running joint_ward/check_forecast.py
+PASS: causal storage, half-lag and exponential forecast constants
+Running joint_ward/check_grid.py
+PASS: both diagonals positive, joint obstruction and signed thresholds
+Running joint_ward/check_memory_matrix.py
+PASS: all positive real diagonal tests and joint two-window deficit
+Running joint_ward/check_modulation.py
+PASS: shifted frequencies, current and clock bounds
+Running joint_ward/check_overshoot.py
+PASS: unweighted energy and signed integrated response thresholds
+Running joint_ward/check_residual.py
+1/50 g- J2+ J4+ gap+ endpoint+ (1e-6) 430476 97887 44547 10828 8627
+1/25 g- J2+ J4+ gap+ endpoint+ (1e-6) 429334 96922 44327 11539 9521
+3/50 g- J2+ J4+ gap+ endpoint+ (1e-6) 428224 96016 44114 12382 10531
+2/25 g- J2+ J4+ gap+ endpoint+ (1e-6) 427142 95163 43906 13297 11634
+1/10 g- J2+ J4+ gap+ endpoint+ (1e-6) 426088 94356 43703 14343 12822
+3/25 g- J2+ J4+ gap+ endpoint+ (1e-6) 425059 93590 43505 15466 14085
+7/50 g- J2+ J4+ gap+ endpoint+ (1e-6) 424054 92860 43312 16683 15407
+5/32 g- J2+ J4+ gap+ endpoint+ (1e-6) 423254 92292 43159 17308 16527
+4/25 g- J2+ J4+ gap+ endpoint+ (1e-6) 423072 92164 43124 16823 16792
+17/100 g- J2+ J4+ gap+ endpoint+ (1e-6) 422589 91828 43031 17786 17502
+9/50 g- J2+ J4+ gap+ endpoint+ (1e-6) 422111 91499 42940 18514 18228
+19/100 g- J2+ J4+ gap+ endpoint+ (1e-6) 421639 91177 42849 19244 18969
+1/5 g- J2+ J4+ gap+ endpoint+ (1e-6) 421172 90861 42760 20014 19723
+21/100 g- J2+ J4+ gap+ endpoint+ (1e-6) 420710 90552 42671 20796 20493
+11/50 g- J2+ J4+ gap+ endpoint+ (1e-6) 420253 90250 42584 21600 21282
+57/250 g- J2+ J4+ gap+ endpoint+ (1e-6) 419890 90012 42514 22159 21929
+29/125 g- J2+ J4+ gap+ endpoint+ (1e-6) 419710 89895 42480 22335 22255
+117/500 g- J2+ J4+ gap+ endpoint+ (1e-6) 419621 89837 42463 22452 22421
+3/25 1/250 endpoint+ (1e-6) 39213
+5/32 1/250 endpoint+ (1e-6) 46445
+9/50 1/250 endpoint+ (1e-6) 51619
+1/5 1/250 endpoint+ (1e-6) 56204
+11/50 1/250 endpoint+ (1e-6) 60975
+117/500 1/250 endpoint+ (1e-6) 64415
+3/25 3/500 endpoint+ (1e-6) 52148
+5/32 3/500 endpoint+ (1e-6) 61929
+9/50 3/500 endpoint+ (1e-6) 68974
+1/5 3/500 endpoint+ (1e-6) 75216
+11/50 3/500 endpoint+ (1e-6) 81696
+117/500 3/500 endpoint+ (1e-6) 86347
+PASS: score residual and joint envelopes
+Running joint_ward/check_spectral.py
+PASS: Cauchy tilt, entropy scale and observable shape penalty
+Running joint_ward/check_time_poly.py
+PASS: time Gram, transform and second backward residual
+Running joint_flow/check_centered.py
+beta 0 ref .03 B* 50 margin > 196454 slope < 26 offset > -137880 [millionths]
+d,G coefficients below zero by at least 107036 13170093 [billionths]
+beta 3/100 ref .03 B* 50 margin > 50810 slope < 3930 offset > -137880 [millionths]
+d,G coefficients below zero by at least 107036 13170093 [billionths]
+beta 3/100 ref .06 B* 25 margin > 105782 slope < 4199 offset > -154462 [millionths]
+d,G coefficients below zero by at least 68711 9177611 [billionths]
+beta 3/50 ref .06 B* 25 margin > 34898 slope < 8277 offset > -154462 [millionths]
+d,G coefficients below zero by at least 68711 9177611 [billionths]
+beta 3/50 ref .1 B* 14 margin > 66680 slope < 9450 offset > -163635 [millionths]
+d,G coefficients below zero by at least 76691 9016272 [billionths]
+beta 1/10 ref .1 B* 14 margin > 22228 slope < 15450 offset > -163635 [millionths]
+d,G coefficients below zero by at least 76691 9016272 [billionths]
+beta 1/10 ref .12 B* 11 margin > 48529 slope < 16728 offset > -177383 [millionths]
+d,G coefficients below zero by at least 22190 107003 [billionths]
+beta 3/25 ref .12 B* 11 margin > 26203 slope < 19941 offset > -177383 [millionths]
+d,G coefficients below zero by at least 22190 107003 [billionths]
+beta 3/25 ref .15625 B* 8 margin > 32516 slope < 22645 offset > -182353 [millionths]
+d,G coefficients below zero by at least 18403 107377 [billionths]
+beta 5/32 ref .15625 B* 8 margin > 10573 slope < 29030 offset > -182353 [millionths]
+d,G coefficients below zero by at least 18403 107377 [billionths]
+beta 5/32 ref .19 B* 5.5 margin > 35518 slope < 35115 offset > -194831 [millionths]
+d,G coefficients below zero by at least 15351 85801 [billionths]
+beta 19/100 ref .19 B* 5.5 margin > 23037 slope < 42076 offset > -194831 [millionths]
+d,G coefficients below zero by at least 15351 85801 [billionths]
+beta 19/100 ref .234 B* 4 margin > 11329 slope < 51662 offset > -207232 [millionths]
+d,G coefficients below zero by at least 18540 79298 [billionths]
+beta 117/500 ref .234 B* 4 margin > 10523 slope < 62319 offset > -207232 [millionths]
+d,G coefficients below zero by at least 18540 79298 [billionths]
+Running joint_flow/check_disk.py
+beta 0 ref .04 margin [millionths] 99694 d spare, G coeff [billionths] 30746 56125385
+beta 1/25 ref .04 margin [millionths] 112089 d spare, G coeff [billionths] 30746 56125385
+beta 1/25 ref .08 margin [millionths] 90760 d spare, G coeff [billionths] 16839 59295765
+beta 2/25 ref .08 margin [millionths] 95725 d spare, G coeff [billionths] 16839 59295765
+beta 2/25 ref .12 margin [millionths] 74656 d spare, G coeff [billionths] 14392 60125872
+beta 3/25 ref .12 margin [millionths] 76137 d spare, G coeff [billionths] 14392 60125872
+beta 3/25 ref .15625 margin [millionths] 56123 d spare, G coeff [billionths] 29229 59994319
+beta 5/32 ref .15625 margin [millionths] 55421 d spare, G coeff [billionths] 29229 59994319
+beta 5/32 ref .19 margin [millionths] 34837 d spare, G coeff [billionths] 21361 59429466
+beta 19/100 ref .19 margin [millionths] 33141 d spare, G coeff [billionths] 21361 59429466
+beta 19/100 ref .234 margin [millionths] 1225 d spare, G coeff [billionths] 10572 -94531
+beta 117/500 ref .234 margin [millionths] 2336 d spare, G coeff [billionths] 10572 -94531
+Running joint_flow/check_impulse.py
+impulse T=.23, lower=.008, 137 rational cells PASS
+Running joint_flow/check_mixed.py
+beta .234 B* 3 margin > 5134 slope < 84582 offset > -211087 [millionths]
+e,d coefficients below zero by at least 74832 7178 [billionths]
+beta .15625 B* 5.5 margin > 6502 slope < 41235 offset > -158307 [millionths]
+e,d coefficients below zero by at least 13096 30079 [billionths]
+Running joint_flux/check_cone.py
+PASS: two static residual cone thresholds, 48 rational operator checks.
+Running joint_flux/check_current_power.py
+PASS: zero-mode current lower exponents 85/72 and conditional 85/108.
+Running joint_flux/check_dynamic_current.py
+PASS: signed current clocks, trace powers, 1/9 spectral bound, explicit trace >5e-10.
+Running joint_flux/check_filtered_current.py
+PASS: 8 joint symmetric-clock penalties.
+Running joint_flux/check_gram.py
+PASS: 192 rational graph projections, translated centres/radii, directed signs.
+Running joint_flux/check_hodge.py
+PASS: Hodge curl peak < .077, active projected variance loses >1.5e-6.
+Running joint_flux/check_schur.py
+PASS: 486 rational Schur, reversed residual and interval checks.
+Running joint_flux/check_signed.py
+PASS: beta 117/500 ratio 13/10 upper x1e9 18978842 signed lower 1/500
+PASS: beta 5/32 ratio 157/100 upper x1e9 22783251 signed lower 3/2000
+Running joint_flux/check_soft_current.py
+PASS: soft triad current witnesses and static-to-integrated powers.
+Running joint_flux/check_strict_losses.py
+PASS: exact residual, static floor, two true joint thresholds.
+Running joint_flux/check_two_losses.py
+PASS: two-loss thresholds and 35 rational plane-rotation cases.
+Running joint_flux/check_zero_current.py
+PASS: zero-mode current, drift, field-score and signed lag-derivative terms.
 All replay checks passed. This checks the receipts and selected algebra, not Gate D.
