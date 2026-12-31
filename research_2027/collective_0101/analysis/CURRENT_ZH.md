@@ -84,7 +84,7 @@ $$
 $TS=T$。采用[两帧式 (2)](TWO_FRAMES_ZH.md)由光滑环网论证直接保证的一范数良态事件，对任意实单位向量 $a_0$，
 $\int|A\cdot a_0|\ge e^{-C_0 N}$。还限制 $Q(Y)=\int Y^4\le C n$、$\|Y\|\le C$，如[两帧第 3 节](TWO_FRAMES_ZH.md)，例外概率至多 $C e^{-c\sqrt V}$。这些限制全由 $Y$ 可判。
 
-定义 $\widetilde A$ 的方法与 $A$ 相同，只在式中的 $Y^2$ 处换成 $b_M(Y)^2$。取光滑实截断 $b_M$，在 $[-M,M]$ 上为恒等映射，$|b_M|\le2M,\ |b_M'|\le C$，$M=e^{C_3 N}$。主动项及一次项不截断。因 $T$ 有一致空间一范数核界，良态上
+定义 $\widetilde A$ 的方法与 $A$ 相同，只在式中的 $Y^2$ 处换成 $b_M(Y)^2$。取光滑实截断 $b_M$，在 $[-M,M]$ 上为恒等映射，$|b_M|\le2M,\ |b_M'|\le C$，$M=e^{C_3 N}$。具体取 $b_M(y)=M\phi(y/M)$，$\phi$ 光滑紧支撑，在 $[-1,1]$ 等于自变量且 $|\phi|\le2$，从而二阶导数也有界。主动项及一次项不截断。因 $T$ 有一致空间一范数核界，良态上
 $$
  \int|A-\widetilde A|\le C\sqrt d\,Q(Y)/M^2,\qquad
              \int|\widetilde A|\le C(1+N)^k .
