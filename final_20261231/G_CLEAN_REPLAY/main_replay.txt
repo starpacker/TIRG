@@ -1,0 +1,12 @@
+R127
+A upper 8.66633206823243 B lower 9.627873537921468 ratio 1.1109513762129763 five-frame 173.3266413646486 192.55747075842936
+R122
+R122 byte match
+E static
+E lag
+F M3
+F M2
+e_static_actual.json receipt numeric match True
+e_lag_actual.json receipt numeric match True
+f_curvature_actual.json receipt numeric match True
+F M3 independent cycle receipt matches
