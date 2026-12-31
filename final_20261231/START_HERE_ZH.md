@@ -1,0 +1,48 @@
+# TIRG 2026 年末交接入口
+
+**首先看原 Gate D 的二元问题：在原 F=0 三维 M1 固定物理驱动下，深负质量是否存在真正移动临界点？目前尚未证明存在或排除。Gate D = INCONCLUSIVE / NOT PASSED。** 已证小负质量窗的保证端点明确但不能外推到深候选。原冻结指标未改，不开启确认集，不把备选非临界定理冒充真临界主结论。
+
+## 1. 阅读顺序
+
+1. [Gate D 冻结裁决](GATE_D_DECISION_1845_ZH.md)，[E/F/Q/G 全闸门账本](EFQG_GATE_LEDGER_ZH.md)。
+2. [最新非临界显式窗口和旧方法障碍](ROUND_142_WINDOW_AND_PROBE_LIMIT/REPORT_ZH.md)，[同盒阈值的真 EPR 上下界](ROUND_143_EXPLICIT_EPR_VOLUME/REPORT_ZH.md)。
+3. [完整备选英文稿](G_MANUSCRIPT/MANUSCRIPT_DRAFT_EN.md)，[精简证明补充](G_MANUSCRIPT/SUPPLEMENT_PROOF_MAP.md)，[可复现四联图](G_MANUSCRIPT/figures/overview.svg)，[真正最近文献对照](G_NOVELTY_AUDIT_ZH.md)。
+4. [全新目录复算日志](G_CLEAN_REPLAY/README.md)。本文件下的一键检查整合89份左右独立数学检查（80个 collaboration test entries，最新显式窗另查2项，main 关键 E/F 复算），并核验119个精确源 SHA。避免将不同级别的测试数量简单相加当成独立物理证据。
+
+## 2. 源代码和复现
+
+当前主线：`research/critical-field-calibration-20261227`。独立协作分支：`research/tirg-final-analytic-assist-20261231`。后者未合并到当前主线；保留其 immutable commits 供独立复核。
+推荐先在本地 clone 用户原 repo，然后获取两条 research branch。以下命令只获取 Git objects 和执行原确定性算术脚本，**不是模拟、不会请求物理采样或写 repo**。Python 3.10+、NumPy/SciPy 为必要依赖。若已 clone，省略 clone。
+
+```bash
+git clone https://github.com/starpacker/TIRG.git
+cd TIRG
+git fetch origin research/critical-field-calibration-20261227 research/tirg-final-analytic-assist-20261231
+git switch --detach origin/research/critical-field-calibration-20261227
+python final_20261231/verify_release.py --output /tmp/tirg_2026_replay
+```
+
+verify_release.py **不从 mutable branch 读输入**；它从固定 main source `00fc3923e2b03556e42c882790c00d6dfefaee78`、collaboration source `7e25e493287d20f15c5227a8a7d91768010af3e1` 和 latest explicit window source `bed4e87ff8e199105ff29c30e9aaf2bd6f61d8ce` 取 exact file bytes，按 119 条证据 SHA 和两条新 verifier SHA 检查，并在系统临时目录执行。需要这三个历史 commit 在本地 Git 能访问。缺失即停止并指出对象/路径，不回退到新的文件。原历史 raw binary 数据的全部再生产不在命令范围。
+
+本轮该脚本在 exact-source 新目录模式独立验证：
+- 119/119 source hashes；
+- 80/80 协作 entries、20/20 upstream receipts；
+- latest 1/800 window 与 separated-probe limit arithmetic；
+- R127、R122 exact byte match；
+- E static、finite lag 与 F curvature JSON byte-identical；
+- F M3 true-cycle independent reference match。
+这些通过的是 **数学/已归档证书 replay**，不是 Gate D PASS。
+
+## 3. 真正可交接的科研贡献
+
+- 原 M1：显式真非临界区间、真 EPR 的双侧体积广延性、实际 noisy long-wave movie 的正幂体积上界；正确 physical clock 与 engineering-clock stretch 区分。真实深固定负质量 still open。
+- 原 R3：同一连续主动稳态下严格 IA<IB、20% finite sample 和 high-confidence optimal detection 次序。与 deep mass family 不混用。
+- M2：全史 reflection no-go、任意线性相机精确 Gibbs Fisher selection、等资源观测最优保证、固定时滞 weak-sensor 恢复和可达到检测样本量；真非 Gaussian coupled two-site deterministic numerical cross-check。
+- M3：原冻结 adaptive vision cone 的正确 inverse scan、实际两站局部观测严格正协议 KL、全 sweep extensive 下界。未执行真正 critical independent replication。
+- 受约束 EPR：若准确固定原物理模型类，完全反演可逆的 even 记录仍可由 time-even covariance 精确辨识耗散；明确 curvature-only 和 full path compatibility 不同。
+
+严格区分 [查新与已有工作](G_NOVELTY_AUDIT_ZH.md)。备选论文未投稿，用户/合作者 authorship 未自行决定。原 Nature-level critical headline 未达到，不能保证期刊。
+
+## 4. 若未来研究者想重新开启原 D（不属于本轮继续工作）
+
+先决定能否从第一性原理证明或排除原固定 drive 下**移动临界点**，不要重跑旧有限盒小波形或同类局部常数优化。最新 separated thermal test obstruction 说明其单独上界即使自由选择 probe也达不到两深候选。只有满足原真临界确认后，才允许测同一族独立物理 z、θ_A,θ_B、奇异 EPR、J²/Jp 竞争。独立补偿场路径可依据原 prereg 另行授权开展，永远不拼接 F=0 档案。未来任何新物理积分/盲集读取都不由这份交接自动授权。
