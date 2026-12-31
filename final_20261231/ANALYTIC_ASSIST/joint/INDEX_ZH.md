@@ -51,9 +51,13 @@ $$
 - 预测列假设 $\chi\to\infty,\ \liminf R_F/\chi\ge1,\ R_a=o(\chi)$，量为 $\inf_b E|(-L)^{-1}(f/s)/\chi-b|$。见[真实预测分层](LEVELS_ZH.md)、[最优常数](../joint_flow/LEVEL_SHARP_ZH.md)、[秩改进](../joint_flow/RANK_ZH.md)与[端点](../joint_flow/ENDPOINT_ZH.md)。
 - 最后一列只假设 $\chi\to\infty,\ \limsup R_a/\chi\le0$。量为零模电流时钟 $J$ 加 $1-1/S_{\rm sym}$，其中 $S_{\rm sym}=V E[f(-L_s)^{-1} f]/\chi^2$。见[角度界](ANGLE_CLOCK_ZH.md)、[严格余量](../joint_flux/STRICT_LOSSES_ZH.md)、[平移联合式](../joint_flow/JOINT_ANGLE_ZH.md)与[滤波电流](../joint_flux/FILTERED_CURRENT_ZH.md)。这是必要条件，尚未测得这些实际值。
 
-## 4. 复核顺序与限制
+## 4. 接续主线 R123 的真实跨尺度耦合
+
+[短边对易子与加权得分](LOW_HIGH_ZH.md)给 $E\|j_H\|^2\ge c a^2 R^{-2}E\|P_L X\|^2\ge c' a^2R^{-5}$。相对于 R123 的条件标度下界提高两个盒长幂，并去掉低壳四阶标度假设。若另有 $R\asymp\xi$ 和最低非零壳热标度，按关联时空单元计算的下界为 $c a^2\xi^{z-\eta}$。这是对含最低壳耦合的高模电流平方的下界，尚未扣除常规背景，不能当作奇异熵产生或静态响应的结论。[短边复算](check_low_high.py)只核查格点几何和幂次。
+
+## 5. 复核顺序与限制
 
 [固定盒矩规划](MOMENTS_ZH.md)、[精确区间计算](INTERVAL_ZH.md)及[R116 投影恢复](../joint_flux/R116_GRAM_ZH.md)给出只用生成元和静态矩的逐盒收敛途径，未得到统一的可用阶数。[全时矩误差](../joint_ward/TIME_POLY_ZH.md)能控制谱积分，不能直接控制零频点值。[指数窗电流](LAG_CURRENT_ZH.md)、[多窗矩阵](../joint_ward/MEMORY_MATRIX_ZH.md)、[离散滞后](../joint_ward/GRID_ZH.md)及[长波调制](../joint_ward/MODULATION_ZH.md)给出额外检验，均需按自己的窗和条件解释。
 
-从仓库根目录运行 python3 -B final_20261231/ANALYTIC_ASSIST/replay.py。复算覆盖 20 份输入哈希和 79 组确定性检查。脚本复核代数、常数和已归档回执，不替代解析证明审阅或真实临界数据。原问题仍缺固定负质量的体积一致判定、两相机临界指数及 $Jp$ 对 $J^2$ 的主导性。
+从仓库根目录运行 python3 -B final_20261231/ANALYTIC_ASSIST/replay.py。复算覆盖 20 份输入哈希和 80 组确定性检查。脚本复核代数、常数和已归档回执，不替代解析证明审阅或真实临界数据。原问题仍缺固定负质量的体积一致判定、两相机临界指数及 $Jp$ 对 $J^2$ 的主导性。
 

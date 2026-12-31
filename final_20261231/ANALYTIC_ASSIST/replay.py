@@ -55,6 +55,7 @@ def main():
         'joint/check_joint.py',
         'joint/check_lag_current.py',
         'joint/check_levels.py',
+        'joint/check_low_high.py',
         'joint/check_polarized.py',
         'joint/check_power_pair.py',
         'joint/check_sign_interval.py',

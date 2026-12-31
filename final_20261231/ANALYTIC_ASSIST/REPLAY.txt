@@ -185,6 +185,16 @@ Running joint/check_lag_current.py
 PASS: 10 necessary lower bounds and 260 exact directed current tests
 Running joint/check_levels.py
 PASS: tail exponents, optimal reweighting, mixed signs and log bound
+Running joint/check_low_high.py
+R 3 N_H 116 R^2 w_R 25/58
+R 4 N_H 250 R^2 w_R 469/1000
+R 5 N_H 508 R^2 w_R 3403/6350
+R 6 N_H 918 R^2 w_R 2432/4131
+R 7 N_H 1412 R^2 w_R 20813/34594
+R 8 N_H 2102 R^2 w_R 20887/33632
+R 16 N_H 17070 R^2 w_R 257797/364160
+R 32 N_H 137058 R^2 w_R 8811419/11695616
+PASS: short Fourier edge and weighted score powers
 Running joint/check_polarized.py
 PASS: 50 polarized identities per source, manufactured current and nested Gram signs
 Running joint/check_power_pair.py
