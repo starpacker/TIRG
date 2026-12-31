@@ -28,7 +28,7 @@ $$
  \|\mathcal T_Y(\alpha,\gamma)\|_1
        \ge e^{-C_0 N}(\|\alpha\|^2+\|\gamma\|^2)^{1/2}               \tag{2}
 $$
-在同一良态事件上对所有输入同时成立。这里一范数是归一空间积分。给定 $Y_0=Y$，用正交实基 $e_j$ 表示 $E_B$。在 (2) 的像上，读出 $\langle e_j,\alpha\rangle$ 的线性泛函有一范数对偶界 $e^{C_0 N}$。由 Hahn–Banach 延拓，可取实空间函数 $w_j$，使
+对所有输入同时成立，例外概率至多 $e^{-\sqrt V}$。本篇以这条一范数不等式定义良态，直接引用原网论证的事件。只知道 $S$ 上的二范数奇异值下界不足以反推此式。这里一范数是归一空间积分。给定 $Y_0=Y$，用正交实基 $e_j$ 表示 $E_B$。在 (2) 的像上，读出 $\langle e_j,\alpha\rangle$ 的线性泛函有一范数对偶界 $e^{C_0 N}$。由 Hahn–Banach 延拓，可取实空间函数 $w_j$，使
 $$
  \|w_j\|_\infty\le e^{C_0 N},\qquad
               \langle w_j,\mathcal T_Y(\alpha,\gamma)\rangle

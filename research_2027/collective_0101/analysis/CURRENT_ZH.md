@@ -71,7 +71,7 @@ $$
  E[\phi(X_1)\delta_W p]=E\langle\partial\phi(X_1),e\rangle
    =-E[\phi(X_1)(\operatorname{div}_X\eta+\eta\cdot\partial\log\rho)(X_1)] .
 $$
-条件 Jensen 即证 (4)。特别地当 $\eta=\eta(Y)$，散度由 $Y$ 确定。在同一剩余场条件下，得分投影的涨落二矩至多为 $CV K_0^2$，无论该投影的条件均值多大。
+条件 Jensen 即证 (4)。先取各个常基向量即可知每个固定盒的完整得分平方可积，故以下条件投影均有定义。特别地当 $\eta=\eta(Y)$，散度由 $Y$ 确定。在同一剩余场条件下，得分投影的涨落二矩至多为 $CV K_0^2$，无论该投影的条件均值多大。
 
 ## 3. 构造可微测试，再做精确的代数反演
 
@@ -81,7 +81,7 @@ $$
 $$
  A_i(y)=(T\mathcal A_Y e_i)(y),\qquad A(y)=(A_1(y),\ldots,A_d(y)).
 $$
-$TS=T$。在前文良态事件上，对任意实单位向量 $a_0$，
+$TS=T$。采用[两帧式 (2)](TWO_FRAMES_ZH.md)由光滑环网论证直接保证的一范数良态事件，对任意实单位向量 $a_0$，
 $\int|A\cdot a_0|\ge e^{-C_0 N}$。还限制 $Q(Y)=\int Y^4\le C n$、$\|Y\|\le C$，如[两帧第 3 节](TWO_FRAMES_ZH.md)，例外概率至多 $C e^{-c\sqrt V}$。这些限制全由 $Y$ 可判。
 
 定义 $\widetilde A$ 的方法与 $A$ 相同，只在式中的 $Y^2$ 处换成 $b_M(Y)^2$。取光滑实截断 $b_M$，在 $[-M,M]$ 上为恒等映射，$|b_M|\le2M,\ |b_M'|\le C$，$M=e^{C_3 N}$。主动项及一次项不截断。因 $T$ 有一致空间一范数核界，良态上
