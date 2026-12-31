@@ -25,6 +25,19 @@ no proper neutral subsets, four full seeds for each camera
 rotated A delays in B never include both parent modes: 4
 unnormalized lag-one coefficient of t (A and B): 1/32
 unnormalized lag-five coefficients: 1/17179869184 0
+Running response/check_response.py
+lambda check det = 13361/1000000
+stationary constant = 5465599/276760 < 19.75
+Fourier transfer bound <= 39.5, uniform mode <= 19.75
+PASS: downstream arithmetic only. R104 hypotheses retained.
+Running response/check_weighted_score.py
+PASS: conditional Fisher tail factor 31.5, bounded cost .014, Lorentz cost .0025, dual factor 400.
+Running response/check_adaptive.py
+overlap error upper 0.05490800728619434
+conditional Poincare C upper 0.000266679147250758
+PASS
+Running response/check_full.py
+PASS: unit-window costs, conditional bad measure O(h^3), and R^(-2/3) balance.
 Running audit/test_decide_b.py
 Running audit/gapped_r3.py
 R3 conditional receipt replay PASS. Old posterior prices fail at all four cuts.

@@ -16,7 +16,9 @@ def main():
             raise ValueError('Archived input has changed. Review before replay: '+rel)
     print('SHA256 verified for 20 upstream receipts.', flush=True)
     tests = ['tangent/check_sync_hardy.py','tangent/check_bootstrap.py','drift/check_drift.py',
-             'clock/verify_clock.py','clock/verify_geometry.py','audit/test_decide_b.py',
+             'clock/verify_clock.py','clock/verify_geometry.py',
+             'response/check_response.py','response/check_weighted_score.py',
+             'response/check_adaptive.py','response/check_full.py','audit/test_decide_b.py',
              'audit/gapped_r3.py']
     for test in tests:
         path=HERE/test
