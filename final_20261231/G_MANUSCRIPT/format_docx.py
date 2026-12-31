@@ -11,8 +11,8 @@ sec.top_margin=Inches(.67);sec.bottom_margin=Inches(.65)
 sec.footer_distance=Inches(.27);sec.header_distance=Inches(.25)
 for name in ['Normal','Body Text','First Paragraph','Compact','Bibliography']:
  if not any(st.name==name for st in d.styles):continue
- st=next(st for st in d.styles if st.name==name);st.font.name='Liberation Serif';st.font.size=Pt(10.5);st.font.color.rgb=RGBColor.from_string('182F3F')
- pf=st.paragraph_format;pf.space_after=Pt(4.2);pf.space_before=Pt(0);pf.line_spacing=1.12;pf.widow_control=True
+ st=next(st for st in d.styles if st.name==name);st.font.name='Liberation Serif';st.font.size=Pt(10.3);st.font.color.rgb=RGBColor.from_string('182F3F')
+ pf=st.paragraph_format;pf.space_after=Pt(3.5);pf.space_before=Pt(0);pf.line_spacing=1.08;pf.widow_control=True
 for name,size in [('Title',19),('Heading 1',14),('Heading 2',12.5),('Heading 3',11)]:
  st=next(st for st in d.styles if st.name==name);st.font.name='DejaVu Sans';st.font.size=Pt(size);st.font.bold=True;st.font.color.rgb=RGBColor.from_string('163143')
  pf=st.paragraph_format;pf.space_after=Pt(5);pf.space_before=Pt(8 if name!='Title' else 0);pf.keep_with_next=True;pf.widow_control=True
