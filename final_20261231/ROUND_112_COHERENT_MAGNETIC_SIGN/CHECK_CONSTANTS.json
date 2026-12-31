@@ -1,0 +1,9 @@
+{
+  "G_floor": 0.344,
+  "A_cap": 4.81,
+  "a_cap": 0.312,
+  "mean_abs_positive_cap": 2.38,
+  "base": 4.586662521910112,
+  "centeredLower": 0.9366119619101121,
+  "scope": "asymptotic actual unweighted moments; outward conservative report 4.5 and .9"
+}
