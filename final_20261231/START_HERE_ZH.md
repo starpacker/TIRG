@@ -31,7 +31,7 @@ verify_release.py **不从 mutable branch 读输入**；它从固定 main source
 - R127、R122 exact byte match；
 - E static、finite lag 与 F curvature JSON byte-identical；
 - F M3 true-cycle independent reference match。
-这些通过的是 **数学/已归档证书 replay**，不是 Gate D PASS。
+这些通过的是 **数学/已归档证书 replay**，不是 Gate D PASS。另有 [22:24 后期证据回放](G_CLEAN_REPLAY/RECENT_REPLAY.md) 独立复算 R161/162/164/165 的 4 个 exact Git blobs，全部哈希吻合，10、8、12、42 个纯算术守门均通过；不是新增理化试验，也不把检查数量视为物理证据数量。
 
 ## 3. 真正可交接的科研贡献
 

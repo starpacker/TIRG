@@ -1,0 +1,231 @@
+{
+  "ref": "8ab39932c52a8ee34b26fae8b675c9c9ac3dbd2d",
+  "time_shanghai": "2026-12-31 22:24",
+  "hashes_verified": 4,
+  "scope": "recent deterministic arithmetic, no physical acquisition or confirmation",
+  "reports": [
+    {
+      "path": "final_20261231/ROUND_161_ADAPTIVE_IR_ENERGY_NECESSITY/verify_adaptive_ir.js",
+      "blob_sha": "4817802b7d26e775efa7ac891e06e85974ae61c4",
+      "output": {
+        "B": 11.556952662721894,
+        "rows": [
+          {
+            "beta": 0.15625,
+            "kc": 0.78,
+            "lower": 0.0343957578615122,
+            "strict_floor": 0.03439
+          },
+          {
+            "beta": 0.15625,
+            "kc": 0.8,
+            "lower": 0.03627070707052392,
+            "strict_floor": 0.03627
+          },
+          {
+            "beta": 0.15625,
+            "kc": 0.85,
+            "lower": 0.04036521191647057,
+            "strict_floor": 0.04036
+          },
+          {
+            "beta": 0.15625,
+            "kc": 0.9,
+            "lower": 0.043755368012612,
+            "strict_floor": 0.04375
+          },
+          {
+            "beta": 0.15625,
+            "kc": 0.95,
+            "lower": 0.04657987033510692,
+            "strict_floor": 0.04657
+          },
+          {
+            "beta": 0.234,
+            "kc": 0.78,
+            "lower": 0.011883638071945757,
+            "strict_floor": 0.01188
+          },
+          {
+            "beta": 0.234,
+            "kc": 0.8,
+            "lower": 0.01469156200736171,
+            "strict_floor": 0.01469
+          },
+          {
+            "beta": 0.234,
+            "kc": 0.85,
+            "lower": 0.020823492464651424,
+            "strict_floor": 0.02082
+          },
+          {
+            "beta": 0.234,
+            "kc": 0.9,
+            "lower": 0.02590059023423282,
+            "strict_floor": 0.0259
+          },
+          {
+            "beta": 0.234,
+            "kc": 0.95,
+            "lower": 0.030130564912401212,
+            "strict_floor": 0.03013
+          }
+        ]
+      },
+      "local_recomputed_blob": "4817802b7d26e775efa7ac891e06e85974ae61c4",
+      "hash_match": true
+    },
+    {
+      "path": "final_20261231/ROUND_162_COLLECTIVE_STATIONARY_CANCELLATION_AUDIT/verify_adaptive_rational.js",
+      "blob_sha": "e4e5cba4159d4759518787d564a70827277537a5",
+      "output": {
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "slack0": 0.30673707382896964,
+        "slack11": 32.59374521047505
+      },
+      "local_recomputed_blob": "e4e5cba4159d4759518787d564a70827277537a5",
+      "hash_match": true
+    },
+    {
+      "path": "final_20261231/ROUND_164_POSTERIOR_JOINT_FIELD_GRADIENT_THERMAL_MATRIX/verify_posterior_algebra.js",
+      "blob_sha": "fe79b201fd0b7031d908363ed6b5396983c025e9",
+      "output": {
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "all": true
+      },
+      "local_recomputed_blob": "fe79b201fd0b7031d908363ed6b5396983c025e9",
+      "hash_match": true
+    },
+    {
+      "path": "final_20261231/ROUND_165_M2_HANDEDNESS_CALIBRATION/verify_calibration.js",
+      "blob_sha": "95d8b77dc7cf4952e15c3d667e3a824a959b9d62",
+      "output": {
+        "rows": [
+          {
+            "eta": 0,
+            "I": 0,
+            "T": 0,
+            "ceiling": 0,
+            "checks": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "eta": 0.01,
+            "I": 0.000040000437342689295,
+            "T": 0.0040000000000000036,
+            "ceiling": 0.00020000666706669436,
+            "checks": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "eta": 0.1,
+            "I": 0.004004382701398879,
+            "T": 0.03999999999999995,
+            "ceiling": 0.020067069546215125,
+            "checks": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "eta": 0.3,
+            "I": 0.03636121330338897,
+            "T": 0.12000000000000002,
+            "ceiling": 0.18571176252186708,
+            "checks": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "eta": 0.6,
+            "I": 0.15014864783676174,
+            "T": 0.24000000000000005,
+            "ceiling": 0.8317766166719344,
+            "checks": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "eta": 0.9,
+            "I": 0.3590009095477513,
+            "T": 0.36,
+            "ceiling": 2.6499950812497968,
+            "checks": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "eta": 0.999,
+            "I": 0.4553751393091279,
+            "T": 0.3996,
+            "ceiling": 7.5928019321659,
+            "checks": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "checks": 42
+      },
+      "local_recomputed_blob": "95d8b77dc7cf4952e15c3d667e3a824a959b9d62",
+      "hash_match": true
+    }
+  ]
+}
