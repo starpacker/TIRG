@@ -1,0 +1,593 @@
+{
+ "scope": "same authorized finite-burn static records, added q² for nominal true continuous stationary short-time field-variance response coefficient -V Cov(q,q²+A)/6; exact archived Gaussian controls, not actual stationary or continuum certificate.",
+ "rows": [
+  {
+   "R": 4,
+   "tau": -0.234,
+   "rate": "coarse",
+   "sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641",
+   "coarse_noise_replay_maxerr": 5.689893001203927e-16,
+   "results": {
+    "raw": {
+     "curvature_coefficient": -1.5491076564877588
+    },
+    "cv": {
+     "curvature_coefficient": -1.5481372038413388
+    }
+   },
+   "leave_one": [
+    {
+     "raw": {
+      "curvature_coefficient": -1.6634775797776287
+     },
+     "cv": {
+      "curvature_coefficient": -1.5714439571330383
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.4459680118320015
+     },
+     "cv": {
+      "curvature_coefficient": -1.518213439610067
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.433273494341852
+     },
+     "cv": {
+      "curvature_coefficient": -1.531818387012786
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.6537115399995403
+     },
+     "cv": {
+      "curvature_coefficient": -1.5710730316094503
+     }
+    }
+   ]
+  },
+  {
+   "R": 4,
+   "tau": -0.234,
+   "rate": "fine",
+   "sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641",
+   "coarse_noise_replay_maxerr": null,
+   "results": {
+    "raw": {
+     "curvature_coefficient": -1.5508131744876366
+    },
+    "cv": {
+     "curvature_coefficient": -1.5490475769223122
+    }
+   },
+   "leave_one": [
+    {
+     "raw": {
+      "curvature_coefficient": -1.6654902806337766
+     },
+     "cv": {
+      "curvature_coefficient": -1.5724742615888072
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.447447222175895
+     },
+     "cv": {
+      "curvature_coefficient": -1.5191899026539246
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.4338675602918853
+     },
+     "cv": {
+      "curvature_coefficient": -1.5316220016834141
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.65644763484899
+     },
+     "cv": {
+      "curvature_coefficient": -1.572904141763101
+     }
+    }
+   ]
+  },
+  {
+   "R": 4,
+   "tau": -0.2,
+   "rate": "coarse",
+   "sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641",
+   "coarse_noise_replay_maxerr": 5.065392549852277e-16,
+   "results": {
+    "raw": {
+     "curvature_coefficient": -1.577570445341535
+    },
+    "cv": {
+     "curvature_coefficient": -1.577891986083692
+    }
+   },
+   "leave_one": [
+    {
+     "raw": {
+      "curvature_coefficient": -1.6994298003887376
+     },
+     "cv": {
+      "curvature_coefficient": -1.59792459532875
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.478476148079577
+     },
+     "cv": {
+      "curvature_coefficient": -1.5540331735222506
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.4402649882452463
+     },
+     "cv": {
+      "curvature_coefficient": -1.5588910168931658
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.6921108446525766
+     },
+     "cv": {
+      "curvature_coefficient": -1.6007191585906029
+     }
+    }
+   ]
+  },
+  {
+   "R": 4,
+   "tau": -0.2,
+   "rate": "fine",
+   "sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641",
+   "coarse_noise_replay_maxerr": null,
+   "results": {
+    "raw": {
+     "curvature_coefficient": -1.5790079623146438
+    },
+    "cv": {
+     "curvature_coefficient": -1.5784914904890532
+    }
+   },
+   "leave_one": [
+    {
+     "raw": {
+      "curvature_coefficient": -1.7011127533723254
+     },
+     "cv": {
+      "curvature_coefficient": -1.5985782167927916
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.4797543588279722
+     },
+     "cv": {
+      "curvature_coefficient": -1.5547803797877002
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.4405011702009256
+     },
+     "cv": {
+      "curvature_coefficient": -1.558306675842099
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.6946635668573486
+     },
+     "cv": {
+      "curvature_coefficient": -1.6023006895336243
+     }
+    }
+   ]
+  },
+  {
+   "R": 4,
+   "tau": -0.175,
+   "rate": "coarse",
+   "sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641",
+   "coarse_noise_replay_maxerr": 4.0072112295064244e-16,
+   "results": {
+    "raw": {
+     "curvature_coefficient": -1.572370450602018
+    },
+    "cv": {
+     "curvature_coefficient": -1.5723594146122615
+    }
+   },
+   "leave_one": [
+    {
+     "raw": {
+      "curvature_coefficient": -1.695849917222376
+     },
+     "cv": {
+      "curvature_coefficient": -1.5873452287960779
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.4790331191103807
+     },
+     "cv": {
+      "curvature_coefficient": -1.5539886137218664
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.4235511641110434
+     },
+     "cv": {
+      "curvature_coefficient": -1.5549928245734348
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.6910476019642733
+     },
+     "cv": {
+      "curvature_coefficient": -1.593110991357669
+     }
+    }
+   ]
+  },
+  {
+   "R": 4,
+   "tau": -0.175,
+   "rate": "fine",
+   "sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641",
+   "coarse_noise_replay_maxerr": null,
+   "results": {
+    "raw": {
+     "curvature_coefficient": -1.5735949175785724
+    },
+    "cv": {
+     "curvature_coefficient": -1.5727470436757474
+    }
+   },
+   "leave_one": [
+    {
+     "raw": {
+      "curvature_coefficient": -1.697258681963228
+     },
+     "cv": {
+      "curvature_coefficient": -1.5877336827420887
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.480126516858287
+     },
+     "cv": {
+      "curvature_coefficient": -1.5545490098678245
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.4235693299764174
+     },
+     "cv": {
+      "curvature_coefficient": -1.5542004362437147
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.6934251415163482
+     },
+     "cv": {
+      "curvature_coefficient": -1.5945050458493535
+     }
+    }
+   ]
+  },
+  {
+   "R": 4,
+   "tau": -0.15625,
+   "rate": "coarse",
+   "sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641",
+   "coarse_noise_replay_maxerr": 3.3306690738754696e-16,
+   "results": {
+    "raw": {
+     "curvature_coefficient": -1.5476630654480676
+    },
+    "cv": {
+     "curvature_coefficient": -1.5467306661164988
+    }
+   },
+   "leave_one": [
+    {
+     "raw": {
+      "curvature_coefficient": -1.669372731754076
+     },
+     "cv": {
+      "curvature_coefficient": -1.5564890325561176
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.4596993921345085
+     },
+     "cv": {
+      "curvature_coefficient": -1.53221798350393
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.3948904923770022
+     },
+     "cv": {
+      "curvature_coefficient": -1.5336832076655973
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.6666896455266835
+     },
+     "cv": {
+      "curvature_coefficient": -1.564532440740354
+     }
+    }
+   ]
+  },
+  {
+   "R": 4,
+   "tau": -0.15625,
+   "rate": "fine",
+   "sha256": "3aaf6afb005c9780f11f50a68085bfc924ceffc199af9e256aa05c275c8f4641",
+   "coarse_noise_replay_maxerr": null,
+   "results": {
+    "raw": {
+     "curvature_coefficient": -1.5487385065465376
+    },
+    "cv": {
+     "curvature_coefficient": -1.5469946388797966
+    }
+   },
+   "leave_one": [
+    {
+     "raw": {
+      "curvature_coefficient": -1.6705844785352468
+     },
+     "cv": {
+      "curvature_coefficient": -1.556718395492024
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.4606551224241489
+     },
+     "cv": {
+      "curvature_coefficient": -1.5326536610514996
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.3947888232584706
+     },
+     "cv": {
+      "curvature_coefficient": -1.5328009964493798
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.6689256019682823
+     },
+     "cv": {
+      "curvature_coefficient": -1.5658055025262836
+     }
+    }
+   ]
+  },
+  {
+   "R": 5,
+   "tau": -0.234,
+   "rate": "coarse",
+   "sha256": "a6c82184c0733c334f4ff448313ca2f6168a9c4cd7aa1bbea1d5ab8bcc3b424c",
+   "coarse_noise_replay_maxerr": 7.424616477180734e-16,
+   "results": {
+    "raw": {
+     "curvature_coefficient": -1.8940746825299024
+    },
+    "cv": {
+     "curvature_coefficient": -1.5673330172538114
+    }
+   },
+   "leave_one": [
+    {
+     "raw": {
+      "curvature_coefficient": -1.8709619206565422
+     },
+     "cv": {
+      "curvature_coefficient": -1.6106469100985683
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.9954928517728219
+     },
+     "cv": {
+      "curvature_coefficient": -1.5579618115507126
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.766553326856152
+     },
+     "cv": {
+      "curvature_coefficient": -1.4495623568548555
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.943290630834085
+     },
+     "cv": {
+      "curvature_coefficient": -1.6511609905110927
+     }
+    }
+   ]
+  },
+  {
+   "R": 5,
+   "tau": -0.234,
+   "rate": "fine",
+   "sha256": "a6c82184c0733c334f4ff448313ca2f6168a9c4cd7aa1bbea1d5ab8bcc3b424c",
+   "coarse_noise_replay_maxerr": null,
+   "results": {
+    "raw": {
+     "curvature_coefficient": -1.893246178440857
+    },
+    "cv": {
+     "curvature_coefficient": -1.5668093831838465
+    }
+   },
+   "leave_one": [
+    {
+     "raw": {
+      "curvature_coefficient": -1.8699663093181718
+     },
+     "cv": {
+      "curvature_coefficient": -1.6087777749715642
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.9945898380697933
+     },
+     "cv": {
+      "curvature_coefficient": -1.5587678471606867
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.766356080263595
+     },
+     "cv": {
+      "curvature_coefficient": -1.4506035446405463
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.942072486111859
+     },
+     "cv": {
+      "curvature_coefficient": -1.6490883659625732
+     }
+    }
+   ]
+  },
+  {
+   "R": 5,
+   "tau": -0.15625,
+   "rate": "coarse",
+   "sha256": "a6c82184c0733c334f4ff448313ca2f6168a9c4cd7aa1bbea1d5ab8bcc3b424c",
+   "coarse_noise_replay_maxerr": 5.30825383648903e-16,
+   "results": {
+    "raw": {
+     "curvature_coefficient": -1.9342382901808317
+    },
+    "cv": {
+     "curvature_coefficient": -1.5505038309913874
+    }
+   },
+   "leave_one": [
+    {
+     "raw": {
+      "curvature_coefficient": -1.9010242420659418
+     },
+     "cv": {
+      "curvature_coefficient": -1.6025581950751844
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -2.039509476655159
+     },
+     "cv": {
+      "curvature_coefficient": -1.5353884146619257
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.8194824499829176
+     },
+     "cv": {
+      "curvature_coefficient": -1.4261275782454552
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.976936992019293
+     },
+     "cv": {
+      "curvature_coefficient": -1.6379411359829825
+     }
+    }
+   ]
+  },
+  {
+   "R": 5,
+   "tau": -0.15625,
+   "rate": "fine",
+   "sha256": "a6c82184c0733c334f4ff448313ca2f6168a9c4cd7aa1bbea1d5ab8bcc3b424c",
+   "coarse_noise_replay_maxerr": null,
+   "results": {
+    "raw": {
+     "curvature_coefficient": -1.9315687093679195
+    },
+    "cv": {
+     "curvature_coefficient": -1.5484088253767896
+    }
+   },
+   "leave_one": [
+    {
+     "raw": {
+      "curvature_coefficient": -1.8983481183118924
+     },
+     "cv": {
+      "curvature_coefficient": -1.5992710608242302
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -2.0371042670771895
+     },
+     "cv": {
+      "curvature_coefficient": -1.535114683942172
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.817321584636496
+     },
+     "cv": {
+      "curvature_coefficient": -1.4256601664861719
+     }
+    },
+    {
+     "raw": {
+      "curvature_coefficient": -1.9735008674461068
+     },
+     "cv": {
+      "curvature_coefficient": -1.633589390254602
+     }
+    }
+   ]
+  }
+ ]
+}
