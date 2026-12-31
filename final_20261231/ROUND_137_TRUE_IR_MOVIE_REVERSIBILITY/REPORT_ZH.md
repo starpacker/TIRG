@@ -1,6 +1,6 @@
 # R137 — 真非临界 M1 长波白涨落下，正确物理时钟的完整 noisy 电影也渐近可逆
 
-协作独立分支最新 [945d353d06659e12a707c7954a0a080096a177dd](https://github.com/starpacker/TIRG/commit/945d353d06659e12a707c7954a0a080096a177dd) 给出原真小负质量窗的联合红外 Gaussian white fluctuation limit（moving/FLUCTUATION_ZH.md；以 commit 的文件树为准）。这是在真实原非高斯相互作用动力学中推导的涨落极限，不是把原场改成 Gaussian 模型。本轮复核关键证明链，并独立将分布极限升级成**真正含噪完整电影正逆 KL 归零**。这条结论适用于固定物理帧距，故不同于 R132–133 工程帧距拉伸机制。无新增物理积分或确认数据；仅引用不合并协作分支。
+协作独立分支最新 [945d353d06659e12a707c7954a0a080096a177dd](https://github.com/starpacker/TIRG/commit/945d353d06659e12a707c7954a0a080096a177dd) 给出原真小负质量窗的联合红外 Gaussian white fluctuation limit（moving/WHITE_ZH.md）。这是在真实原非高斯相互作用动力学中推导的涨落极限，不是把原场改成 Gaussian 模型。本轮复核关键证明链，并独立将分布极限升级成**真正含噪完整电影正逆 KL 归零**。这条结论适用于固定物理帧距，故不同于 R132–133 工程帧距拉伸机制。无新增物理积分或确认数据；仅引用不合并协作分支。
 
 ## 1. 对协作证明核心机制的独立检查
 
