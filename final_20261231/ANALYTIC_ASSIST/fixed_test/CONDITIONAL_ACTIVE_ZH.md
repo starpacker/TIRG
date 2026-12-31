@@ -20,8 +20,8 @@ $$
  \begin{aligned}
  R_a+\sigma R_\tau
  &=V E[(g-\sigma q)k] - V E[(g-\sigma q)J_\psi]
-       +E\langle A-ge_0-\sigma(X-qe_0),w\rangle . \tag{2}
- \end{aligned}
+       +E\langle A-ge_0-\sigma(X-qe_0),w\rangle .
+ \end{aligned}\tag{2}
 $$
 当 $\sigma=0$，在 R112 引用的无权矩窗内，最后一个反馈的绝对值在大盒中至多 $4.9\|w\|_{L^2(\mu\times dx)}$。因此若 $R_a=o(\chi)$，则
 $$
