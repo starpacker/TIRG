@@ -114,7 +114,7 @@ $$
 $$
 从而 $\int(X')^4\le3\int X^2(X')^2$。方向在三维单位球面平均，二、四次方向矩分别为 $1/3,1/5$，得到 (6)。
 
-设 $G_0=E G$，$A_2=E\int X^2|\nabla X|^2$。由 [R112](https://github.com/starpacker/TIRG/blob/research/critical-field-calibration-20261227/final_20261231/ROUND_112_COHERENT_MAGNETIC_SIGN/REPORT_ZH.md) 引用的真实稳态矩界，沿其适用的深负候选序列 $G_0\ge.344-o(1), A_2\le4.81+o(1)$，故
+设 $G_0=E G$，$A_2=E\int X^2|\nabla X|^2$。由 [R112](https://github.com/starpacker/TIRG/blob/3cbf03789c0f9b93ee5aba876ff0b96ed2359236/final_20261231/ROUND_112_COHERENT_MAGNETIC_SIGN/REPORT_ZH.md) 引用的真实稳态矩界，沿其适用的深负候选序列 $G_0\ge.344-o(1), A_2\le4.81+o(1)$，故
 $$
  E\|A-ge_0\|^2\le5A_2-G_0^2\le23.931664+o(1)<4.9^2 .
 $$

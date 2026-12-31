@@ -74,7 +74,7 @@ $$
 
 作为直接检验，设 $\chi\to\infty$。若 $U=o(\chi)$，则
 $$
- \|\psi-E[\psi\mid q]\|_2\ \ge\
+ \|\psi-E[\psi\mid q]\|_2 \ge
  c\max\{s^{3/2},s^{7/5}(1+\log V)^{-2/5}\}. \tag{3}
 $$
 把真实条件方向的 Rayleigh 比记为

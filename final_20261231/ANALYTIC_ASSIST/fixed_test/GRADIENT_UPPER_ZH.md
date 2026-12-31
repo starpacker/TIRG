@@ -17,13 +17,13 @@ $$
 记 $T=I-sK/2$，$e_0=1$，$A=E\int X^2$，并定义
 $$
  U(z)=\int z^4/72,\quad a_4(z)=Pz^3/18,\quad B(z)u=P(z^2u)/6,\quad
- d(X)=a T^{-1}KX+(A/6)e_0,\quad q(X)=B(X)e_0-d(X).
+ d(X)=a T^{-1}K G_s X+(A/6)e_0,\quad q(X)=B(X)e_0-d(X).
 $$
 这里 $a_4=\partial U$，$B=\partial^2 U\ge0$。沿用上篇的极化 $F=Q_s-mM_s$，由其式 (7)，
 $$
  F(e_0,e_0)=0,\qquad F(e_0,v)= E\langle Tq,v\rangle . \tag{2}
 $$
-下文各常数取体积和参数一致的上界。由 R104 的径向不等式，$A\le12$，$E\int X^4\le144$。由上篇第 4 节漂移估计的相同推导，$E\|b\|^2\le C$，故 $E\|a_4(X)\|^2\le C$。原 $P$ 仅用二范数收缩。上篇的平移公式给 $\|K z\|_4\le3\|z\|_4$ 对任何保留空间 $z$ 成立，所以几何级数给 $\|T^{-1}\|_{4\to4}\le(1-3s/2)^{-1}$ 在该空间上一致有界。于是
+下文各常数取体积和参数一致的上界。由 R104 的径向不等式，$A\le12$，$E\int X^4\le144$。由上篇第 4 节漂移估计的相同推导，$E\|b\|^2\le C$，故 $E\|a_4(X)\|^2\le C$。原 $P$ 仅用二范数收缩。上篇的平移公式给 $\|K z\|_4\le3\|z\|_4$ 对任何保留空间 $z$ 成立，所以几何级数给 $\|T^{-1}\|_{4\to4}\le(1-3s/2)^{-1}$ 在该空间上一致有界。这里保留 $G_s$，因 $L_0 T=K G_s$，且 $\|G_s\|_{4\to4}\le1+3s$。于是
 $$
  E\|q\|^2+E\|d(X)\|_4^4+E\|Td(X)\|_4^4\le C. \tag{3}
 $$
@@ -72,7 +72,7 @@ $$
  \begin{aligned}
  f_{\epsilon,h}(X)&=
  \frac{\Phi_\epsilon(X+h e_0)-\Phi_\epsilon(X-h e_0)}{2h}
- -a\langle X,T^{-1}KX\rangle/2-(A/6)X_0,\\
+ -a\langle X,T^{-1}K G_s X\rangle/2-(A/6)X_0,\\
  v&=\partial f_{\epsilon,h}
    =\frac{a_4(Y_+)-a_4(Y_-)}{2h}-d(X),\qquad
  Y_\pm=Y(X\pm h e_0).
