@@ -1,0 +1,90 @@
+{
+  "scope": "same physical k shells separate calibrated physical params, posthoc",
+  "tau_H_diff": 0.12876555856621763,
+  "pairs": [
+    {
+      "n2_R4": 3,
+      "n2_R8": 12,
+      "delta_direct": 0.0021057880364660723,
+      "delta_shape": 0.005141481787975022,
+      "delta_inverse_power": 0.13390704035419265
+    },
+    {
+      "n2_R4": 4,
+      "n2_R8": 16,
+      "delta_direct": 0.0024395297760537744,
+      "delta_shape": 0.003675583778837699,
+      "delta_inverse_power": 0.13244114234505533
+    },
+    {
+      "n2_R4": 5,
+      "n2_R8": 20,
+      "delta_direct": 0.0021290059085777987,
+      "delta_shape": 0.0035747182850963677,
+      "delta_inverse_power": 0.132340276851314
+    },
+    {
+      "n2_R4": 6,
+      "n2_R8": 24,
+      "delta_direct": 0.0018848559433713797,
+      "delta_shape": 0.003997558792410261,
+      "delta_inverse_power": 0.1327631173586279
+    },
+    {
+      "n2_R4": 8,
+      "n2_R8": 32,
+      "delta_direct": 0.0018837729767537115,
+      "delta_shape": 0.006686869974855125,
+      "delta_inverse_power": 0.13545242854107276
+    },
+    {
+      "n2_R4": 9,
+      "n2_R8": 36,
+      "delta_direct": 0.001703040128138292,
+      "delta_shape": 0.0019972063530212525,
+      "delta_inverse_power": 0.13076276491923888
+    },
+    {
+      "n2_R4": 10,
+      "n2_R8": 40,
+      "delta_direct": 0.0015135654268882753,
+      "delta_shape": 0.004385633215757356,
+      "delta_inverse_power": 0.133151191781975
+    },
+    {
+      "n2_R4": 11,
+      "n2_R8": 44,
+      "delta_direct": 0.0012223372546559413,
+      "delta_shape": 0.00420552336092872,
+      "delta_inverse_power": 0.13297108192714635
+    },
+    {
+      "n2_R4": 12,
+      "n2_R8": 48,
+      "delta_direct": 0.000982221589456508,
+      "delta_shape": 0.006617008072582142,
+      "delta_inverse_power": 0.13538256663879977
+    },
+    {
+      "n2_R4": 13,
+      "n2_R8": 52,
+      "delta_direct": 0.0013194329472711488,
+      "delta_shape": 0.002680521082357612,
+      "delta_inverse_power": 0.13144607964857524
+    },
+    {
+      "n2_R4": 14,
+      "n2_R8": 56,
+      "delta_direct": 0.0012208802646512334,
+      "delta_shape": 0.0018505706176333847,
+      "delta_inverse_power": 0.13061612918385102
+    },
+    {
+      "n2_R4": 16,
+      "n2_R8": 64,
+      "delta_direct": 0.0006524035948123979,
+      "delta_shape": 0.0005288809174422981,
+      "delta_inverse_power": 0.12929443948365993
+    }
+  ]
+}
