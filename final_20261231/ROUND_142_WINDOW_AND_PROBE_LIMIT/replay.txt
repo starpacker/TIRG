@@ -1,0 +1,8 @@
+63bba6a4de1f83809a4cd8ee8dece47246dc50fa309b6779b5fc7d82a9a680d5  check_joint_window.py
+retained fraction > 0.7331289
+overlap upper bound below 0.820213
+PASS; C < 1000 for 0 <= beta <= 1/800
+PASS; the separated-cost point test cannot cover either deep candidate
+6066675e05306d1c76d39e152950628000575bb550cfe86fb469fb8acfed42cd  check_volume.py
+PASS; inequalities (8) and (9) of EXPLICIT_ZH hold for R >= 1000000
+PASS; additional grid bounds in DELAY_ZH hold for R >= 1000000
