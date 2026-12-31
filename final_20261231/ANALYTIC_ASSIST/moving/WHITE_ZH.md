@@ -47,7 +47,7 @@ $$
 $$
  D E_{\mu_s}\operatorname{tr} W^4\le K_L m .                          \tag{3}
 $$
-给出相对[单模证明](../moving_static/IR_ZH.md)的完整改动。单模的 $E_{\mu_s}|u(y)|^2$ 在空间恒定，来自初态和系数的平移对称性。多模逐点 Cauchy 后 $\sup_y E_{\mu_s}|u(y)|^2\le K_L m$，而积分至多 $K_L$。故
+给出相对[单模证明](../moving_static/IR_ZH.md)的完整改动。复指数单模的 $E_{\mu_s}|u(y)|^2$ 在空间恒定，来自初态和系数的平移对称性。实部或虚部的二阶矩由这个常数上包。多模逐点 Cauchy 后 $\sup_y E_{\mu_s}|u(y)|^2\le K_L m$，而积分至多 $K_L$。故
 $\int(E_{\mu_s}|u(y)|^2)^2dy\le K_L m$。对 $u(y)^2$ 用 (2) 的 Poincaré 和 Young，照单模证明式 (4) 的再生核迹估计得
 $$
  E_{\mu_s}\int |u(y)|^4dy \le K_L m + K Z_s .
