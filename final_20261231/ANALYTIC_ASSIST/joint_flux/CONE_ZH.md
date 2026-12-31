@@ -1,6 +1,6 @@
 # 从有号时钟门槛到只用稳态密度的排除条件
 
-原 M1，零外场，固定 $\beta=-\tau$ 与驱动，承接 [有号混合梯度界](../joint_flow/MIXED_ZH.md) 与 [反对称分块](SCHUR_ZH.md)。记 $\mu$ 为真实稳态，$L_s=(L+L^\dagger)/2$，$L-L_s=j\cdot\partial$，其中 $j=b-D\partial\log\rho,\ D=1/V$。取 $q=\int X,\ f=q-E q,\ \chi=V E f^2$。本文不使用边缘 Stein 核，不假设外场响应 $R_F$ 的符号、增长或恢复关系。
+原 M1，零外场，固定 $\beta=-\tau$ 与驱动，承接 [有号混合梯度界](../joint_flow/CENTERED_ZH.md) 与 [反对称分块](SCHUR_ZH.md)。记 $\mu$ 为真实稳态，$L_s=(L+L^\dagger)/2$，$L-L_s=j\cdot\partial$，其中 $j=b-D\partial\log\rho,\ D=1/V$。取 $q=\int X,\ f=q-E q,\ \chi=V E f^2$。本文不使用边缘 Stein 核，不假设外场响应 $R_F$ 的符号、增长或恢复关系。
 
 对每个固定 $\lambda>0$，只用真实的**静态**稳态定义
 $$
@@ -23,8 +23,8 @@ $$
 
 | 固定 $\beta$ | 使用的门槛 B | $\liminf H_1$ 下界 |
 |---|---:|---:|
-| .234 | 3.06 | $4(\sqrt B-1)/(\sqrt B+1)>1.090$ |
-| .15625 | 5.65 | $4(\sqrt B-1)/(\sqrt B+1)>1.631$ |
+| .234 | 4.16 | $4(\sqrt B-1)/(\sqrt B+1)>1.368$ |
+| .15625 | 8.36 | $4(\sqrt B-1)/(\sqrt B+1)>1.944$ |
 
 反过来，若任一个固定 $\lambda$ 的 $\limsup H_\lambda$ 严格低于 (1) 的门槛，则同时有 $\liminf R_F/\chi>0$ 和 $\liminf R_a/\chi>0$。每当实际的混合梯度检验有更强门槛时，本定理可原样代入。表中没有把 B 称为原模型时钟的上界。
 
@@ -52,7 +52,7 @@ $$
 
 ## 2. 代入真正的有号信息
 
-只需看 $H_\lambda$ 沿子列有界的情形。若 $\limsup R_a/\chi\le0$，则由 [MIXED_ZH](../joint_flow/MIXED_ZH.md) 式 (1)，
+只需看 $H_\lambda$ 沿子列有界的情形。若 $\limsup R_a/\chi\le0$，则由 [CENTERED_ZH](../joint_flow/CENTERED_ZH.md) 式 (1)，
 $$
  \limsup p\le p_*:=1/\sqrt B .
 $$

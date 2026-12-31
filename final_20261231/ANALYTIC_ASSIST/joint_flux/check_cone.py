@@ -8,7 +8,7 @@ def check(ok, name):
         raise ArithmeticError(name)
 
 
-for b, lo in ((Q('3.06'), Q('1.090')), (Q('5.65'), Q('1.631'))):
+for b, lo in ((Q('4.16'), Q('1.368')), (Q('8.36'), Q('1.944'))):
     check(b*(4-lo)**2 > (4+lo)**2, 'static threshold')
 
 # Gradient space dim 2, e=(1,0), M=(1,m), skew mappable direction d=(0,k).
