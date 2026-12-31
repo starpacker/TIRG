@@ -1,0 +1,2 @@
+const fac=n=>{let s=1n;for(let j=1n;j<=BigInt(n);j++)s*=j;return s};
+for(let n=1;n<=8;n++){let full=0n,multi=0n;for(let i=0;i<(1<<n);i++){let x=1n,y=1n;for(let j=0;j<n;j++){const b=(i>>j)&1;x*=b?-1n:2n;y*=b?2n:-1n}full+=(x-y)**2n}for(let k=0;k<=n;k++){const a=2n**BigInt(k)*(-1n)**BigInt(n-k),b=(-1n)**BigInt(k)*2n**BigInt(n-k);multi+=fac(n)/fac(k)/fac(n-k)*(a-b)**2n}if(full!==multi)throw Error("coeff");console.log(n,String(full),String(multi))}
