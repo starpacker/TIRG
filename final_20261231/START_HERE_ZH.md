@@ -6,7 +6,7 @@
 
 1. [Gate D 冻结裁决](GATE_D_DECISION_1845_ZH.md)，[E/F/Q/G 全闸门账本](EFQG_GATE_LEDGER_ZH.md)。
 2. [最新非临界显式窗口和旧方法障碍](ROUND_142_WINDOW_AND_PROBE_LIMIT/REPORT_ZH.md)，[同盒阈值的真 EPR 上下界](ROUND_143_EXPLICIT_EPR_VOLUME/REPORT_ZH.md)。
-3. [完整备选英文稿](G_MANUSCRIPT/MANUSCRIPT_DRAFT_EN.md)，[精简证明补充](G_MANUSCRIPT/SUPPLEMENT_PROOF_MAP.md)，[可复现四联图](G_MANUSCRIPT/figures/overview.svg)，[真正最近文献对照](G_NOVELTY_AUDIT_ZH.md)。
+3. [精简科学主稿（推荐阅读）](G_MANUSCRIPT/CONCISE_MAIN_EN.md)，[完整备选英文稿](G_MANUSCRIPT/MANUSCRIPT_DRAFT_EN.md)，[精简证明补充](G_MANUSCRIPT/SUPPLEMENT_PROOF_MAP.md)，[可复现四联图](G_MANUSCRIPT/figures/overview.svg)，[真正最近文献对照](G_NOVELTY_AUDIT_ZH.md)。
 4. [全新目录复算日志](G_CLEAN_REPLAY/README.md)。本文件下的一键检查整合89份左右独立数学检查（80个 collaboration test entries，最新显式窗另查2项，main 关键 E/F 复算），并核验119个精确源 SHA。避免将不同级别的测试数量简单相加当成独立物理证据。
 
 ## 2. 源代码和复现

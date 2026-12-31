@@ -29,3 +29,9 @@
 主张三：同一全史 reversible even measurement 内，观测 arrow=0 与有约束的 hidden dissipation identifiability 完全不同；证明 concrete model class 中 σ_min=σ_max，partial curvature statistic 的 PSD 构造达界；区分既有 curvature formula 和 compatible optimum。M3 局部协议箭头可放 supplement，非独立临界复现。
 
 建议将原 C1/C2 critical conjecture 及全部 negative gate evidence 作为清晰独立档案，不把它强行塞进新稿件作为结论。该备选主张有实质数学/物理内容，但需独立证明全审、原稿与最近相关工作全文查重、必要的真正物理/尺度验证。当前没有证据足以保证 Nature 或 Nature Physics；更合理的判断是先按严格数学物理/统计物理定理文章准备并送专家审核，再选零作者付费的合适期刊。不要为了期刊级别降低科学验收。
+
+## 20:15 追加 reviewer 守门
+
+- 高斯多元时间序列的 covariance 时反判据不是新定理：H. Tong, Z. Zhang, *On time-reversibility of multivariate linear processes*, Statistica Sinica 15, 495–504 (2005), [原文](https://www3.stat.sinica.edu.tw/statistica/j15n2/j15n210/j15n210.html)；C. Godrèche, J.-M. Luck, *Characterising the nonequilibrium stationary states of Ornstein–Uhlenbeck processes*, J. Phys. A (2019), [DOI](https://doi.org/10.1088/1751-8121/aaf190)。本轮核对原站及原论文，已有高斯不可逆实例。因此只保留 R145/R155 真实相互作用非高斯场经空间粗粒化后的定量真实 covariance/KL 比较、相同资源与完整等时 covariance 的取向选择，以及 R149 真局部粗粒化结论作为明确贡献。
+- 高斯比较及时间偶曲率的现有工作已知，不宣传‘首次发现 Gaussian movie 可以有时间箭头’或‘首次从可逆观测推断 EPR’。R146 的模型类兼容等式加体积一致有限样本上界是明确限定的结论。
+- 新的 deep M1 R150–156 仍是条件输入高块、真实 lifted high resolvent、低块饱和势中的低态自适应权重未闭合。不得将该进展写成原 Gate D PASS 或 Nature 级别已确认。
