@@ -1,0 +1,61 @@
+SHA256 verified for 20 upstream receipts.
+Running tangent/check_sync_hardy.py
+Secant matrix determinant 1/256
+R, m, L, min_count 4 2 4 2
+R, m, L, min_count 7 3 6 4
+R, m, L, min_count 12 4 12 2
+R, m, L, min_count 17 5 15 4
+PASS: grid, Hardy algebra, interpolation, susceptibility exponents
+Running tangent/check_bootstrap.py
+PASS: induction exponents, grid, holder, windows and final bound p=1..100
+PASS: deterministic tail splitting finite checks
+Running drift/check_drift.py
+PASS: secants, quartic remainder, Chebyshev weights, stencil and critical powers
+Running clock/verify_clock.py
+stationary reset-shift chain: 64 states, P^6 = Pi
+all cubic lag polynomials verified, span 1..6
+h=0 five-frame moments of total degree <= 4 factorize: 126
+I5/h^8 limit: 4097/2048
+KL rate per frame / h^6 limit: 1/8192
+error 0.2 constant (rounded): 2.8333052032
+Running clock/verify_geometry.py
+signed axis permutations: 48
+independent contributions: {'p': 16, 'q': 8, 'a': 8, 'b': 8}
+no proper neutral subsets, four full seeds for each camera
+rotated A delays in B never include both parent modes: 4
+unnormalized lag-one coefficient of t (A and B): 1/32
+unnormalized lag-five coefficients: 1/17179869184 0
+Running response/check_response.py
+lambda check det = 13361/1000000
+stationary constant = 5465599/276760 < 19.75
+Fourier transfer bound <= 39.5, uniform mode <= 19.75
+PASS: downstream arithmetic only. R104 hypotheses retained.
+Running response/check_weighted_score.py
+PASS: conditional Fisher tail factor 31.5, bounded cost .014, Lorentz cost .0025, dual factor 400.
+Running response/check_adaptive.py
+overlap error upper 0.05490800728619434
+conditional Poincare C upper 0.000266679147250758
+PASS
+Running response/check_full.py
+PASS: unit-window costs, conditional bad measure O(h^3), and R^(-2/3) balance.
+Running audit/test_decide_b.py
+Running audit/gapped_r3.py
+R3 conditional receipt replay PASS. Old posterior prices fail at all four cuts.
+Outward in micro-nats: A <= 50.166842 < 50.730700 <= B. Gap >= 0.563858.
+A lower at 28230 in millionths: 200030
+Two age bounds, clean L4, clean + linear, quadratic, cubic (rounded up)
+8787083/100000000 2438043/25000000 398807/50000000 851789/100000000 12057/50000000 1041/25000000
+B fourth moment in M0 units <= 220050 /1000
+v in 69/200 21/50 individual upper debits in millionths: 95943 1030 6124 1755 2504 93 66409 total <= 173856
+v in 21/50 49/100 individual upper debits in millionths: 113483 846 3552 1184 1184 64 28785 total <= 149096
+v in 49/100 7/10 individual upper debits in millionths: 156041 726 2466 870 672 49 11715 total <= 172536
+v in 7/10 9/10 individual upper debits in millionths: 186331 508 520 427 191 27 428 total <= 188429
+v in 9/10 49/50 individual upper debits in millionths: 196460 395 476 258 81 18 4 total <= 197690
+v in 49/50 199/200 individual upper debits in millionths: 198255 363 437 218 61 16 1 total <= 199348
+v in 199/200 1 individual upper debits in millionths: 198847 358 433 211 58 16 1 total <= 199920
+B upper at 28200 in millionths: 199920
+Conditional iid threshold: N_B <= 28200 < 28231 <= N_A at equal-prior error 0.2.
+For a single stationary trajectory with 20 engineering-time gaps, n <= 28230: TV < 3e-6.
+Gap protocol only: e_A(28230) > .200017, e_B(28200) < .199953.
+N_B <= 28200 < 28231 <= N_A. No conclusion for unrestricted intermediate frames.
+All replay checks passed. This checks the receipts and selected algebra, not Gate D.
