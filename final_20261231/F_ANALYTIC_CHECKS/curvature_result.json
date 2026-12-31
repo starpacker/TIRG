@@ -1,0 +1,147 @@
+{
+  "scope": "two-site illustrative M2; deterministic Gibbs polynomial generator algebra",
+  "coarse": [
+    {
+      "g": 0.0,
+      "known_reversible_curvatures": [
+        2.987026559765317,
+        2.987026559765318
+      ],
+      "observed_even_curvatures": [
+        2.987026559765315,
+        2.987026559765317
+      ],
+      "hidden_epr_direct": 0.0,
+      "hidden_epr_from_even_curvature": 5.329070518200751e-15,
+      "error": 5.329070518200751e-15
+    },
+    {
+      "g": 0.1,
+      "known_reversible_curvatures": [
+        2.987026559765317,
+        2.987026559765318
+      ],
+      "observed_even_curvatures": [
+        2.9571562941676635,
+        2.957156294167664
+      ],
+      "hidden_epr_direct": 0.11948106239061272,
+      "hidden_epr_from_even_curvature": 0.11948106239061485,
+      "error": 2.123301534595612e-15
+    },
+    {
+      "g": 0.2,
+      "known_reversible_curvatures": [
+        2.987026559765317,
+        2.987026559765318
+      ],
+      "observed_even_curvatures": [
+        2.867545497374704,
+        2.8675454973747048
+      ],
+      "hidden_epr_direct": 0.4779242495624509,
+      "hidden_epr_from_even_curvature": 0.4779242495624523,
+      "error": 1.3877787807814457e-15
+    },
+    {
+      "g": 0.3,
+      "known_reversible_curvatures": [
+        2.987026559765317,
+        2.987026559765318
+      ],
+      "observed_even_curvatures": [
+        2.7181941693864373,
+        2.7181941693864387
+      ],
+      "hidden_epr_direct": 1.075329561515514,
+      "hidden_epr_from_even_curvature": 1.0753295615155176,
+      "error": 3.552713678800501e-15
+    },
+    {
+      "g": -0.2,
+      "known_reversible_curvatures": [
+        2.987026559765317,
+        2.987026559765318
+      ],
+      "observed_even_curvatures": [
+        2.867545497374704,
+        2.8675454973747048
+      ],
+      "hidden_epr_direct": 0.4779242495624509,
+      "hidden_epr_from_even_curvature": 0.4779242495624523,
+      "error": 1.3877787807814457e-15
+    }
+  ],
+  "fine": [
+    {
+      "g": 0.0,
+      "known_reversible_curvatures": [
+        2.987026559765316,
+        2.9870265597653174
+      ],
+      "observed_even_curvatures": [
+        2.987026559765315,
+        2.987026559765318
+      ],
+      "hidden_epr_direct": 0.0,
+      "hidden_epr_from_even_curvature": 8.881784197001252e-16,
+      "error": 8.881784197001252e-16
+    },
+    {
+      "g": 0.1,
+      "known_reversible_curvatures": [
+        2.987026559765316,
+        2.9870265597653174
+      ],
+      "observed_even_curvatures": [
+        2.957156294167662,
+        2.9571562941676652
+      ],
+      "hidden_epr_direct": 0.1194810623906127,
+      "hidden_epr_from_even_curvature": 0.11948106239061218,
+      "error": 5.134781488891349e-16
+    },
+    {
+      "g": 0.2,
+      "known_reversible_curvatures": [
+        2.987026559765316,
+        2.9870265597653174
+      ],
+      "observed_even_curvatures": [
+        2.8675454973747025,
+        2.867545497374706
+      ],
+      "hidden_epr_direct": 0.4779242495624508,
+      "hidden_epr_from_even_curvature": 0.4779242495624496,
+      "error": 1.1657341758564144e-15
+    },
+    {
+      "g": 0.3,
+      "known_reversible_curvatures": [
+        2.987026559765316,
+        2.9870265597653174
+      ],
+      "observed_even_curvatures": [
+        2.718194169386437,
+        2.7181941693864395
+      ],
+      "hidden_epr_direct": 1.0753295615155136,
+      "hidden_epr_from_even_curvature": 1.075329561515514,
+      "error": 4.440892098500626e-16
+    },
+    {
+      "g": -0.2,
+      "known_reversible_curvatures": [
+        2.987026559765316,
+        2.9870265597653174
+      ],
+      "observed_even_curvatures": [
+        2.8675454973747025,
+        2.867545497374706
+      ],
+      "hidden_epr_direct": 0.4779242495624508,
+      "hidden_epr_from_even_curvature": 0.4779242495624496,
+      "error": 1.1657341758564144e-15
+    }
+  ]
+}
