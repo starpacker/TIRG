@@ -4,7 +4,7 @@
 
 ## Abstract
 
-Dissipation, the statistical ability to distinguish time-reversed records, and the inference of dissipation from such records are different physical questions. We establish a quantitative separation in a three-dimensional interacting driven scalar field with a fixed physical ultraviolet cutoff. Over an explicit noncritical mass interval, the actual steady-state entropy production is proportional to volume, whereas the reversal relative entropy of fixed-dimensional noisy low-frequency movies is bounded by a positive power of the fraction of resolved Fourier modes, even when the physical sampling interval is not increased with volume. The proof uses a volume-uniform logarithmic Sobolev estimate, the concentration of the brackets of true transition martingales and Gaussian measurement smoothing, rather than replacing the hidden dynamics by a Gaussian process. In a complementary interacting rotational two-component field, we derive an exact selection rule for the leading short-window reversal information: it is governed by the antisymmetric dynamical pairing restricted to the measured subspace, weighted by the Fisher information of its noisy stationary distribution. A reflection-invariant camera is exactly blind for every duration, while an equal-resource symmetry-breaking camera recovers information at quadratic weak-sensor order. Under specified model constraints, the total dissipation remains uniquely inferable from time-even autocovariance curvature in the completely reversible observed history. These results distinguish the loss of an observable arrow from the loss of thermodynamic identifiability.
+Dissipation, the statistical ability to distinguish time-reversed records, and the inference of dissipation from such records are different physical questions. We establish a quantitative separation in a three-dimensional interacting driven scalar field with a fixed physical ultraviolet cutoff. Over an explicit noncritical mass interval, the actual steady-state entropy production is proportional to volume, whereas the reversal relative entropy of fixed-dimensional noisy low-frequency movies is bounded by a positive power of the fraction of resolved Fourier modes, even when the physical sampling interval is not increased with volume. The proof uses a volume-uniform logarithmic Sobolev estimate, the concentration of the brackets of true transition martingales and Gaussian measurement smoothing, rather than replacing the hidden dynamics by a Gaussian process. In a complementary interacting rotational two-component field, we derive an exact selection rule for the leading short-window reversal information: it is governed by the antisymmetric dynamical pairing restricted to the measured subspace, weighted by the Fisher information of its noisy stationary distribution. A reflection-invariant camera is exactly blind for every duration, while an equal-resource symmetry-breaking camera recovers information at quadratic weak-sensor order; in a strictly convex interacting lattice subclass this separation survives the thermodynamic limit at a fixed physical lag with extensive dissipation. Under specified model constraints, the total dissipation remains uniquely inferable from time-even autocovariance curvature in the completely reversible observed history. These results distinguish the loss of an observable arrow from the loss of thermodynamic identifiability.
 
 ## 1. Introduction
 
@@ -12,7 +12,7 @@ Steady-state dissipation measures time-reversal breaking of a physical stochasti
 
 The distinction matters near criticality. Caballero and Cates [1] related singular entropy production to the correlation volume of active fields. This does not by itself determine the relative entropy of the marginal distribution of a finite-resolution movie; nor does a small observed value imply a new critical exponent. An apparent decrease caused by the growth of the physical frame interval must be separated from actual spatial information loss.
 
-We study three related statements: spatial Gaussianization of the infrared fluctuations at fixed physical driving; the geometric selection rule of noisy cameras; and the model-constrained inference problem when the observed arrow is zero. The principal scalar-field theorem is in a **noncritical** mass window, not a proof of critical universality. The two-component model gives exact finite-grid selection and recovery results. A separately preselected adaptive nonreciprocal Ising model provides a finite local protocol check, not a critical exponent replication.
+We study three related statements: spatial Gaussianization of the infrared fluctuations at fixed physical driving; the geometric selection rule of noisy cameras; and the model-constrained inference problem when the observed arrow is zero. The principal scalar-field theorem is in a **noncritical** mass window, not a proof of critical universality. The two-component model gives exact finite-grid selection and recovery results, including a volume-uniform fixed-lag extension on its positive-mass lattice subclass. A separately preselected adaptive nonreciprocal Ising model provides a finite local protocol check, not a critical exponent replication.
 
 ## 2. Physical definitions and protocols
 
@@ -122,6 +122,26 @@ $$
 
 If $Bw=\kappa w$ with $\kappa\ne0$, the cross-time witness $F(t)=\mathbb E[U_0 V_t-V_0 U_t]$ has $F'(0)=2gT_b\kappa$ and $|F(h)-2gT_b\kappa h|\le M h^2$ for known finite $M$. Thus a specified positive finite delay is visible; the witness is unaffected in mean by independent readout noise. For these fixed physical delays the optimal independent-record detection count at a fixed error threshold has matching lower and achievable upper scaling $\Theta(\lambda^{-2})$. The order of limits matters; this is not a statement about a thermodynamic critical exponent.
 
+### Uniform selection at thermodynamic volume
+
+The recovery can be strengthened in a genuine interacting nearest-neighbor lattice subclass with fixed positive mass $r>0$, fixed quartic and gradient couplings, fixed bath and drive, and $B=I$. Use extensive-energy coordinates at fixed lattice spacing and a spatial unit vector $w_N$ (for example, the real lowest Fourier mode as the box grows). Let $N$ denote the number of sites. In this model the entropy rate obeys
+
+$$
+\frac{2rg^2}{\Gamma}N\le\dot{\mathcal S}_N\le
+\frac{g^2}{\Gamma}[2(r+2d\kappa)+8uT_b/r]N.
+$$
+
+For the even and symmetry-breaking cameras above, define $K_*=r+4d\kappa+4uT_b/r$, $M_*=(\Gamma^2+g^2)T_b K_*$, and $s_1^2=T_b/r+\sigma_1^2, s_2^2=\lambda^2 T_b/r+\sigma_2^2$. At every $N$, for an identical fixed physical two-frame delay $0<h\le |g|T_b/M_*$,
+
+$$
+ I_{C_0}=0,\qquad
+ \frac{\lambda^2g^2T_b^2h^2}{64s_1^2s_2^2}
+ \le I_{C_+}\le\frac{4\lambda^2T_b}{r\sigma_2^2}.
+$$
+
+Here the two positive noise variances are per-channel, and $0<\lambda\le1$. The variance of the actual normalized signal lies between $T_b/K_*$ and $T_b/r$. Thus the same-footprint, same-SNR distinction survives as $N\to\infty$, uniformly in volume, even for a spatial mode tending to zero wavenumber. At the same fixed delay the independent-movie detection cost of the visible camera is $\Theta(\lambda^{-2})$ uniformly in volume. The proof uses strong Gibbs convexity, the actual generator cross-time witness and Hellinger comparison, not a Gaussian latent limit. This gives a contrasting noncritical example to scalar M1: increasing volume or approaching zero physical wavenumber is not itself sufficient for arrow blindness. A Gaussian limit for M2 is not assumed or established here. It does not demonstrate two critical exponents of a common model.
+
+
 ### Selecting the measurement before measuring
 
 Let $S$ be the true same-component static covariance. Among two linear sensor directions with matched amplitude SNR $\varrho$, the maximum guaranteed lower bound on the coefficient above is obtained by selecting the dominant absolute eigenvector of $S^{-1/2} B S^{-1/2}$ and using that spatial direction in both internal components. The achieved coefficient is at least $1/(1+n\varrho^2)$ of the actual optimal coefficient among these cameras; in the weak-readout limit the relative guarantee tends to one. This criterion is physically testable from static time-even calibration and the known dynamical coupling. It differs from adding more channels or adjusting noise in response to whichever camera happened to win.
@@ -148,7 +168,7 @@ The preselected adaptive vision-cone Ising model [9] uses pre-update local coupl
 
 Our results distinguish **three questions**: whether the full system dissipates, whether an observation can detect the arrow, and whether that observation identifies dissipation under physical constraints. In the scalar field they separate through large-scale Gaussianization of interacting fluctuations; in the rotational field through symmetry and sensor geometry. In particular, a reversible observed movie can supply time-even information that identifies a hidden irreversible coupling. Measurement selection and thermodynamic inference should therefore be reported separately.
 
-The original critical program remains open. A true three-dimensional fixed-drive critical family, independent dynamic exponent $z$, two distinct positive information exponents, and the EPR singular term after UV-background removal have not been established. The explicit interval of Theorem 1 excludes a narrow but volume-independent noncritical region; it does not exclude a deeper shifted critical point. A separate compensated-field calibration is not equivalent to the original zero-field family and is not pooled here. The present manuscript is deliberately a noncritical and finite-model result; it does not assert a new critical universality class.
+The original critical program remains open. A true three-dimensional fixed-drive critical family, independent dynamic exponent $z$, two distinct positive information exponents, and the EPR singular term after UV-background removal have not been established. The explicit interval of Theorem 1 excludes a narrow but volume-independent noncritical region; it does not exclude a deeper shifted critical point. A separate compensated-field calibration is not equivalent to the original zero-field family and is not pooled here. The present manuscript is deliberately a noncritical and finite-model result, with two separately specified thermodynamic-limit bounds; it does not assert a new critical universality class.
 
 ## References
 
