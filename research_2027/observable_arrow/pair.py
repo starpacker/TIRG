@@ -1,4 +1,4 @@
-"""Two scalar readings per record, independent of the hidden orientation bit.
+"""Two scalar readings per record, without recording the orientation bit.
 
 CSV columns t,i,j,c,y,z. Sites are indexed locally, 0 = center, 1..2*d =
 neighbors. c is the cosine of the relative angle. Static pairs have t=0.
