@@ -1,0 +1,209 @@
+{
+ "beat_linear": false,
+ "linear": {
+  "assignment": 32,
+  "better": 4,
+  "correct": 30,
+  "direct": 32,
+  "groups": [
+   {
+    "asc_sum": 5.0994600266,
+    "assignment": 8,
+    "better": true,
+    "correct": 7,
+    "desc_sum": 0.5609685506,
+    "direct": 8,
+    "f": 12,
+    "margin_median": 0.10289902525,
+    "peak_median": 0.71027135715,
+    "seconds_hit": [
+     0.0,
+     0.3,
+     0.6,
+     1.1,
+     1.9,
+     3.3,
+     3.5
+    ],
+    "strong": 7
+   },
+   {
+    "asc_sum": 5.7456002566999995,
+    "assignment": 8,
+    "better": true,
+    "correct": 8,
+    "desc_sum": 0.5614823651,
+    "direct": 8,
+    "f": 16,
+    "margin_median": 0.34192980309999993,
+    "peak_median": 0.7549203665499999,
+    "seconds_hit": [
+     -0.3,
+     -0.2,
+     1.2,
+     1.6,
+     2.1,
+     3.2,
+     3.4,
+     3.4
+    ],
+    "strong": 8
+   },
+   {
+    "asc_sum": 6.925575424999999,
+    "assignment": 8,
+    "better": true,
+    "correct": 7,
+    "desc_sum": 0.5552073161,
+    "direct": 8,
+    "f": 24,
+    "margin_median": 0.32621961305,
+    "peak_median": 0.8926320589500001,
+    "seconds_hit": [
+     1.0,
+     1.5,
+     2.4,
+     2.7,
+     2.8,
+     3.3,
+     5.6
+    ],
+    "strong": 7
+   },
+   {
+    "asc_sum": 6.526565569600001,
+    "assignment": 8,
+    "better": true,
+    "correct": 8,
+    "desc_sum": 0.6772776945,
+    "direct": 8,
+    "f": 28,
+    "margin_median": 0.43016048845,
+    "peak_median": 0.8753594034500001,
+    "seconds_hit": [
+     -4.1,
+     -0.3,
+     2.7,
+     3.1,
+     3.2,
+     4.1,
+     4.9,
+     5.0
+    ],
+    "strong": 8
+   }
+  ],
+  "log10_key_only_baseline": -6.90950419,
+  "strong": 30
+ },
+ "pass": true,
+ "spectrum": {
+  "bit_line": {
+   "assignment": 27,
+   "direct": 30
+  },
+  "bit_tri": {
+   "assignment": 32,
+   "direct": 32
+  },
+  "raw_line": {
+   "assignment": 17,
+   "direct": 26
+  }
+ },
+ "tri": {
+  "assignment": 32,
+  "better": 4,
+  "correct": 29,
+  "direct": 31,
+  "groups": [
+   {
+    "asc_sum": 3.4425800228999996,
+    "assignment": 8,
+    "better": true,
+    "correct": 6,
+    "desc_sum": 0.7386502210000001,
+    "direct": 8,
+    "f": 12,
+    "margin_median": 0.08767980835000003,
+    "peak_median": 0.41135604035,
+    "seconds_hit": [
+     0.7,
+     1.4,
+     1.8,
+     2.7,
+     3.2,
+     3.8
+    ],
+    "strong": 4
+   },
+   {
+    "asc_sum": 3.8754353749,
+    "assignment": 8,
+    "better": true,
+    "correct": 8,
+    "desc_sum": 0.729927901,
+    "direct": 7,
+    "f": 16,
+    "margin_median": 0.18184732345000001,
+    "peak_median": 0.50479774105,
+    "seconds_hit": [
+     -0.1,
+     0.0,
+     1.7,
+     2.5,
+     3.0,
+     3.1,
+     3.2,
+     3.6
+    ],
+    "strong": 6
+   },
+   {
+    "asc_sum": 6.056630513999999,
+    "assignment": 8,
+    "better": true,
+    "correct": 7,
+    "desc_sum": 0.6107130196,
+    "direct": 8,
+    "f": 24,
+    "margin_median": 0.4060491094,
+    "peak_median": 0.81260258105,
+    "seconds_hit": [
+     1.1,
+     1.6,
+     2.6,
+     2.9,
+     2.9,
+     3.7,
+     6.0
+    ],
+    "strong": 7
+   },
+   {
+    "asc_sum": 5.4649256725,
+    "assignment": 8,
+    "better": true,
+    "correct": 8,
+    "desc_sum": 0.6717649612,
+    "direct": 8,
+    "f": 28,
+    "margin_median": 0.4118882401,
+    "peak_median": 0.73318317015,
+    "seconds_hit": [
+     -4.1,
+     -0.1,
+     2.8,
+     3.2,
+     3.4,
+     3.8,
+     5.0,
+     5.1
+    ],
+    "strong": 7
+   }
+  ],
+  "log10_key_only_baseline": -5.89346663,
+  "strong": 24
+ }
+}
