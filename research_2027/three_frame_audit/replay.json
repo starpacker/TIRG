@@ -1,0 +1,48 @@
+{
+  "source_files": 21,
+  "node": "v24.24.0",
+  "comparisons": {
+    "films.csv": {
+      "different_fields": 716,
+      "max_abs": 4.829470157119431e-14,
+      "field": "55.rev",
+      "replay_sha256": "31ba61ecc1491377e85bfa9ee8da45b9f628e1326eca764f7a6078c5aa74d212"
+    },
+    "static.json": {
+      "different_fields": 1,
+      "max_abs": 1.4094628242311558e-18,
+      "field": "root.se",
+      "replay_sha256": "82e59dbae8ddb02aaf3a1e55642c1e9ab64ebbc5bb00a3b72b5e9bc5c3ffc8ed"
+    },
+    "cubes.csv": {
+      "different_fields": 255,
+      "max_abs": 3.552713678800501e-14,
+      "field": "9.coarse",
+      "replay_sha256": "4f86346ec9b0f95c9efe1a075f3e22272cd522c95301d6ca2c31a925faced389"
+    },
+    "cadence.csv": {
+      "different_fields": 229,
+      "max_abs": 3.708144902248023e-14,
+      "field": "12.dense",
+      "replay_sha256": "b50aa9902971707c48d930c58dd6ec193ca178d1eefcc356c7433869efa2d919"
+    },
+    "summary.json": {
+      "different_fields": 1,
+      "max_abs": 2.0872192862952943e-14,
+      "field": "root.reverseMax",
+      "replay_sha256": "6f80496b45a1f6f1a73558aaedf9cc77beed6680b06e7b50b87edf48f4e81c52"
+    },
+    "cadence.json": {
+      "different_fields": 27,
+      "max_abs": 1.1709383462843448e-14,
+      "field": "root.zero.dense.paired",
+      "replay_sha256": "743c749dbf835ac44eb7af00a03aaa5f0f64109669561702961c5091988a0554"
+    },
+    "movies.svg": {
+      "different_fields": 162,
+      "max_abs": 1.807620719773695e-11,
+      "field": "111.cx",
+      "replay_sha256": "9b7a70b0a42440d69ff87f5e7c66813881eff0ca7aa877019ec40600c7f8cb01"
+    }
+  }
+}
