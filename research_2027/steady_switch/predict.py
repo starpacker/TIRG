@@ -50,10 +50,31 @@ def increments(x):
         out.append(float(np.mean(((v-v.mean())/sd)**3)) if sd else 0.)
     return np.array(out)
 
+def electric(row):
+    v,i=row.mean(axis=1)
+    return dict(on=int(abs(v)>.5),VI=format(abs(v*i),'.13g'))
+
+def comb(y):
+    w=y.reshape(12,10000)
+    S=(abs(np.fft.rfft((w-w.mean(1,keepdims=True))*np.hanning(10000)))**2).mean(0)
+    grid=I[:,None]*np.arange(1,9)
+    rad=np.maximum(1,(3*grid+999)//1000)
+    top=S[grid]
+    for j in range(1,int(rad.max())+1):
+        top=np.maximum(top,np.where(rad>=j,np.maximum(S[grid-j],S[grid+j]),0))
+    adj=np.stack([S[grid+sign*(rad+j)] for sign in [1,-1] for j in range(2,13)])
+    back=np.median(adj,axis=0)+1e-12*S.max()
+    ratios=np.divide(top,back,out=np.zeros_like(top),where=back>0)
+    logs=np.minimum(5,np.log(np.maximum(1,ratios)))
+    scores=logs.sum(1)+logs[:,0]
+    h=int(scores.argmax())
+    return dict(harm=int(I[h]),harm_count=int((ratios[h]>=10).sum()),harm_score=format(scores[h],'.13g'))
+
 def lab(row):
     x=row.reshape(2,-1)
     y=(x>np.median(x,axis=1,keepdims=True)).astype(float)
     out=dict(inc=int(np.sign(increments(x[0])@increments(x[1]))))
+    out.update(comb(y))
     for prefix,signals in [('bit',y),('raw',x)]:
         for k,v in spectrum(signals).items():
             out[prefix+'_'+k]=v if isinstance(v,int) else format(v,'.13g')
@@ -61,7 +82,7 @@ def lab(row):
 
 def predict(kind):
     a=np.load('input.npy',allow_pickle=False,mmap_mode='r')
-    fn={'lab':lab,'field':field}[kind]
+    fn={'sound':lab,'pitot':lab,'electric':electric,'field':field}[kind]
     with open('pred.csv','w',newline='') as f:
         for i,row in enumerate(a):
             result={'id':i,**fn(row)}

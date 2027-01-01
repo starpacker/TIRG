@@ -2,10 +2,10 @@
 set -eu
 kind=$1
 case "$kind" in
- lab|field) ;;
+ field) python seal.py field ;;
+ sound|electric|pitot) python alternate.py "$kind" ;;
  *) exit 1 ;;
 esac
-python seal.py "$kind"
 (
  cd "private/$kind"
  cp ../../predict.py .
