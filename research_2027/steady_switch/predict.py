@@ -82,7 +82,7 @@ def lab(row):
 
 def predict(kind):
     a=np.load('input.npy',allow_pickle=False,mmap_mode='r')
-    fn={'sound':lab,'pitot':lab,'electric':electric,'field':field}[kind]
+    fn={'t8':lab,'sound':lab,'pitot':lab,'electric':electric,'field':field}[kind]
     with open('pred.csv','w',newline='') as f:
         for i,row in enumerate(a):
             result={'id':i,**fn(row)}

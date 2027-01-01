@@ -6,7 +6,7 @@ from scipy.io import wavfile
 from scipy.signal import resample_poly
 from concurrent.futures import ThreadPoolExecutor
 from seal import D,dump
-SIZES={1:1844836808,4:1814636803,5:1868564241,6:1568774537}
+SIZES={1:1844836808,2:1846858775,4:1814636803,5:1868564241,6:1568774537}
 def chunk(name,start,end):
     for i in range(8):
         src=['https://zenodo.org/records/18892811/files/'+name,
@@ -31,7 +31,7 @@ def archive(i):
             f.write(tail)
     return p
 def members():
-    for i in SIZES:
+    for i in [1,4,5,6]:
         p=archive(i)
         with zipfile.ZipFile(p) as z:
             for a in z.infolist():
