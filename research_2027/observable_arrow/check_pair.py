@@ -4,7 +4,7 @@ import sympy as s
 from pair import estimate, statistics
 
 
-def harmonic(n,mass,kappa,D,b,h,sigma):
+def harmonic(n,mass,kappa,D,b,h,sigma,*,angle30=False,raw_only=False):
     """Gauss quadrature of the observed noisy scalars on a coupled harmonic ring.
     The inverse sees no signed angle, field, covariance or parameter.
     """
@@ -14,9 +14,9 @@ def harmonic(n,mass,kappa,D,b,h,sigma):
     H=np.linalg.inv(A)
     var=H[0,0]+sigma**2
     tim,wt=np.polynomial.legendre.leggauss(16)
-    q,v=np.polynomial.hermite_e.hermegauss(5)
+    q,v=np.polynomial.hermite_e.hermegauss(7)
     v/=np.sqrt(2*np.pi)
-    angles=np.arange(12)*(2*np.pi/12)
+    angles=(np.array([-1,1])*np.pi/6 if angle30 else np.arange(16)*(2*np.pi/16))
     t,i,j,idx,a,r=np.meshgrid(np.r_[0,h*(tim+1)/2],np.arange(3),np.arange(3),
                               np.arange(len(angles)),np.arange(len(v)),np.arange(len(v)),indexing="ij")
     t,i,j,idx,a,r=[w.ravel() for w in (t,i,j,idx,a,r)]
@@ -31,15 +31,17 @@ def harmonic(n,mass,kappa,D,b,h,sigma):
     z=cov/np.sqrt(var)*q[a]+np.sqrt(var-cov**2/var)*q[r]
     wi=np.r_[1.,wt/2][np.searchsorted(np.r_[0,h*(tim+1)/2],t)]*v[a]*v[r]/(9*len(angles))
     raw=np.column_stack([t,i,j,c,y,z])
-    out=estimate(raw,1,h,sigma,wi)
+    if raw_only:
+        return raw,wi
+    out=estimate(raw,1,h,sigma,wi,angle30=angle30)
     target=2*(mass+2*kappa)*b*b/D
     vals=np.array(out["theta"]+[out["D"],out["b_squared_raw"],out["entropy_density_raw"]])
     assert np.allclose(vals,[mass,kappa,0,D,b*b,target],atol=1.e-9,rtol=1.e-10)
     flip=raw[:,[0,2,1,3,5,4]]
-    rev=estimate(flip,1,h,sigma,wi)
+    rev=estimate(flip,1,h,sigma,wi,angle30=angle30)
     assert abs(rev['entropy_density_raw']-out['entropy_density_raw'])<1.e-9
     mask=(i==0)&(j==0)&(t>0)
-    arrow=np.sum(4*wi[mask]*sn[mask]*y[mask]*z[mask])/wi[mask].sum()
+    arrow=np.sum((8 if angle30 else 4)*wi[mask]*sn[mask]*y[mask]*z[mask])/wi[mask].sum()
     if b:
         assert arrow*b>0
     else:

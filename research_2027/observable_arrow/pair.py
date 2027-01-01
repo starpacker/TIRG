@@ -2,6 +2,7 @@
 
 CSV columns t,i,j,c,y,z. Sites are indexed locally, 0 = center, 1..2*d =
 neighbors. c is the cosine of the relative angle. Static pairs have t=0.
+With --angle30 set c=sqrt(3)/2 on every row.
 Dynamic pairs have 0<t<=window. Each stratum needs many records.
 """
 import argparse
@@ -17,7 +18,7 @@ def features(y, i, d, sigma):
                                   (8/3)*at_center*(y**3-3*sigma**2*y)))
 
 
-def statistics(data, d, window, sigma, weights=None):
+def statistics(data, d, window, sigma, weights=None, *, angle30=False):
     """Return static Gram and two dynamic matrix rows. Weights support cubature."""
     if not (d>=1 and int(d)==d and window>0 and sigma>0
             and np.isfinite([window,sigma]).all()):
@@ -29,6 +30,12 @@ def statistics(data, d, window, sigma, weights=None):
     if np.any((t<0)|(t>window)|(abs(c)>1)) or any(
             np.any((s!=np.floor(s))|(s<0)|(s>2*d)) for s in (i,j)):
         raise ValueError("invalid design labels")
+    if angle30:
+        if not np.allclose(c,np.sqrt(.75),rtol=0,atol=1.e-7):
+            raise ValueError("expected c=sqrt(3)/2 for the two mirrored settings")
+        # Current features are twice the first angular harmonic. The
+        # Gram target includes a factor 1/2. Replace uniform-axis weight.
+        c=np.full_like(c,1/np.sqrt(3.))
     w=np.ones(len(t)) if weights is None else np.asarray(weights,float)
     if w.shape!=t.shape or (w<0).any() or not np.isfinite(w).all():
         raise ValueError("invalid weights")
@@ -83,12 +90,33 @@ def recover(G, rows, d, window, *, gram_floor=1.e-10, clock_floor=1.e-10,
     return ans
 
 
-def estimate(data,d,window,sigma,weights=None,**limits):
-    return recover(*statistics(data,d,window,sigma,weights),d,window,**limits)
+def bounded_rate(data,d,window,sigma,*,gram_lower,clock_lower,diffusion_lower,cap,
+                 angle30=False):
+    """Statistical guard for a specified parameter class. The lower bounds
+    must be valid population bounds, not estimated from these records.
+    """
+    bounds=np.asarray([gram_lower,clock_lower,diffusion_lower,cap],float)
+    if np.any(bounds<=0) or not np.isfinite(bounds).all():
+        raise ValueError("need positive finite design bounds")
+    G,rows=statistics(data,d,window,sigma,angle30=angle30)
+    try:
+        out=recover(G,rows,d,window,gram_floor=.5*gram_lower,
+                    clock_floor=.5*clock_lower,diffusion_floor=.5*diffusion_lower,cap=cap)
+        rate=out["entropy_density"]
+        if np.isfinite(rate):
+            return dict(rate=rate,fallback=False)
+    except (ValueError,np.linalg.LinAlgError,FloatingPointError):
+        pass
+    return dict(rate=0.,fallback=True)
+
+
+def estimate(data,d,window,sigma,weights=None,*,angle30=False,**limits):
+    return recover(*statistics(data,d,window,sigma,weights,angle30=angle30),d,window,**limits)
 
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--angle30", action="store_true",help="independent fair +/- 30 degree settings")
     parser.add_argument("csv",help="header t,i,j,c,y,z")
     parser.add_argument("--dimension",type=int,required=True)
     parser.add_argument("--window",type=float,required=True)
@@ -98,4 +126,4 @@ if __name__=="__main__":
         if f.readline().strip().split(",")!=["t","i","j","c","y","z"]:
             raise ValueError("bad header")
         raw=np.loadtxt(f,delimiter=",",ndmin=2)
-    print(json.dumps(estimate(raw,args.dimension,args.window,args.noise_sd),indent=2,allow_nan=False))
+    print(json.dumps(estimate(raw,args.dimension,args.window,args.noise_sd,angle30=args.angle30),indent=2,allow_nan=False))

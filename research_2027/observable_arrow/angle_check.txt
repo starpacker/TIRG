@@ -1,0 +1,14 @@
+PASS: arbitrary projected cubics, angle extremal identity, marked fallback
+ring=3 b=-0.90 density=3.93428571 target=3.93428571 signed=-0.27647591
+ring=3 b=+0.90 density=3.93428571 target=3.93428571 signed=0.27647591
+window    scheme   sd_static  sd_dynamic   sd_total   n_for_10pct_sd
+  0.15    uniform    8677.383   17422.334   27525.795   4894946441
+  0.15      30deg    7052.307   14208.994   22433.482   3251333912
+  0.45    uniform    1260.358    2607.979    4096.353    108408427
+  0.45      30deg    1024.329    2127.115    3338.823     72020298
+  0.90    uniform     391.433     883.634    1366.768     12068634
+  0.90      30deg     318.128     720.831    1114.274      8021442
+  1.80    uniform     105.420     324.301     482.254      1502521
+  1.80      30deg      85.671     264.660     393.407       999889
+  3.60    uniform      10.748     357.570     505.909      1653535
+  3.60      30deg       8.736     291.954     413.070      1102339
