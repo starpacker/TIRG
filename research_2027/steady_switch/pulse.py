@@ -24,13 +24,21 @@ def current_fit(n,i):
     t=.03282293+.729273957*i+.0000534270418*n
     return dict(Vhat=v,That=t,What=2*np.pi/60*n*t)
 
+def choose(p,x):
+    d=np.diff(events(np.unpackbits(x)))
+    r=float(np.mean(d>1.5*np.median(d))) if d.size else 0.
+    p.update(long_fraction=r,divisor=3 if .2<=r<=.45 else 4)
+
 def main():
     x=np.load('input.npy')
     pred=[read(np.unpackbits(b)) for b in x]
+    import sys
+    if 'middle' in sys.argv:
+        for r,xrow in zip(pred,x):choose(r,xrow)
     current=np.load('amps.npy')
     with open('pred.csv','w') as f:
         for j,p in enumerate(pred):
-            row=dict(id=j,**p,**current_fit(p['N']/3,current[j]))
+            row=dict(id=j,**p,**current_fit(p['N']/p.get('divisor',3),current[j]))
             if j==0:
                 w=csv.DictWriter(f,fieldnames=row,lineterminator='\n')
                 w.writeheader()

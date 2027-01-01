@@ -7,13 +7,14 @@ S1=D/'S1.zip'
 S1TAB=D/'S1.xlsx'
 
 def cohort(kind):
-    if kind=='early':
-        assert digest(S1,'md5')=='d35b5073e7f9706c18b7e8ca870df6f2'
-        with zipfile.ZipFile(S1) as z:
+    if kind in ['middle','early']:
+        archive=S1 if kind=='early' else D/'S2.zip'
+        assert digest(archive,'md5')==('d35b5073e7f9706c18b7e8ca870df6f2' if kind=='early' else 'fcd263d853298e3c6562c6e8a3bbb874')
+        with zipfile.ZipFile(archive) as z:
             entries=[(m[1],f) for f in z.namelist() if (m:=re.search(r'(?:^|/)(\d{8}_\d{6})\.mat$',f,re.I))]
             names=dict(entries)
             assert len(names)==len(entries)>0
-            return S1,dict(sorted(names.items()))
+            return archive,dict(sorted(names.items()))
     assert kind=='pulse'
     from seal import TAB
     check(LAB)
