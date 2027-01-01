@@ -1,0 +1,7 @@
+B ring N>=9  m=0.8 kappa=0.45 u=0.4  noise_sd=0.4 clip=2
+cells 800 width 1/200 domain [0,4]
+I1/I0 in 0.430295191783 0.430295195082 I0_inverse_le 2.044236156066
+baseline beta_ge 1.441658571645 R_le 0.000190902733
+refined alpha_ge 2.323985978533 beta_ge 1.518197505098
+refined normalizer_le 1.901637405264 R_le 0.000146370996
+PASS  R <= 0.000147
