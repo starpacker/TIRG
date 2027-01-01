@@ -1,0 +1,6 @@
+residual_interval 0.054328000 0.093448000 slow_fraction_le 0.120000000
+Bernstein_depths 0 0 0 0
+raw_le -0.006309931 real_multiplier_le 0.068000000
+G_at_d_min_le 0.475546242 G_at_d_max_le 0.226701813 cross_factor_le 0.159929358
+clip_loss_le 0.004617223 cut_le -0.001692708
+delta 1/625 V_le 29.777036642 one_site_rate_ge 0.000897791992 unrestricted_density_ge 0.000000057314859
