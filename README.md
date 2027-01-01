@@ -5,6 +5,8 @@
 在已有的旋转相互作用场中可以。用两个带噪标量重复采样，隐藏整批仪器的左右约定，仍能恢复每站熵产生率。给出这一位约定后，已知驱动符号时可识别时间方向。原三维标量场另有双点公式与探头相位效应。
 
 - [当前结果、物理前提与复算入口](research_2027/observable_arrow/README.md)
+- [实际倒放 32 部连续录像](research_2027/observable_arrow/MOVIE_RESULT_ZH.md) · [所有影片的图](research_2027/observable_arrow/movie.svg)
+- [任意正时间窗的反演](research_2027/observable_arrow/RATIO_ZH.md) · [两种方法的同批盲测](research_2027/observable_arrow/RATIO_RESULT_ZH.md)
 - [整批一位标定](research_2027/observable_arrow/BATCH_ZH.md) · [三维标量场的双点读法](research_2027/observable_arrow/LOCAL_ZH.md)
 - [可解模型的样本成本](research_2027/observable_arrow/POOLED_ZH.md) · [相互作用生成元检查](research_2027/observable_arrow/NONLINEAR_ZH.md)
 

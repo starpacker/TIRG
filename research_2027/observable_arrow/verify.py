@@ -16,12 +16,12 @@ def main():
     env=dict(os.environ,OPENBLAS_NUM_THREADS="1",OMP_NUM_THREADS="1",MKL_NUM_THREADS="1")
     env.pop("PYTHONOPTIMIZE",None)
     for md in root.glob("*.md"):
-        for link in re.findall(r"\]\(([^)]+)\)",md.read_text(encoding="utf-8")):
-            if "://" not in link and not link.startswith(("#","../")):
+        for link in re.findall(r"\[[^\]\n]*\]\(([^)\n]+)\)",md.read_text(encoding="utf-8")):
+            if "://" not in link and not link.startswith(("#","../")) and re.search(r"\.[a-zA-Z0-9]+(?:#.*)?$",link):
                 if not (root/link.split("#")[0]).exists():
                     raise FileNotFoundError(f"{md.name} refers to {link}")
     scripts=sorted(root.glob("check_*.py"))
-    if len(scripts)<10:
+    if len(scripts)<14:
         raise RuntimeError("missing checks")
     baselines={"check_pair.py":"pair_check.txt","check_angle.py":"angle_check.txt",
                "check_pooled.py":"pooled_check.txt","check_batch.py":"batch_check.txt",
