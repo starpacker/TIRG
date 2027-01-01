@@ -1,0 +1,6 @@
+/data/
+/raw_units/
+/out/*_grid.json
+*.so
+*.log
+__pycache__/
