@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="930" viewBox="0 0 1200 930">
+<title>留盲检验 06–09 结果，实际观测和理论预测</title>
+<rect width="1200" height="930" fill="#fff"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="46" y="40" font-size="16" fill="#00746D" font-weight="700" text-anchor="start">TIRG     /     公开实验     06 – 09</text>
+<text x="45" y="86" font-size="34" fill="#132F43" font-weight="700" text-anchor="start">一比特观测能排除哪些物理解释？</text>
+<text x="46" y="120" font-size="18" fill="#506779" font-weight="400" text-anchor="start">A、B 检验指定的隐平衡模型。C 用匿名位置位串识别调制。D 另用位置次序核对动力学变化。</text>
+<path d="M46,146 L1154,146" stroke="#132F43" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M600,172 L600,809" stroke="#E7EDF0" stroke-width="1" stroke-dasharray="none"/>
+<path d="M46,488 L1154,488" stroke="#E7EDF0" stroke-width="1" stroke-dasharray="none"/>
+<text x="46" y="191" font-size="21" fill="#00746D" font-weight="700" text-anchor="start">A</text>
+<text x="82" y="191" font-size="21" fill="#132F43" font-weight="700" text-anchor="start">细菌马达  ·  同三个时刻</text>
+<text x="46" y="224" font-size="15" fill="#506779" font-weight="400" text-anchor="start">当中间一帧亮时，前后两帧同时暗的频率</text>
+<text x="46" y="276" font-size="16" fill="#132F43" font-weight="400" text-anchor="start">实测</text>
+<rect x="189" y="261" width="275.000" height="20" fill="#E7EDF0" rx="2"/>
+<rect x="189" y="261" width="2.060" height="20" fill="#00746D" rx="2"/>
+<text x="556" y="277" font-size="17" fill="#00746D" font-weight="700" text-anchor="end">0.0524%</text>
+<text x="46" y="331" font-size="16" fill="#132F43" font-weight="400" text-anchor="start">平衡约束代入值</text>
+<rect x="189" y="316" width="275.000" height="20" fill="#E7EDF0" rx="2"/>
+<rect x="189" y="316" width="273.433" height="20" fill="#3C6699" rx="2"/>
+<text x="556" y="332" font-size="17" fill="#3C6699" font-weight="700" text-anchor="end">6.9601%</text>
+<text x="46" y="381" font-size="16" fill="#132F43" font-weight="500" text-anchor="start">共同平衡模型对三张两帧表的拟合误差为零。</text>
+<text x="46" y="413" font-size="16" fill="#132F43" font-weight="500" text-anchor="start">完整三帧的最小总变差距离为 4.8188%。</text>
+<text x="46" y="451" font-size="15" fill="#506779" font-weight="400" text-anchor="start">320,398 个重叠三帧。经验距离不等于总体下界。</text>
+<text x="638" y="191" font-size="21" fill="#00746D" font-weight="700" text-anchor="start">B</text>
+<text x="674" y="191" font-size="21" fill="#132F43" font-weight="700" text-anchor="start">环形光阱  ·  跨体系迁移</text>
+<text x="638" y="224" font-size="15" fill="#506779" font-weight="400" text-anchor="start">39 列共同计算，原方法与新方法使用相同的搜索范围</text>
+<text x="638" y="276" font-size="16" fill="#132F43" font-weight="400" text-anchor="start">固定翻转率</text>
+<rect x="759" y="261" width="292.000" height="20" fill="#E7EDF0" rx="2"/>
+<rect x="759" y="261" width="36.603" height="20" fill="#506779" rx="2"/>
+<text x="1152" y="277" font-size="18" fill="#506779" font-weight="700" text-anchor="end">13.79</text>
+<text x="638" y="331" font-size="16" fill="#132F43" font-weight="400" text-anchor="start">积分检验</text>
+<rect x="759" y="316" width="292.000" height="20" fill="#E7EDF0" rx="2"/>
+<rect x="759" y="316" width="277.475" height="20" fill="#00746D" rx="2"/>
+<text x="1152" y="332" font-size="18" fill="#00746D" font-weight="700" text-anchor="end">104.53</text>
+<path d="M796.3292047061962,245 L796.3292047061962,347" stroke="#AC471B" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="796.3292047061962" y="368" font-size="15" fill="#AC471B" font-weight="600" text-anchor="middle">门槛 14.06</text>
+<text x="638" y="407" font-size="17" fill="#132F43" font-weight="500" text-anchor="start">修订后的检验越线，原权重未越线。</text>
+<text x="638" y="451" font-size="15" fill="#506779" font-weight="400" text-anchor="start">数值为较弱项的自然对数证据。检验有平稳与读出前提。</text>
+<text x="46" y="535" font-size="21" fill="#00746D" font-weight="700" text-anchor="start">C</text>
+<text x="82" y="535" font-size="21" fill="#132F43" font-weight="700" text-anchor="start">光阱开关  ·  两批 126 条记录</text>
+<text x="46" y="570" font-size="15" fill="#506779" font-weight="400" text-anchor="start">判对静态或同时命中驱动与频率，容差 1%</text>
+<rect x="171" y="596" width="17.000" height="11" fill="#00746D" rx="2"/>
+<text x="197" y="607" font-size="15" fill="#00746D" font-weight="500" text-anchor="start">镜像周期法</text>
+<rect x="345" y="596" width="17.000" height="11" fill="#3C6699" rx="2"/>
+<text x="371" y="607" font-size="15" fill="#3C6699" font-weight="500" text-anchor="start">频谱基准</text>
+<text x="46" y="656" font-size="17" fill="#132F43" font-weight="400" text-anchor="start">静态</text>
+<rect x="171" y="634" width="280.000" height="12" fill="#E7EDF0" rx="2"/>
+<rect x="171" y="634" width="280.000" height="12" fill="#00746D" rx="2"/>
+<text x="547" y="645" font-size="15" fill="#00746D" font-weight="700" text-anchor="end">18 / 18</text>
+<rect x="171" y="654" width="280.000" height="12" fill="#E7EDF0" rx="2"/>
+<rect x="171" y="654" width="280.000" height="12" fill="#3C6699" rx="2"/>
+<text x="547" y="665" font-size="15" fill="#3C6699" font-weight="700" text-anchor="end">18 / 18</text>
+<text x="46" y="720" font-size="17" fill="#132F43" font-weight="400" text-anchor="start">强驱动</text>
+<rect x="171" y="698" width="280.000" height="12" fill="#E7EDF0" rx="2"/>
+<rect x="171" y="698" width="280.000" height="12" fill="#00746D" rx="2"/>
+<text x="547" y="709" font-size="15" fill="#00746D" font-weight="700" text-anchor="end">54 / 54</text>
+<rect x="171" y="718" width="280.000" height="12" fill="#E7EDF0" rx="2"/>
+<rect x="171" y="718" width="280.000" height="12" fill="#3C6699" rx="2"/>
+<text x="547" y="729" font-size="15" fill="#3C6699" font-weight="700" text-anchor="end">54 / 54</text>
+<text x="46" y="784" font-size="17" fill="#132F43" font-weight="400" text-anchor="start">弱驱动</text>
+<rect x="171" y="762" width="280.000" height="12" fill="#E7EDF0" rx="2"/>
+<rect x="171" y="762" width="222.963" height="12" fill="#00746D" rx="2"/>
+<text x="547" y="773" font-size="15" fill="#00746D" font-weight="700" text-anchor="end">43 / 54</text>
+<rect x="171" y="782" width="280.000" height="12" fill="#E7EDF0" rx="2"/>
+<rect x="171" y="782" width="264.444" height="12" fill="#3C6699" rx="2"/>
+<text x="547" y="793" font-size="15" fill="#3C6699" font-weight="700" text-anchor="end">51 / 54</text>
+<text x="638" y="535" font-size="21" fill="#00746D" font-weight="700" text-anchor="start">D</text>
+<text x="674" y="535" font-size="21" fill="#132F43" font-weight="700" text-anchor="start">不依赖增益的三帧位置次序</text>
+<text x="638" y="570" font-size="15" fill="#506779" font-weight="400" text-anchor="start">第二批，中心位置为极值的概率增量（百分点）</text>
+<circle cx="757.000" cy="603" r="6" fill="#00746D" stroke="#00746D" stroke-width="2.5"/>
+<text x="773" y="608" font-size="15" fill="#00746D" font-weight="500" text-anchor="start">实测</text>
+<circle cx="904.000" cy="603" r="6" fill="white" stroke="#3C6699" stroke-width="2.5"/>
+<text x="920" y="608" font-size="15" fill="#3C6699" font-weight="500" text-anchor="start">理论预言</text>
+<text x="638" y="663" font-size="17" fill="#132F43" font-weight="400" text-anchor="start">强调制</text>
+<path d="M746,658 L1136,658" stroke="#E7EDF0" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="1068.426" cy="658" r="6" fill="#00746D" stroke="#00746D" stroke-width="2.5"/>
+<text x="1068.4262345679012" y="644" font-size="16" fill="#00746D" font-weight="600" text-anchor="middle">10.75</text>
+<circle cx="1096.163" cy="658" r="6" fill="white" stroke="#3C6699" stroke-width="2.5"/>
+<text x="1096.1625898477484" y="687" font-size="16" fill="#3C6699" font-weight="600" text-anchor="middle">11.67</text>
+<text x="638" y="743" font-size="17" fill="#132F43" font-weight="400" text-anchor="start">弱调制</text>
+<path d="M746,738 L1136,738" stroke="#E7EDF0" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="818.692" cy="738" r="6" fill="#00746D" stroke="#00746D" stroke-width="2.5"/>
+<text x="818.691975308642" y="724" font-size="16" fill="#00746D" font-weight="600" text-anchor="middle">2.42</text>
+<circle cx="844.878" cy="738" r="6" fill="white" stroke="#3C6699" stroke-width="2.5"/>
+<text x="844.8777980314431" y="767" font-size="16" fill="#3C6699" font-weight="600" text-anchor="middle">3.30</text>
+<text x="746" y="802" font-size="14" fill="#506779" font-weight="400" text-anchor="middle">0</text>
+<text x="866" y="802" font-size="14" fill="#506779" font-weight="400" text-anchor="middle">4</text>
+<text x="986" y="802" font-size="14" fill="#506779" font-weight="400" text-anchor="middle">8</text>
+<text x="1106" y="802" font-size="14" fill="#506779" font-weight="400" text-anchor="middle">12</text>
+<path d="M746,780 L1136,780" stroke="#506779" stroke-width="1" stroke-dasharray="none"/>
+<path d="M46,836 L1154,836" stroke="#132F43" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="46" y="873" font-size="17" fill="#132F43" font-weight="700" text-anchor="start">解释范围</text>
+<text x="150" y="873" font-size="16" fill="#506779" font-weight="400" text-anchor="start">A、B 为已知实验类型的结果留盲。C 在提交预测后核对激光通道。D 使用该通道分段。</text>
+<text x="150" y="903" font-size="16" fill="#506779" font-weight="400" text-anchor="start">文件不等于独立微球。含未约束慢惯性的平衡振子也能触发周期报警。</text>
+</g>
+</svg>
