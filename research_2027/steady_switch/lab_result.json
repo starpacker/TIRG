@@ -1,0 +1,1115 @@
+{
+ "electric_groups": [
+  {
+   "W": 1.927351181451926,
+   "f": 8,
+   "ratio": 0.9104354694804655,
+   "signed_pass": false,
+   "stamp": "20230928_102502"
+  },
+  {
+   "W": 7.910997185765772,
+   "f": 12,
+   "ratio": 0.9985032546479395,
+   "signed_pass": false,
+   "stamp": "20230928_104901"
+  },
+  {
+   "W": 19.037392687993407,
+   "f": 16,
+   "ratio": 0.948225151391126,
+   "signed_pass": false,
+   "stamp": "20230928_111317"
+  },
+  {
+   "W": 40.05691128906565,
+   "f": 20,
+   "ratio": 1.0,
+   "signed_pass": false,
+   "stamp": "20230928_113709"
+  },
+  {
+   "W": 71.97304935426405,
+   "f": 24,
+   "ratio": 1.0,
+   "signed_pass": false,
+   "stamp": "20230928_120030"
+  },
+  {
+   "W": 115.28944649703554,
+   "f": 28,
+   "ratio": 1.0,
+   "signed_pass": false,
+   "stamp": "20230928_122228"
+  },
+  {
+   "W": 174.13631399037325,
+   "f": 32,
+   "ratio": 1.0,
+   "signed_pass": false,
+   "stamp": "20230928_125426"
+  }
+ ],
+ "electric_negative": 7,
+ "electric_off": 7,
+ "electric_on": 74,
+ "electric_signed": 0,
+ "hall_agree": 56,
+ "inversions": 0,
+ "max_T_error": 7.620570841027074e-13,
+ "negative_T": 74,
+ "pitot": {
+  "arrows": {
+   "bit_arrow": {
+    "correct": 67,
+    "log10_fair_baseline": -12.97472158,
+    "ties": 0
+   },
+   "inc": {
+    "correct": 71,
+    "log10_fair_baseline": -17.44627298,
+    "ties": 0
+   },
+   "raw_arrow": {
+    "correct": 67,
+    "log10_fair_baseline": -12.97472158,
+    "ties": 0
+   }
+  },
+  "beat_line": true,
+  "groups": {
+   "bit_L": [
+    {
+     "best": "20230928_101529",
+     "best_W": 2.1169552879478184,
+     "f": 8,
+     "fast_ratio": 0.8067176482818339,
+     "fastest": "20230928_102745",
+     "n": 10,
+     "physical_ratio": 0.8067176482818339,
+     "pick": "20230928_102745",
+     "signed_maximum": -0.3011434333452854,
+     "signed_pass": false,
+     "ties": 10
+    },
+    {
+     "best": "20230928_104642",
+     "best_W": 7.922855683184624,
+     "f": 12,
+     "fast_ratio": 0.09549272118485398,
+     "fastest": "20230928_105142",
+     "n": 10,
+     "physical_ratio": 0.6193843449570787,
+     "pick": "20230928_103407",
+     "signed_maximum": -0.7565750487421851,
+     "signed_pass": false,
+     "ties": 2
+    },
+    {
+     "best": "20230928_111043",
+     "best_W": 20.076869570548673,
+     "f": 16,
+     "fast_ratio": 0.09383728721062992,
+     "fastest": "20230928_111514",
+     "n": 10,
+     "physical_ratio": 0.8643518238173779,
+     "pick": "20230928_110806",
+     "signed_maximum": -1.883958976181932,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_113709",
+     "best_W": 40.05691128906565,
+     "f": 20,
+     "fast_ratio": 0.09919112012860737,
+     "fastest": "20230928_114105",
+     "n": 10,
+     "physical_ratio": 1.0,
+     "pick": "20230928_113709",
+     "signed_maximum": -3.97328989965468,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_120030",
+     "best_W": 71.97304935426405,
+     "f": 24,
+     "fast_ratio": 0.2578561695099345,
+     "fastest": "20230928_114334",
+     "n": 11,
+     "physical_ratio": 0.8999268001533249,
+     "pick": "20230928_120245",
+     "signed_maximum": -8.445319350336325,
+     "signed_pass": false,
+     "ties": 2
+    },
+    {
+     "best": "20230928_122228",
+     "best_W": 115.28944649703554,
+     "f": 28,
+     "fast_ratio": 0.20912946450914402,
+     "fastest": "20230928_120808",
+     "n": 10,
+     "physical_ratio": 1.0,
+     "pick": "20230928_122228",
+     "signed_maximum": -16.723642779475743,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_125426",
+     "best_W": 174.13631399037325,
+     "f": 32,
+     "fast_ratio": 0.2544313093028803,
+     "fastest": "20230928_123936",
+     "n": 13,
+     "physical_ratio": 0.20555351352715315,
+     "pick": "20230928_123741",
+     "signed_maximum": -29.961020242636675,
+     "signed_pass": false,
+     "ties": 1
+    }
+   ],
+   "bit_tri": [
+    {
+     "best": "20230928_101529",
+     "best_W": 2.1169552879478184,
+     "f": 8,
+     "fast_ratio": 0.8067176482818339,
+     "fastest": "20230928_102745",
+     "n": 10,
+     "physical_ratio": 0.9104354694804655,
+     "pick": "20230928_102502",
+     "signed_maximum": -0.3011434333452854,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_104642",
+     "best_W": 7.922855683184624,
+     "f": 12,
+     "fast_ratio": 0.09549272118485398,
+     "fastest": "20230928_105142",
+     "n": 10,
+     "physical_ratio": 0.6193843449570787,
+     "pick": "20230928_103407",
+     "signed_maximum": -0.7565750487421851,
+     "signed_pass": false,
+     "ties": 2
+    },
+    {
+     "best": "20230928_111043",
+     "best_W": 20.076869570548673,
+     "f": 16,
+     "fast_ratio": 0.09383728721062992,
+     "fastest": "20230928_111514",
+     "n": 10,
+     "physical_ratio": 0.8643518238173779,
+     "pick": "20230928_110806",
+     "signed_maximum": -1.883958976181932,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_113709",
+     "best_W": 40.05691128906565,
+     "f": 20,
+     "fast_ratio": 0.09919112012860737,
+     "fastest": "20230928_114105",
+     "n": 10,
+     "physical_ratio": 0.9895504061789067,
+     "pick": "20230928_113437",
+     "signed_maximum": -3.97328989965468,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_120030",
+     "best_W": 71.97304935426405,
+     "f": 24,
+     "fast_ratio": 0.2578561695099345,
+     "fastest": "20230928_114334",
+     "n": 11,
+     "physical_ratio": 0.8999268001533249,
+     "pick": "20230928_120245",
+     "signed_maximum": -8.445319350336325,
+     "signed_pass": false,
+     "ties": 2
+    },
+    {
+     "best": "20230928_122228",
+     "best_W": 115.28944649703554,
+     "f": 28,
+     "fast_ratio": 0.20912946450914402,
+     "fastest": "20230928_120808",
+     "n": 10,
+     "physical_ratio": 1.0,
+     "pick": "20230928_122228",
+     "signed_maximum": -16.723642779475743,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_125426",
+     "best_W": 174.13631399037325,
+     "f": 32,
+     "fast_ratio": 0.2544313093028803,
+     "fastest": "20230928_123936",
+     "n": 13,
+     "physical_ratio": 0.20555351352715315,
+     "pick": "20230928_123741",
+     "signed_maximum": -29.961020242636675,
+     "signed_pass": false,
+     "ties": 1
+    }
+   ],
+   "comb": [
+    {
+     "best": "20230928_101529",
+     "best_W": 2.1169552879478184,
+     "f": 8,
+     "fast_ratio": 0.9384996640421477,
+     "fastest": "20230928_101055",
+     "n": 10,
+     "physical_ratio": 1.0,
+     "pick": "20230928_101529",
+     "signed_maximum": -0.3011434333452854,
+     "signed_pass": false,
+     "ties": 2
+    },
+    {
+     "best": "20230928_104642",
+     "best_W": 7.922855683184624,
+     "f": 12,
+     "fast_ratio": 0.7221866542298395,
+     "fastest": "20230928_103802",
+     "n": 10,
+     "physical_ratio": 0.9985032546479395,
+     "pick": "20230928_104901",
+     "signed_maximum": -0.7565750487421851,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_111043",
+     "best_W": 20.076869570548673,
+     "f": 16,
+     "fast_ratio": 0.7152855599042326,
+     "fastest": "20230928_110605",
+     "n": 10,
+     "physical_ratio": 0.6313623907056127,
+     "pick": "20230928_110321",
+     "signed_maximum": -1.883958976181932,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_113709",
+     "best_W": 40.05691128906565,
+     "f": 20,
+     "fast_ratio": 1.0,
+     "fastest": "20230928_113709",
+     "n": 10,
+     "physical_ratio": 0.9895504061789067,
+     "pick": "20230928_113437",
+     "signed_maximum": -3.97328989965468,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_120030",
+     "best_W": 71.97304935426405,
+     "f": 24,
+     "fast_ratio": 1.0,
+     "fastest": "20230928_120030",
+     "n": 11,
+     "physical_ratio": 0.9451892517071123,
+     "pick": "20230928_115827",
+     "signed_maximum": -8.445319350336325,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_122228",
+     "best_W": 115.28944649703554,
+     "f": 28,
+     "fast_ratio": 0.20912946450914402,
+     "fastest": "20230928_120808",
+     "n": 10,
+     "physical_ratio": 1.0,
+     "pick": "20230928_122228",
+     "signed_maximum": -16.723642779475743,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_125426",
+     "best_W": 174.13631399037325,
+     "f": 32,
+     "fast_ratio": 1.0,
+     "fastest": "20230928_125426",
+     "n": 13,
+     "physical_ratio": 0.804058706150409,
+     "pick": "20230928_130022",
+     "signed_maximum": -29.961020242636675,
+     "signed_pass": false,
+     "ties": 1
+    }
+   ],
+   "raw_L": [
+    {
+     "best": "20230928_101529",
+     "best_W": 2.1169552879478184,
+     "f": 8,
+     "fast_ratio": 0.8067176482818339,
+     "fastest": "20230928_102745",
+     "n": 10,
+     "physical_ratio": 0.8067176482818339,
+     "pick": "20230928_102745",
+     "signed_maximum": -0.3011434333452854,
+     "signed_pass": false,
+     "ties": 10
+    },
+    {
+     "best": "20230928_104642",
+     "best_W": 7.922855683184624,
+     "f": 12,
+     "fast_ratio": 0.09549272118485398,
+     "fastest": "20230928_105142",
+     "n": 10,
+     "physical_ratio": 0.6193843449570787,
+     "pick": "20230928_103407",
+     "signed_maximum": -0.7565750487421851,
+     "signed_pass": false,
+     "ties": 2
+    },
+    {
+     "best": "20230928_111043",
+     "best_W": 20.076869570548673,
+     "f": 16,
+     "fast_ratio": 0.09383728721062992,
+     "fastest": "20230928_111514",
+     "n": 10,
+     "physical_ratio": 0.8643518238173779,
+     "pick": "20230928_110806",
+     "signed_maximum": -1.883958976181932,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_113709",
+     "best_W": 40.05691128906565,
+     "f": 20,
+     "fast_ratio": 0.09919112012860737,
+     "fastest": "20230928_114105",
+     "n": 10,
+     "physical_ratio": 1.0,
+     "pick": "20230928_113709",
+     "signed_maximum": -3.97328989965468,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_120030",
+     "best_W": 71.97304935426405,
+     "f": 24,
+     "fast_ratio": 0.2578561695099345,
+     "fastest": "20230928_114334",
+     "n": 11,
+     "physical_ratio": 0.8999268001533249,
+     "pick": "20230928_120245",
+     "signed_maximum": -8.445319350336325,
+     "signed_pass": false,
+     "ties": 2
+    },
+    {
+     "best": "20230928_122228",
+     "best_W": 115.28944649703554,
+     "f": 28,
+     "fast_ratio": 0.14505788073070297,
+     "fastest": "20230928_122608",
+     "n": 10,
+     "physical_ratio": 0.9882706425623844,
+     "pick": "20230928_122017",
+     "signed_maximum": -16.723642779475743,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_125426",
+     "best_W": 174.13631399037325,
+     "f": 32,
+     "fast_ratio": 0.20555351352715315,
+     "fastest": "20230928_123741",
+     "n": 13,
+     "physical_ratio": 0.9977364009285155,
+     "pick": "20230928_125627",
+     "signed_maximum": -29.961020242636675,
+     "signed_pass": false,
+     "ties": 1
+    }
+   ]
+  },
+  "pass_arrow": true,
+  "pass_power": false,
+  "pass_switch": false,
+  "scores": {
+   "bit_L": {
+    "complete": 54,
+    "hz_shift_minmax": [
+     [
+      25,
+      67
+     ],
+     [
+      26,
+      67
+     ]
+    ],
+    "moves": 74,
+    "negative_convention_hits": 5,
+    "negative_fast_hits": 1,
+    "off_correct": 0,
+    "rpm_hits": 54,
+    "signed_power_hits": 0
+   },
+   "bit_top": {
+    "complete": 55,
+    "hz_shift_minmax": [
+     [
+      25,
+      67
+     ],
+     [
+      26,
+      67
+     ]
+    ],
+    "moves": 74,
+    "off_correct": 0,
+    "rpm_hits": 55
+   },
+   "bit_tri": {
+    "complete": 58,
+    "hz_shift_minmax": [
+     [
+      26,
+      67
+     ],
+     [
+      28,
+      67
+     ]
+    ],
+    "moves": 74,
+    "negative_convention_hits": 5,
+    "negative_fast_hits": 1,
+    "off_correct": 0,
+    "rpm_hits": 58,
+    "signed_power_hits": 0
+   },
+   "comb": {
+    "complete": 17,
+    "hz_shift_minmax": [
+     [
+      1,
+      67
+     ],
+     [
+      2,
+      67
+     ]
+    ],
+    "moves": 63,
+    "negative_convention_hits": 6,
+    "negative_fast_hits": 4,
+    "off_correct": 4,
+    "rpm_hits": 21,
+    "signed_power_hits": 0
+   },
+   "raw_L": {
+    "complete": 55,
+    "hz_shift_minmax": [
+     [
+      26,
+      67
+     ],
+     [
+      26,
+      67
+     ]
+    ],
+    "moves": 74,
+    "negative_convention_hits": 6,
+    "negative_fast_hits": 1,
+    "off_correct": 0,
+    "rpm_hits": 55,
+    "signed_power_hits": 0
+   },
+   "raw_top": {
+    "complete": 54,
+    "hz_shift_minmax": [
+     [
+      24,
+      67
+     ],
+     [
+      25,
+      67
+     ]
+    ],
+    "moves": 74,
+    "off_correct": 0,
+    "rpm_hits": 54
+   },
+   "raw_tri": {
+    "complete": 57,
+    "hz_shift_minmax": [
+     [
+      27,
+      67
+     ],
+     [
+      28,
+      67
+     ]
+    ],
+    "moves": 74,
+    "negative_convention_hits": 6,
+    "negative_fast_hits": 1,
+    "off_correct": 0,
+    "rpm_hits": 57,
+    "signed_power_hits": 0
+   }
+  }
+ },
+ "run": 74,
+ "sound": {
+  "arrows": {
+   "bit_arrow": {
+    "correct": 63,
+    "log10_fair_baseline": -9.57501214,
+    "ties": 0
+   },
+   "inc": {
+    "correct": 71,
+    "log10_fair_baseline": -17.44627298,
+    "ties": 0
+   },
+   "raw_arrow": {
+    "correct": 68,
+    "log10_fair_baseline": -13.96962788,
+    "ties": 0
+   }
+  },
+  "beat_line": false,
+  "groups": {
+   "bit_L": [
+    {
+     "best": "20230928_101529",
+     "best_W": 2.1169552879478184,
+     "f": 8,
+     "fast_ratio": 0.926952090048764,
+     "fastest": "20230928_100911",
+     "n": 10,
+     "physical_ratio": 0.14225309105947845,
+     "pick": "20230928_102945",
+     "signed_maximum": -0.3011434333452854,
+     "signed_pass": false,
+     "ties": 2
+    },
+    {
+     "best": "20230928_104642",
+     "best_W": 7.922855683184624,
+     "f": 12,
+     "fast_ratio": 0.9985032546479395,
+     "fastest": "20230928_104901",
+     "n": 10,
+     "physical_ratio": 0.8843184814345714,
+     "pick": "20230928_104421",
+     "signed_maximum": -0.7565750487421851,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_111043",
+     "best_W": 20.076869570548673,
+     "f": 16,
+     "fast_ratio": 0.09383728721062992,
+     "fastest": "20230928_111514",
+     "n": 10,
+     "physical_ratio": 0.4977084033210953,
+     "pick": "20230928_105709",
+     "signed_maximum": -1.883958976181932,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_113709",
+     "best_W": 40.05691128906565,
+     "f": 20,
+     "fast_ratio": 0.09919112012860737,
+     "fastest": "20230928_114105",
+     "n": 10,
+     "physical_ratio": 0.41357485099995417,
+     "pick": "20230928_112543",
+     "signed_maximum": -3.97328989965468,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_120030",
+     "best_W": 71.97304935426405,
+     "f": 24,
+     "fast_ratio": 0.11734002416330831,
+     "fastest": "20230928_120512",
+     "n": 11,
+     "physical_ratio": 0.3111694616087191,
+     "pick": "20230928_114731",
+     "signed_maximum": -8.445319350336325,
+     "signed_pass": false,
+     "ties": 2
+    },
+    {
+     "best": "20230928_122228",
+     "best_W": 115.28944649703554,
+     "f": 28,
+     "fast_ratio": 0.14505788073070297,
+     "fastest": "20230928_122608",
+     "n": 10,
+     "physical_ratio": 0.4086672470185546,
+     "pick": "20230928_121155",
+     "signed_maximum": -16.723642779475743,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_125426",
+     "best_W": 174.13631399037325,
+     "f": 32,
+     "fast_ratio": 0.17205498127342356,
+     "fastest": "20230928_130207",
+     "n": 13,
+     "physical_ratio": 0.43812782846759485,
+     "pick": "20230928_124338",
+     "signed_maximum": -29.961020242636675,
+     "signed_pass": false,
+     "ties": 1
+    }
+   ],
+   "bit_tri": [
+    {
+     "best": "20230928_101529",
+     "best_W": 2.1169552879478184,
+     "f": 8,
+     "fast_ratio": 0.926952090048764,
+     "fastest": "20230928_100911",
+     "n": 10,
+     "physical_ratio": 0.14225309105947845,
+     "pick": "20230928_102945",
+     "signed_maximum": -0.3011434333452854,
+     "signed_pass": false,
+     "ties": 2
+    },
+    {
+     "best": "20230928_104642",
+     "best_W": 7.922855683184624,
+     "f": 12,
+     "fast_ratio": 0.9985032546479395,
+     "fastest": "20230928_104901",
+     "n": 10,
+     "physical_ratio": 0.6193843449570787,
+     "pick": "20230928_103407",
+     "signed_maximum": -0.7565750487421851,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_111043",
+     "best_W": 20.076869570548673,
+     "f": 16,
+     "fast_ratio": 0.09383728721062992,
+     "fastest": "20230928_111514",
+     "n": 10,
+     "physical_ratio": 0.4977084033210953,
+     "pick": "20230928_105709",
+     "signed_maximum": -1.883958976181932,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_113709",
+     "best_W": 40.05691128906565,
+     "f": 20,
+     "fast_ratio": 0.09919112012860737,
+     "fastest": "20230928_114105",
+     "n": 10,
+     "physical_ratio": 0.41357485099995417,
+     "pick": "20230928_112543",
+     "signed_maximum": -3.97328989965468,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_120030",
+     "best_W": 71.97304935426405,
+     "f": 24,
+     "fast_ratio": 0.11734002416330831,
+     "fastest": "20230928_120512",
+     "n": 11,
+     "physical_ratio": 0.3111694616087191,
+     "pick": "20230928_114731",
+     "signed_maximum": -8.445319350336325,
+     "signed_pass": false,
+     "ties": 2
+    },
+    {
+     "best": "20230928_122228",
+     "best_W": 115.28944649703554,
+     "f": 28,
+     "fast_ratio": 0.14505788073070297,
+     "fastest": "20230928_122608",
+     "n": 10,
+     "physical_ratio": 0.4086672470185546,
+     "pick": "20230928_121155",
+     "signed_maximum": -16.723642779475743,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_125426",
+     "best_W": 174.13631399037325,
+     "f": 32,
+     "fast_ratio": 0.17205498127342356,
+     "fastest": "20230928_130207",
+     "n": 13,
+     "physical_ratio": 0.43812782846759485,
+     "pick": "20230928_124338",
+     "signed_maximum": -29.961020242636675,
+     "signed_pass": false,
+     "ties": 1
+    }
+   ],
+   "comb": [
+    {
+     "best": "20230928_101529",
+     "best_W": 2.1169552879478184,
+     "f": 8,
+     "fast_ratio": 0.926952090048764,
+     "fastest": "20230928_100911",
+     "n": 10,
+     "physical_ratio": 0.9384996640421477,
+     "pick": "20230928_101055",
+     "signed_maximum": -0.3011434333452854,
+     "signed_pass": false,
+     "ties": 10
+    },
+    {
+     "best": "20230928_104642",
+     "best_W": 7.922855683184624,
+     "f": 12,
+     "fast_ratio": 0.8843184814345714,
+     "fastest": "20230928_104421",
+     "n": 10,
+     "physical_ratio": 0.8843184814345714,
+     "pick": "20230928_104421",
+     "signed_maximum": -0.7565750487421851,
+     "signed_pass": false,
+     "ties": 10
+    },
+    {
+     "best": "20230928_111043",
+     "best_W": 20.076869570548673,
+     "f": 16,
+     "fast_ratio": 0.4385358098845307,
+     "fastest": "20230928_105457",
+     "n": 10,
+     "physical_ratio": 0.4385358098845307,
+     "pick": "20230928_105457",
+     "signed_maximum": -1.883958976181932,
+     "signed_pass": false,
+     "ties": 10
+    },
+    {
+     "best": "20230928_113709",
+     "best_W": 40.05691128906565,
+     "f": 20,
+     "fast_ratio": 0.5978254303165793,
+     "fastest": "20230928_113028",
+     "n": 10,
+     "physical_ratio": 0.5978254303165793,
+     "pick": "20230928_113028",
+     "signed_maximum": -3.97328989965468,
+     "signed_pass": false,
+     "ties": 10
+    },
+    {
+     "best": "20230928_120030",
+     "best_W": 71.97304935426405,
+     "f": 24,
+     "fast_ratio": 0.11734002416330831,
+     "fastest": "20230928_120512",
+     "n": 11,
+     "physical_ratio": 0.6135604006342104,
+     "pick": "20230928_115339",
+     "signed_maximum": -8.445319350336325,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_122228",
+     "best_W": 115.28944649703554,
+     "f": 28,
+     "fast_ratio": 0.2775897391377416,
+     "fastest": "20230928_120956",
+     "n": 10,
+     "physical_ratio": 0.20912946450914402,
+     "pick": "20230928_120808",
+     "signed_maximum": -16.723642779475743,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_125426",
+     "best_W": 174.13631399037325,
+     "f": 32,
+     "fast_ratio": 0.17205498127342356,
+     "fastest": "20230928_130207",
+     "n": 13,
+     "physical_ratio": 1.0,
+     "pick": "20230928_125426",
+     "signed_maximum": -29.961020242636675,
+     "signed_pass": false,
+     "ties": 1
+    }
+   ],
+   "raw_L": [
+    {
+     "best": "20230928_101529",
+     "best_W": 2.1169552879478184,
+     "f": 8,
+     "fast_ratio": 0.9384996640421477,
+     "fastest": "20230928_101055",
+     "n": 10,
+     "physical_ratio": 0.9384996640421477,
+     "pick": "20230928_101055",
+     "signed_maximum": -0.3011434333452854,
+     "signed_pass": false,
+     "ties": 10
+    },
+    {
+     "best": "20230928_104642",
+     "best_W": 7.922855683184624,
+     "f": 12,
+     "fast_ratio": 0.6086276408705212,
+     "fastest": "20230928_103227",
+     "n": 10,
+     "physical_ratio": 0.8843184814345714,
+     "pick": "20230928_104421",
+     "signed_maximum": -0.7565750487421851,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_111043",
+     "best_W": 20.076869570548673,
+     "f": 16,
+     "fast_ratio": 0.5344126689429548,
+     "fastest": "20230928_105910",
+     "n": 10,
+     "physical_ratio": 0.5733179563318999,
+     "pick": "20230928_110124",
+     "signed_maximum": -1.883958976181932,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_113709",
+     "best_W": 40.05691128906565,
+     "f": 20,
+     "fast_ratio": 0.3410480403503356,
+     "fastest": "20230928_112205",
+     "n": 10,
+     "physical_ratio": 0.47329040134506783,
+     "pick": "20230928_112815",
+     "signed_maximum": -3.97328989965468,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_120030",
+     "best_W": 71.97304935426405,
+     "f": 24,
+     "fast_ratio": 0.11734002416330831,
+     "fastest": "20230928_120512",
+     "n": 11,
+     "physical_ratio": 0.3111694616087191,
+     "pick": "20230928_114731",
+     "signed_maximum": -8.445319350336325,
+     "signed_pass": false,
+     "ties": 2
+    },
+    {
+     "best": "20230928_122228",
+     "best_W": 115.28944649703554,
+     "f": 28,
+     "fast_ratio": 0.14505788073070297,
+     "fastest": "20230928_122608",
+     "n": 10,
+     "physical_ratio": 0.4086672470185546,
+     "pick": "20230928_121155",
+     "signed_maximum": -16.723642779475743,
+     "signed_pass": false,
+     "ties": 1
+    },
+    {
+     "best": "20230928_125426",
+     "best_W": 174.13631399037325,
+     "f": 32,
+     "fast_ratio": 0.17205498127342356,
+     "fastest": "20230928_130207",
+     "n": 13,
+     "physical_ratio": 0.43812782846759485,
+     "pick": "20230928_124338",
+     "signed_maximum": -29.961020242636675,
+     "signed_pass": false,
+     "ties": 1
+    }
+   ]
+  },
+  "pass_arrow": true,
+  "pass_power": false,
+  "pass_switch": false,
+  "scores": {
+   "bit_L": {
+    "complete": 6,
+    "hz_shift_minmax": [
+     [
+      5,
+      67
+     ],
+     [
+      7,
+      67
+     ]
+    ],
+    "moves": 71,
+    "negative_convention_hits": 1,
+    "negative_fast_hits": 2,
+    "off_correct": 3,
+    "rpm_hits": 6,
+    "signed_power_hits": 0
+   },
+   "bit_top": {
+    "complete": 3,
+    "hz_shift_minmax": [
+     [
+      4,
+      67
+     ],
+     [
+      8,
+      67
+     ]
+    ],
+    "moves": 74,
+    "off_correct": 0,
+    "rpm_hits": 3
+   },
+   "bit_tri": {
+    "complete": 6,
+    "hz_shift_minmax": [
+     [
+      5,
+      67
+     ],
+     [
+      7,
+      67
+     ]
+    ],
+    "moves": 73,
+    "negative_convention_hits": 0,
+    "negative_fast_hits": 2,
+    "off_correct": 4,
+    "rpm_hits": 6,
+    "signed_power_hits": 0
+   },
+   "comb": {
+    "complete": 0,
+    "hz_shift_minmax": [
+     [
+      0,
+      67
+     ],
+     [
+      0,
+      67
+     ]
+    ],
+    "moves": 12,
+    "negative_convention_hits": 3,
+    "negative_fast_hits": 2,
+    "off_correct": 3,
+    "rpm_hits": 1,
+    "signed_power_hits": 0
+   },
+   "raw_L": {
+    "complete": 6,
+    "hz_shift_minmax": [
+     [
+      4,
+      67
+     ],
+     [
+      7,
+      67
+     ]
+    ],
+    "moves": 73,
+    "negative_convention_hits": 2,
+    "negative_fast_hits": 1,
+    "off_correct": 1,
+    "rpm_hits": 6,
+    "signed_power_hits": 0
+   },
+   "raw_top": {
+    "complete": 3,
+    "hz_shift_minmax": [
+     [
+      4,
+      67
+     ],
+     [
+      8,
+      67
+     ]
+    ],
+    "moves": 74,
+    "off_correct": 0,
+    "rpm_hits": 3
+   },
+   "raw_tri": {
+    "complete": 6,
+    "hz_shift_minmax": [
+     [
+      4,
+      67
+     ],
+     [
+      7,
+      67
+     ]
+    ],
+    "moves": 74,
+    "negative_convention_hits": 2,
+    "negative_fast_hits": 1,
+    "off_correct": 1,
+    "rpm_hits": 6,
+    "signed_power_hits": 0
+   }
+  }
+ },
+ "stopped": 7
+}
