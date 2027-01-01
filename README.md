@@ -4,7 +4,18 @@
 
 在原旋转四次场 M2 中可以。同一根固定轴拍到的平稳影片在统计上完全可逆。对任意固定非零驱动和充分短的帧距，准确匹配全场三帧联合律的任何全偶、平稳、无记忆读出的 Markov 解释，都必须承担至少随体积线性增长的总耗散。在指定模型类中还可以定量恢复耗散。
 
-- [当前结果、112 条模拟轨迹与复算入口](research_2027/fixed_axis/README.md)
+## 2027 年 1 月 1 日 · 三帧反向审查
+
+**逐站匹配和全场联合匹配可以相差一个体积因子。** 在固定非零驱动、充分小的固定帧距及严格正的独立高斯读出噪声下，精确匹配任意 $s$ 个站点的三帧联合分布，最低单步隐 KL 与 $s$ 同阶。即便保留真实相互作用造成的每站三帧统计，若只逐站检验，所有站点合计仍可由常数代价解释。要求全场联合分布时原定理的线性下界通过了项目内复核。
+
+- [反例、任意观测子集、精度与共同波动、复算入口](research_2027/three_frame_audit/README.md)
+- [逐引理反向审查](research_2027/three_frame_audit/AUDIT_ZH.md) · [精确逐站反例](research_2027/three_frame_audit/SUBSETS_ZH.md) · [查新与投稿判断](research_2027/three_frame_audit/LITERATURE_ZH.md)
+- [保持原截幅和帧距的 A、C 证明](research_2027/three_frame_audit/CLIP2_ZH.md) · [B 组原条件证明](research_2027/three_frame_audit/B_ENDPOINTS_ZH.md)
+- [单步采样费用与完整路径率的区别](research_2027/three_frame_audit/EMBEDDING_ZH.md) · [允许拟合误差后的联合上下界](research_2027/three_frame_audit/TRADEOFF_ZH.md)
+
+## 固定轴和双轴的早期结果
+
+- [固定轴、112 条模拟轨迹与复算入口](research_2027/fixed_axis/README.md)
 - [三帧下界的证明与物理反演前提](research_2027/fixed_axis/THREE_FRAMES_ZH.md) · [单轴面积公式](research_2027/fixed_axis/AREA_ZH.md)
 - [九站和三维同静态检验](research_2027/fixed_axis/RESULTS_ZH.md) · [弱驱动和零驱动的采样取舍](research_2027/fixed_axis/CADENCE_ZH.md)
 - [此前双轴方案、三维标量场与复算入口](research_2027/observable_arrow/README.md)

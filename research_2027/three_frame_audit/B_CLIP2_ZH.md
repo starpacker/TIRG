@@ -15,7 +15,7 @@ $$
 
 ## 1. 只对偏离线性空间的部分使用加快的衰减
 
-真场的 Gibbs 势记 $V_0$，$\nabla^2V_0\ge mI$，具有整体变号对称。记 $A_0=-\Delta+\nabla V_0\cdot\nabla$ 为非负的可逆算子。若 $w$ 是奇函数，则
+真场的 Gibbs 势记 $V_0$，$\nabla^2V_0\ge mI$，具有整体变号对称。记 $A_0=-\Delta+\nabla V_0\cdot\nabla$ 为非负自伴算子，只在中心化空间上取逆。若 $w$ 是奇函数，则
 $$
  E|\nabla w|^2\ \ge\ 3m\,\operatorname{dist}_{L^2}(w,\mathcal L)^2,\tag{1}
 $$

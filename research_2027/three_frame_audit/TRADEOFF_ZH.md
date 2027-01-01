@@ -4,7 +4,7 @@
 
 ## 1. 结论及量词
 
-固定一次三帧检验，$Z_i^\pm=A(Y_{i,0},Y_{i,\pm h})$，$|A|\le B$，$F=-N^{-1}Z^-\cdot Z^+$。固定 M2 的参数及充分小的正帧距，也可以取 [A、C 原截幅](CLIP2_ZH.md)或 [B 环单站三帧](B_LAG_ZH.md)的显式帧距与检验。对每个候选，给定中心隐状态和中心整帧读数，要求
+固定一次三帧检验，$Z_i^\pm=A(Y_{i,0},Y_{i,\pm h})$，$|A|\le B$，$F=-N^{-1}Z^-\cdot Z^+$。固定 M2 的参数及充分小的正帧距，也可以取 [A、C 原截幅](CLIP2_ZH.md)或 [B 环原截幅三帧](B_ENDPOINTS_ZH.md)的显式帧距与检验。对每个候选，给定中心隐状态和中心整帧读数，要求
 $$
  \log E[e^{a\cdot(Z^+-E[Z^+\mid\mathrm{中心}])}\mid\mathrm{中心}]
  \le K\|a\|_2^2/2 \qquad (a\in\mathbb R^N).
