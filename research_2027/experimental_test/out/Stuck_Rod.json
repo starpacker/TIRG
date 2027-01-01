@@ -1,0 +1,54 @@
+{
+  "M": 607880,
+  "cut": 17.922902959035632,
+  "id": "Stuck_Rod",
+  "prefix_bytes": 172000080,
+  "sha256": "b92c86bc43ba09184df6a571dadcbbe2a49bb7ea809bf744869040497a1146e0",
+  "trials": [
+    {
+      "flip10ms": 0.0,
+      "eligible": 0,
+      "best": null,
+      "sign": {
+        "ms": 0.0,
+        "free_ms": 0.0,
+        "general_ms": 0.0
+      },
+      "alarm": false
+    },
+    {
+      "flip10ms": 0.0,
+      "eligible": 0,
+      "best": null,
+      "sign": {
+        "ms": 0.0,
+        "free_ms": 0.0,
+        "general_ms": 0.0
+      },
+      "alarm": false
+    },
+    {
+      "flip10ms": 0.0,
+      "eligible": 0,
+      "best": null,
+      "sign": {
+        "ms": 0.0,
+        "free_ms": 0.0,
+        "general_ms": 0.0
+      },
+      "alarm": false
+    },
+    {
+      "flip10ms": 0.0,
+      "eligible": 0,
+      "best": null,
+      "sign": {
+        "ms": 0.0,
+        "free_ms": 0.0,
+        "general_ms": 0.0
+      },
+      "alarm": false
+    }
+  ],
+  "any_alarm": false
+}
