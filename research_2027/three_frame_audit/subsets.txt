@@ -1,0 +1,2 @@
+sparse states 15 positive_triples 15 min_return 1/135 max_error 0
+dense states 64 positive_triples 64 min_return 5/142 max_error 0
