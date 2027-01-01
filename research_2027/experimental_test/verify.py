@@ -75,6 +75,7 @@ def replay(args):
         run('timing')
         run('adaptive')
         run('all_windows')
+        run('other_lags')
         run('inertial')
         run('passive_limit')
         run('figure')
