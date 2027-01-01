@@ -33,7 +33,7 @@ def main():
     x=np.load('input.npy')
     pred=[read(np.unpackbits(b)) for b in x]
     import sys
-    if 'middle' in sys.argv:
+    if 'middle' in sys.argv or 'remaining' in sys.argv:
         for r,xrow in zip(pred,x):choose(r,xrow)
     current=np.load('amps.npy')
     with open('pred.csv','w') as f:

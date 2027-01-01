@@ -15,6 +15,15 @@ def cohort(kind):
             names=dict(entries)
             assert len(names)==len(entries)>0
             return archive,dict(sorted(names.items()))
+    if kind=='remaining':
+        from seal import cohort as smooth
+        _,used=cohort('pulse')
+        known=set(used)|set(smooth())
+        with zipfile.ZipFile(LAB) as z:
+            out={f[:-4]:f for f in z.namelist() if re.fullmatch(r'\d{8}_\d{6}\.mat',f)
+                and f[:-4] not in known and not '20230927_093855'<=f[:-4]<='20230927_111858'}
+        assert len(out)==76
+        return LAB,dict(sorted(out.items()))
     assert kind=='pulse'
     from seal import TAB
     check(LAB)

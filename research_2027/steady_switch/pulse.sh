@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 case "$1" in
-  early|pulse|middle) ;;
+  early|pulse|middle|remaining) ;;
   *) exit 1 ;;
 esac
 python pulse_source.py "$1"

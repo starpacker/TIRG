@@ -9,9 +9,13 @@ def get_table(kind):
     if kind=='pulse':return runs(power=True)
     f=S1TAB if kind=='early' else D/'S2.xlsx'
     if kind=='middle':assert digest(f,'md5')=='c4e6f4959a78d38db89fbb7e5e1abbbd'
+    if kind=='remaining':
+        from seal import TAB
+        f=TAB
     t=pd.read_excel(f)
     t['stamp']=t.Date.astype(str).str.extract(r'(\d{8}_\d{6})')
     t=t[t.stamp.notna()].copy()
+    if kind=='remaining':t=t[t.stamp.isin(cohort(kind)[1])]
     return t
 
 def analyse(kind):
@@ -45,7 +49,7 @@ def analyse(kind):
                     if len(d):
                         y.loc[j,'short_fraction']=float(np.mean((d*g.RPM/120000>=.125)&(d*g.RPM/120000<.375)))
             y.loc[j,'rawW']=rpm4(x)
-    if kind=='middle':
+    if kind in ['middle','remaining']:
         assert (y.divisor==y.div5).all()
     else:y['divisor']=y.div5
     y['rate']=y.N/y.divisor
@@ -56,7 +60,7 @@ def analyse(kind):
     y['class_ok']=y.divisor==y.truth
     for k,x in [('fix3',y.N/3),('fix4',y.N/4),('auto',y.rate),('spectrum',y.welch)]:
         for key,v in current_fit(x,y.Current).items():y[k+key]=v
-    if kind=='middle':
+    if kind in ['middle','remaining']:
         # Precommitted forecasts use direct current (spreadsheet may have last-place rounding).
         y['autoVhat']=y.Vhat
         y['autoThat']=y.That
