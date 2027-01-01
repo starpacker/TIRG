@@ -74,6 +74,7 @@ def replay(args):
         assert b'PASS:' in run('motor_audit')
         run('timing')
         run('adaptive')
+        run('all_windows')
         run('inertial')
         run('passive_limit')
         run('figure')
