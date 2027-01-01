@@ -1,0 +1,10 @@
+{
+ "bad_angles": 0,
+ "breaks": 5321,
+ "md5": "38c6d4e7f776c4a30fac0778ee246526",
+ "n": 2536,
+ "rows": 5231008,
+ "sha256_inputs": "9939fd3efb76ac7b89113568c79357760cd787f2625f37ce679068cc9eb76597",
+ "sha256_secret": "00bf65de4198be87621b50ab392aa6d62fa540bfe307620018057c3e3888b92f",
+ "tails": 2187808
+}
