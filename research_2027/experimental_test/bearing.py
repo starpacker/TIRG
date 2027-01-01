@@ -15,12 +15,12 @@ M=5*4*(200*2+4999*6)
 CUT=math.log(M/.01)
 
 def prefix(root,j):
-    path=root/(NAME[j]+'.npy30')
+    path=root/(NAME[j]+('.npy' if j==4 else '.npy30'))
     if not path.exists():
         root.mkdir(exist_ok=True,parents=True)
         first=POS[j]
         # Fixed 128 MiB range, plus local ZIP header. Hash the uncompressed prefix.
-        last=first+128*1024**2+2047
+        last=first+(132075913+2048 if j==4 else 128*1024**2+2047)
         req=urllib.request.Request(URL,headers={'Range':f'bytes={first}-{last}'})
         with urllib.request.urlopen(req,timeout=300) as response:
             if response.status!=206 or response.headers['Content-Range']!=f'bytes {first}-{last}/34248442053':
@@ -31,23 +31,28 @@ def prefix(root,j):
             name=response.read(fn).decode()
             assert name=='data/Data/main_motors/phi_unwrapped/'+NAME[j]+'.npy'
             response.read(ex)
-            payload=zlib.decompressobj(-15).decompress(response.read(),N*16+1024)
+            payload=zlib.decompressobj(-15).decompress(response.read(),172000080 if j==4 else N*16+1024)
         path.write_bytes(payload)
     raw=path.read_bytes()
+    if j==4:
+        assert len(raw)==172000080 and zlib.crc32(raw)==0xceb811f3
     stream=io.BytesIO(raw)
     version=np.lib.format.read_magic(stream)
     read={(1,0):np.lib.format.read_array_header_1_0,(2,0):np.lib.format.read_array_header_2_0}[version]
     shape,order,dtype=read(stream)
-    assert dtype.kind=='f' and dtype.itemsize<=8 and shape[0]>=N and not order
-    assert len(shape)==1 or (len(shape)==2 and shape[1]==2)
-    columns=1 if len(shape)==1 else 2
-    a=np.frombuffer(raw,dtype=dtype,count=N*columns,offset=stream.tell()).reshape(-1,columns)
-    if columns==2:
-        assert np.allclose(np.diff(a[:,0]),4e-6,rtol=1e-6,atol=1e-12), 'irregular clock'
-    x=a[:,-1]
+    assert dtype.kind=='f' and dtype.itemsize==8 and not order
+    if j==4:
+        assert shape==(2,10749997)
+        a=np.frombuffer(raw,dtype=dtype,offset=stream.tell()).reshape(shape).T[:N]
+        used=raw
+    else:
+        assert len(shape)==2 and shape[0]>=N and shape[1]==2
+        a=np.frombuffer(raw,dtype=dtype,count=N*2,offset=stream.tell()).reshape(-1,2)
+        used=raw[:stream.tell()+N*2*dtype.itemsize]
+    assert np.allclose(np.diff(a[:,0]),4e-6,rtol=1e-6,atol=1e-12), 'irregular clock'
+    x=a[:,1]
     assert np.isfinite(x).all()
-    used=raw[:stream.tell()+N*columns*dtype.itemsize]
-    return x[::25].astype(float),hashlib.sha256(used).hexdigest(),len(used)
+    return np.deg2rad(x[::25].astype(float)),hashlib.sha256(used).hexdigest(),len(used)
 
 def measure(v):
     a=np.cos(2*v)
