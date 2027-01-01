@@ -1,0 +1,6 @@
+/data/
+/blind/
+/cache/
+__pycache__/
+*.log
+*.so
