@@ -1,0 +1,9 @@
+A alpha_ge 2.1332274 U_interval 0.4620000 0.4946000
+  uncut_le -0.0112267 clip_cost_le 0.0025582 cut_le -0.0086686 certified_delta 7/1000
+  one_site_rate_ge 0.0007466
+  C_squared_le 324.4103513 unrestricted_density_ge 197979/1000000000000
+  true_conditional_K_le 0.7826750 same_K_rate_density_ge 0.0238498
+C alpha_ge 2.0738053 U_interval 0.4790000 0.4934000
+  uncut_le -0.0570320 clip_cost_le 0.0005152 cut_le -0.0565169 certified_delta 1/20
+  one_site_rate_ge 0.0053333
+  C_squared_le 308.4746744 unrestricted_density_ge 1010101/100000000000
