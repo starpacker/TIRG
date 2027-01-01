@@ -5,10 +5,12 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import tempfile
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--trial",action="store_true",help="also rerun the 600 harmonic trials")
+    ap.add_argument("--quartic",action="store_true",help="also compile and run the nonlinear transfer test")
     args=ap.parse_args()
     root=Path(__file__).resolve().parent
     env=dict(os.environ,OPENBLAS_NUM_THREADS="1",OMP_NUM_THREADS="1",MKL_NUM_THREADS="1")
@@ -26,6 +28,14 @@ def main():
                "pair_trial.py":"trial_output.txt"}
     if args.trial:
         scripts.append(root/"pair_trial.py")
+    if args.quartic:
+        with tempfile.TemporaryDirectory() as tmp:
+            program=str(Path(tmp)/"check_split")
+            subprocess.run(["g++","-std=c++17","-fopenmp","-O3","-Wall","-Wextra",
+                            "check_split.cpp","-o",program],cwd=root,check=True)
+            subprocess.run([program],check=True)
+        scripts.append(root/"quartic_trial.py")
+        baselines["quartic_trial.py"]="quartic_output.txt"
     for script in scripts:
         p=subprocess.run([sys.executable,"-B",script.name],cwd=root,env=env,
                          capture_output=True,text=True)
