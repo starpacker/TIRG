@@ -1,0 +1,51 @@
+"""15. Anonymous bit readout. Separate optional current scalar per trial."""
+from seal import D,P,LAB,order,write,check,mat,digest
+import numpy as np
+import pandas as pd
+import zipfile,sys,re
+S1=D/'S1.zip'
+S1TAB=D/'S1.xlsx'
+
+def cohort(kind):
+    if kind=='early':
+        assert digest(S1,'md5')=='d35b5073e7f9706c18b7e8ca870df6f2'
+        with zipfile.ZipFile(S1) as z:
+            entries=[(m[1],f) for f in z.namelist() if (m:=re.search(r'(?:^|/)(\d{8}_\d{6})\.mat$',f,re.I))]
+            names=dict(entries)
+            assert len(names)==len(entries)>0
+            return S1,dict(sorted(names.items()))
+    assert kind=='pulse'
+    from seal import TAB
+    check(LAB)
+    check(TAB)
+    q=pd.read_excel(TAB,usecols=['Date','Inverter'])
+    q['stamp']=q.Date.astype(str).str.extract(r'(\d{8}_\d{6})')
+    t=q[q.stamp.between('20230927_152547','20230928_093941')]
+    stamps=sorted(x for _,g in t.groupby('Inverter') if len(g)==8 for x in g.stamp)
+    assert len(stamps)==32
+    return LAB,{s:s+'.mat' for s in stamps}
+
+def prepare(kind):
+    src,names=cohort(kind)
+    rows=[]
+    current=[]
+    with zipfile.ZipFile(src) as z:
+        for f in names.values():
+            x,i=mat(z,f,['RPM','Current'])
+            assert len(x)>=120000 and np.isfinite(x[:120000]).all()
+            rows.append(x[:120000]<2.5)
+            current.append(i[:120000].mean())
+    idx,sign=order(kind,len(rows))
+    b=np.stack(rows)[idx]
+    b[sign<0]=b[sign<0,::-1]
+    aux=np.asarray(current)[idx]
+    assert np.isfinite(aux).all()
+    write(kind,np.packbits(b,axis=1))
+    np.save(P/kind/'amps.npy',aux)
+    import json
+    from seal import dump
+    k=kind+'_commit.json'
+    q=json.load(open(k))
+    q['sha256_amps']=digest(P/kind/'amps.npy')
+    dump(k,q)
+if __name__=='__main__':prepare(sys.argv[1])

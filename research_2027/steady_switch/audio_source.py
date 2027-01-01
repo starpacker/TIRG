@@ -6,7 +6,7 @@ from scipy.io import wavfile
 from scipy.signal import resample_poly
 from concurrent.futures import ThreadPoolExecutor
 from seal import D,dump
-SIZES={1:1844836808,2:1846858775,4:1814636803,5:1868564241,6:1568774537}
+SIZES={1:1844836808,2:1846858775,3:1812485160,4:1814636803,5:1868564241,6:1568774537}
 def chunk(name,start,end):
     for i in range(8):
         src=['https://zenodo.org/records/18892811/files/'+name,

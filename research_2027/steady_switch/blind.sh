@@ -2,6 +2,7 @@
 set -eu
 kind=$1
 case "$kind" in
+ t4) python t4.py ;;
  t8) python t8.py ;;
  field) python seal.py field ;;
  sound|electric|pitot) python alternate.py "$kind" ;;
