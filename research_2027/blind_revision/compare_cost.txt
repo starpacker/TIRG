@@ -1,0 +1,4 @@
+Zhang plug-in (if exact stationary law), nats/step 1.4340959057
+best conditional local score per word 0.0382697039
+integrated T per word 0.0382322139
+formal realized bound under stationary instantaneous assumptions only 24422.6760536
