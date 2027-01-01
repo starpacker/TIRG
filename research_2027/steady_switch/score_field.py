@@ -103,8 +103,8 @@ def assess():
             abs_band=hits(q,'absband'),miss_within_abs_band=int(sum((q.absband==1)&(q.contained==0))),
             same_sign_as_dc=int(sum(((q.plo>0)&(q.p>0))|((q.phi<0)&(q.p<0)))))
     risks=z[z.risk==1]
-    cols=['id','start','mode','rpm','sd','r','p','vabs','I','V','T','shaft','plo','phi','nominal']
-    risk_examples=json.loads(risks[cols].head(10).to_json(orient='records'))
+    cols=['start','mode','rpm','sd','r','p','vabs','I','V','T','shaft','plo','phi','nominal']
+    risk_examples=json.loads(risks[cols].sort_values('start').head(10).to_json(orient='records'))
     result=dict(n=len(z),modes={int(k):int(v) for k,v in Counter(z['mode']).items()},
         ON=subset(a),OFF=subset(b),counts=dict(Counter(z.group)),
         all_risk=hits(z,'risk'),risk_examples=risk_examples,
