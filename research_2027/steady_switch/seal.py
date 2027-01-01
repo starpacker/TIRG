@@ -87,7 +87,7 @@ def lab():
     rows=[]
     with zipfile.ZipFile(LAB) as a:
         for name,f in names.items():
-            x=mat(a,f,['Hotwire1'])[0][:120000]
+            x=mat(a,f,['HotWire1'])[0][:120000]
             assert len(x)==120000 and np.isfinite(x).all()
             rows.append(x)
     idx,sign=order('lab',len(rows))
