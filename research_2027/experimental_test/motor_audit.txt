@@ -1,0 +1,80 @@
+sha256 4d09d7e09046ff565d0e587a3051dcf40cdf192d6de1afd4c6d3a69d4f118f35 family 1292801292800323200 cut 46.30851326866536
+Figure 1 sha256 025d679a19c5874efa2b8f7ead93f15196be12c1b37aec903bb1d74cd797a912
+Fig1h 20 best RMS Hz, time offset s, trimmed correlation (0.7523065875780999, 9.4, 0.902540444665964)
+Fig1h 29 best RMS Hz, time offset s, trimmed correlation (0.1258155083025288, 25.200000000000003, 0.9964667429016695)
+record 20 full {'n': 3435126, 'center_hundredths': [-9, 80], 'high': 1481340, 'eligible': 186, 'passed': False, 'passing': [], 'best': {'k': 81, 'r1': 0.47462028830872827, 'r2': 0.3127812948940598, 'p': 0.431233090139925, 'tv': 2.682422272761291e-05, 'a': 0.3080419548247986, 'b': 0.24073473044417396, 'T_counts': [657405, 762286, 61494], 'B_counts': [647620, 752950, 61725], 'T': -1470.8308688548407, 'B': -1451.9356425342887, 'L': -1470.8308688548407, 'pairs': ([1511141, 442638, 442645, 1038621], [1374798, 578972, 578988, 902206]), 'tvs': [1.3411795099821422e-05, 2.682422272761291e-05]}}
+scan 20 10000 windows 200 peak -8.927766864923088
+hit 20 offset 2500000 origin [12, 13] k 63 T 48.904955524240165 B 46.93416849391414 n-passing 3
+hit 20 offset 2600000 origin [7, 25] k 63 T 58.54742908641273 B 56.942097394882325 n-passing 10
+hit 20 offset 2700000 origin [-1, 27] k 62 T 49.40233767987626 B 47.97093826848269 n-passing 7
+hit 20 offset 2900000 origin [-9, 9] k 63 T 52.34273261330285 B 50.69138547289425 n-passing 10
+hit 20 offset 3000000 origin [-19, 3] k 63 T 48.79817908727489 B 47.38667325954374 n-passing 4
+hit 20 offset 3100000 origin [-27, 9] k 63 T 54.745201514349205 B 53.08388121487725 n-passing 10
+hit 20 offset 3300000 origin [-32, 3] k 63 T 64.81487561128287 B 63.236424939664985 n-passing 16
+detailed {'n': 100000, 'center_hundredths': [-32, 3], 'high': 41953, 'eligible': 88, 'passed': True, 'passing': [57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72], 'best': {'k': 63, 'r1': 0.41433076618012554, 'r2': 0.19078681714188128, 'p': 0.41953, 'tv': 0.0007323149167951619, 'a': 0.38168975955973866, 'b': 0.05279066152477952, 'T_counts': [13995, 27171, 668], 'B_counts': [13686, 26910, 699], 'T': 64.81487561128287, 'B': 63.236424939664985, 'L': 63.236424939664985, 'pairs': ([43790, 14257, 14250, 27640], [38362, 19685, 19678, 22149]), 'tvs': [0.00036592663377928093, 0.0007323149167951619]}}
+T chronological words {'000': 37694, '001': 6096, '010': 668, '011': 13589, '100': 6096, '101': 8154, '110': 13582, '111': 13995}
+B chronological words {'0000': 37628, '0001': 5906, '0010': 0, '0011': 256, '0100': 0, '0101': 101, '0110': 699, '0111': 13457, '1000': 5909, '1001': 8059, '1010': 98, '1011': 184, '1100': 253, '1101': 184, '1110': 13453, '1111': 13686}
+n_center_bright / dark_left / dark_right / P_both / f / f^2 / P_both-f^2 41834 14257 14250 0.015967873021943874 0.3407156858058039 0.11608717855411929 -0.10011930553217542
+family tail bound 4.449399187209673e-10
+scan 20 100000 windows 34 peak 63.236424939664985
+D 0 xy center -1.2276 2.8929 net turns 0.448 median radius 3.4100
+D 10 xy center -0.8771 1.9598 net turns 7.632 median radius 3.2587
+D 20 xy center -0.3460 1.9943 net turns 8.730 median radius 3.2820
+D 30 xy center -0.1527 2.2302 net turns 8.261 median radius 3.1387
+D 40 xy center -0.2752 1.7666 net turns 17.032 median radius 3.7010
+D 50 xy center -0.1016 1.4838 net turns 29.880 median radius 3.8365
+D 60 xy center -0.1294 1.2913 net turns 32.477 median radius 3.8026
+D 70 xy center -0.0460 1.0911 net turns 38.932 median radius 3.8637
+D 80 xy center -0.0139 1.1087 net turns 40.458 median radius 3.8671
+D 90 xy center -0.0892 1.0814 net turns 40.094 median radius 3.8755
+D 100 xy center 0.0723 0.9511 net turns 40.042 median radius 3.8758
+D 110 xy center 0.0675 1.0365 net turns 47.015 median radius 3.8646
+D 120 xy center 0.0656 1.0003 net turns 54.611 median radius 3.8141
+D 130 xy center 0.0647 1.0672 net turns 55.187 median radius 3.8323
+D 140 xy center 0.0175 0.8514 net turns 55.054 median radius 3.8466
+D 150 xy center -0.1304 1.0212 net turns 54.019 median radius 3.7236
+D 160 xy center 0.1457 0.7268 net turns 54.098 median radius 3.9791
+D 170 xy center 0.1422 0.4662 net turns 53.707 median radius 3.9887
+D 180 xy center 0.1576 0.3719 net turns 53.350 median radius 3.9752
+D 190 xy center 0.0756 0.4280 net turns 53.675 median radius 3.9567
+D 200 xy center 0.1867 0.4379 net turns 54.733 median radius 3.9451
+D 210 xy center 0.1644 0.2650 net turns 53.894 median radius 3.9373
+D 220 xy center 0.1672 0.1569 net turns 53.963 median radius 3.9381
+D 230 xy center 0.1864 0.2368 net turns 53.650 median radius 3.9131
+D 240 xy center 0.1323 0.2927 net turns 53.326 median radius 3.8903
+D 250 xy center 0.1179 0.1304 net turns 59.931 median radius 3.8732
+D 260 xy center 0.0667 0.2479 net turns 59.469 median radius 3.8465
+D 270 xy center -0.0121 0.2666 net turns 60.902 median radius 3.8353
+D 280 xy center -0.0835 0.1468 net turns 61.397 median radius 3.8138
+D 290 xy center -0.0884 0.0888 net turns 61.473 median radius 3.8127
+D 300 xy center -0.1892 0.0345 net turns 60.826 median radius 3.8342
+D 310 xy center -0.2668 0.0913 net turns 60.803 median radius 3.8112
+D 320 xy center -0.3247 0.1477 net turns 60.370 median radius 3.7944
+D 330 xy center -0.3170 0.0270 net turns 62.669 median radius 3.8164
+record 29 full {'n': 2378998, 'center_hundredths': [3065, 6716], 'high': 861388, 'eligible': 200, 'passed': False, 'passing': [], 'best': {'k': 85, 'r1': 0.5445558836293122, 'r2': 0.3457561631881515, 'p': 0.36208016988664976, 'tv': 2.5875611385409312e-05, 'a': 0.43649640712310106, 'b': 0.191763598089103, 'T_counts': [389013, 444236, 28137], 'B_counts': [383078, 434836, 27730], 'T': -643.6836811534611, 'B': -641.4214511983067, 'L': -643.6836811534611, 'pairs': ([1267270, 250255, 250257, 611131], [1157962, 359478, 359480, 501908]), 'tvs': [1.2937343417083865e-05, 2.5875611385409312e-05]}}
+scan 29 10000 windows 200 peak -6.75478811832667
+scan 29 100000 windows 23 peak 34.530655698534666
+D 0 xy center 28.5820 64.7639 net turns -0.481 median radius 1.3998
+D 10 xy center 27.8146 64.2560 net turns -1.499 median radius 0.5494
+D 20 xy center 30.2391 65.9973 net turns 5.408 median radius 2.1022
+D 30 xy center 30.9118 66.9551 net turns 6.726 median radius 3.2227
+D 40 xy center 30.9625 67.3827 net turns 13.033 median radius 3.2734
+D 50 xy center 30.8946 67.2903 net turns 12.098 median radius 3.2070
+D 60 xy center 31.0129 67.4018 net turns 17.950 median radius 3.2424
+D 70 xy center 30.9795 67.5731 net turns 31.302 median radius 3.2984
+D 80 xy center 30.9301 67.4193 net turns 34.305 median radius 3.3505
+D 90 xy center 30.9828 67.4509 net turns 40.107 median radius 3.3497
+D 100 xy center 30.9541 67.4838 net turns 49.091 median radius 3.3763
+D 110 xy center 30.8854 67.4875 net turns 52.107 median radius 3.4206
+D 120 xy center 30.8720 67.4867 net turns 52.430 median radius 3.3948
+D 130 xy center 30.9433 67.5231 net turns 51.134 median radius 3.4241
+D 140 xy center 30.8748 67.5117 net turns 46.886 median radius 3.3676
+D 150 xy center 30.8488 67.5404 net turns 46.152 median radius 3.3929
+D 160 xy center 30.8350 67.5347 net turns 46.437 median radius 3.3803
+D 170 xy center 30.7896 67.5146 net turns 45.766 median radius 3.3902
+D 180 xy center 30.9169 67.5527 net turns 45.731 median radius 3.4076
+D 190 xy center 30.9514 67.5216 net turns 45.722 median radius 3.3337
+D 200 xy center 30.8312 67.5264 net turns 44.769 median radius 3.3528
+D 210 xy center 30.8093 67.5677 net turns 39.536 median radius 3.3122
+D 220 xy center 30.9599 67.5337 net turns 37.472 median radius 3.3255
+PASS: archive, multiplicity, both full records, local hits, best word counts
