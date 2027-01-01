@@ -1,0 +1,30 @@
+{
+ "l0_h110_e2": {
+  "forward": 1825,
+  "reverse": 1825
+ },
+ "l1_h110_e2": {
+  "forward": 1825,
+  "reverse": 1825
+ },
+ "l4_h110_e2": {
+  "forward": 1825,
+  "reverse": 14
+ },
+ "l5_h110_e10": {
+  "forward": 1825,
+  "reverse": 1825
+ },
+ "l5_h110_e2": {
+  "forward": 1825,
+  "reverse": 14
+ },
+ "l5_h127_e2": {
+  "forward": 1825,
+  "reverse": 794
+ },
+ "l5_h180_e2": {
+  "forward": 1825,
+  "reverse": 1825
+ }
+}
