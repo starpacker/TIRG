@@ -1,0 +1,82 @@
+{
+ "T_med": 0.013450333344836113,
+ "V_med": 0.8417410346216911,
+ "auto": {
+  "MedAPE": 0.028532122123090198,
+  "power": 395,
+  "rpm": 508
+ },
+ "date_ranges": {
+  "middle": {
+   "max": "20230810_153033",
+   "min": "20230731_112153"
+  },
+  "remaining": {
+   "max": "20230928_093143",
+   "min": "20230925_105609"
+  }
+ },
+ "fix3": {
+  "MedAPE": 0.35028205877161267,
+  "power": 59,
+  "rpm": 61
+ },
+ "fix4": {
+  "MedAPE": 0.033558930714002955,
+  "power": 338,
+  "rpm": 447
+ },
+ "n": 511,
+ "overlap": {
+  "(1200, 1500]": {
+   "middle": 35,
+   "remaining": 11
+  },
+  "(1500, 1800]": {
+   "middle": 28,
+   "remaining": 4
+  },
+  "(1800, 2100]": {
+   "middle": 13,
+   "remaining": 1
+  },
+  "(2100, 5000]": {
+   "middle": 9,
+   "remaining": 0
+  },
+  "(29, 300]": {
+   "middle": 108,
+   "remaining": 10
+  },
+  "(300, 600]": {
+   "middle": 121,
+   "remaining": 13
+  },
+  "(600, 900]": {
+   "middle": 83,
+   "remaining": 8
+  },
+  "(900, 1200]": {
+   "middle": 53,
+   "remaining": 14
+  }
+ },
+ "power_n": 423,
+ "power_pair": {
+  "both": 395,
+  "event_only": 0,
+  "neither": 28,
+  "spectral_only": 0
+ },
+ "spectrum": {
+  "MedAPE": 0.027502806572906602,
+  "power": 395,
+  "rpm": 507
+ },
+ "speed_pair": {
+  "both": 506,
+  "event_only": 2,
+  "neither": 2,
+  "spectral_only": 1
+ }
+}
