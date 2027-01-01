@@ -1,0 +1,6 @@
+single_site depth_B 0 depth_majorant 0
+  mean_p_le -0.389118984 raw_le -0.001607061 clip_cost_le 0.000011728 cut_le -0.001595333
+  delta 3/2000 V_le 467.932735458 one_test_rate_ge 0.000053090955 unrestricted_density_ge 0.000000003205588
+two_site depth_B 0 depth_majorant 0
+  mean_p_le -0.373577931 raw_le -0.001203331 clip_cost_le 0.000010024 cut_le -0.001193307
+  delta 11/10000 V_le 680.960000000 one_test_rate_ge 0.000045833333 unrestricted_density_ge 0.000000001184602
