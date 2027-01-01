@@ -1,0 +1,7 @@
+projection_squared_le 0.024903172 q 7/250
+v 0 Bernstein_depths 0 0 0 1
+  uncut_le -0.003554001 clip_cost_le 0.002855491 cut_le -0.000698511
+  delta 3/5000 V_le 21.280000000 one_site_rate_ge 0.000400000000 unrestricted_density_ge 0.000000011278195
+v 9/100 Bernstein_depths 0 0 0 0
+  uncut_le -0.008501906 clip_cost_le 0.003705198 cut_le -0.004796709
+  delta 47/10000 V_le 29.777036642 one_site_rate_ge 0.002637263978 unrestricted_density_ge 0.000000494564547
