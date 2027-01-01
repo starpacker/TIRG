@@ -57,7 +57,7 @@ function benchmark(){
   const radius=Math.sqrt(2/(m*m*n*count*.05));
   return {count,U,se,radius,J,Jlo:J-4*u*radius,Jhi:J+4*u*radius};
 }
-function movie(b,seed){
+function movie(b,seed,frames=8888){
   const rand=normal(seed), read=normal(seed^0x70b86034);
   const h=dt/4,z=init(rand),w=z.slice(),e=zeros(),g=zeros(),e2=zeros(),tmp=zeros();
   const rootQ=kernel(l=>Math.sqrt(-Math.expm1(-2*l*D*h)/l));
@@ -88,13 +88,13 @@ function movie(b,seed){
     }
   }
   const small=ou(h),big=ou(2*h);
-  const y=new Float64Array(n*8888),v=y.slice();
-  for(let t=0;t<8888;t++){
+  const y=new Float64Array(n*frames),v=y.slice();
+  for(let t=0;t<frames;t++){
     for(let i=0;i<n;i++){
       const noise=.4*read();
       y[t*n+i]=z[i]+noise; v[t*n+i]=w[i]+noise;
     }
-    if(t===8887) break;
+    if(t===frames-1) break;
     local(z,h/2); local(w,h);
     for(let r=0;r<2;r++){
       kick(e); kick(g);
@@ -105,7 +105,9 @@ function movie(b,seed){
   return [y,v];
 }
 // The data analysis below uses only the graph, timestamps, noise level and real pixels.
-function analyze(y){
+function analyze(y,cadence=1){
+  if(cadence!==1&&cadence!==2) throw Error("cadence");
+  const panels=32/cadence, pitch=dt*cadence;
   const L=y.length,V=.4**2;
   let A=0,B=0,C=0,E=0,F=0,G6=0;
   const neigh=new Float64Array(L),third=neigh.slice(),clip=neigh.slice();
@@ -133,14 +135,14 @@ function analyze(y){
     for(let i=t;i<L;i++) s+=v[i-t]*w[i];
     return s/(L-t);
   }
-  const diff=(11*A-18*corr(y,y,1)+9*corr(y,y,2)-2*corr(y,y,3))/(6*dt);
+  const diff=(11*A-18*corr(y,y,1)+9*corr(y,y,2)-2*corr(y,y,3))/(6*pitch);
   let integral=1;
-  for(let i=1;i<=32;i++){
+  for(let i=1;i<=panels;i++){
     const midpoint=(corr(force,y,i)+corr(y,force,i))/2;
-    integral+=(i===32?1:(i%2===1?4:2))*midpoint;
+    integral+=(i===panels?1:(i%2===1?4:2))*midpoint;
   }
-  integral*=dt/3;
-  const gamma=corr(clip,clip,6)**2/corr(clip,clip,0)-corr(clip,clip,12);
+  integral*=pitch/3;
+  const gamma=corr(clip,clip,6/cadence)**2/corr(clip,clip,0)-corr(clip,clip,12/cadence);
   const fail=Number(bad||!(integral>0));
   return {M,K,U,J,U0:A,diff,integral,raw:fail?0:2*J*(A/integral-diff),gamma,fail};
 }

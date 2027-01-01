@@ -77,7 +77,7 @@ function report(ringCSV,cubeCSV,staticJSON){
 
 // Second implementation of the readout using a Gram matrix for (x, sum-neighbors, r^2 x),
 // Hermite recurrence, Cholesky, and direct quadratic interpolant integrals per panel.
-function separate(y,n,nbr) {
+function separate(y,n,nbr,stride=1) {
   const q=nbr[0].length,V=.4**2,L=y.length,T=L/n;
   const z=new Float64Array(L),h3=z.slice();
   let a=0,b=0,c=0,d=0,e=0,f=0;
@@ -96,7 +96,7 @@ function separate(y,n,nbr) {
   const u=t/G,k=(r-F*u)/E,m=(p-B*k-C*u)/A;
   const J=p*p+r*r+t*t,force=y.map((x,i)=>m*x+k*z[i]+u*h3[i]);
   const R=[1],U=[a/L];
-  for(let s=1;s<=32;s++){
+  for(let s=1;s<=32/stride;s++){
     let v=0,w=0;
     for(let j=0;j<n;j++) for(let t=0;t<T-s;t++){
       const i=n*t+j,l=i+s*n;
@@ -104,9 +104,9 @@ function separate(y,n,nbr) {
     }
     R.push(v/2/(T-s)/n); U.push(w/(T-s)/n);
   }
-  const D=8*((U[0]-U[1])+(U[0]-2*U[1]+U[2])/2+(U[0]-3*U[1]+3*U[2]-U[3])/3);
+  const D=(8/stride)*((U[0]-U[1])+(U[0]-2*U[1]+U[2])/2+(U[0]-3*U[1]+3*U[2]-U[3])/3);
   let I=0;
-  for(let j=1;j<32;j+=2) I+=(2*R[j]+(R[j+1]+R[j-1]-2*R[j])/3)/8;
+  for(let j=1;j<32/stride;j+=2) I+=(2*R[j]+(R[j+1]+R[j-1]-2*R[j])/3)*stride/8;
   return {J,I,D,raw:2*J*(U[0]/I-D),m:m+q*k,k:-k,u};
 }
 function test(axis,cube){
@@ -161,9 +161,11 @@ function test(axis,cube){
   }
   // A static product input: deliberately not a sample of the true cube dynamics.
   const rng=axis.normal(417),s=Float64Array.from({length:27*4096},()=>rng());
-  const x=cube.analyze(s),y=separate(s,27,cube.nbr);
+  for(const stride of [1,2]) {
+  const x=cube.analyze(s,stride),y=separate(s,27,cube.nbr,stride);
   for(const [k,v] of Object.entries({M:"m",K:"k",U:"u",J:"J",integral:"I",diff:"D",raw:"raw"}))
     close(x[k],y[v]);
+  }
   return true;
 }
 const api={parse,report,test,separate};
