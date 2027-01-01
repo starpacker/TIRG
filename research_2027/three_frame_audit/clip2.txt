@@ -1,0 +1,12 @@
+h=0.75 t=1.50 noise_sd=0.4 clip=2 C_squared_common=52.8
+A alpha_ge 2.1332274 U_interval 0.46200 0.49140
+  uncut_le -0.014940955 squared_bias_le 0.000510159
+  clip_cost_le 0.009976767 cut_le -0.004964188 certified_delta 0.0049
+  one_site_rate_ge 0.003266666
+  C_squared_le 51.905656193 unrestricted_density_ge 0.000000606313
+  true_conditional_K_le 0.7826750 same_K_density_ge 0.016694881
+C alpha_ge 2.0738053 U_interval 0.47900 0.49235
+  uncut_le -0.058184206 squared_bias_le 0.000563437
+  clip_cost_le 0.009448836 cut_le -0.048735370 certified_delta 0.0487
+  one_site_rate_ge 0.032466666
+  C_squared_le 49.355947902 unrestricted_density_ge 0.000059891161
