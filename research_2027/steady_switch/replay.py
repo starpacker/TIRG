@@ -142,6 +142,8 @@ def replay(cache,kind,online,joint=None):
                     compare('combined')
                     py('ablate')
                     compare('ablation')
+                    py('balance')
+                    compare('balance')
                     print('Combined paired comparison verified',flush=True)
         print(kind,'new-key replay passed',flush=True)
 if __name__=='__main__':

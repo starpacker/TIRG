@@ -1,0 +1,44 @@
+{
+ "above5": {
+  "above_prediction": 0,
+  "above_reference": 0,
+  "abs_cov_max": 0.04281042788802836,
+  "abs_cov_median": 0.00036831445233032056,
+  "n": 423,
+  "negative": 2,
+  "ratio_max": 0.8705865024728363,
+  "ratio_median": 0.722360147436374
+ },
+ "all": {
+  "above_prediction": 0,
+  "above_reference": 0,
+  "abs_cov_max": 0.04281042788802836,
+  "abs_cov_median": 0.00035124410246056836,
+  "n": 511,
+  "negative": 6,
+  "ratio_max": 0.8705865024728363,
+  "ratio_median": 0.6626105381455963
+ },
+ "groups": {
+  "middle": {
+   "above_prediction": 0,
+   "above_reference": 0,
+   "abs_cov_max": 0.04281042788802836,
+   "abs_cov_median": 0.00037512512896853423,
+   "n": 365,
+   "negative": 2,
+   "ratio_max": 0.8705865024728363,
+   "ratio_median": 0.7310344114118011
+  },
+  "remaining": {
+   "above_prediction": 0,
+   "above_reference": 0,
+   "abs_cov_max": 0.011426300992543048,
+   "abs_cov_median": 0.00034899181965108994,
+   "n": 58,
+   "negative": 0,
+   "ratio_max": 0.8572502536080403,
+   "ratio_median": 0.6549789109429287
+  }
+ }
+}
