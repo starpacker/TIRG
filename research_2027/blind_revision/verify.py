@@ -25,7 +25,7 @@ def run(script,*args,base=ROOT):
     return p.stdout
 
 def checks():
-    for f in ('pair_check','counterexample'):
+    for f in ('pair_check','counterexample','compare_cost'):
         assert run(f)==Path(f+'.txt').read_bytes()
     for f in ('development','synthetic','cycle_gap','ordinal'):run(f)
     with tempfile.TemporaryDirectory() as tmp:
