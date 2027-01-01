@@ -13,9 +13,9 @@ PARAMS={"A":(1.1,.3,.25,.7,.9),"B":(.8,.45,.4,.85,.7),
         "C":(1.4,.2,.15,.6,1.05),"D":(1.1,.3,.25,.7,0.)}
 DIGEST="d73d5584e1f6a88a50a4f38c8c0b3287116390d954d0c5742e4e27511809dd84"
 
-def schedule(path):
+def schedule(path,digest=DIGEST):
     seed=Path(path).read_text().strip()
-    if len(seed)!=64 or hashlib.sha256(seed.encode()).hexdigest()!=DIGEST:
+    if len(seed)!=64 or hashlib.sha256(seed.encode()).hexdigest()!=digest:
         raise ValueError("draw does not match the pre-committed design")
     rng=np.random.Generator(np.random.PCG64(int(seed,16)))
     cells=[(k,n,6) for k in "ABC" for n in (5,9,17)]+[("A",33,4),("D",9,8)]
@@ -34,15 +34,23 @@ def compile_sampler(tmp):
     sampler.restype=ctypes.c_int
     return sampler
 
-def run(path,threads):
+RATIO_DIGEST="ef0a27041ddc911beeed834cedb63476154b1defe734bc293a8311963fbb4018"
+
+def run(path,threads,ratio=False):
+    observer="ratio_observer.py" if ratio else "ring_observer.py"
+    digest=RATIO_DIGEST if ratio else DIGEST
+    first=20270102801 if ratio else 20270101801
+    fields=["s","flag","early","all"]
+    if ratio:
+        fields+=["ratio","bad","imag","D","den","J"]
     with tempfile.TemporaryDirectory() as tmp:
         sim=compile_sampler(tmp)
-        with subprocess.Popen([sys.executable,"-B",str(ROOT/"ring_observer.py")],
+        with subprocess.Popen([sys.executable,"-B",str(ROOT/observer)],
                               stdin=subprocess.PIPE,stdout=subprocess.PIPE,cwd=tmp) as scorer:
             raw=np.empty((120000,6))
-            print("id,s64,flag64,early64,all64,s32,flag32,early32,all32,ordered_drift",flush=True)
-            for idx,(k,n,t,s) in enumerate(schedule(path)):
-                if sim(n,np.array(PARAMS[k]),20270101801+idx,s,t,threads,raw):
+            print(",".join(["id"]+[v+k for k in ("64","32") for v in fields]+["ordered_drift"]),flush=True)
+            for idx,(k,n,t,s) in enumerate(schedule(path,digest)):
+                if sim(n,np.array(PARAMS[k]),first+idx,s,t,threads,raw):
                     raise ValueError("invalid trial")
                 answer=[str(idx+1)]
                 for col in [2,4]:
@@ -50,7 +58,7 @@ def run(path,threads):
                     scorer.stdin.write(blinded.tobytes())
                     scorer.stdin.flush()
                     parts=scorer.stdout.readline().decode().strip().split()
-                    if len(parts)!=4:
+                    if len(parts)!=len(fields):
                         raise RuntimeError("scoring stage did not accept the trial")
                     answer.extend(parts)
                 delta=(raw[14400:,2]**2-raw[14400:,3]**2).mean()
@@ -63,7 +71,8 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("draw")
     p.add_argument("--threads",type=int,default=7)
+    p.add_argument("--ratio",action="store_true")
     args=p.parse_args()
     if not 1<=args.threads<=64:
         raise ValueError("expected 1..64 threads")
-    run(args.draw,args.threads)
+    run(args.draw,args.threads,args.ratio)
