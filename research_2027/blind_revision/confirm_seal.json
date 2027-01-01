@@ -1,0 +1,10 @@
+{
+  "zero": {
+    "key_sha": "672db86a68eb48479a5b12dd1da12744a576d981c91d6ef13e6311d78b02d858",
+    "prediction_sha": "9cd595d5d018f75ba9c55c8368c190b2446542e1a402a8a8fdd7212f1f5e1325"
+  },
+  "search": {
+    "key_sha": "672db86a68eb48479a5b12dd1da12744a576d981c91d6ef13e6311d78b02d858",
+    "prediction_sha": "44c4a1c76a9af194283a45805f1082143de7ce10f25e70074b4c4cc238970330"
+  }
+}
