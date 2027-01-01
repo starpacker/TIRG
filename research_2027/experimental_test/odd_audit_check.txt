@@ -1,0 +1,9 @@
+odd ring: 7 gaps, 4 states, 16 marked edges, 18 factors passed
+harmonic Gaussian score and signed spectrum checks: 3285 passed
+gamma*g=  2  F=0.6102597929  eta free-mode lower=0.1668672345  kappa upper=0.503
+gamma*g= 10  F=0.1385586142  eta free-mode lower=0.0450319185  kappa upper=0.0234
+gamma*g= 20  F=0.0588122216  eta free-mode lower=0.0204135605  kappa upper=0.000296
+gamma*g= 40  F=0.0270270268  eta free-mode lower=0.0096787434  kappa upper=2.64e-08
+gamma*g=100  F=0.0103092784  eta free-mode lower=0.0037537402  kappa upper=6.15e-21
+gamma*g=200  F=0.0050761421  eta free-mode lower=0.0018579611  kappa upper=2.37e-42
+All checks passed. No experimental files read.
