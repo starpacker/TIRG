@@ -31,3 +31,20 @@ for V in [1, 7, 1024, 10**9]:
             assert direct==projected_formula==a*a*w*w/den
             assert direct>=0
 print("OK: projected variance, heat remainder, signed derivative, Laplace formula")
+
+# CALIBRATE_ZH.md. Stationary covariance inv([[a,c],[c,b]]) / V,
+# drift (-I+wJ) [[a,c],[c,b]] X. The score correction is generally nonzero.
+for a in [Q(1),Q(3,2),Q(5)]:
+    for c in [Q(-3,5),Q(1,3),Q(0)]:
+        b=Q(2)
+        assert a*b>c*c
+        for w in [Q(-2),Q(-1,3),Q(0),Q(5,3)]:
+            forward=w*a-c
+            reverse=-w*a-c
+            A=forward**2/a
+            B=-forward*reverse/a
+            correction=(a+w*c)-a
+            delta=w*w*a
+            assert (A+B)/2+correction==delta
+            assert A-c*c/a+2*correction==delta
+print("OK: full remaining-field covariance and conditional Fisher calibration")
