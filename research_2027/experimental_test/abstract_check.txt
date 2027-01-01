@@ -1,0 +1,14 @@
+abstract nonnormal matrices: 300 x 12 times passed
+finite Markov rings: 12 x 12 times passed
+x=  0.5  upper=0.8888888889  telegraph=0.6742901398
+x=    1  upper=0.8095238095  telegraph=0.4541377818
+x=    2  upper=0.7037037037  telegraph=0.2044577085
+x=    4  upper=0.4871083992  telegraph=0.03957106674
+x=    5  upper=0.2221539043  telegraph=0.01697317276
+x=    8  upper=0.01747646187  telegraph=0.001230456182
+x=   10  upper=0.002944062374  telegraph=0.0002028445344
+x=   15  upper=2.958810082e-05  telegraph=1.9943552e-06
+x=   20  upper=2.650658853e-07  telegraph=1.773515951e-08
+x=   50  upper=6.169320491e-20  telegraph=4.102003222e-21
+x=  100  upper=2.375746038e-41  telegraph=1.579725317e-42
+All checks passed. No experimental files read.
