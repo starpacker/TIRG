@@ -37,10 +37,10 @@ def check(path,orig):
     print('verified',orig.name,flush=True)
 
 def tests():
-    for name in ['abstract_check','odd_audit_check','e_audit_check']:
+    for name in ['abstract_check','odd_audit_check','e_audit_check','distance']:
         s=subprocess.check_output([sys.executable,name+'.py'])
         assert s==Path(name+'.txt').read_bytes(),name
-    print('3 data-free audits reproduced',flush=True)
+    print('3 data-free audits and one empirical distance proof reproduced',flush=True)
     with tempfile.TemporaryDirectory() as temp:
         folder=Path(temp)
         for name in ('adaptive.json','nord.json'):
